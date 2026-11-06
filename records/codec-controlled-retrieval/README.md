@@ -2,9 +2,12 @@
 
 **Alexander Richard Towell** ([ORCID](https://orcid.org/0000-0001-6443-9897)).
 Curated contribution metadata; PeerJ Computer Science submission **151306**,
-received October 20, 2026 for initial staff checks. External peer review and
-acceptance are unconfirmed. No public evidence archive or DOI is established
-for this integrated version.
+received October 20, 2026. Checked November 5: **paused for an administrative
+AI-disclosure correction before peer review**, requested October 25 and reminded
+November 2. Tool names, URLs, versions and usage must agree in the confidential
+staff note and manuscript before resubmission. No scientific referee decision
+has been established. No public evidence archive or DOI is established for this
+integrated version. Detailed request evidence stays in the owning project.
 
 ## Contribution and limits
 

@@ -164,7 +164,8 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 - [Codec-controlled retrieval and fixed-build profile leakage](records/codec-controlled-retrieval/README.md).
   Conditional output laws and a reproducible implementation case study;
   submitted to PeerJ Computer Science on October 20, 2026 (151306).
-  Initial staff checks confirmed; external review unconfirmed. The exact
+  Paused for an administrative AI-disclosure correction before peer review
+  (checked November 5). The exact
   submitted PDF still needs archiving. Source and resume paths are indexed;
   no public evidence archive or DOI is established for this integrated version.
 
