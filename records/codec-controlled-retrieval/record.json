@@ -26,7 +26,7 @@
     "quality_review_path": "analysis/ribbon_leakage/publication/peerj_quality",
     "submission_records_path": "analysis/ribbon_leakage/publication/peerj_submission",
     "local_resume_path": "~/github/bijou/lapidary/analysis/ribbon_leakage/publication/peerj_submission/CURRENT.md",
-    "latest_local_manuscript_path": "analysis/ribbon_leakage/publication/peerj_submission/finalization_20261020/candidate/manuscript.tex",
+    "latest_local_manuscript_path": "analysis/ribbon_leakage/publication/peerj_submission/audit_revision_20261107/candidate/manuscript.tex",
     "source_git_commit": null,
     "source_identity_note": "The research tree is currently untracked in the local owning repository. The GitHub URL identifies the owning project, not a verified public copy of this research package. No repository HEAD is presented as containing the work.",
     "parent_repository": "https://github.com/queelius/trapdoor-computing",
@@ -50,7 +50,10 @@
       "profile_instances_per_fill": 384,
       "independent_keysets": 24,
       "zero_fill_accuracy_percent": 87.24,
-      "zero_fill_keyset_bootstrap_interval_percent": [84.11, 90.10],
+      "zero_fill_keyset_bootstrap_interval_percent": [
+        84.11,
+        90.1
+      ],
       "uncertainty_scope": "Keyset-clustered percentile bootstrap of the observed seeded study; the unresolved moment discrepancy limits extrapolation to fresh builds."
     },
     "verification_scope": "Prior archived reanalysis, source replay, tests and internal agent reviews; indexing does not constitute new-data replication or fresh human scientific validation."
@@ -60,11 +63,11 @@
     "Bienstock, Patel, Seo and Yeo, USENIX Security 2023, Near-Optimal Oblivious Key-Value Stores for Efficient PSI, PSU and Volume-Hiding Multi-Maps: established random-band OKVS context.",
     "The author's earlier codec-controlled-retrieval, approximate-map and cipher-map manuscripts: inherited codec geometry and marginal-law goals, with overlap and necessary corrections explicitly recorded."
   ],
-  "ai_assistance": "Substantial OpenAI Codex assistance with research design, theory, implementation, experiments, analysis, literature, manuscript drafting, revision and independent-context agent reviews. The author participated across the work. Agent review is distinct from human author review and journal peer review; complete historical model/prompt records are unavailable, and curated reconstructions must be identified as such.",
+  "ai_assistance": "Substantial OpenAI Codex assistance with research design, theory, implementation, experiments, analysis, literature, manuscript drafting, revision and independent-context agent reviews. The author participated across the work. Agent review is distinct from human author review and journal peer review; complete historical model/prompt records are unavailable, and curated reconstructions must be identified as such. The November 7 correction also documents Anthropic Claude communication assistance and independently scoped theory/methods agent audits; tool-specific provenance and historical gaps remain in the owning project.",
   "scientific_status": {
     "written_conditional_proofs": true,
     "formal_verification": false,
-    "human_author_manuscript_approval": "confirmed 2026-10-20",
+    "human_author_manuscript_approval": "Author reported \"looks good\" and personally resubmitted 2026-11-07; this does not establish independent human verification of all scientific claims.",
     "agent_review": "Internal independent-context reviews retained in the owning project",
     "external_peer_review": "not_confirmed",
     "novelty": "Narrow implementation-specific contribution proposed for review; known linear algebra, the marginal-versus-joint warning and random filling are not claimed as new."
@@ -73,19 +76,22 @@
     "journal": "PeerJ Computer Science",
     "manuscript_id": "151306",
     "submitted_on": "2026-10-20",
-    "last_receipt_verified_on": "2026-11-05",
-    "state": "paused_for_administrative_ai_disclosure_correction",
+    "last_receipt_verified_on": "2026-11-07",
+    "state": "resubmitted_under_staff_checks",
     "administrative_return_on": "2026-10-25",
     "reminder_on": "2026-11-02",
     "requested_correction": "Give AI tool names, URLs, versions and usage consistently in the confidential staff note and manuscript, re-upload and resubmit. No scientific referee decision or resubmission deadline is supplied by the messages.",
-    "private_action_record": "analysis/ribbon_leakage/publication/peerj_submission/administrative_return_20261105/status.json",
+    "private_action_record": "analysis/ribbon_leakage/publication/peerj_submission/resubmission_attempt_20261107/status.json",
     "journal_acceptance": false,
-    "exact_submitted_pdf_sha256": null,
-    "version_identity_note": "The last agent-verified upload is the 18 October PDF. A later local candidate has header/date and human-responsibility changes; its upload was not confirmed. The receipt establishes submission, not the submitted binary.",
+    "exact_submitted_pdf_sha256": "05f23dd9c5e0b9ed869671c93d491e072706550313126f1d9f43c398a733bc0d",
+    "version_identity_note": "Initial submitted PDF/TEX recovered and byte-identical to October 18 inputs. November 7 replacement input PDF hash pinned from the uploaded local file; new portal download and generated journal proof not archived. Author personally resubmitted; portal says Checking, external peer review unconfirmed.",
     "version_doi": null,
     "concept_doi": null,
     "archival_status": "No public self-contained evidence archive established for this integrated version",
-    "private_receipt_location": "Owning project's publication/peerj_submission/post_submission_20261020/receipt.json; private correspondence is not copied into this index."
+    "private_receipt_location": "Owning project: analysis/ribbon_leakage/publication/peerj_submission/resubmission_attempt_20261107/resubmission_receipt.json; raw private correspondence is not copied here.",
+    "resubmitted_on": "2026-11-07",
+    "initial_submitted_pdf_sha256": "3173c8c3ad8dcfe0de1d6aef03d9d355a0fa6cba13a4260c3dd29ff3022dff9a",
+    "fee_waiver": "Discretionary full-waiver request included in resubmission; approval unconfirmed."
   },
   "public_disclosures": [],
   "limitations": [
@@ -94,7 +100,7 @@
     "Some transfer settings fail; chance accuracy for one classifier after random filling is not general privacy.",
     "The original assignment-moment discrepancy remains unresolved and limits fresh-build representativeness.",
     "Historical frozen classifier and binary64 boundary behavior remain unchanged; previously observed evaluation data are not unseen confirmation for retuned methods.",
-    "Exact submitted files, public source pins and an integrated-version archival DOI remain to be established."
+    "The newly generated journal proof has not been archived or fully agent-inspected; public source pins and an integrated-version archival DOI remain to be established."
   ],
   "license": {
     "central_metadata_and_original_summary": "MIT",
