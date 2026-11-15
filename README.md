@@ -44,6 +44,8 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
+- [What masked failures can still tell you](records/masked-exponential-total-rate/README.md): an existing exponential total-rate result with a source-pinned reproduction, selection and identification controls, and explicit maintenance scope. [Paper and companion, v0.2.1](https://doi.org/10.5281/zenodo.24250929).
+
 - [Checked characteristic-five connector exclusion](records/connector-c5-proof-certificate/README.md): independent certificate evidence for an existing result; written bridge, DRAT and corrected LRAT replay. [Version 0.1.0](https://doi.org/10.5281/zenodo.23777615).
 
 - [Finite sampling total variation](records/sampling-one-pair-total-variation/README.md): Lean proofs of the exact one-pair identity and general repeated-population bound with strictness. [Version 1.1.0](https://doi.org/10.5281/zenodo.23833164); the original version remains archived.

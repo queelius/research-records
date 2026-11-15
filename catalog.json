@@ -192,6 +192,11 @@
       "id": "connector-c5-proof-certificate",
       "metadata": "records/connector-c5-proof-certificate/record.json",
       "readme": "records/connector-c5-proof-certificate/README.md"
+    },
+    {
+      "id": "masked-exponential-total-rate",
+      "metadata": "records/masked-exponential-total-rate/record.json",
+      "readme": "records/masked-exponential-total-rate/README.md"
     }
   ]
 }

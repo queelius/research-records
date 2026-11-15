@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "id": "masked-exponential-total-rate",
+  "title": "What masked failures can still tell you: verified exponential total-rate factorization",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897"
+    }
+  ],
+  "ai_assistance": "Substantial OpenAI Codex assistance in companion implementation, verification, documentation and independent AI review. Not human peer review.",
+  "canonical_source": {
+    "url": "https://github.com/queelius/mdrelax/tree/d6b1ad09c70f03c9f18e1e8992e6c4ec656cecdb/paper/reproduction/exponential-total-rate",
+    "commit": "d6b1ad09c70f03c9f18e1e8992e6c4ec656cecdb",
+    "owning_repository": "https://github.com/queelius/mdrelax",
+    "evidence_url": "https://github.com/queelius/mdrelax/blob/d6b1ad09c70f03c9f18e1e8992e6c4ec656cecdb/paper/reproduction/exponential-total-rate/evidence.json"
+  },
+  "claim": "For the standard fitted exponential masked-failure likelihood, writing total rate S and component proportions phi gives ell(S,phi)=d*log(S)-E*S+sum_i log(sum_{j in C_i} phi_j), where the sum is over failures. Hence the unconstrained total-rate factor has its unique maximum at d/E; candidate sets can alter or fail to identify the component proportions without altering that total-rate factor.",
+  "assumptions": [
+    "Binary observed-failure indicators and finite nonnegative retained observation times.",
+    "Positive number of observed failures d and positive total exposure E, including right-censored exposure.",
+    "Nonempty reported candidate sets on failure rows.",
+    "Standard constant-hazard exponential fitted likelihood; component constraints do not couple or bind the total-rate optimum.",
+    "Population consistency additionally requires a suitable exponential lifetime and retention/censoring model; this assumption is separate from the fitted identity."
+  ],
+  "contribution": "Reproducibility companion and bounded software/research closeout for an existing result. No new mathematical theorem or historical novelty claim.",
+  "verification": {
+    "kind": "Written factorization argument, numerical regression and integration checks, one independent AI review",
+    "date": "2026-11-15",
+    "R": "4.3.3",
+    "platform": "Ubuntu 24.04.5 LTS x86_64",
+    "test_blocks": 245,
+    "passing_assertions": 1304,
+    "new_assertions": 28,
+    "failures": 0,
+    "errors": 0,
+    "legacy_skipped_blocks": 18,
+    "test_file_setup_warnings": 1,
+    "package_coverage_percent": 69.0834,
+    "fresh_install_reproduction": "passed",
+    "extracted_archive_reproduction": "passed",
+    "structured_outputs_match": true,
+    "omitted_exposure_mutation": "rejected",
+    "formal_proof": false,
+    "human_peer_review": false,
+    "independent_ai_review": {
+      "reviewed_commit": "2932b16219df6437672e6a197aa83bf1da4b77b2",
+      "result": "No critical, important or reportable minor findings",
+      "reproduction_rerun": true,
+      "suite_rerun": true,
+      "coverage_rerun": true,
+      "source_hashes_verified": 16,
+      "paper_pdf_and_public_metadata_verified": true,
+      "scope": "Changed companion, tests, scope statements and evidence; Linux/R environment only. Not full-paper or human peer review."
+    },
+    "controls": [
+      "censored exposure retained",
+      "component relabelling changes ranking",
+      "fully masked component nonidentification",
+      "independent scalar maximization",
+      "selective-retention counterexample",
+      "zero-failure boundary",
+      "binding upper bounds"
+    ]
+  },
+  "limitations": [
+    "The fitted identity does not imply finite-sample unbiasedness or consistency after arbitrary selection.",
+    "General Weibull robustness, full manuscript simulations and other paper claims are not verified by this companion.",
+    "The broader package has 18 legacy simulation test skips and zero suite coverage of robustness-interval functions.",
+    "Reproduction tested on the recorded Linux/R environment; cross-platform verification is not established.",
+    "Synthetic controls establish computational behavior, not field efficacy or demand."
+  ],
+  "archival_status": {
+    "state": "published",
+    "version": "v0.2.1",
+    "version_doi": "10.5281/zenodo.24250929",
+    "concept_doi": "10.5281/zenodo.20414727",
+    "url": "https://zenodo.org/records/24250929",
+    "publication_date": "2026-11-15",
+    "record_created": "2026-11-15T16:53:19.330769+00:00",
+    "record_updated": "2026-11-15T16:53:19.878708+00:00",
+    "verified_at": "2026-11-15T16:53:46.096173+00:00",
+    "files": [
+      {
+        "filename": "ARCHIVE-NOTE.md",
+        "bytes": 2339,
+        "sha256": "1e250729198e5978ff0d69438d13882b7c84724796b42da48c6619f501e1ea25",
+        "url": "https://zenodo.org/api/records/24250929/files/ARCHIVE-NOTE.md/content",
+        "public_download_verified": true
+      },
+      {
+        "filename": "mdrelax.pdf",
+        "bytes": 556092,
+        "sha256": "eaffb6da55026800f72eab883ca76a719a6a7387e53b8e3c33f755b3a12b3c59",
+        "url": "https://zenodo.org/api/records/24250929/files/mdrelax.pdf/content",
+        "public_download_verified": true
+      },
+      {
+        "filename": "mdrelax-exponential-total-rate-20261115.zip",
+        "bytes": 191900,
+        "sha256": "b262da22319a2a8a759e09e76ee0d21f2e3143df860322b6040c44a0b8cd8a22",
+        "url": "https://zenodo.org/api/records/24250929/files/mdrelax-exponential-total-rate-20261115.zip/content",
+        "public_download_verified": true
+      }
+    ],
+    "original_pdf_unchanged": true,
+    "archived_source_commit": "d6b1ad09c70f03c9f18e1e8992e6c4ec656cecdb",
+    "source_files_verified": 147,
+    "archive_reproduction": "passed; regenerated CSV files matched stored output byte-for-byte",
+    "license_note": "Original PDF and archive note CC-BY-4.0; software/source evidence GPL-3.0-or-later."
+  },
+  "prior_result_archive": {
+    "doi": "10.5281/zenodo.20468529",
+    "concept_doi": "10.5281/zenodo.20414727",
+    "version": "v0.2.0",
+    "title": "Sensitivity of series system reliability estimation to the non-informative masking assumption",
+    "metadata_publication_date": "2026-05-30",
+    "record_created": "2026-06-04T02:23:23.223961+00:00",
+    "record_updated": "2026-06-04T02:23:23.547955+00:00",
+    "url": "https://zenodo.org/records/20468529",
+    "file": "mdrelax.pdf",
+    "bytes": 556092,
+    "md5": "a31e9966e1d1afc8b66380dcd91804a7",
+    "sha256": "eaffb6da55026800f72eab883ca76a719a6a7387e53b8e3c33f755b3a12b3c59",
+    "public_download_verified": true,
+    "contains_new_checks": false,
+    "claim_locator": "Theorem 3.6, factorization and equation for total-rate MLE"
+  },
+  "publication_history": [
+    {
+      "date": "2026-06-04",
+      "url": "https://zenodo.org/records/20468529",
+      "scope": "Creation of the verified exact prior-paper record; its metadata publication date is 2026-05-30. Earlier disclosures are not exhaustively established here."
+    },
+    {
+      "date": "2026-11-15",
+      "url": "https://github.com/queelius/mdrelax/tree/d6b1ad09c70f03c9f18e1e8992e6c4ec656cecdb",
+      "scope": "New public reproducibility companion; R package implementation unchanged."
+    },
+    {
+      "date": "2026-11-15",
+      "url": "https://zenodo.org/records/24250929",
+      "scope": "Archival edition v0.2.1 adds the source/evidence packet and preserves the prior PDF bytes; title metadata reconciled with retained PDF."
+    }
+  ],
+  "licenses": {
+    "source_and_companion": "GPL-3.0-or-later",
+    "historical_paper_and_archive_note": "CC-BY-4.0"
+  },
+  "predecessors": [
+    "Existing mdrelax paper Theorem 3.6 and the standard exponential likelihood rate estimator.",
+    "Masked-failure and misspecified-likelihood literature credited in the retained paper."
+  ],
+  "maintenance_scope": {
+    "url": "https://github.com/queelius/mdrelax/blob/d6b1ad09c70f03c9f18e1e8992e6c4ec656cecdb/MAINTENANCE.md",
+    "summary": "Compatibility and correctness of this verified worked path; no new application, new package API, CRAN submission or blanket ecosystem validation."
+  }
+}
