@@ -197,6 +197,11 @@
       "id": "masked-exponential-total-rate",
       "metadata": "records/masked-exponential-total-rate/record.json",
       "readme": "records/masked-exponential-total-rate/README.md"
+    },
+    {
+      "id": "family132-dyadic-labeling",
+      "metadata": "records/family132-dyadic-labeling/record.json",
+      "readme": "records/family132-dyadic-labeling/README.md"
     }
   ]
 }

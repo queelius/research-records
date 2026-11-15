@@ -318,3 +318,7 @@ record format, not an exhaustive inventory of the author's previous work.
 - [Finite simplex-product threshold](records/family088-simplex-product-threshold/README.md):
   complete partition comparison through dimension 40 and exact optimal factor
   sets; submitted with three exact algorithms and a written geometric reduction.
+
+- [Family 132 dyadic labeling bound in Lean](records/family132-dyadic-labeling/README.md):
+  arbitrary-size kernel-checked supplement with source indexing and rejecting
+  controls; submitted for upstream review, full separation theorem unchecked.
