@@ -44,6 +44,8 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
+- [pequalnp.com contributions](records/pequalnp-contributions/README.md): accepted Lean proofs for the pequalnp.com circuit-lower-bound program, with generators; one kernel-checked census refutation (L-meta-73824). [Version 1.0.0](https://doi.org/10.5281/zenodo.24694735).
+
 - [What masked failures can still tell you](records/masked-exponential-total-rate/README.md): an existing exponential total-rate result with a source-pinned reproduction, selection and identification controls, and explicit maintenance scope. [Paper and companion, v0.2.1](https://doi.org/10.5281/zenodo.24250929).
 
 - [Checked characteristic-five connector exclusion](records/connector-c5-proof-certificate/README.md): independent certificate evidence for an existing result; written bridge, DRAT and corrected LRAT replay. [Version 0.1.0](https://doi.org/10.5281/zenodo.23777615).

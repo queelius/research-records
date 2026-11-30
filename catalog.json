@@ -4,6 +4,11 @@
   "author_orcid": "0000-0001-6443-9897",
   "records": [
     {
+      "id": "pequalnp-contributions",
+      "metadata": "records/pequalnp-contributions/record.json",
+      "readme": "records/pequalnp-contributions/README.md"
+    },
+    {
       "id": "small-order-c6-saturation",
       "metadata": "records/small-order-c6-saturation/record.json",
       "readme": "records/small-order-c6-saturation/README.md"

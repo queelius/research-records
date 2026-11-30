@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "id": "pequalnp-contributions",
+  "title": "pequalnp.com contributions by Alexander Richard Towell: accepted Lean proofs and their generators",
+  "contribution_type": "versioned formalization and evidence collection",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/pequalnp-ledger",
+    "visibility": "public",
+    "source_commit": "c2fefe230ca335102e4fca043f14ae0d8f37c1c6",
+    "record_path": "publication/",
+    "source_commit_scope": "Ledger commit holding the packet builder and sources for v1.0.0."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/pequalnp-contributions",
+  "claim": "L-meta-73824: for the 5x5 bipartite graph A with A(i,j) = bit 5i+j of 24689961, no circuit of at most 10 AND/OR gates of fan-in at most two, each gate reading only earlier wires (ReadsBack 10), represents A. Kernel-checked exhaustive search in Lean 4; accepted (merged) by pequalnp.com.",
+  "scope": {
+    "accepted_proofs": 1,
+    "generators": [
+      "tools/censusgen.py"
+    ],
+    "upstream_repository": "https://github.com/open-goat/pequalnp-proofs"
+  },
+  "human_role": "Alexander Richard Towell directs the work and chose the publication; no independent human proof review.",
+  "ai_assistance": [
+    {
+      "agent": "Claude Code",
+      "model": "claude-opus-5-5",
+      "role": "Wrote the generator and loop tooling, drew, generated, checked and submitted the proof unattended, and prepared this archive."
+    }
+  ],
+  "predecessor_credit": "Proof template: merged proof L-meta-72710 by GitHub user HatBat (open-goat/pequalnp-proofs PR #88411). Statements and definitions: pequalnp.com and open-goat/pequalnp-proofs.",
+  "license": "Apache-2.0, matching upstream; NOTICE lists copied files and their authors.",
+  "limitations": [
+    "A finite, small-instance lower bound; no mathematical novelty beyond the instance and no direct bearing on P vs NP is claimed.",
+    "Acceptance is by the site's automated checker and merge bot, not human peer review.",
+    "Mathlib build caches from the pinned commit were reused in the replay; rebuilding Mathlib from source was not tested."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24694735",
+    "concept_doi": "10.5281/zenodo.24694734",
+    "record_id": 24694735,
+    "url": "https://zenodo.org/records/24694735",
+    "publication_date": "2026-11-30",
+    "published_at": "2026-11-30T19:36:03.235102+00:00",
+    "published_at_basis": "modified timestamp of the successful publish response",
+    "verified_at": "2026-11-30T19:36:13.998729+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "pequalnp-contributions-v1.0.0.zip",
+      "bytes": 37603,
+      "sha256": "292c9bf05d8c896cbe24a7b2ac0e82380b3b875f98f32996a52054e656862fb5",
+      "download_url": "https://zenodo.org/api/records/24694735/files/pequalnp-contributions-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 681,
+      "sha256": "b599ec81d9df7dc50c4e3708926bd8a2852f6e6ffed526b3264b17669ad8849f",
+      "download_url": "https://zenodo.org/api/records/24694735/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 2924,
+      "sha256": "9b6cb197ff81d4a2394447681d8055e6f0f7fa10a3ca1b68418a048e225a65cf",
+      "download_url": "https://zenodo.org/api/records/24694735/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.36.0",
+    "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "upstream_merge_commit": "780a095a0124ea83063cee96fd248b569ae3ebd1",
+    "accepted_file_sha256": "ff866c773bd2b6fc840fc829f1b458f36078572dc06e2134a91da2681cfe0051",
+    "fresh_replay": "PASS (exit 0, 30 s, isolated worktree at the merge commit)",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "negative_controls": [
+      "statement weakened to C.size <= 11: rejected (type mismatch)"
+    ],
+    "generator_regenerates_byte_identical": true,
+    "deterministic_rebuild_identical": true,
+    "extracted_archive_integrity": "PASS (13 manifest hashes)",
+    "public_downloads_match": true,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false
+  },
+  "public_disclosures": {
+    "submitted_pr": "https://github.com/open-goat/pequalnp-proofs/pull/108141",
+    "submitted_at": "2026-11-30T09:44:16Z",
+    "upstream_accepted_at": "2026-11-30T16:11:21Z",
+    "ledger_public_at": "2026-11-30",
+    "archive_published_at": "2026-11-30T19:36:03.235102+00:00"
+  },
+  "history": [
+    {
+      "at": "2026-11-30T09:44:16Z",
+      "event": "Proof submitted to open-goat/pequalnp-proofs as PR #108141 (public disclosure)."
+    },
+    {
+      "at": "2026-11-30T16:11:21Z",
+      "event": "PR #108141 merged by the site's merge bot (upstream acceptance)."
+    },
+    {
+      "at": "2026-11-30T19:36:03.235102+00:00",
+      "event": "Published collection v1.0.0 on Zenodo after the owner's explicit approval; all public downloads byte-verified.",
+      "version_doi": "10.5281/zenodo.24694735",
+      "concept_doi": "10.5281/zenodo.24694734"
+    }
+  ]
+}
