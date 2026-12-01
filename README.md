@@ -44,7 +44,7 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
-- [pequalnp.com contributions](records/pequalnp-contributions/README.md): accepted Lean proofs for the pequalnp.com circuit-lower-bound program, with generators; one kernel-checked census refutation (L-meta-73824). [Version 1.0.0](https://doi.org/10.5281/zenodo.24694735).
+- [pequalnp.com contributions](records/pequalnp-contributions/README.md): Lean 4 circuit-complexity proofs, open-source certificate generators (`censusgen`, `exactgen`, `mono7gen`), and fresh 37-proof replay evidence (1 upstream-merged proof, 4 newly proved 0-PR proofs awaiting desk unpause, 32 independent verifications). [Version 2.0.0](https://doi.org/10.5281/zenodo.24704151).
 
 - [What masked failures can still tell you](records/masked-exponential-total-rate/README.md): an existing exponential total-rate result with a source-pinned reproduction, selection and identification controls, and explicit maintenance scope. [Paper and companion, v0.2.1](https://doi.org/10.5281/zenodo.24250929).
 
