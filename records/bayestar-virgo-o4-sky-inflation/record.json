@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "bayestar-virgo-o4-sky-inflation",
+  "title": "Network-Dependent Sky-Area Inflation in Public BAYESTAR Localizations During LVK Observing Run O4",
+  "contribution_type": "observational audit and prespecified holdout verification",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "predecessor_credit": "LIGO Scientific, Virgo, and KAGRA (LVK) Collaborations via public GraceDB alerts and sky maps (CC BY 4.0); BAYESTAR (Singer & Price 2016, Phys. Rev. D 93, 024013); Bilby (Ashton et al. 2019, ApJS 241, 27); Duverne et al. (2024, Phys. Rev. D 110, 102002); GWTC-4.0 (Abac et al. 2025, ApJL 995, L18). No endorsement or participation by those authors or collaborations is implied.",
+  "ai_assistance": "Substantial AI assistance (Gemini/Antigravity and OpenAI Codex) in analysis scripting, independent read-only code and manuscript audits, and prose editing. Alexander Richard Towell designed the study, approved the holdout protocol, verified automated tests and reproduced outputs, and takes full responsibility for all claims. AI review is not human peer review.",
+  "claim": "Across 236 public, non-retracted compact binary merger candidates with paired BAYESTAR and Bilby sky maps in LVK Observing Run O4 (O4a, O4b, and prespecified holdout O4c), BAYESTAR closely matches Bilby when only LIGO H1 and L1 observe, but systematically inflates 90% credible sky areas and shifts probability into Bilby's low-density tails when Virgo participates. On the untouched O4c holdout sample, 40 of 41 matched H1,L1,V1 candidates (97.6%) have larger BAYESTAR 90% areas than Bilby (median paired ratio 1.53x; group medians 709 vs 370 deg^2; log-area-ratio Mann-Whitney p=8.6e-5 vs concurrent O4c H1,L1, n=15), including all 24 candidates with Bilby area < 500 deg^2. A posterior-sharpening sensitivity check tied to BAYESTAR's fixed 0.83 rescaling factor improves three-detector agreement with Bilby while worsening two-detector agreement.",
+  "sources": {
+    "owning_project": "discovery/findings/bayestar-virgo-o4-sky-inflation",
+    "canonical_source_archive": "https://zenodo.org/api/records/24710966/files/bayestar_virgo_o4_reproducibility.zip/content",
+    "archive_sha256": "f15cca9c922032bbef55798ead6370cced351e83bd21e21451874ae392e7fae6",
+    "predecessor_repository": "https://gracedb.ligo.org/",
+    "predecessor_doi": "10.3847/2041-8213/ae0c06"
+  },
+  "public_disclosure": {
+    "date": "2026-12-01",
+    "url": "https://zenodo.org/records/24710966",
+    "basis": "First made public via Zenodo publication 10.5281/zenodo.24710966 on 2026-12-01."
+  },
+  "scientific_status": {
+    "correctness": "prespecified untouched holdout test (PASS) plus 20,000-trial power/null simulation and unit-tested pure-integer HEALPix/FITS library",
+    "human_peer_review": false,
+    "formal_verification": false,
+    "external_scientific_acceptance": "prepared for AAS Research Notes (RNAAS) submission; not yet submitted"
+  },
+  "verification": {
+    "date": "2026-12-01",
+    "unit_tests_passing": 6,
+    "library_statement_coverage_pct": 90,
+    "power_sim_trials_per_scenario": 20000,
+    "independent_ai_code_audit": "OpenAI Codex read-only audit prior to O4c unlock (7 defects resolved and re-tested)",
+    "independent_ai_manuscript_audit": "OpenAI Codex read-only audit prior to Zenodo publication (all numerical, RNAAS word-count, plot-bound, and scope items resolved)",
+    "standalone_rnaas_zip_compiled": true,
+    "standalone_reproducibility_zip_verified": true
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "archive_publication_date": "2026-12-01",
+    "version_doi": "10.5281/zenodo.24710966",
+    "concept_doi": "10.5281/zenodo.24710965",
+    "zenodo_record": "https://zenodo.org/records/24710966",
+    "receipt": "publication.json",
+    "public_downloads_verified": true
+  },
+  "license": {
+    "original_note": "CC-BY-4.0",
+    "original_software": "MIT",
+    "predecessor_inputs": "CC-BY-4.0 (LVK/IGWN GraceDB)"
+  },
+  "limitations": [
+    "Measures divergence between two public LVK sky-map products (BAYESTAR and Bilby) rather than true-source frequentist sky coverage.",
+    "Does not rerun low-latency pipelines on raw detector strain, so the 0.83 rescaling factor cannot be cleanly isolated from Virgo-specific noise or calibration differences in O4.",
+    "Exponentiating a marginalized 2D sky posterior is a posterior-sharpening sensitivity check rather than an exact inversion of BAYESTAR's internal likelihood scaling.",
+    "Tight-area (<500 deg^2) stratification conditions on Bilby's area (the denominator of the ratio) and is reported descriptively.",
+    "Not externally peer-reviewed."
+  ],
+  "artifacts": [
+    {
+      "filename": "main.pdf",
+      "bytes": 288743,
+      "sha256": "c16deb00e2df7b57ddab273cb9c438ee1b14b13da54b12c6d7c96d879d4cd005",
+      "public_url": "https://zenodo.org/api/records/24710966/files/main.pdf/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "supplement.pdf",
+      "bytes": 270862,
+      "sha256": "7d92beb39349c3e2a7e103fffb7019f57c3e813cd2f177e4c35a84fb7f611140",
+      "public_url": "https://zenodo.org/api/records/24710966/files/supplement.pdf/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "rnaas_submission.zip",
+      "bytes": 50736,
+      "sha256": "f81dbb5dc144341ab3f71dbcfa0b8d1e86bb0dcba24abac3f6a1643486f8a5b7",
+      "public_url": "https://zenodo.org/api/records/24710966/files/rnaas_submission.zip/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "bayestar_virgo_o4_reproducibility.zip",
+      "bytes": 386283,
+      "sha256": "f15cca9c922032bbef55798ead6370cced351e83bd21e21451874ae392e7fae6",
+      "public_url": "https://zenodo.org/api/records/24710966/files/bayestar_virgo_o4_reproducibility.zip/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "o4_summary_metrics.csv",
+      "bytes": 995,
+      "sha256": "fe945195974dda40ffa71c30deb8ea9264183e8b8e8b76b4cbcd7183fa31738f",
+      "public_url": "https://zenodo.org/api/records/24710966/files/o4_summary_metrics.csv/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "o4_all_paired_cbc_events.csv",
+      "bytes": 85178,
+      "sha256": "a2b74eff450dd352a706e3b005152849ecaf1ae8092ce8e3068a6156b9272a94",
+      "public_url": "https://zenodo.org/api/records/24710966/files/o4_all_paired_cbc_events.csv/content",
+      "verified_without_authentication": true
+    }
+  ]
+}

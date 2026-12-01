@@ -207,6 +207,11 @@
       "id": "family132-dyadic-labeling",
       "metadata": "records/family132-dyadic-labeling/record.json",
       "readme": "records/family132-dyadic-labeling/README.md"
+    },
+    {
+      "id": "bayestar-virgo-o4-sky-inflation",
+      "metadata": "records/bayestar-virgo-o4-sky-inflation/record.json",
+      "readme": "records/bayestar-virgo-o4-sky-inflation/README.md"
     }
   ]
 }
