@@ -4,6 +4,11 @@
   "author_orcid": "0000-0001-6443-9897",
   "records": [
     {
+      "id": "nih-open-access-hybrid-licensing",
+      "metadata": "records/nih-open-access-hybrid-licensing/record.json",
+      "readme": "records/nih-open-access-hybrid-licensing/README.md"
+    },
+    {
       "id": "pequalnp-contributions",
       "metadata": "records/pequalnp-contributions/record.json",
       "readme": "records/pequalnp-contributions/README.md"
