@@ -1,50 +1,51 @@
 {
-  "record_id": 24710966,
-  "doi": "10.5281/zenodo.24710966",
+  "record_id": 24768770,
+  "version": "1.1.0",
+  "doi": "10.5281/zenodo.24768770",
   "conceptdoi": "10.5281/zenodo.24710965",
-  "record_url": "https://zenodo.org/records/24710966",
-  "publication_date": "2026-12-01",
+  "record_url": "https://zenodo.org/records/24768770",
+  "publication_date": "2026-12-03",
   "files": [
     {
-      "filename": "bayestar_virgo_o4_reproducibility.zip",
-      "bytes": 386283,
-      "sha256": "f15cca9c922032bbef55798ead6370cced351e83bd21e21451874ae392e7fae6",
-      "public_url": "https://zenodo.org/api/records/24710966/files/bayestar_virgo_o4_reproducibility.zip/content",
-      "verified_without_authentication": true
-    },
-    {
-      "filename": "supplement.pdf",
-      "bytes": 270862,
-      "sha256": "7d92beb39349c3e2a7e103fffb7019f57c3e813cd2f177e4c35a84fb7f611140",
-      "public_url": "https://zenodo.org/api/records/24710966/files/supplement.pdf/content",
+      "filename": "o4_all_paired_cbc_events.csv",
+      "bytes": 85178,
+      "sha256": "a2b74eff450dd352a706e3b005152849ecaf1ae8092ce8e3068a6156b9272a94",
+      "public_url": "https://zenodo.org/api/records/24768770/files/o4_all_paired_cbc_events.csv/content",
       "verified_without_authentication": true
     },
     {
       "filename": "o4_summary_metrics.csv",
       "bytes": 995,
       "sha256": "fe945195974dda40ffa71c30deb8ea9264183e8b8e8b76b4cbcd7183fa31738f",
-      "public_url": "https://zenodo.org/api/records/24710966/files/o4_summary_metrics.csv/content",
-      "verified_without_authentication": true
-    },
-    {
-      "filename": "main.pdf",
-      "bytes": 288743,
-      "sha256": "c16deb00e2df7b57ddab273cb9c438ee1b14b13da54b12c6d7c96d879d4cd005",
-      "public_url": "https://zenodo.org/api/records/24710966/files/main.pdf/content",
+      "public_url": "https://zenodo.org/api/records/24768770/files/o4_summary_metrics.csv/content",
       "verified_without_authentication": true
     },
     {
       "filename": "rnaas_submission.zip",
-      "bytes": 50736,
-      "sha256": "f81dbb5dc144341ab3f71dbcfa0b8d1e86bb0dcba24abac3f6a1643486f8a5b7",
-      "public_url": "https://zenodo.org/api/records/24710966/files/rnaas_submission.zip/content",
+      "bytes": 51190,
+      "sha256": "9f980bb745fd2f6117600455df636ac7c7c6c0e1505d74092ecffb00d0f949f8",
+      "public_url": "https://zenodo.org/api/records/24768770/files/rnaas_submission.zip/content",
       "verified_without_authentication": true
     },
     {
-      "filename": "o4_all_paired_cbc_events.csv",
-      "bytes": 85178,
-      "sha256": "a2b74eff450dd352a706e3b005152849ecaf1ae8092ce8e3068a6156b9272a94",
-      "public_url": "https://zenodo.org/api/records/24710966/files/o4_all_paired_cbc_events.csv/content",
+      "filename": "bayestar_virgo_o4_reproducibility.zip",
+      "bytes": 386509,
+      "sha256": "d0187876e84784cdff8b2fb54ee58a2f3493b5dbec75b63bf62849ad66f002cb",
+      "public_url": "https://zenodo.org/api/records/24768770/files/bayestar_virgo_o4_reproducibility.zip/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "main.pdf",
+      "bytes": 296392,
+      "sha256": "db9b90c70c32f1a5f9be8c530f4eb098d0dc78f08bdee3fc5c3f1964a4e45c61",
+      "public_url": "https://zenodo.org/api/records/24768770/files/main.pdf/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "supplement.pdf",
+      "bytes": 291334,
+      "sha256": "4581f2002313fe9f35fc482631309c87ba00d133613a6b9d6a9b62c5109cb841",
+      "public_url": "https://zenodo.org/api/records/24768770/files/supplement.pdf/content",
       "verified_without_authentication": true
     }
   ]
