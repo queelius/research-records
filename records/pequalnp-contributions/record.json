@@ -13,18 +13,18 @@
   "owner": {
     "repository": "https://github.com/queelius/pequalnp-ledger",
     "visibility": "public",
-    "source_commit": "e7f09b11a5b84b91b7a64100066d47cd4b1bb21a",
+    "source_commit": "ef52b419d19b3c4655ce185603ebd4c750651291",
     "record_path": "publication/",
-    "source_commit_scope": "Ledger commit holding the v3.0.0 packet builder, all 13 newly added general-theorem Lean 4 proofs, generator sources, NOTICE credits, and publication documentation."
+    "source_commit_scope": "Ledger commit holding v4.0.0 publication metadata, 20 upstream-accepted proofs, 34 submitted open PRs, 28 earmarked proofs, 45 independently verified proofs, and 12 certificate generators."
   },
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/pequalnp-contributions",
-  "claim": "Version 3.0.0 archives 50 Lean 4.36.0 kernel-verified proofs (13 newly added general theorems across circuit lower bounds, pebble games, and matching gadgets plus all 37 finite-table proofs from v2.0.0) and three open-source proof-certificate generators for the pequalnp.com program, separated strictly into: (1) 8 upstream-accepted proofs merged into open-goat/pequalnp-proofs and byte-identical to upstream (L-meta-73824 PR #108141; L-clb-508 PR #214871 [200]; L-clb-516 PR #214873 [200]; L-lib-25511 PR #215022 [120]; L-lib-25512 PR #215024 [40]; L-clb-519 PR #215087 [200]; L-clb-302 PR #215205 [100]; L-clb-304 PR #215206 [40]; 900+ total desk weight); (2) 2 reserved pull requests submitted and in upstream CI review (L-clb-282 PR #215440 [100], L-clb-284 PR #215441 [100]); (3) 7 newly proved 0-PR uncontested proofs awaiting reservation/submission (3 earmarked on Discussion #214808: L-clb-566, L-lib-25516, L-clb-291; plus 4 carried from v2.0.0: L-meta-115550, 115551, 115542, 115543); and (4) 33 independently proved and verified proofs for units with earlier upstream PRs or reports (L-lib-25649 plus 32 v2.0.0 proofs; no duplicate PRs opened and no discovery priority claimed).",
+  "claim": "Version 4.0.0 archives 127 Lean 4.36.0 kernel-verified proofs and 12 open-source certificate generators for pequalnp.com, separated strictly at open-goat/pequalnp-proofs commit bfe4ce9a68 into: (1) 20 upstream-accepted proofs merged byte-identical into upstream main; (2) 34 leased PRs submitted and awaiting upstream CI/landing; (3) 28 earmarked verified proofs; and (4) 45 independently proved and verified proofs (including L-meta-171466 and L-meta-171467; no duplicate PRs opened).",
   "scope": {
-    "accepted_proofs": 8,
-    "submitted_reserved_open_prs": 2,
-    "zero_pr_verified_unsubmitted_proofs": 7,
-    "independent_verified_unsubmitted_proofs": 33,
-    "total_lean_verified_proofs": 50,
+    "accepted_proofs": 20,
+    "submitted_reserved_open_prs": 34,
+    "zero_pr_verified_unsubmitted_proofs": 28,
+    "independent_verified_unsubmitted_proofs": 45,
+    "total_lean_verified_proofs": 127,
     "generators": [
       "tools/censusgen.py",
       "tools/exactgen.py",
@@ -33,9 +33,14 @@
       "tools/mono7gen.py",
       "tools/mono7_dag.py",
       "tools/mono7_solver.py",
-      "tools/mono7_template.py"
+      "tools/mono7_template.py",
+      "tools/col3_batch.py",
+      "tools/twowalk_batch.py",
+      "tools/nowalk_batch.py",
+      "tools/nowalk_cert_batch.py"
     ],
-    "upstream_repository": "https://github.com/open-goat/pequalnp-proofs"
+    "upstream_repository": "https://github.com/open-goat/pequalnp-proofs",
+    "upstream_commit": "bfe4ce9a68ef24ab1c77b60453fe7a48a9126f0c"
   },
   "human_role": "Alexander Richard Towell directs the work and authorized the publication; no independent human proof review is claimed.",
   "ai_assistance": [
@@ -61,35 +66,35 @@
   ],
   "publication": {
     "state": "published",
-    "version": "3.0.0",
-    "version_doi": "10.5281/zenodo.24888653",
+    "version": "4.0.0",
+    "version_doi": "10.5281/zenodo.24891671",
     "concept_doi": "10.5281/zenodo.24694734",
-    "record_id": 24888653,
-    "url": "https://zenodo.org/records/24888653",
+    "record_id": 24891671,
+    "url": "https://zenodo.org/records/24891671",
     "publication_date": "2026-12-06",
-    "published_at": "2026-12-06T07:50:10.784279+00:00",
-    "verified_at": "2026-12-06T07:50:39.001384+00:00",
+    "published_at": "2026-12-06T14:03:20.634048+00:00",
+    "verified_at": "2026-12-06T14:03:25.894908+00:00",
     "receipt_path": "publication.json",
     "files": [
       {
-        "filename": "pequalnp-contributions-v3.0.0.zip",
-        "bytes": 1846742,
-        "sha256": "5ae952a5db04739d93734f4439fae981fa89a07a8a134cfe236a692389da7033",
-        "download_url": "https://zenodo.org/api/records/24888653/files/pequalnp-contributions-v3.0.0.zip/content",
+        "filename": "CITATION.cff",
+        "bytes": 726,
+        "sha256": "55f6efa3bf530e81ccefefd2b0c92481165306655cef1f1aa8d3694f75e0293d",
+        "download_url": "https://zenodo.org/api/records/24891671/files/CITATION.cff/content",
         "availability": "public; downloaded and byte-verified"
       },
       {
         "filename": "README.md",
-        "bytes": 9168,
-        "sha256": "c845f45c9d4d46b31883f954fe1e43dba47dadd93e2a3e432c70bc71d778ff43",
-        "download_url": "https://zenodo.org/api/records/24888653/files/README.md/content",
+        "bytes": 5291,
+        "sha256": "80ca9a7ec69324640cb31b31c3c41b6f54b0b211cab98316ce78d6622627ba38",
+        "download_url": "https://zenodo.org/api/records/24891671/files/README.md/content",
         "availability": "public; downloaded and byte-verified"
       },
       {
-        "filename": "CITATION.cff",
-        "bytes": 814,
-        "sha256": "46b5013e6bbb0f4575cdc0384de84d5428127ebb7c4ecad9df8e159f18005888",
-        "download_url": "https://zenodo.org/api/records/24888653/files/CITATION.cff/content",
+        "filename": "pequalnp-contributions-v4.0.0.zip",
+        "bytes": 2768353,
+        "sha256": "79455786aa41543dabeb434ea32604f55b3cf23cbe0f3cc454b9dcea8d0818cf",
+        "download_url": "https://zenodo.org/api/records/24891671/files/pequalnp-contributions-v4.0.0.zip/content",
         "availability": "public; downloaded and byte-verified"
       }
     ]
