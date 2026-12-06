@@ -172,8 +172,9 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 - [Codec-controlled retrieval and fixed-build profile leakage](records/codec-controlled-retrieval/README.md).
   Conditional output laws and a reproducible implementation case study;
   submitted to PeerJ Computer Science on October 20, 2026 (151306).
-  Initial staff checks confirmed; external review unconfirmed. The exact
-  submitted PDF still needs archiving. Source and resume paths are indexed;
+  Resubmitted November 7 after the AI-disclosure correction; staff checks
+  confirmed, external peer review and waiver approval unconfirmed. The new
+  journal proof still needs archiving. Source and resume paths are indexed;
   no public evidence archive or DOI is established for this integrated version.
 
 - [Distinct Rado numbers: partial results and reproducible certificates](records/rado-x2y-partial-proofs-and-certificates/README.md).
