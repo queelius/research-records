@@ -1,0 +1,40 @@
+{
+  "id": 24885434,
+  "doi": "10.5281/zenodo.24885434",
+  "conceptdoi": "10.5281/zenodo.24885433",
+  "created": "2026-12-06T04:25:26.835664+00:00",
+  "publication_date": "2026-12-06",
+  "verified_utc": "2026-12-06T04:25:47.093111+00:00",
+  "files": [
+    {
+      "filename": "README.md",
+      "url": "https://zenodo.org/api/records/24885434/files/README.md/content",
+      "sha256": "fc90cde7d5079b4d59420bf8b4eebc67da13611db2ebfc7a24c8db764593e367",
+      "bytes": 2029
+    },
+    {
+      "filename": "SHA256SUMS",
+      "url": "https://zenodo.org/api/records/24885434/files/SHA256SUMS/content",
+      "sha256": "f241357878e10063312e66480b99f984a4f4679eddea683776263321e9c24873",
+      "bytes": 367
+    },
+    {
+      "filename": "linear-prefix-source.zip",
+      "url": "https://zenodo.org/api/records/24885434/files/linear-prefix-source.zip/content",
+      "sha256": "cf41691285e6780e18db9e8c9c4da405d70c98d26557198d8777cdf6edc7201f",
+      "bytes": 304335
+    },
+    {
+      "filename": "linear-prefix-supplement.zip",
+      "url": "https://zenodo.org/api/records/24885434/files/linear-prefix-supplement.zip/content",
+      "sha256": "3164b7498ce1c65502be230e3989a41494f9908d820fde6698fc8993ae130672",
+      "bytes": 422014
+    },
+    {
+      "filename": "linear-sources-for-prefix-decoders.pdf",
+      "url": "https://zenodo.org/api/records/24885434/files/linear-sources-for-prefix-decoders.pdf/content",
+      "sha256": "9690e6d8d203a61033e19a0d384e08098e454e37787d9ee85662fe0172f79dfc",
+      "bytes": 486867
+    }
+  ]
+}

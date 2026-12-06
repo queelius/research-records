@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "id": "canonical-prefix",
+  "title": "Linear Sources for Prefix Decoders: Leaf Laws and Grouped Outputs",
+  "contribution_type": "Mathematical preprint with reproducible finite checks",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claims": [
+    {
+      "id": "individual-leaf-law",
+      "statement": "For an explicit complete binary prefix tree and exact rational masses on distinct leaves, a polynomial algorithm recognizes realizability by a uniform homogeneous binary linear source and constructs one of minimum dimension.",
+      "status": "written_proof"
+    },
+    {
+      "id": "grouped-feasibility",
+      "statement": "For the stated sparse forbidden-point trie encoding, with leaves grouped into two labels, deciding exact feasibility of a prescribed grouped law is NP-complete.",
+      "status": "written_proof"
+    },
+    {
+      "id": "grouped-minimum-dimension",
+      "statement": "A four-bit quadratic labeling with probability 3/8 requires dimension four. Quadratic-weight examples give an unbounded additive gap over the exponent of the reduced denominator.",
+      "status": "written_proof"
+    }
+  ],
+  "sources": {
+    "owning_project": "compact-channels",
+    "source_git_commit": "fe8daf3720ac0a420c4a93f9413abd2fbdabea8d",
+    "scientific_source_git_commit": "41e45448c3507f26ae5e634ce2acf7720863748e",
+    "source_access": "Owning checkout is private. The deposit includes the exact author manuscript and public reproduction archives.",
+    "archived_files": [
+      {
+        "filename": "README.md",
+        "url": "https://zenodo.org/api/records/24885434/files/README.md/content",
+        "sha256": "fc90cde7d5079b4d59420bf8b4eebc67da13611db2ebfc7a24c8db764593e367",
+        "bytes": 2029
+      },
+      {
+        "filename": "SHA256SUMS",
+        "url": "https://zenodo.org/api/records/24885434/files/SHA256SUMS/content",
+        "sha256": "f241357878e10063312e66480b99f984a4f4679eddea683776263321e9c24873",
+        "bytes": 367
+      },
+      {
+        "filename": "linear-prefix-source.zip",
+        "url": "https://zenodo.org/api/records/24885434/files/linear-prefix-source.zip/content",
+        "sha256": "cf41691285e6780e18db9e8c9c4da405d70c98d26557198d8777cdf6edc7201f",
+        "bytes": 304335
+      },
+      {
+        "filename": "linear-prefix-supplement.zip",
+        "url": "https://zenodo.org/api/records/24885434/files/linear-prefix-supplement.zip/content",
+        "sha256": "3164b7498ce1c65502be230e3989a41494f9908d820fde6698fc8993ae130672",
+        "bytes": 422014
+      },
+      {
+        "filename": "linear-sources-for-prefix-decoders.pdf",
+        "url": "https://zenodo.org/api/records/24885434/files/linear-sources-for-prefix-decoders.pdf/content",
+        "sha256": "9690e6d8d203a61033e19a0d384e08098e454e37787d9ee85662fe0172f79dfc",
+        "bytes": 486867
+      }
+    ]
+  },
+  "verification": {
+    "source_rebuild": "Extracted source compiled and text matched the submitted author PDF.",
+    "pytest_tests_passed": 122,
+    "independent_reproduction_tests_passed": 9,
+    "pytest_coverage_percent_displayed": 97,
+    "coverage_scope": "Pytest experiment directories, including tests; individual implementation files 91–98%.",
+    "public_downloads_sha256_verified": 5,
+    "receipt": "publication.json"
+  },
+  "publication": {
+    "state": "public_preprint_downloads_verified",
+    "version": "1.0.0",
+    "concept_doi": "10.5281/zenodo.24885433",
+    "version_doi": "10.5281/zenodo.24885434",
+    "publication_date": "2026-12-06",
+    "url": "https://zenodo.org/records/24885434"
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-06",
+      "observed_at": "2026-12-06T04:25:47.093111+00:00",
+      "url": "https://zenodo.org/records/24885434",
+      "scope": "First public release of this exact packet verified in this publication workflow. Historical priority remains unresolved."
+    }
+  ],
+  "review": {
+    "formal_verification": false,
+    "external_peer_review": "Unconfirmed",
+    "historical_priority": "Unresolved"
+  },
+  "predecessor_credit": "See the manuscript’s related-work discussion and references for prior work on critical number, Boolean classification, and quadratic weights.",
+  "ai_assistance": "Substantial OpenAI Codex assistance with proofs, exploration, programs, literature comparison and writing, as disclosed in the preprint.",
+  "licenses": {
+    "author_material": "CC BY 4.0",
+    "third_party_latex_material": "Original license terms and notices retained"
+  },
+  "keywords": [
+    "prefix decoding",
+    "binary linear sources",
+    "exact realization",
+    "minimum dimension",
+    "grouped outputs",
+    "critical number",
+    "computational complexity"
+  ],
+  "limitations": [
+    "Uniform homogeneous binary subspace sources and a fixed explicit decoder.",
+    "Finite checks cover the documented domains and do not establish general correctness on their own.",
+    "No native retrieval sampler or confidentiality guarantee."
+  ]
+}
