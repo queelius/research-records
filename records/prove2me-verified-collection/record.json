@@ -20,10 +20,10 @@
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-verified-collection",
   "claim": "Durable collection snapshot preserving exact accepted Lean proofs, full-type audits, platform receipts, source and predecessor attribution, and human/AI roles independently of Prove2Me. No new mathematics or human peer review claimed.",
   "scope": {
-    "accepted_catalog_targets": 357,
-    "proof_packets_included": 354,
-    "metadata_only_targets": 3,
-    "platform_source_files": 267
+    "accepted_catalog_targets": 655,
+    "proof_packets_included": 654,
+    "metadata_only_targets": 1,
+    "platform_source_files": 496
   },
   "human_role": "Alexander Richard Towell directs and stewards the work; per-result roles are retained from the ledger, without inferring independent human proof review.",
   "ai_assistance": [
@@ -36,52 +36,57 @@
       "model": "claude-opus-5-5",
       "effort": "xhigh",
       "role": "Shared-repository organization and bulk-archive planning, as documented by the 22 October handoff. Not represented as authorship or review of these mathematical proofs."
+    },
+    {
+      "agent": "Antigravity (Gemini)",
+      "role": "Executed DOI-only metadata finalization, deterministic ZIP rebuild/integrity verification, Zenodo v1.2.0 publication under concept DOI 10.5281/zenodo.23590810, unauthenticated public download byte verification, and central research-records index update."
     }
   ],
   "predecessor_credit": "Original mathematics, platform statements and actual reused proof sources retain per-result and per-source attribution. Existing focused DOI families remain canonical and are linked from the collection.",
   "license": "Apache-2.0 for included material with preserved source notices; unresolved dependency bytes excluded.",
   "limitations": [
-    "Three accepted targets are metadata-only because six transitive platform dependency files lack confirmed redistribution evidence.",
+    "One accepted target is metadata-only because three transitive platform dependency files lack confirmed redistribution evidence.",
     "Local conditional or unsubmitted research, private operational logs and full conversations are outside this edition.",
-    "Pinned Lean/Mathlib caches were reused; rebuilding these caches from source was not tested."
+    "Pinned Lean/Mathlib caches were reused; rebuilding these caches from source was not tested.",
+    "Newer accepted Prove2Me targets beyond the frozen 2026-11-15 cutoff (currently 814 unique accepted targets in the private owning ledger as of 2026-12-06) are outside v1.2.0 and queued for a future edition."
   ],
   "publication": {
     "state": "published",
-    "version": "1.1.0",
-    "version_doi": "10.5281/zenodo.23606989",
+    "version": "1.2.0",
+    "version_doi": "10.5281/zenodo.24888173",
     "concept_doi": "10.5281/zenodo.23590810",
-    "record_id": 23606989,
-    "url": "https://zenodo.org/records/23606989",
-    "publication_date": "2026-10-23",
-    "published_at": "2026-10-23T23:59:33.557440+00:00",
+    "record_id": 24888173,
+    "url": "https://zenodo.org/records/24888173",
+    "publication_date": "2026-12-06",
+    "published_at": "2026-12-06T07:20:37.001519+00:00",
     "published_at_basis": "Timestamp from the first successful publish response; public metadata publication_date is separately retained.",
-    "verified_at": "2026-10-24T00:00:49.565182+00:00",
+    "verified_at": "2026-12-06T07:21:14.854467+00:00",
     "receipt": "publication.json",
     "intended_central_record_id": "prove2me-verified-collection",
-    "predecessor_version_doi": "10.5281/zenodo.23590811",
-    "readiness": "All three public downloads match; all 3034 packet files and extracted integrity verified. Exact proof/audit/evidence bytes are those of the complete 354-target, 267-module replay.",
-    "note": "The packet records DOI reservation at assembly; the dated public-download receipt establishes publication. Original platform and focused-publication dates remain separate."
+    "predecessor_version_doi": "10.5281/zenodo.23606989",
+    "readiness": "All three public downloads match; all 5592 packet files and extracted integrity verified. Exact proof/audit/evidence bytes are those of the complete 654-target, 496-module replay.",
+    "note": "The packet records DOI reservation at assembly; the dated public-download receipt establishes publication. Original platform acceptance dates (through 2026-11-15) and focused-publication dates remain separate."
   },
   "artifacts": [
     {
-      "filename": "prove2me-verified-collection-v1.1.0.zip",
-      "bytes": 8698143,
-      "sha256": "74869ab6f0bee11195a37a921b3c0ecb786be7aca2de4e75989ed4cc496e33e7",
-      "download_url": "https://zenodo.org/api/records/23606989/files/prove2me-verified-collection-v1.1.0.zip/content",
+      "filename": "README.md",
+      "bytes": 2280,
+      "sha256": "08061729692366a1a466827ab3120970161e470f6d4e0ecb286e6a2b764e6966",
+      "download_url": "https://zenodo.org/api/records/24888173/files/README.md/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
-      "filename": "README.md",
-      "bytes": 2487,
-      "sha256": "f397acbae8b4393ef2dc8fa5c9c5403b9a484ccc202fb3531ca93c2e1c7d2636",
-      "download_url": "https://zenodo.org/api/records/23606989/files/README.md/content",
+      "filename": "prove2me-verified-collection-v1.2.0.zip",
+      "bytes": 25150563,
+      "sha256": "84d948e69f72b8730bc3f049f11cc4a94cd2ce42a2e09ea76133ff0c0ba1aeb8",
+      "download_url": "https://zenodo.org/api/records/24888173/files/prove2me-verified-collection-v1.2.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "CITATION.cff",
-      "bytes": 673,
-      "sha256": "49a81bc130aea8f2e5d72e04e8655ab20a27f9fbe130997406ad897c3eba1fe1",
-      "download_url": "https://zenodo.org/api/records/23606989/files/CITATION.cff/content",
+      "bytes": 589,
+      "sha256": "52b07455c9667776f65447f3a48a30c5ac28c1dc59e2e3077f599291bf533260",
+      "download_url": "https://zenodo.org/api/records/24888173/files/CITATION.cff/content",
       "availability": "public; downloaded and byte-verified"
     }
   ],
@@ -90,17 +95,17 @@
     "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
     "integrity": "PASS",
     "fresh_archive_reproduction": "PASS",
-    "replay_finished_at": "2026-10-23T23:27:16.768077+00:00",
-    "targets_compiled": 354,
-    "platform_modules_compiled": 267,
-    "commands": 633,
+    "replay_finished_at": "2026-11-15T20:47:01.294931+00:00",
+    "targets_compiled": 654,
+    "platform_modules_compiled": 496,
+    "commands": 1162,
     "negative_controls": [
       "accepted-proof byte mutation",
       "untrusted transitive axiom"
     ],
     "deterministic_rebuild_identical": true,
     "extracted_archive_integrity": "PASS",
-    "packet_files": 3034,
+    "packet_files": 5592,
     "historical_evidence_byte_preservation": true,
     "human_peer_review": false,
     "mathematical_novelty_claimed": false,
@@ -109,7 +114,8 @@
     "public_extracted_integrity": "PASS",
     "public_verification_receipt": "publication.json",
     "archive_report": "verification/replay/report.json",
-    "archive_summary": "verification/replay-summary.json"
+    "archive_summary": "verification/replay-summary.json",
+    "formalpedia_snapshot": "8817463aa5e546532f44bb221c1383dfbd5813da"
   },
   "archive_metadata": {
     "claims_and_original_acceptance_dates": "collection.json",
@@ -240,6 +246,19 @@
         "note": "Metadata highlight only. No new deposit or DOI minted; the source repository remains private, and standalone archive/reproduction access for this result awaits a later verified collection edition. Platform access is governed by Prove2Me.",
         "license_scope": "Metadata-only curation; this update redistributes no private proof or dependency source bytes."
       }
+    }
+  ],
+  "version_history": [
+    {
+      "version": "1.1.0",
+      "version_doi": "10.5281/zenodo.23606989",
+      "record_id": 23606989,
+      "publication_date": "2026-10-23",
+      "accepted_catalog_targets": 357,
+      "proof_packets_included": 354,
+      "metadata_only_targets": 3,
+      "platform_source_files": 267,
+      "archived_metadata_dir": "versions/1.1.0"
     }
   ]
 }

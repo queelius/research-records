@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "id": "prove2me-verified-collection",
+  "title": "Prove2Me formalization contributions by Alexander Richard Towell: a versioned proof and evidence archive",
+  "contribution_type": "versioned formalization and evidence collection",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/prove2me-contributions",
+    "visibility": "private",
+    "source_commit": "debbf4324208c1de7d40e571b0dff7d2b98d8fc4",
+    "record_path": "contributions/queelius/publications/prove2me-verified-collection/record.json",
+    "source_commit_scope": "Frozen collection source cutoff; detailed research lifecycle remains private."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-verified-collection",
+  "claim": "Durable collection snapshot preserving exact accepted Lean proofs, full-type audits, platform receipts, source and predecessor attribution, and human/AI roles independently of Prove2Me. No new mathematics or human peer review claimed.",
+  "scope": {
+    "accepted_catalog_targets": 357,
+    "proof_packets_included": 354,
+    "metadata_only_targets": 3,
+    "platform_source_files": 267
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work; per-result roles are retained from the ledger, without inferring independent human proof review.",
+  "ai_assistance": [
+    {
+      "agent": "OpenAI Codex",
+      "role": "Substantial formalization, verification, submission, documentation and collection preparation. Models not established by records remain unknown."
+    },
+    {
+      "agent": "Claude Code",
+      "model": "claude-opus-5-5",
+      "effort": "xhigh",
+      "role": "Shared-repository organization and bulk-archive planning, as documented by the 22 October handoff. Not represented as authorship or review of these mathematical proofs."
+    }
+  ],
+  "predecessor_credit": "Original mathematics, platform statements and actual reused proof sources retain per-result and per-source attribution. Existing focused DOI families remain canonical and are linked from the collection.",
+  "license": "Apache-2.0 for included material with preserved source notices; unresolved dependency bytes excluded.",
+  "limitations": [
+    "Three accepted targets are metadata-only because six transitive platform dependency files lack confirmed redistribution evidence.",
+    "Local conditional or unsubmitted research, private operational logs and full conversations are outside this edition.",
+    "Pinned Lean/Mathlib caches were reused; rebuilding these caches from source was not tested."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.1.0",
+    "version_doi": "10.5281/zenodo.23606989",
+    "concept_doi": "10.5281/zenodo.23590810",
+    "record_id": 23606989,
+    "url": "https://zenodo.org/records/23606989",
+    "publication_date": "2026-10-23",
+    "published_at": "2026-10-23T23:59:33.557440+00:00",
+    "published_at_basis": "Timestamp from the first successful publish response; public metadata publication_date is separately retained.",
+    "verified_at": "2026-10-24T00:00:49.565182+00:00",
+    "receipt": "publication.json",
+    "intended_central_record_id": "prove2me-verified-collection",
+    "predecessor_version_doi": "10.5281/zenodo.23590811",
+    "readiness": "All three public downloads match; all 3034 packet files and extracted integrity verified. Exact proof/audit/evidence bytes are those of the complete 354-target, 267-module replay.",
+    "note": "The packet records DOI reservation at assembly; the dated public-download receipt establishes publication. Original platform and focused-publication dates remain separate."
+  },
+  "artifacts": [
+    {
+      "filename": "prove2me-verified-collection-v1.1.0.zip",
+      "bytes": 8698143,
+      "sha256": "74869ab6f0bee11195a37a921b3c0ecb786be7aca2de4e75989ed4cc496e33e7",
+      "download_url": "https://zenodo.org/api/records/23606989/files/prove2me-verified-collection-v1.1.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 2487,
+      "sha256": "f397acbae8b4393ef2dc8fa5c9c5403b9a484ccc202fb3531ca93c2e1c7d2636",
+      "download_url": "https://zenodo.org/api/records/23606989/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 673,
+      "sha256": "49a81bc130aea8f2e5d72e04e8655ab20a27f9fbe130997406ad897c3eba1fe1",
+      "download_url": "https://zenodo.org/api/records/23606989/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "integrity": "PASS",
+    "fresh_archive_reproduction": "PASS",
+    "replay_finished_at": "2026-10-23T23:27:16.768077+00:00",
+    "targets_compiled": 354,
+    "platform_modules_compiled": 267,
+    "commands": 633,
+    "negative_controls": [
+      "accepted-proof byte mutation",
+      "untrusted transitive axiom"
+    ],
+    "deterministic_rebuild_identical": true,
+    "extracted_archive_integrity": "PASS",
+    "packet_files": 3034,
+    "historical_evidence_byte_preservation": true,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false,
+    "public_downloads_match": true,
+    "all_packet_files_verified": true,
+    "public_extracted_integrity": "PASS",
+    "public_verification_receipt": "publication.json",
+    "archive_report": "verification/replay/report.json",
+    "archive_summary": "verification/replay-summary.json"
+  },
+  "archive_metadata": {
+    "claims_and_original_acceptance_dates": "collection.json",
+    "exact_selected_platform_receipts": "contributions/queelius/evidence/",
+    "source_and_predecessor_provenance": "source-provenance.json",
+    "file_hashes": "MANIFEST.json",
+    "focused_archives": "publication-links.json",
+    "reproduction": "REPRODUCE.md"
+  },
+  "public_disclosures": {
+    "scope": "Per-target original acceptance dates remain in collection.json and selected receipts; edition publication is a separate event.",
+    "first_collection_published_at": "2026-10-23T08:39:48.122319+00:00",
+    "collection_published_at": "2026-10-23T23:59:33.557440+00:00",
+    "collection_publication_date": "2026-10-23"
+  },
+  "history": [
+    {
+      "at": "2026-10-23T07:43:25.835737+00:00",
+      "event": "Local first-edition index draft, not yet published."
+    },
+    {
+      "at": "2026-10-23T08:39:48.122319+00:00",
+      "event": "Published first collection v1.0.0 on Zenodo after explicit current-session authorization; every public artifact and all internal manifest hashes verified.",
+      "version_doi": "10.5281/zenodo.23590811",
+      "concept_doi": "10.5281/zenodo.23590810"
+    },
+    {
+      "at": "2026-10-23T23:59:33.557440+00:00",
+      "event": "Published collection v1.1.0 in the existing DOI family after explicit approval; adds66 complete packets. All public downloads and3034 internal files verified.",
+      "version_doi": "10.5281/zenodo.23606989",
+      "concept_doi": "10.5281/zenodo.23590810"
+    },
+    {
+      "at": "2026-10-26T23:25:51.771888+00:00",
+      "event": "Curated complete Moreau root acceptance as a metadata highlight outside the frozen v1.1.0 archive. Published edition counts and DOI scope remain unchanged.",
+      "highlight_id": "moreau-chance-consistency"
+    }
+  ],
+  "previous_editions": [
+    {
+      "version": "1.0.0",
+      "version_doi": "10.5281/zenodo.23590811",
+      "record": "versions/1.0.0/record.json",
+      "publication_receipt": "versions/1.0.0/publication.json"
+    }
+  ],
+  "post_publication_highlights": [
+    {
+      "id": "moreau-chance-consistency",
+      "title": "Complete Moreau chance-constrained consistency theorem",
+      "contribution_type": "Formalization of established mathematics, with conditional norm convergence",
+      "claim": "The complete original MoreauChance.Consistency.theorem_5_4: finiteness and convergence of optimal values, optimality of weak limits of regularized optimizers, and norm convergence under the original additional objective-finiteness and conjugate-differentiability hypotheses.",
+      "why_it_matters": "Connects regularized chance-constrained optimization to the original problem and completes the strong-convergence clause using approximate envelope minimizers, without adding exact proximal attainment or finite dimensionality.",
+      "assumptions": [
+        "Real separable complete Hilbert decision space, complete normed constraint space, probability law with the source absolute-continuity hypothesis.",
+        "The exact source conic-setting and continuity assumptions, proper lower-semicontinuous convex coercive extended-real objective, and a feasible point with finite objective.",
+        "For the sequence conclusions: positive parameters tending to zero, optimal regularized solutions and an assumed weak limit.",
+        "For norm convergence additionally: the objective is finite everywhere and its conjugate is Frechet differentiable at every point with nonempty subdifferential. All original quantified assumptions are retained."
+      ],
+      "formal_target": {
+        "id": "4cbba069-5534-4b5e-9d85-84dd50de975b",
+        "name": "MoreauChance.Consistency.theorem_5_4",
+        "url": "https://prove2.me/theorems/4cbba069-5534-4b5e-9d85-84dd50de975b",
+        "statement_sha256": "d73d190379ad974b64d2f19edb709db7d162686cf40320ec6b4286131ff5e7d9",
+        "accepted_submission_id": "4807c8e8-091b-46b3-8e21-ec3ac035ac7e",
+        "submitted_at": "2026-10-26T20:19:50Z",
+        "accepted_at": "2026-10-26T20:22:24.129138+00:00",
+        "accepted_source_sha256": "fbf8da2e096443cfff7358a7e474c4c0a4886fd9044dde4e4ca22eff395c4820"
+      },
+      "source": {
+        "repository": "https://github.com/queelius/prove2me-contributions",
+        "visibility": "private",
+        "commit": "a610bbbfa03b901e2c20aad139e75a915f5f5e5d",
+        "proof_path": "proofs/MoreauChance_Consistency_theorem_5_4.lean",
+        "proof_path_base": "contributions/queelius",
+        "source_integration_commit": "1bddefedcac7f6a47b764e3b6637410e3d96e3ff",
+        "source_integration_packet": "research/moreau_full_integration"
+      },
+      "verification": {
+        "kind": "Lean kernel verification and Prove2Me acceptance; separate AI review",
+        "lean_version": "4.33.1",
+        "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+        "owned_declarations_audited": 151,
+        "full_original_target_reelaborated": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "accepted_download_byte_match": true,
+        "accepted_download_checked_at": "2026-10-26T20:22:54.262005+00:00",
+        "negative_controls": [
+          "Fixed regularization obstruction",
+          "Nonvanishing approximation-error obstruction",
+          "Missing weak-pairing obstruction"
+        ],
+        "control_scope": "Three false scalar assertions reject; positive quadratic consumer and obstruction lemmas exercise the convergence mechanism. These are not full counterexamples to weakened chance-constrained roots.",
+        "guard_tests": {
+          "normal": 11,
+          "optimized_python": 11
+        },
+        "human_peer_review": false,
+        "mathematical_novelty_claimed": false
+      },
+      "credit": {
+        "research_steward": "Alexander Richard Towell",
+        "orcid": "0000-0001-6443-9897",
+        "original_mathematics": {
+          "authors": [
+            "Wim van Ackooij",
+            "Pedro Pérez-Aros",
+            "Claudia Soto",
+            "Emilio Vilches"
+          ],
+          "title": "Inner Moreau envelope of nonsmooth conic chance constrained optimization problems",
+          "url": "https://arxiv.org/abs/2301.09803v1",
+          "location": "Theorem 5.4, pp. 21–22"
+        },
+        "predecessors": "Earlier value-convergence and weak-optimality formalizations, three pinned strong-minimum/subgradient/proximal-gap support packets, and Lean/Mathlib. Detailed attribution remains in the owning packet.",
+        "ai_assistance": "Substantial OpenAI Codex assistance in formalization, integration, verification, AI review and submission. AI review is not human peer review."
+      },
+      "publication": {
+        "state": "platform_accepted_archival_queued",
+        "included_in_current_edition": false,
+        "current_edition_version": "1.1.0",
+        "current_edition_doi_does_not_archive_this_result": "10.5281/zenodo.23606989",
+        "planned_collection_concept_doi": "10.5281/zenodo.23590810",
+        "note": "Metadata highlight only. No new deposit or DOI minted; the source repository remains private, and standalone archive/reproduction access for this result awaits a later verified collection edition. Platform access is governed by Prove2Me.",
+        "license_scope": "Metadata-only curation; this update redistributes no private proof or dependency source bytes."
+      }
+    }
+  ]
+}
