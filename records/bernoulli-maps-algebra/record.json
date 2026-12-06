@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "bernoulli-maps-algebra",
+  "title": "The Algebra of the Random Approximate Map Model",
+  "contribution_type": "archival preprint (final frozen Bernoulli series edition)",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/bernoulli-maps-algebra",
+  "summary": "Final version (October 2026), with errata; superseded by the monograph Bernoulli Types: Two-Sided Error in Approximate Membership, Retrieval, and Computation, Chapter 9. The Bernoulli map, a probabilistic function generalizing Bernoulli sets to arbitrary codomains, with model order, closed-form marginal rates under composition (element-wise independence holds only without shared intermediate values), and a seed-search construction approaching -log2(epsilon)+mu bits per element.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/23531328"
+  },
+  "public_disclosure": {
+    "date": "2026-03-19",
+    "url": "https://zenodo.org/records/19105390",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 19105390); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "final-2026-10",
+    "archive_publication_date": "2026-10-21",
+    "version_doi": "10.5281/zenodo.23531328",
+    "concept_doi": "10.5281/zenodo.19105389",
+    "zenodo_record": "https://zenodo.org/records/23531328",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": "1.0.0",
+        "version_doi": "10.5281/zenodo.19105390",
+        "publication_date": "2026-03-19",
+        "zenodo_record": "https://zenodo.org/records/19105390"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "The Algebra of the Random Approximate Map Model",
+    "year": 2026,
+    "doi": "10.5281/zenodo.23531328",
+    "concept_doi": "10.5281/zenodo.19105389",
+    "url": "https://zenodo.org/records/23531328",
+    "version": "final-2026-10"
+  },
+  "keywords": [
+    "Bernoulli set",
+    "random approximate types",
+    "probabilistic data structure",
+    "approximate map",
+    "model order",
+    "composition",
+    "channel"
+  ],
+  "artifacts": [
+    {
+      "filename": "bernoulli_maps.pdf",
+      "bytes": 679389,
+      "md5": "1177fca9d9105ba797bc85af9916708e",
+      "public_url": "https://zenodo.org/api/records/23531328/files/bernoulli_maps.pdf/content"
+    }
+  ]
+}

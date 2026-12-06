@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "cipher-maps",
+  "title": "Cipher Maps: A Unified Framework for Oblivious Function Approximation",
+  "contribution_type": "archival theoretical framework and repository release (tagged software on Zenodo)",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/cipher-maps",
+  "summary": "Cipher Maps: A Unified Framework for Oblivious Function Approximation\nInitial release of the theoretical framework unifying:\n\n- Algebraic cipher types - cipher functors that lift monoids to cipher monoids\n\n- Bernoulli approximation models - probabilistic functions with controlled error rates\n\n- Oblivious data structures - privacy-preserving implementations\n\nKey Contributions\n\n- Unified Mathematical Framework: Shows how algebraic cipher types induce Bernoulli models, which enable oblivious structures\n\n- Singular Hash Map: Space-optimal construction achieving -log₂ε + μ bits per element\n\n- Applications: Encrypted search, secure multi-party computation, differential privacy\n\nPaper\nThe included PDF is a 10-page paper presenting the complete framework with formal definitions, theorems, and proofs.\nCitation\n@article{towell2025ciphermaps,\ntitle={Cipher Maps: A Unified Framework for Oblivious Function Approximation},\nauthor={Towell, Alexander},\nyear={2025}\n}\n\nLicense\nCC-BY-4.0",
+  "sources": {
+    "related_github_urls": [
+      "https://github.com/queelius/cipher_maps/tree/v0.1.0"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/queelius/cipher_maps/tree/v0.1.0",
+        "relation": "isSupplementTo",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/18371022"
+  },
+  "public_disclosure": {
+    "date": "2026-01-26",
+    "url": "https://zenodo.org/records/18371022",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 18371022); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "v0.1.0",
+    "archive_publication_date": "2026-01-26",
+    "version_doi": "10.5281/zenodo.18371022",
+    "concept_doi": "10.5281/zenodo.18371021",
+    "zenodo_record": "https://zenodo.org/records/18371022",
+    "upload_type": "software",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Cipher Maps: A Unified Framework for Oblivious Function Approximation",
+    "year": 2026,
+    "doi": "10.5281/zenodo.18371022",
+    "concept_doi": "10.5281/zenodo.18371021",
+    "url": "https://zenodo.org/records/18371022",
+    "version": "v0.1.0"
+  },
+  "keywords": [
+    "oblivious computation",
+    "Bernoulli approximation",
+    "cipher types",
+    "privacy-preserving computation",
+    "probabilistic data structures"
+  ],
+  "artifacts": [
+    {
+      "filename": "queelius/cipher_maps-v0.1.0.zip",
+      "bytes": 305867,
+      "md5": "120ecab0ff39acad0a253cb741ba831b",
+      "public_url": "https://zenodo.org/api/records/18371022/files/queelius/cipher_maps-v0.1.0.zip/content"
+    }
+  ]
+}

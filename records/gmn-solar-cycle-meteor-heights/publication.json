@@ -1,0 +1,59 @@
+{
+  "record_id": 24890129,
+  "version": "1.0.0",
+  "doi": "10.5281/zenodo.24890129",
+  "conceptdoi": "10.5281/zenodo.24890128",
+  "record_url": "https://zenodo.org/records/24890129",
+  "publication_date": "2026-12-06",
+  "verified_at": "2026-12-06T13:46:32.065420+00:00",
+  "files": [
+    {
+      "filename": "fig2_chain_and_vg.pdf",
+      "bytes": 39286,
+      "sha256": "898c2f9711898e99582d698a4b24475eb87d23deaf6ba98229692604c817a307",
+      "md5": "842d949c3050156c3478afae2d179e77",
+      "public_url": "https://zenodo.org/api/records/24890129/files/fig2_chain_and_vg.pdf/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "main.pdf",
+      "bytes": 379672,
+      "sha256": "1b1bbdccf84c8dbd0d07bf2ca72e5b98ddd9cf9cfb44df4475804fb31e0d431b",
+      "md5": "111b7cd64faf512d8fa0d4314d19bbb4",
+      "public_url": "https://zenodo.org/api/records/24890129/files/main.pdf/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "gmn_meteor_heights_reproducibility.zip",
+      "bytes": 237535,
+      "sha256": "a743f75b1d6cc1930c2fc8c839d62d5b14006af9d67acfce74741a3ba618f274",
+      "md5": "1bca3a4e16a569079e0a6745b79a4bbd",
+      "public_url": "https://zenodo.org/api/records/24890129/files/gmn_meteor_heights_reproducibility.zip/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "gmn_meteor_heights_emeteornews.docx",
+      "bytes": 814967,
+      "sha256": "f372e62d7b986666c23c003cf7653f71959478a3174da82075d851f8d938e1fd",
+      "md5": "a4f7544c81724017c0e9173a17f91542",
+      "public_url": "https://zenodo.org/api/records/24890129/files/gmn_meteor_heights_emeteornews.docx/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "fig1_gmn_snm_timeseries.pdf",
+      "bytes": 49740,
+      "sha256": "768ffb93f1428b3fec0209edd4360e5dc4f430799257d422d6efd3ed1b614d42",
+      "md5": "67f80d67ebc76be07fce1ba52b6e212d",
+      "public_url": "https://zenodo.org/api/records/24890129/files/fig1_gmn_snm_timeseries.pdf/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "sonotaco_observers.txt",
+      "bytes": 63069,
+      "sha256": "67859b3969cc5f081456731b938a4dcfd0bf6f27c49c362db13886355652bb97",
+      "md5": "4ddf6f88141ebdccb29495b75eb6e906",
+      "public_url": "https://zenodo.org/api/records/24890129/files/sonotaco_observers.txt/content",
+      "verified_without_authentication": true
+    }
+  ]
+}

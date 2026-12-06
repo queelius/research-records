@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "coarsening-sensitivity",
+  "title": "Identifiability under imperfect coarsening: sensitivity bounds and the singleton sample complexity that restores them",
+  "contribution_type": "archival preprint (seeking venue)",
+  "category": "Masked series systems & coarsening at random",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/coarsening-sensitivity",
+  "summary": "Coarsening at random (the conditions C1, C2, C3) makes a latent parameter identifiable and the face-value maximum-likelihood fit consistent, but the symmetry condition C2 is the exception rather than the rule: real coarsening is informative. This paper develops the theory for imperfect coarsening.\n\nWe parametrize the violation of C2 by a tilt of magnitude delta and prove a sensitivity bound: the asymptotic bias of the face-value MLE is, at leading order, linear in delta with an explicit constant set by the covariance of the face-value score with the tilt, so the latent parameter is partially identified over a delta-ball that contracts to a point as C2 is approached. We then prove a restoration theorem: a singleton report (one that pins the latent value, hence classical internal validation) restores point identification, and the number of singletons needed to recover the r confounded directions is of order r over gamma-squared, where gamma is the domain identification margin. The two results unify the reliability sensitivity bands, the single-cell spike-in bias, the weak-supervision gold-set sample complexity, and the differential-privacy mechanism partition as one structured-coarsening sensitivity-and-restoration theory, and place the coarsening program in the lineage of missing-not-at-random sensitivity analysis, measurement-error double sampling, and verification-bias correction. It is the C2-violation companion to the coarsening-at-random synthesis.",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/coarsening/papers/coarsening-sensitivity"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.20533912",
+        "relation": "continues",
+        "scheme": "doi"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/20604315"
+  },
+  "public_disclosure": {
+    "date": "2026-06-09",
+    "url": "https://zenodo.org/records/20604315",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20604315); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "v0.1.0",
+    "archive_publication_date": "2026-06-09",
+    "version_doi": "10.5281/zenodo.20604315",
+    "concept_doi": "10.5281/zenodo.20604314",
+    "zenodo_record": "https://zenodo.org/records/20604315",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Identifiability under imperfect coarsening: sensitivity bounds and the singleton sample complexity that restores them",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20604315",
+    "concept_doi": "10.5281/zenodo.20604314",
+    "url": "https://zenodo.org/records/20604315",
+    "version": "v0.1.0"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/coarsening-sensitivity.yaml",
+    "local_record": "~/github/pubs/papers/coarsening-sensitivity.yaml",
+    "kind": "journal-article",
+    "program": "coarsening-at-random",
+    "cite_key": "towell2026coarsening-sensitivity",
+    "status_as_of_2026_12_06": "seeking venue",
+    "venue_events": [
+      {
+        "date": "2026-06-09",
+        "venue": "Zenodo",
+        "action": "posted",
+        "ids": {
+          "concept_doi": "10.5281/zenodo.20604314",
+          "version_doi": "10.5281/zenodo.20604315"
+        }
+      },
+      {
+        "date": "2026-06-09",
+        "venue": "Electronic Journal of Statistics (EJS)",
+        "action": "submitted",
+        "publisher": "Institute of Mathematical Statistics",
+        "ids": {
+          "ejs_manuscript": "EJS2606-023"
+        }
+      },
+      {
+        "date": "2026-06-11",
+        "venue": "Electronic Journal of Statistics (EJS)",
+        "action": "desk-rejected",
+        "publisher": "Institute of Mathematical Statistics",
+        "ids": {
+          "ejs_manuscript": "EJS2606-023"
+        }
+      }
+    ]
+  },
+  "keywords": [
+    "coarsening at random",
+    "sensitivity analysis",
+    "partial identification",
+    "missing not at random",
+    "measurement error",
+    "verification bias",
+    "sample complexity",
+    "identifiability",
+    "maximum likelihood"
+  ],
+  "artifacts": [
+    {
+      "filename": "main.pdf",
+      "bytes": 425377,
+      "md5": "e48caf23e804b2f8d6e9852935438d6d",
+      "public_url": "https://zenodo.org/api/records/20604315/files/main.pdf/content"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "zarankiewicz-numbers-k34",
+  "title": "Seven New Zarankiewicz Numbers z(m,n;3,4)",
+  "contribution_type": "archival computational combinatorics paper",
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/zarankiewicz-numbers-k34",
+  "summary": "Version 2 (June 10, 2026): expanded and corrected edition. Now covers all seven new K_{3,4} values: z(9,10)=60, z(9,11)=66, z(10,10)=66 (partition decomposition) and z(10,11)=72, z(10,12)=78, z(11,11)=78, z(11,12)=84 (double-lex symmetry breaking), each certified two-sidedly; all seven OEIS terms (A006615, A006622, A006625) are published. Corrections vs v1: the displayed Kovari-Sos-Turan bound was wrong (violated by the paper's own values) and is replaced by the correct orientation-matched form, verified against all 13 values; the context table is parametrized by the OEIS diagonal definitions (v1 mislabeled a predecessor row); the three v1 upper bounds were re-certified under the double-lex encoding.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/20636180"
+  },
+  "public_disclosure": {
+    "date": "2026-03-22",
+    "url": "https://zenodo.org/records/19165114",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 19165114); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "2",
+    "archive_publication_date": "2026-06-10",
+    "version_doi": "10.5281/zenodo.20636180",
+    "concept_doi": "10.5281/zenodo.19165113",
+    "zenodo_record": "https://zenodo.org/records/20636180",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": null,
+        "version_doi": "10.5281/zenodo.19165114",
+        "publication_date": "2026-03-22",
+        "zenodo_record": "https://zenodo.org/records/19165114"
+      },
+      {
+        "version": null,
+        "version_doi": "10.5281/zenodo.19985042",
+        "publication_date": "2026-05-02",
+        "zenodo_record": "https://zenodo.org/records/19985042"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries.",
+    "See also hog-witness-ledger for independently double-checked House of Graphs witness records."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Seven New Zarankiewicz Numbers z(m,n;3,4)",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20636180",
+    "concept_doi": "10.5281/zenodo.19165113",
+    "url": "https://zenodo.org/records/20636180",
+    "version": "2"
+  },
+  "keywords": [
+    "Zarankiewicz problem",
+    "extremal graph theory",
+    "SAT solving",
+    "bipartite graphs",
+    "K_{3,4}-free",
+    "OEIS A006615",
+    "OEIS A006622",
+    "OEIS A006625"
+  ],
+  "artifacts": [
+    {
+      "filename": "zarankiewicz_note.pdf",
+      "bytes": 214110,
+      "md5": "6bd25dbd73380dbb602a39c1ecff1c4c",
+      "public_url": "https://zenodo.org/api/records/20636180/files/zarankiewicz_note.pdf/content"
+    },
+    {
+      "filename": "zarankiewicz_note.tex",
+      "bytes": 12929,
+      "md5": "c2c83c0d4a2da01e363258c0e1d7c67f",
+      "public_url": "https://zenodo.org/api/records/20636180/files/zarankiewicz_note.tex/content"
+    },
+    {
+      "filename": "zarankiewicz_note.bib",
+      "bytes": 2133,
+      "md5": "74c482cb1348e43eb20780eb8ad2a9a1",
+      "public_url": "https://zenodo.org/api/records/20636180/files/zarankiewicz_note.bib/content"
+    }
+  ]
+}

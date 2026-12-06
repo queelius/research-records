@@ -124,7 +124,16 @@
     "sha256": "eaffb6da55026800f72eab883ca76a719a6a7387e53b8e3c33f755b3a12b3c59",
     "public_download_verified": true,
     "contains_new_checks": false,
-    "claim_locator": "Theorem 3.6, factorization and equation for total-rate MLE"
+    "claim_locator": "Theorem 3.6, factorization and equation for total-rate MLE",
+    "alternate_historical_deposit": {
+      "doi": "10.5281/zenodo.20423241",
+      "concept_doi": "10.5281/zenodo.20423240",
+      "version": "0.1.0",
+      "publication_date": "2026-05-28",
+      "file": "main.pdf",
+      "bytes": 556092,
+      "note": "Earlier standalone Zenodo concept deposit of the same 556,092-byte manuscript; superseded by concept 10.5281/zenodo.20414727 (latest v0.2.1 = 10.5281/zenodo.24250929)."
+    }
   },
   "publication_history": [
     {

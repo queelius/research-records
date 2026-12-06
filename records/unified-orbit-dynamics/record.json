@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "unified-orbit-dynamics",
+  "title": "Filtrations and Orbit Dynamics: A Unified Mean Rho-Length Theorem",
+  "contribution_type": "archival mathematics preprint",
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/unified-orbit-dynamics",
+  "summary": "For an endomorphism of a finite abelian group with Fitting decomposition into a nilpotent summand A (of order greater than one, nilpotency index D, kernel sizes N_k) and a bijective summand, the mean tail length over positive-tail points is (D N_D - sum_{k<D} N_k) / (N_D - 1). Kernel counts multiply over invariant direct sums. Three instantiations: power maps x -> x^d on F_p^* for prime d and for composite d (via the d-adic signature of p-1), and linear maps v -> Mv on F_p^n (via the Jordan partition of the nilpotent part).\n\nVersion v2 (5 November 2026) corrects v1:\n- replaces the reversed-image level argument, which does not give tail lengths in general, by actual kernel hitting-time counts;\n- makes the nonempty nilpotent-summand hypothesis explicit and distinguishes the conditional and all-point means;\n- removes an unneeded tree assumption and the false equivalence of equal layer counts with tree isomorphism;\n- separates the stored census records from historically reported supplemental counts and unreplayed random samples;\n- corrects references, attributions, theorem numbers and scope wording found in a pre-release audit, and removes two citations that could not be verified;\n- the historical source link is not publicly accessible, and code and data are not republished with this version.The prime, composite and linear rational formulas are unchanged. No novelty is claimed beyond the contribution paragraph of Section 1. Substantial AI assistance (OpenAI Codex; Anthropic Claude, via Claude Code) is disclosed. The corrections were checked by separate AI review and exact computation; this is not human peer review. No submission of either paper is under review.",
+  "sources": {
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.19811117",
+        "relation": "isNewVersionOf",
+        "resource_type": "publication-preprint",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.19476689",
+        "relation": "isDerivedFrom",
+        "resource_type": "publication-preprint",
+        "scheme": "doi"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/23981315"
+  },
+  "public_disclosure": {
+    "date": "2026-04-27",
+    "url": "https://zenodo.org/records/19811117",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 19811117); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "v2",
+    "archive_publication_date": "2026-11-05",
+    "version_doi": "10.5281/zenodo.23981315",
+    "concept_doi": "10.5281/zenodo.19811116",
+    "zenodo_record": "https://zenodo.org/records/23981315",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": "v1",
+        "version_doi": "10.5281/zenodo.19811117",
+        "publication_date": "2026-04-27",
+        "zenodo_record": "https://zenodo.org/records/19811117"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Filtrations and Orbit Dynamics: A Unified Mean Rho-Length Theorem",
+    "year": 2026,
+    "doi": "10.5281/zenodo.23981315",
+    "concept_doi": "10.5281/zenodo.19811116",
+    "url": "https://zenodo.org/records/23981315",
+    "version": "v2"
+  },
+  "keywords": [
+    "functional graph",
+    "finite field",
+    "power map",
+    "linear map",
+    "rho-length",
+    "Jordan canonical form",
+    "d-adic valuation",
+    "endomorphism dynamics",
+    "Fitting decomposition"
+  ],
+  "artifacts": [
+    {
+      "filename": "unified_orbit_dynamics.pdf",
+      "bytes": 360755,
+      "md5": "500f706da873e054009894e1c605c67a",
+      "public_url": "https://zenodo.org/api/records/23981315/files/unified_orbit_dynamics.pdf/content"
+    }
+  ]
+}

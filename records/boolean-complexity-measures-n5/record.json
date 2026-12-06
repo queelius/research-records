@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "boolean-complexity-measures-n5",
+  "title": "A Complete Catalog of Boolean Function Complexity Measures for n = 5 Variables",
+  "contribution_type": "archival computational Boolean complexity catalog",
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/boolean-complexity-measures-n5",
+  "summary": "Version 2 (June 10, 2026): corrected edition. The v1 inequality chain asserted D <= deg^2 <= bs^3, which is not established (and the last link is refuted by the catalog itself); the correct chain s <= bs <= C <= D <= C*bs <= s*bs^2 <= bs^3 (Buhrman-de Wolf) with deg <= D and bs <= 2deg^2 (Nisan-Szegedy) replaces it. Huang's theorem is now stated correctly as deg(f) <= s(f)^2 (bs <= s^2 remains open; best separation Ambainis-Sun 2011); the census verifies both at n=5, with Huang equality at the constant, dictator, and (2,2,2,4,4) classes. Also fixed: ten (not twelve) new tuples have max(D,deg)=5, with the two exceptions proved impossible at n<=4; two tuples (twelve classes) attain D/deg=5/3; the NPN class-count sequence is A000370.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/20636176"
+  },
+  "public_disclosure": {
+    "date": "2026-04-15",
+    "url": "https://zenodo.org/records/19599712",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 19599712); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "2",
+    "archive_publication_date": "2026-06-10",
+    "version_doi": "10.5281/zenodo.20636176",
+    "concept_doi": "10.5281/zenodo.19599711",
+    "zenodo_record": "https://zenodo.org/records/20636176",
+    "upload_type": "publication",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": "1",
+        "version_doi": "10.5281/zenodo.19599712",
+        "publication_date": "2026-04-15",
+        "zenodo_record": "https://zenodo.org/records/19599712"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "A Complete Catalog of Boolean Function Complexity Measures for n = 5 Variables",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20636176",
+    "concept_doi": "10.5281/zenodo.19599711",
+    "url": "https://zenodo.org/records/20636176",
+    "version": "2"
+  },
+  "keywords": [
+    "Boolean function complexity",
+    "sensitivity",
+    "block sensitivity",
+    "decision tree depth",
+    "NPN equivalence"
+  ],
+  "artifacts": [
+    {
+      "filename": "boolean_measures_n5.bib",
+      "bytes": 2494,
+      "md5": "c8af4f955093b5b8b175b64fcfbcf0ed",
+      "public_url": "https://zenodo.org/api/records/20636176/files/boolean_measures_n5.bib/content"
+    },
+    {
+      "filename": "boolean_measures_n5.pdf",
+      "bytes": 251296,
+      "md5": "bffca843733e4b4abff974fa3c624d26",
+      "public_url": "https://zenodo.org/api/records/20636176/files/boolean_measures_n5.pdf/content"
+    },
+    {
+      "filename": "boolean_measures_n5.tex",
+      "bytes": 14685,
+      "md5": "6712f33f0dc62507c58dc94bf70dc512",
+      "public_url": "https://zenodo.org/api/records/20636176/files/boolean_measures_n5.tex/content"
+    }
+  ]
+}

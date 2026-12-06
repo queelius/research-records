@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "three-new-problems-erdos-corpus",
+  "title": "Three new problems from the Erdős corpus",
+  "contribution_type": "archival preprint with companion code and Lean 4 formalizations",
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/three-new-problems-erdos-corpus",
+  "summary": "We introduce three problems arising from a systematic study of the Erdős problem corpus: (1) density-relaxed Schur numbers DS(k,α), with a complete determination for k=2 and Lean 4 formalization; (2) coprime Ramsey numbers R_cop(k), with an exact computation R_cop(3)=11 by exhaustive extension; (3) coprime pair maximization in primitive sets, showing primes are not optimal. Includes computational verification (Python, 1826 tests) and Lean 4 formalizations. Code and formalizations available at DOI: 10.5281/zenodo.18638635.",
+  "sources": {
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.18638635",
+        "relation": "isSupplementedBy",
+        "resource_type": "software",
+        "scheme": "doi"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/18638638"
+  },
+  "public_disclosure": {
+    "date": "2026-02-14",
+    "url": "https://zenodo.org/records/18638633",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 18638633); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": null,
+    "archive_publication_date": "2026-02-14",
+    "version_doi": "10.5281/zenodo.18638638",
+    "concept_doi": "10.5281/zenodo.18638632",
+    "zenodo_record": "https://zenodo.org/records/18638638",
+    "upload_type": "publication",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": null,
+        "version_doi": "10.5281/zenodo.18638633",
+        "publication_date": "2026-02-14",
+        "zenodo_record": "https://zenodo.org/records/18638633"
+      }
+    ],
+    "companion_archives": [
+      {
+        "concept_doi": "10.5281/zenodo.18638634",
+        "latest_version_doi": "10.5281/zenodo.18638635",
+        "version": "1.0.0",
+        "publication_date": "2026-02-14",
+        "title": "Code and formalizations for: Three new problems from the Erdős corpus",
+        "upload_type": "software",
+        "zenodo_record": "https://zenodo.org/records/18638635"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries.",
+    "Consolidated with companion code and formalizations archive (10.5281/zenodo.18638635, concept 10.5281/zenodo.18638634)."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Three new problems from the Erdős corpus",
+    "year": 2026,
+    "doi": "10.5281/zenodo.18638638",
+    "concept_doi": "10.5281/zenodo.18638632",
+    "url": "https://zenodo.org/records/18638638"
+  },
+  "keywords": [
+    "Erdős problems",
+    "Schur numbers",
+    "Ramsey theory",
+    "coprime graph",
+    "primitive sets",
+    "Lean 4"
+  ],
+  "artifacts": [
+    {
+      "filename": "novel_ramsey_problems.pdf",
+      "bytes": 272800,
+      "md5": "34d7efbd7d33d6243c9a2046978c7b00",
+      "public_url": "https://zenodo.org/api/records/18638638/files/novel_ramsey_problems.pdf/content"
+    }
+  ]
+}

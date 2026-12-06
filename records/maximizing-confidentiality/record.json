@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "maximizing-confidentiality",
+  "title": "The Entropy Ratio: Quantitative Confidentiality for Trapdoor Computing",
+  "contribution_type": "archival preprint (venue submission in preparation)",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/maximizing-confidentiality",
+  "summary": "Develops the entropy ratio e = H(Q)/n as the security measure for trapdoor computing primitives in the quantitative information flow (QIF) tradition. Proves the Fannes-Audenaert bridge connecting the representation-uniformity parameter delta to a lower bound e >= 1 - delta - h_2(delta)/n, reducing confidentiality engineering to the concrete problem of minimizing delta. Analyzes three mechanisms for reducing delta (noise injection, multiple representations, joint encoding granularity) with explicit cost analyses. Provides empirical validation on the 20 Newsgroups corpus.",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/archived/trapdoor-computing/papers/maximizing-confidentiality"
+    },
+    "zenodo_record": "https://zenodo.org/records/20607278"
+  },
+  "public_disclosure": {
+    "date": "2026-06-09",
+    "url": "https://zenodo.org/records/20607278",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20607278); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": null,
+    "archive_publication_date": "2026-06-09",
+    "version_doi": "10.5281/zenodo.20607278",
+    "concept_doi": "10.5281/zenodo.20607277",
+    "zenodo_record": "https://zenodo.org/records/20607278",
+    "upload_type": "publication",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "The Entropy Ratio: Quantitative Confidentiality for Trapdoor Computing",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20607278",
+    "concept_doi": "10.5281/zenodo.20607277",
+    "url": "https://zenodo.org/records/20607278"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/maximizing-confidentiality.yaml",
+    "local_record": "~/github/pubs/papers/maximizing-confidentiality.yaml",
+    "kind": "conference-paper",
+    "program": "trapdoor-computing",
+    "cite_key": "towell2026maxconf",
+    "status_as_of_2026_12_06": "in preparation",
+    "venue_events": [
+      {
+        "date": "2026-06-09",
+        "venue": "Zenodo",
+        "action": "posted",
+        "ids": {
+          "doi": "10.5281/zenodo.20607278"
+        }
+      },
+      {
+        "date": "2026-06-10",
+        "venue": "CSF (IEEE Computer Security Foundations Symposium)",
+        "action": "in-preparation",
+        "publisher": "IEEE"
+      }
+    ]
+  },
+  "keywords": [
+    "trapdoor computing",
+    "quantitative information flow",
+    "entropy ratio",
+    "Fannes-Audenaert inequality",
+    "cipher maps",
+    "parameterized leakage",
+    "homophonic substitution",
+    "encrypted search",
+    "privacy-preserving computation"
+  ],
+  "artifacts": [
+    {
+      "filename": "main.pdf",
+      "bytes": 1074820,
+      "md5": "e98a5fe71bf781c41536d154907e29f7",
+      "public_url": "https://zenodo.org/api/records/20607278/files/main.pdf/content"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "encrypted-search-thesis",
+  "title": "Encrypted Search: Enabling Standard Information Retrieval Techniques for Several New Secure Index Types While Preserving Confidentiality Against an Adversary With Access to Query Histories and Secure Index Contents",
+  "contribution_type": "Master's thesis (SIUE Computer Science)",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/encrypted-search-thesis",
+  "summary": "Encrypted Search is a way for a client to store searchable documents on untrusted systems such that the untrusted system can obliviously search the documents on the client's behalf, i.e., the untrusted system does not know what the client is searching for nor what the documents contain. Several new secure index types are designed, analyzed, and implemented. We analyze them with respect to several performance measures: confidentiality, time complexity, space complexity, and search retrieval accuracy. In order to support rank-ordered search, the secure indexes store frequency and proximity information. We investigate the risk this additional information poses to confidentiality and explore ways to mitigate said risk. Separately, we also simulate an adversary who has access to a history of encrypted queries and design techniques that mitigate the risk posed by this adversary.",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/archived/encrypted-search-thesis"
+    },
+    "zenodo_record": "https://zenodo.org/records/15151253"
+  },
+  "public_disclosure": {
+    "date": "2015",
+    "url": "https://zenodo.org/records/15151253",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 15151253); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": null,
+    "archive_publication_date": "2015",
+    "version_doi": "10.5281/zenodo.15151253",
+    "concept_doi": "10.5281/zenodo.15151252",
+    "zenodo_record": "https://zenodo.org/records/15151253",
+    "upload_type": "publication",
+    "publication_type": "dissertation",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries.",
+    "MS Computer Science thesis at Southern Illinois University Edwardsville, published in ProQuest Dissertations & Theses Global (2014) and archived on Zenodo (2015)."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Encrypted Search: Enabling Standard Information Retrieval Techniques for Several New Secure Index Types While Preserving Confidentiality Against an Adversary With Access to Query Histories and Secure Index Contents",
+    "year": 2015,
+    "doi": "10.5281/zenodo.15151253",
+    "concept_doi": "10.5281/zenodo.15151252",
+    "url": "https://zenodo.org/records/15151253"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/encrypted-search-thesis.yaml",
+    "local_record": "~/github/pubs/papers/encrypted-search-thesis.yaml",
+    "kind": "thesis",
+    "program": "encrypted-search",
+    "cite_key": null,
+    "status_as_of_2026_12_06": "published",
+    "venue_events": [
+      {
+        "date": "2014-01-01",
+        "venue": "ProQuest Dissertations & Theses Global",
+        "action": "published"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "filename": "paper.pdf",
+      "bytes": 7586743,
+      "md5": "095972d4b5c543703be18eae99ff8e95",
+      "public_url": "https://zenodo.org/api/records/15151253/files/paper.pdf/content"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "encrypted-search-confidentiality",
+  "title": "Estimating Confidentiality of Encrypted Search Systems: A Probabilistic Framework",
+  "contribution_type": "archival paper and repository release (tagged software on Zenodo)",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/encrypted-search-confidentiality",
+  "summary": "We develop a probabilistic framework for quantifying the confidentiality of encrypted search systems based on the sampling distribution of a confidentiality statistic. Using the Bootstrap method with normal approximation, we efficiently estimate the risk of confidentiality breach, enabling proactive countermeasures. Our analysis shows how entropy of the query distribution relates to the adversary's expected accuracy, providing theoretical grounding for resilience engineering approaches to encrypted search security.",
+  "sources": {
+    "related_github_urls": [
+      "https://github.com/queelius/encrypted-search-confidentiality/tree/v0.5"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/queelius/encrypted-search-confidentiality/tree/v0.5",
+        "relation": "isSupplementTo",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/18364458"
+  },
+  "public_disclosure": {
+    "date": "2026-01-25",
+    "url": "https://zenodo.org/records/18364458",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 18364458); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "v0.5",
+    "archive_publication_date": "2026-01-25",
+    "version_doi": "10.5281/zenodo.18364458",
+    "concept_doi": "10.5281/zenodo.18364457",
+    "zenodo_record": "https://zenodo.org/records/18364458",
+    "upload_type": "software",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Estimating Confidentiality of Encrypted Search Systems: A Probabilistic Framework",
+    "year": 2026,
+    "doi": "10.5281/zenodo.18364458",
+    "concept_doi": "10.5281/zenodo.18364457",
+    "url": "https://zenodo.org/records/18364458",
+    "version": "v0.5"
+  },
+  "keywords": [
+    "encrypted search",
+    "confidentiality",
+    "bootstrap method",
+    "frequency analysis",
+    "privacy-preserving computation"
+  ],
+  "artifacts": [
+    {
+      "filename": "queelius/encrypted-search-confidentiality-v0.5.zip",
+      "bytes": 11555241,
+      "md5": "46e9b4074de825f7e67563f660cdf5d3",
+      "public_url": "https://zenodo.org/api/records/18364458/files/queelius/encrypted-search-confidentiality-v0.5.zip/content"
+    }
+  ]
+}

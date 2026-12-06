@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "bernoulli-hash-function",
+  "title": "The Bernoulli Hash Function: Optimal Bernoulli Sets and Bernoulli Maps",
+  "contribution_type": "archival preprint (final frozen Bernoulli series edition)",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/bernoulli-hash-function",
+  "summary": "Final version (October 2026), with errata; superseded by the monograph Bernoulli Types: Two-Sided Error in Approximate Membership, Retrieval, and Computation, Chapter 14. The Bernoulli hash function (BHF): seed-search constructions of Bernoulli sets and maps whose expected salt length matches the known -log2(epsilon)+mu scale, in exponential expected time, in the lineage of RecSplit and ShockHash. This version corrects the order-statistic law and withdraws the adaptive-threshold space saving.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/23531320"
+  },
+  "public_disclosure": {
+    "date": "2026-06-09",
+    "url": "https://zenodo.org/records/20602262",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20602262); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "final-2026-10",
+    "archive_publication_date": "2026-10-21",
+    "version_doi": "10.5281/zenodo.23531320",
+    "concept_doi": "10.5281/zenodo.20602261",
+    "zenodo_record": "https://zenodo.org/records/23531320",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": null,
+        "version_doi": "10.5281/zenodo.20602262",
+        "publication_date": "2026-06-09",
+        "zenodo_record": "https://zenodo.org/records/20602262"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "The Bernoulli Hash Function: Optimal Bernoulli Sets and Bernoulli Maps",
+    "year": 2026,
+    "doi": "10.5281/zenodo.23531320",
+    "concept_doi": "10.5281/zenodo.20602261",
+    "url": "https://zenodo.org/records/23531320",
+    "version": "final-2026-10"
+  },
+  "keywords": [
+    "Bernoulli set",
+    "random approximate types",
+    "probabilistic data structure",
+    "perfect hash",
+    "fingerprint",
+    "seed search",
+    "succinct data structure"
+  ],
+  "artifacts": [
+    {
+      "filename": "bernoulli-hash-function.pdf",
+      "bytes": 774382,
+      "md5": "faa32c9be45454e54c26f7d90f07cd0c",
+      "public_url": "https://zenodo.org/api/records/23531320/files/bernoulli-hash-function.pdf/content"
+    }
+  ]
+}

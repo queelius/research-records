@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "cipher-rekeying-via-closures",
+  "title": "Cipher Rekeying via Closures",
+  "contribution_type": "archival preprint",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/cipher-rekeying-via-closures",
+  "summary": "Unifies cipher values, cipher maps, and cipher data structures under a single SICP-style closure-over-a-secret abstraction. Introduces the rekeying functor as a natural transformation between cipher spaces with different secrets, implemented as a cipher map (constructed by the trusted machine, applied by the untrusted machine). Proves an information-theoretic chain bound H(X | view) >= H(X) - log_2(n+1) for n-step rekeying chains, with no reliance on computational hardness assumptions. Frames the resulting bounded composition depth as a sub-Turing security feature: chain length is the explicit expressivity budget; log_2(n+1) is the explicit confidentiality cost.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/20607283"
+  },
+  "public_disclosure": {
+    "date": "2026-06-09",
+    "url": "https://zenodo.org/records/20607283",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20607283); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": null,
+    "archive_publication_date": "2026-06-09",
+    "version_doi": "10.5281/zenodo.20607283",
+    "concept_doi": "10.5281/zenodo.20607282",
+    "zenodo_record": "https://zenodo.org/records/20607283",
+    "upload_type": "publication",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Cipher Rekeying via Closures",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20607283",
+    "concept_doi": "10.5281/zenodo.20607282",
+    "url": "https://zenodo.org/records/20607283"
+  },
+  "keywords": [
+    "trapdoor computing",
+    "cipher rekeying",
+    "proxy re-encryption",
+    "cipher closures",
+    "SICP closures",
+    "natural transformation",
+    "sub-Turing computation",
+    "quantitative information flow",
+    "key rotation",
+    "privacy-preserving computation"
+  ],
+  "artifacts": [
+    {
+      "filename": "main.pdf",
+      "bytes": 295753,
+      "md5": "99867281bb68ac8e07dc84a03ff13133",
+      "public_url": "https://zenodo.org/api/records/20607283/files/main.pdf/content"
+    }
+  ]
+}

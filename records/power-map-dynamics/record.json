@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "id": "power-map-dynamics",
+  "title": "Functional Graphs of Power Maps over Finite Fields: Cycle Structure, Rho-Length Anomalies, and the d-Adic Valuation",
+  "contribution_type": "archival preprint (seeking venue)",
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/power-map-dynamics",
+  "summary": "For prime d and primes p with d | p-1, the trees of the functional graph of x -> x^d mod p rooted at nonzero cyclic points have height h = v_d(p-1), d-1 children at the root and d children at every other internal vertex, and the mean rho-length over tail points is (h d^(h+1) - (h+1) d^h + 1) / ((d-1)(d^h - 1)), asymptotically h - 1/(d-1). The formula is checked against a survey of d in {2, 3, 5, 7} and all primes p up to 10^5.\n\nThis record holds two files: power_map_dynamics.pdf, the corrected paper, and composite_addendum.pdf, a standalone companion extending the mean formula to composite d via the d-adic signature (v_q(p-1)) for q | d.\n\nVersion 3 (5 November 2026) corrects version 2:\n- exact remainder h/(d^h - 1) and fixed-prime asymptotic h - 1/(d-1) + O(h d^(-h));\n- retracts the remark that a single valuation determines the mean for composite d (d = 6: p = 5 and p = 11 share v_6 but have means 5/3 and 1);\n- states that the empty-tail value 0 is a software convention, and distinguishes tail length from total rho-length;\n- replaces translation-based tree language by the root-depth counting argument;\n- adds the corrected composite-exponent addendum (balanced remainder H/(d^H - 1), kernel-saturation counts in place of a false uniform-branching description, survey domain and supplemental-case wording qualified);\n- the historical source link is not publicly accessible, and code and data are not republished with this version.The paper's other claims and tables retain their historical evidence and were not newly audited. Substantial AI assistance (OpenAI Codex; Anthropic Claude, via Claude Code) is disclosed. The corrections were checked by separate AI review and exact computation; this is not human peer review. No submission of either paper is under review.",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/research/open-problems/paper/power-map-dynamics"
+    },
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.19476690",
+        "relation": "isNewVersionOf",
+        "resource_type": "publication-preprint",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.19811116",
+        "relation": "isSupplementedBy",
+        "resource_type": "publication-preprint",
+        "scheme": "doi"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/23981306"
+  },
+  "public_disclosure": {
+    "date": "2026-04-08",
+    "url": "https://zenodo.org/records/19476511",
+    "basis": "Earliest indexed public deposit/publication date (Consolidated Zenodo concept 19476510 version 19476511); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "3",
+    "archive_publication_date": "2026-11-05",
+    "version_doi": "10.5281/zenodo.23981306",
+    "concept_doi": "10.5281/zenodo.19476689",
+    "zenodo_record": "https://zenodo.org/records/23981306",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": "2",
+        "version_doi": "10.5281/zenodo.19476690",
+        "publication_date": "2026-04-09",
+        "zenodo_record": "https://zenodo.org/records/19476690"
+      }
+    ],
+    "consolidated_concept_deposits": [
+      {
+        "concept_doi": "10.5281/zenodo.19476510",
+        "latest_version_doi": "10.5281/zenodo.19476511",
+        "version": "1",
+        "publication_date": "2026-04-08",
+        "title": "Functional Graphs of Power Maps over Finite Fields: Cycle Structure, Rho-Length Anomalies, and the d-Adic Valuation",
+        "versions_count": 1,
+        "zenodo_record": "https://zenodo.org/records/19476511"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries.",
+    "Multiple historical Zenodo concept families exist for this work and are consolidated here; inspect individual version DOIs when citing exact archived snapshots.",
+    "Consolidated across Zenodo concepts 10.5281/zenodo.19476510 (v1, 2026-04-08) and 10.5281/zenodo.19476689 (v2=19476690, v3=23981306 on 2026-11-05 with composite_addendum.pdf)."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Functional Graphs of Power Maps over Finite Fields: Cycle Structure, Rho-Length Anomalies, and the d-Adic Valuation",
+    "year": 2026,
+    "doi": "10.5281/zenodo.23981306",
+    "concept_doi": "10.5281/zenodo.19476689",
+    "url": "https://zenodo.org/records/23981306",
+    "version": "3"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/power-map-dynamics.yaml",
+    "local_record": "~/github/pubs/papers/power-map-dynamics.yaml",
+    "kind": "journal-article",
+    "program": "computational-number-theory",
+    "cite_key": null,
+    "status_as_of_2026_12_06": "seeking venue",
+    "venue_events": [
+      {
+        "date": "2026-04-08",
+        "venue": "Experimental Mathematics",
+        "action": "submitted",
+        "publisher": "Taylor & Francis",
+        "ids": {
+          "tandf_submission": "265135805"
+        }
+      },
+      {
+        "date": "2026-04-30",
+        "venue": "Experimental Mathematics",
+        "action": "rejected",
+        "publisher": "Taylor & Francis",
+        "ids": {
+          "tandf_submission": "265135805"
+        }
+      },
+      {
+        "date": "2026-05-22",
+        "venue": "The Fibonacci Quarterly",
+        "action": "rejected",
+        "publisher": "Taylor & Francis (portal)",
+        "ids": {
+          "tandf_submission": "264494077"
+        }
+      }
+    ]
+  },
+  "keywords": [
+    "functional graph",
+    "power map",
+    "finite field",
+    "cycle structure",
+    "rho-length",
+    "d-adic valuation",
+    "composite exponent"
+  ],
+  "artifacts": [
+    {
+      "filename": "composite_addendum.pdf",
+      "bytes": 255007,
+      "md5": "5844f1fe550000ee226076eaed15d46b",
+      "public_url": "https://zenodo.org/api/records/23981306/files/composite_addendum.pdf/content"
+    },
+    {
+      "filename": "power_map_dynamics.pdf",
+      "bytes": 298889,
+      "md5": "20b4f27f4ef69d6e0d96c52311f117d8",
+      "public_url": "https://zenodo.org/api/records/23981306/files/power_map_dynamics.pdf/content"
+    }
+  ]
+}

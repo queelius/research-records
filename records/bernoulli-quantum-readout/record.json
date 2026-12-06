@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "id": "bernoulli-quantum-readout",
+  "title": "A Forward (epsilon, omega) Calculus for Quantum Readout Error and the Classical Post-Processing of Measurement Outcomes",
+  "contribution_type": "archival preprint (retired from journal submission)",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/bernoulli-quantum-readout",
+  "summary": "Final version (October 2026), with errata; superseded by the monograph Bernoulli Types: Two-Sided Error in Approximate Membership, Retrieval, and Computation, Chapter 19. Applies known forward error-propagation tools (signal-probability analysis, probabilistic transfer matrices, Gallager's parity lemma) to Boolean post-processing of asymmetric quantum readout error, computed per latent assignment, with worked ibm_hanoi syndrome-bit numbers. A two-rate pair does not propagate through Boolean trees as a pair.",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/archived/bernoulli/papers/bernoulli-quantum-readout"
+    },
+    "zenodo_record": "https://zenodo.org/records/23531276"
+  },
+  "public_disclosure": {
+    "date": "2026-06-07",
+    "url": "https://zenodo.org/records/20584895",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20584895); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "final-2026-10",
+    "archive_publication_date": "2026-10-21",
+    "version_doi": "10.5281/zenodo.23531276",
+    "concept_doi": "10.5281/zenodo.20584894",
+    "zenodo_record": "https://zenodo.org/records/23531276",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": null,
+        "version_doi": "10.5281/zenodo.20584895",
+        "publication_date": "2026-06-07",
+        "zenodo_record": "https://zenodo.org/records/20584895"
+      },
+      {
+        "version": "v2",
+        "version_doi": "10.5281/zenodo.20586587",
+        "publication_date": "2026-06-08",
+        "zenodo_record": "https://zenodo.org/records/20586587"
+      },
+      {
+        "version": "v3",
+        "version_doi": "10.5281/zenodo.20604243",
+        "publication_date": "2026-06-09",
+        "zenodo_record": "https://zenodo.org/records/20604243"
+      },
+      {
+        "version": "v4",
+        "version_doi": "10.5281/zenodo.20605739",
+        "publication_date": "2026-06-09",
+        "zenodo_record": "https://zenodo.org/records/20605739"
+      },
+      {
+        "version": "v5",
+        "version_doi": "10.5281/zenodo.20618108",
+        "publication_date": "2026-06-10",
+        "zenodo_record": "https://zenodo.org/records/20618108"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "A Forward (epsilon, omega) Calculus for Quantum Readout Error and the Classical Post-Processing of Measurement Outcomes",
+    "year": 2026,
+    "doi": "10.5281/zenodo.23531276",
+    "concept_doi": "10.5281/zenodo.20584894",
+    "url": "https://zenodo.org/records/23531276",
+    "version": "final-2026-10"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/bernoulli-quantum-readout.yaml",
+    "local_record": "~/github/pubs/papers/bernoulli-quantum-readout.yaml",
+    "kind": "journal-article",
+    "program": "bernoulli-type-theory",
+    "cite_key": "towell2026quantum",
+    "status_as_of_2026_12_06": "retired",
+    "venue_events": [
+      {
+        "date": "2026-06-09",
+        "venue": "Zenodo",
+        "action": "posted",
+        "ids": {
+          "doi": "10.5281/zenodo.20584894"
+        }
+      },
+      {
+        "date": "2026-06-10",
+        "venue": "Quantum Science and Technology",
+        "action": "submitted",
+        "publisher": "IOP Publishing",
+        "ids": {
+          "scholarone": "QST-105566"
+        }
+      },
+      {
+        "date": "2026-10-21",
+        "venue": "Quantum Science and Technology",
+        "action": "rejected",
+        "publisher": "IOP Publishing",
+        "ids": {
+          "scholarone": "QST-105566"
+        }
+      },
+      {
+        "date": "2026-10-21",
+        "venue": "Quantum Science and Technology",
+        "action": "retired",
+        "publisher": "IOP Publishing"
+      },
+      {
+        "date": "2026-10-21",
+        "venue": "Zenodo",
+        "action": "posted",
+        "ids": {
+          "doi": "10.5281/zenodo.23531276"
+        }
+      },
+      {
+        "date": "2026-10-21",
+        "venue": "Zenodo",
+        "action": "retired"
+      }
+    ]
+  },
+  "keywords": [
+    "Bernoulli set",
+    "random approximate types",
+    "probabilistic data structure",
+    "quantum readout error",
+    "measurement error",
+    "asymmetric channel",
+    "syndrome bit",
+    "error propagation"
+  ],
+  "artifacts": [
+    {
+      "filename": "bernoulli-quantum-readout.pdf",
+      "bytes": 658578,
+      "md5": "8e9cf49aa7dbbdca778ada4332b27d34",
+      "public_url": "https://zenodo.org/api/records/23531276/files/bernoulli-quantum-readout.pdf/content"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "id": "knot-invariants-joint-distributions",
+  "title": "Joint distributions of knot invariants for prime knots through 11 crossings",
+  "contribution_type": "archival computational dataset and analysis note",
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/knot-invariants-joint-distributions",
+  "summary": "A reproducible catalog of joint invariants for prime knots through 11 crossings, computed via spherogram and numpy. Per-knot invariants: crossing number, three-genus, signature, determinant, tau, fibered, L-space property, alternating, HFK total rank, writhe.\n\nCross-checked against OEIS A002863, A002864, A051763, A172184, A172293, A172441, A172444, A172486, A318051 (exact match through c=10 in all cases). Cross-checked against KnotInfo for all 35 prime knots with c <= 8 (105/105 exact matches).\n\nv2 (May 6, 2026): adds T-c-g-knotinfo.json and T-c-g-readme.md, a KnotInfo-canonical table T(n, k) of prime-knot counts by crossing and three-genus through c = 13. This is the data backing OEIS sequence A394661 (25 terms for c = 3..11). The KnotInfo convention (each unoriented prime knot counted once up to mirror image, Perko pair excluded) supersedes the spherogram-based c = 11 row from v1 for OEIS purposes; the v1 spherogram catalog remains for reproducibility.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/20057589"
+  },
+  "public_disclosure": {
+    "date": "2026-05-02",
+    "url": "https://zenodo.org/records/19962842",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 19962842); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": null,
+    "archive_publication_date": "2026-05-06",
+    "version_doi": "10.5281/zenodo.20057589",
+    "concept_doi": "10.5281/zenodo.19962841",
+    "zenodo_record": "https://zenodo.org/records/20057589",
+    "upload_type": "dataset",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": null,
+        "version_doi": "10.5281/zenodo.19962842",
+        "publication_date": "2026-05-02",
+        "zenodo_record": "https://zenodo.org/records/19962842"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Joint distributions of knot invariants for prime knots through 11 crossings",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20057589",
+    "concept_doi": "10.5281/zenodo.19962841",
+    "url": "https://zenodo.org/records/20057589"
+  },
+  "keywords": [
+    "knot theory",
+    "prime knots",
+    "knot invariants",
+    "Seifert genus",
+    "signature",
+    "Heegaard Floer homology",
+    "OEIS",
+    "OEIS A394661",
+    "KnotInfo",
+    "computational catalog"
+  ],
+  "artifacts": [
+    {
+      "filename": "catalog.json",
+      "bytes": 278949,
+      "md5": "8fc42b6a1482c6ccee9427de3fe8e05d",
+      "public_url": "https://zenodo.org/api/records/20057589/files/catalog.json/content"
+    },
+    {
+      "filename": "c11-anomaly-investigation.md",
+      "bytes": 5226,
+      "md5": "ebc35aeef45683ea34e2e9a4108b5025",
+      "public_url": "https://zenodo.org/api/records/20057589/files/c11-anomaly-investigation.md/content"
+    },
+    {
+      "filename": "findings.md",
+      "bytes": 4994,
+      "md5": "8f952f1c7b3fb9336f4d236723b1dfa9",
+      "public_url": "https://zenodo.org/api/records/20057589/files/findings.md/content"
+    },
+    {
+      "filename": "knot_invariants.py",
+      "bytes": 17049,
+      "md5": "3cb43be76c151ef1691c265849313e0f",
+      "public_url": "https://zenodo.org/api/records/20057589/files/knot_invariants.py/content"
+    },
+    {
+      "filename": "det_sig_table.json",
+      "bytes": 2982,
+      "md5": "101fd7532e5f8e919a3ecae5804cdd27",
+      "public_url": "https://zenodo.org/api/records/20057589/files/det_sig_table.json/content"
+    },
+    {
+      "filename": "test_knot_invariants.py",
+      "bytes": 11169,
+      "md5": "b9271ef047106c2883a585719a5a4faf",
+      "public_url": "https://zenodo.org/api/records/20057589/files/test_knot_invariants.py/content"
+    },
+    {
+      "filename": "T-c-g-knotinfo.json",
+      "bytes": 2340,
+      "md5": "5daeb6193a9fd54d051df2af4b1de168",
+      "public_url": "https://zenodo.org/api/records/20057589/files/T-c-g-knotinfo.json/content"
+    },
+    {
+      "filename": "T-c-g-readme.md",
+      "bytes": 1992,
+      "md5": "0644e83d77f2aca75cf3e1b5c1d2f30c",
+      "public_url": "https://zenodo.org/api/records/20057589/files/T-c-g-readme.md/content"
+    }
+  ]
+}

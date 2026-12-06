@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "id": "reliability-estimation-series-systems",
+  "title": "Reliability Estimation in Series Systems: Maximum Likelihood Techniques for Right-Censored and Masked Failure Data",
+  "contribution_type": "Master's project / statistical methodology paper (SIUE Mathematics)",
+  "category": "Masked series systems & coarsening at random",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/reliability-estimation-series-systems",
+  "summary": "This paper investigates maximum likelihood techniques to estimate component reliability from masked failure data in series systems. A likelihood model accounts for right-censoring and candidate sets indicative of masked failure causes. Extensive simulation studies assess the accuracy and precision of maximum likelihood estimates under varying sample size, masking probability, and right-censoring time for components with Weibull lifetimes. The studies specifically examine the accuracy and precision of estimates, along with the coverage probability and width of BCa confidence intervals. Despite significant masking and censoring, the maximum likelihood estimator demonstrates good overall performance. The bootstrap yields correctly specified confidence intervals even for small sample sizes. Companion R package: https://github.com/queelius/wei.series.md.c1.c2.c3",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/masked/reliability-estimation-in-series-systems"
+    },
+    "related_github_urls": [
+      "https://github.com/queelius/wei.series.md.c1.c2.c3"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/queelius/wei.series.md.c1.c2.c3",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://queelius.r-universe.dev/wei.series.md.c1.c2.c3",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/19021018"
+  },
+  "public_disclosure": {
+    "date": "2023-09-30",
+    "url": "https://zenodo.org/records/15151227",
+    "basis": "Earliest indexed public deposit/publication date (Consolidated Zenodo concept 15151226 version 15151227); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "v1.0.0",
+    "archive_publication_date": "2026-03-14",
+    "version_doi": "10.5281/zenodo.19021018",
+    "concept_doi": "10.5281/zenodo.19021017",
+    "zenodo_record": "https://zenodo.org/records/19021018",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "consolidated_concept_deposits": [
+      {
+        "concept_doi": "10.5281/zenodo.18615870",
+        "latest_version_doi": "10.5281/zenodo.18615871",
+        "version": "1.0.0",
+        "publication_date": "2026-02-12",
+        "title": "Reliability Estimation in Series Systems: Maximum Likelihood Techniques for Right-Censored and Masked Failure Data",
+        "versions_count": 1,
+        "zenodo_record": "https://zenodo.org/records/18615871"
+      },
+      {
+        "concept_doi": "10.5281/zenodo.18615561",
+        "latest_version_doi": "10.5281/zenodo.18615562",
+        "version": "1.0.0",
+        "publication_date": "2026-02-12",
+        "title": "Reliability Estimation in Series Systems: Maximum Likelihood Techniques for Right-Censored and Masked Failure Data",
+        "versions_count": 1,
+        "zenodo_record": "https://zenodo.org/records/18615562"
+      },
+      {
+        "concept_doi": "10.5281/zenodo.15151226",
+        "latest_version_doi": "10.5281/zenodo.15151227",
+        "version": "1.0",
+        "publication_date": "2023-09-30",
+        "title": "Reliability Estimation in Series Systems: Maximum Likelihood Techniques for Right-Censored and Masked Failure Data",
+        "versions_count": 1,
+        "zenodo_record": "https://zenodo.org/records/15151227"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries.",
+    "Multiple historical Zenodo concept families exist for this work and are consolidated here; inspect individual version DOIs when citing exact archived snapshots.",
+    "SIUE MS Mathematics project (2023). Consolidated across four historical Zenodo concept deposits (10.5281/zenodo.15151226, 10.5281/zenodo.18615561, 10.5281/zenodo.18615870, and 10.5281/zenodo.19021017). The pubs tracker cites 10.5281/zenodo.18615871."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Reliability Estimation in Series Systems: Maximum Likelihood Techniques for Right-Censored and Masked Failure Data",
+    "year": 2026,
+    "doi": "10.5281/zenodo.19021018",
+    "concept_doi": "10.5281/zenodo.19021017",
+    "url": "https://zenodo.org/records/19021018",
+    "version": "v1.0.0"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/reliability-estimation-series-systems.yaml",
+    "local_record": "~/github/pubs/papers/reliability-estimation-series-systems.yaml",
+    "kind": "thesis",
+    "program": "masked-series-systems",
+    "cite_key": "towell2023reliability",
+    "status_as_of_2026_12_06": "posted",
+    "venue_events": [
+      {
+        "date": "2023-09-30",
+        "venue": "Zenodo (SIUE Master's project)",
+        "action": "posted",
+        "ids": {
+          "doi": "10.5281/zenodo.18615871"
+        }
+      }
+    ]
+  },
+  "keywords": [
+    "reliability",
+    "maximum likelihood estimation",
+    "series systems",
+    "Weibull distribution",
+    "masked failure data",
+    "right-censored data",
+    "confidence intervals",
+    "bootstrap"
+  ],
+  "artifacts": [
+    {
+      "filename": "queelius/reliability-estimation-in-series-systems-v1.0.0.zip",
+      "bytes": 191946049,
+      "md5": "538798ffa34a00266f8e27ba28f0248e",
+      "public_url": "https://zenodo.org/api/records/19021018/files/queelius/reliability-estimation-in-series-systems-v1.0.0.zip/content"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "id": "compression-enables-generalization-dreamlog",
+  "title": "Compression Enables Generalization: Wake-Sleep Cycles for Logic Programming with LLM Integration",
+  "contribution_type": "archival preprint and software release (DreamLog)",
+  "category": "AI, logic programming & machine learning",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/compression-enables-generalization-dreamlog",
+  "summary": "Knowledge bases in logic programming grow through fact accumulation but do not learn. We present DreamLog, a system that compresses its knowledge base through wake-sleep cycles, discovering rules that generalize to unseen entities. On a synthetic crafting domain with invented terms unknown to the LLM, compression enables 64% recall on unseen entities (up from 0%), with symbolic compression alone achieving 53%. A raw LLM baseline achieves 0%, confirming that the compression pipeline is genuinely necessary. On a canonical family tree, the full pipeline achieves 80% recall with 100% precision. A holdout sweep shows 100% recovery of held-out facts at up to 20% holdout in open-world verification mode, with the data density threshold appearing around 30%. These results are consistent with the Solomonoff induction thesis: shorter programs generalize better.",
+  "sources": {
+    "related_github_urls": [
+      "https://github.com/queelius/dreamlog"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/queelius/dreamlog",
+        "relation": "isSupplementTo",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/20617575"
+  },
+  "public_disclosure": {
+    "date": "2026-04-08",
+    "url": "https://zenodo.org/records/19490028",
+    "basis": "Earliest indexed public deposit/publication date (Consolidated Zenodo concept 19490027 version 19490028); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "v0.13.0",
+    "archive_publication_date": "2026-04-09",
+    "version_doi": "10.5281/zenodo.20617575",
+    "concept_doi": "10.5281/zenodo.20089338",
+    "zenodo_record": "https://zenodo.org/records/20617575",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": "paper-v0.9",
+        "version_doi": "10.5281/zenodo.20089339",
+        "publication_date": "2026-04-09",
+        "zenodo_record": "https://zenodo.org/records/20089339"
+      },
+      {
+        "version": "paper-v1.0",
+        "version_doi": "10.5281/zenodo.20132383",
+        "publication_date": "2026-04-09",
+        "zenodo_record": "https://zenodo.org/records/20132383"
+      },
+      {
+        "version": "v0.12.0",
+        "version_doi": "10.5281/zenodo.20533699",
+        "publication_date": "2026-04-09",
+        "zenodo_record": "https://zenodo.org/records/20533699"
+      }
+    ],
+    "consolidated_concept_deposits": [
+      {
+        "concept_doi": "10.5281/zenodo.19490027",
+        "latest_version_doi": "10.5281/zenodo.19490028",
+        "version": null,
+        "publication_date": "2026-04-08",
+        "title": "Compression Enables Generalization: Wake-Sleep Cycles for Logic Programming with LLM Integration",
+        "versions_count": 1,
+        "zenodo_record": "https://zenodo.org/records/19490028"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries.",
+    "Multiple historical Zenodo concept families exist for this work and are consolidated here; inspect individual version DOIs when citing exact archived snapshots.",
+    "Consolidated across concept 10.5281/zenodo.20089338 (4 versions, latest v0.13.0 = 10.5281/zenodo.20617575) and earlier standalone conference-paper deposit 10.5281/zenodo.19490027 (10.5281/zenodo.19490028)."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Compression Enables Generalization: Wake-Sleep Cycles for Logic Programming with LLM Integration",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20617575",
+    "concept_doi": "10.5281/zenodo.20089338",
+    "url": "https://zenodo.org/records/20617575",
+    "version": "v0.13.0"
+  },
+  "keywords": [
+    "compression-based learning",
+    "logic programming",
+    "wake-sleep cycles",
+    "knowledge base compression",
+    "inductive logic programming",
+    "Solomonoff induction",
+    "Minimum Description Length",
+    "anti-unification",
+    "LLM integration",
+    "neurosymbolic AI"
+  ],
+  "artifacts": [
+    {
+      "filename": "queelius/dreamlog-v0.13.0.zip",
+      "bytes": 1003184,
+      "md5": "2597276db73ad05ca994b2aca7255c4f",
+      "public_url": "https://zenodo.org/api/records/20617575/files/queelius/dreamlog-v0.13.0.zip/content"
+    }
+  ]
+}

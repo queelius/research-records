@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "gmn-solar-cycle-meteor-heights",
+  "title": "Solar-cycle height variations of sporadic video meteors in GMN (Cycle 25) and SonotaCo (Cycle 24)",
+  "contribution_type": "observational audit, cross-network replication, and reproducibility archive",
+  "category": "Empirical & observational studies",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/gmn-solar-cycle-meteor-heights",
+  "summary": "Archival preprint, Word submission file, vector figures, observer attribution roster, and reproducibility package for Solar-cycle height variations of sporadic video meteors in GMN (Cycle 25) and SonotaCo (Cycle 24).\n\nSummary: Across 2,085,512 clean sporadic trajectories from the Global Meteor Network (2019-2026, Solar Cycle 25), controlling for exact station sets reveals that meteor heights rise with 10.7 cm solar radio flux (F10.7): month-matched chain slopes of +0.28 +/- 0.06 km per 100 sfu (peak), +0.13 +/- 0.06 (begin), and +0.23 +/- 0.06 (end), increasing with entry speed to +0.40 +/- 0.08 km per 100 sfu for Vg >= 55 km/s and reversing as Cycle 25 declined in 2025-2026. A within-camera sensitivity drift (begin -0.12 km/yr, end +0.07 km/yr) flips naive network-wide comparisons to the wrong sign. A frozen independent replication on 129,897 clean sporadics across 126 months of SonotaCo Network data (2007-2020, Solar Cycle 24) passed (P1 fast begin +0.39 +/- 0.20, one-sided p = 0.025, placebo-calibrated ~0.09; P2 slow Vg >= 55 begin +0.56 +/- 0.18, 0/120 placebos). A 2,000-replicate simulation calibrates the modest individual-network evidence (48.9% power at +0.3, 7.5% false PASS at zero). This note extends Shiba (2023, WGN 51, 93-105) from five SonotaCo showers to sporadic meteors, GMN Cycle 25, drift-controlled km/100 sfu slopes, and two-network replication.\n\nAttribution, Licensing & Redistribution: GMN data are CC BY 4.0 (Vida et al. 2021, MNRAS 506, 5046). SonotaCo data are from the SonotaCo Network Simultaneously Observed Meteor Data Sets SNM2007B through SNM2020A (https://sonotaco.jp/doc/SNM/), free for non-profit research; observer credits are compiled in sonotaco_observers.txt and no raw SonotaCo or bulk GMN data are redistributed in this archive. F10.7 indices come from NASA/GSFC SPDF OMNIWeb OMNI2 (public domain). Code is MIT; manuscript, figures, and compact aggregated tables are CC BY 4.0.\n\nAI Disclosure: Substantial AI assistance (Claude, Antigravity/Gemini, and OpenAI Codex) was used for analysis code, pipeline construction, literature search, and manuscript editing under Alexander Richard Towell's direction and verification. This work has not undergone external peer review.",
+  "sources": {
+    "related_github_urls": [
+      "https://github.com/wmpg/WesternMeteorPyLib/issues/166"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.1093/mnras/stab2008",
+        "relation": "isDerivedFrom",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "https://sonotaco.jp/doc/SNM/",
+        "relation": "isDerivedFrom",
+        "resource_type": "dataset",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/wmpg/WesternMeteorPyLib/issues/166",
+        "relation": "references",
+        "scheme": "url"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/24890129"
+  },
+  "public_disclosure": {
+    "date": "2026-12-06",
+    "url": "https://zenodo.org/records/24890129",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 24890129); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Verified unauthenticated Zenodo downloads and metadata"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "archive_publication_date": "2026-12-06",
+    "version_doi": "10.5281/zenodo.24890129",
+    "concept_doi": "10.5281/zenodo.24890128",
+    "zenodo_record": "https://zenodo.org/records/24890129",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": true,
+    "checksum_source": "verified_public_download_sha256",
+    "receipt": "publication.json"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "Substantial AI assistance (Claude, Antigravity/Gemini, and OpenAI Codex) in analysis code, pipeline construction, literature search, and manuscript editing under Alexander Richard Towell's direction and verification. Central index entry assembled with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Solar-cycle height variations of sporadic video meteors in GMN (Cycle 25) and SonotaCo (Cycle 24)",
+    "year": 2026,
+    "doi": "10.5281/zenodo.24890129",
+    "concept_doi": "10.5281/zenodo.24890128",
+    "url": "https://zenodo.org/records/24890129",
+    "version": "1.0.0"
+  },
+  "keywords": [
+    "meteor heights",
+    "solar cycle",
+    "F10.7",
+    "Global Meteor Network",
+    "SonotaCo Network",
+    "sporadic meteors",
+    "thermosphere"
+  ],
+  "artifacts": [
+    {
+      "filename": "fig2_chain_and_vg.pdf",
+      "bytes": 39286,
+      "sha256": "898c2f9711898e99582d698a4b24475eb87d23deaf6ba98229692604c817a307",
+      "md5": "842d949c3050156c3478afae2d179e77",
+      "public_url": "https://zenodo.org/api/records/24890129/files/fig2_chain_and_vg.pdf/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "main.pdf",
+      "bytes": 379672,
+      "sha256": "1b1bbdccf84c8dbd0d07bf2ca72e5b98ddd9cf9cfb44df4475804fb31e0d431b",
+      "md5": "111b7cd64faf512d8fa0d4314d19bbb4",
+      "public_url": "https://zenodo.org/api/records/24890129/files/main.pdf/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "gmn_meteor_heights_reproducibility.zip",
+      "bytes": 237535,
+      "sha256": "a743f75b1d6cc1930c2fc8c839d62d5b14006af9d67acfce74741a3ba618f274",
+      "md5": "1bca3a4e16a569079e0a6745b79a4bbd",
+      "public_url": "https://zenodo.org/api/records/24890129/files/gmn_meteor_heights_reproducibility.zip/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "gmn_meteor_heights_emeteornews.docx",
+      "bytes": 814967,
+      "sha256": "f372e62d7b986666c23c003cf7653f71959478a3174da82075d851f8d938e1fd",
+      "md5": "a4f7544c81724017c0e9173a17f91542",
+      "public_url": "https://zenodo.org/api/records/24890129/files/gmn_meteor_heights_emeteornews.docx/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "fig1_gmn_snm_timeseries.pdf",
+      "bytes": 49740,
+      "sha256": "768ffb93f1428b3fec0209edd4360e5dc4f430799257d422d6efd3ed1b614d42",
+      "md5": "67f80d67ebc76be07fce1ba52b6e212d",
+      "public_url": "https://zenodo.org/api/records/24890129/files/fig1_gmn_snm_timeseries.pdf/content",
+      "verified_without_authentication": true
+    },
+    {
+      "filename": "sonotaco_observers.txt",
+      "bytes": 63069,
+      "sha256": "67859b3969cc5f081456731b938a4dcfd0bf6f27c49c362db13886355652bb97",
+      "md5": "4ddf6f88141ebdccb29495b75eb6e906",
+      "public_url": "https://zenodo.org/api/records/24890129/files/sonotaco_observers.txt/content",
+      "verified_without_authentication": true
+    }
+  ]
+}

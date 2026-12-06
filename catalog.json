@@ -257,7 +257,267 @@
       "id": "hadamard-2396-obstructions",
       "metadata": "records/hadamard-2396-obstructions/record.json",
       "readme": "records/hadamard-2396-obstructions/README.md"
+    },
+    {
+      "id": "encrypted-search-thesis",
+      "metadata": "records/encrypted-search-thesis/record.json",
+      "readme": "records/encrypted-search-thesis/README.md"
+    },
+    {
+      "id": "reliability-estimation-series-systems",
+      "metadata": "records/reliability-estimation-series-systems/record.json",
+      "readme": "records/reliability-estimation-series-systems/README.md"
+    },
+    {
+      "id": "cognitive-mri-knowledge-networks",
+      "metadata": "records/cognitive-mri-knowledge-networks/record.json",
+      "readme": "records/cognitive-mri-knowledge-networks/README.md"
+    },
+    {
+      "id": "bernoulli-quantum-readout",
+      "metadata": "records/bernoulli-quantum-readout/record.json",
+      "readme": "records/bernoulli-quantum-readout/README.md"
+    },
+    {
+      "id": "bernoulli-relations",
+      "metadata": "records/bernoulli-relations/record.json",
+      "readme": "records/bernoulli-relations/README.md"
+    },
+    {
+      "id": "coarsening-sensitivity",
+      "metadata": "records/coarsening-sensitivity/record.json",
+      "readme": "records/coarsening-sensitivity/README.md"
+    },
+    {
+      "id": "coarsening-synthesis",
+      "metadata": "records/coarsening-synthesis/record.json",
+      "readme": "records/coarsening-synthesis/README.md"
+    },
+    {
+      "id": "maximizing-confidentiality",
+      "metadata": "records/maximizing-confidentiality/record.json",
+      "readme": "records/maximizing-confidentiality/README.md"
+    },
+    {
+      "id": "power-map-dynamics",
+      "metadata": "records/power-map-dynamics/record.json",
+      "readme": "records/power-map-dynamics/README.md"
+    },
+    {
+      "id": "weibull-series-consequence",
+      "metadata": "records/weibull-series-consequence/record.json",
+      "readme": "records/weibull-series-consequence/README.md"
+    },
+    {
+      "id": "estimating-es-conf-mab",
+      "metadata": "records/estimating-es-conf-mab/record.json",
+      "readme": "records/estimating-es-conf-mab/README.md"
+    },
+    {
+      "id": "ransomware-icci2025",
+      "metadata": "records/ransomware-icci2025/record.json",
+      "readme": "records/ransomware-icci2025/README.md"
+    },
+    {
+      "id": "cognitive-mri-hierarchical-memory",
+      "metadata": "records/cognitive-mri-hierarchical-memory/record.json",
+      "readme": "records/cognitive-mri-hierarchical-memory/README.md"
+    },
+    {
+      "id": "cognitive-mri-hierarchical-memory-ans",
+      "metadata": "records/cognitive-mri-hierarchical-memory-ans/record.json",
+      "readme": "records/cognitive-mri-hierarchical-memory-ans/README.md"
+    },
+    {
+      "id": "gmn-solar-cycle-meteor-heights",
+      "metadata": "records/gmn-solar-cycle-meteor-heights/record.json",
+      "readme": "records/gmn-solar-cycle-meteor-heights/README.md"
+    },
+    {
+      "id": "expo-masked-fim",
+      "metadata": "records/expo-masked-fim/record.json",
+      "readme": "records/expo-masked-fim/README.md"
+    },
+    {
+      "id": "masked-causes-in-series-systems",
+      "metadata": "records/masked-causes-in-series-systems/record.json",
+      "readme": "records/masked-causes-in-series-systems/README.md"
+    },
+    {
+      "id": "coarsening-spatial-transcriptomics",
+      "metadata": "records/coarsening-spatial-transcriptomics/record.json",
+      "readme": "records/coarsening-spatial-transcriptomics/README.md"
+    },
+    {
+      "id": "coarsening-differential-privacy",
+      "metadata": "records/coarsening-differential-privacy/record.json",
+      "readme": "records/coarsening-differential-privacy/README.md"
+    },
+    {
+      "id": "coarsening-weak-supervision",
+      "metadata": "records/coarsening-weak-supervision/record.json",
+      "readme": "records/coarsening-weak-supervision/README.md"
+    },
+    {
+      "id": "coarsening-electronic-phenotyping",
+      "metadata": "records/coarsening-electronic-phenotyping/record.json",
+      "readme": "records/coarsening-electronic-phenotyping/README.md"
+    },
+    {
+      "id": "coarsening-scrna-zero-inflation",
+      "metadata": "records/coarsening-scrna-zero-inflation/record.json",
+      "readme": "records/coarsening-scrna-zero-inflation/README.md"
+    },
+    {
+      "id": "coarsening-multiple-instance-learning",
+      "metadata": "records/coarsening-multiple-instance-learning/record.json",
+      "readme": "records/coarsening-multiple-instance-learning/README.md"
+    },
+    {
+      "id": "coarsening-at-random-monograph",
+      "metadata": "records/coarsening-at-random-monograph/record.json",
+      "readme": "records/coarsening-at-random-monograph/README.md"
+    },
+    {
+      "id": "encrypted-search-confidentiality",
+      "metadata": "records/encrypted-search-confidentiality/record.json",
+      "readme": "records/encrypted-search-confidentiality/README.md"
+    },
+    {
+      "id": "algebraic-cipher-types",
+      "metadata": "records/algebraic-cipher-types/record.json",
+      "readme": "records/algebraic-cipher-types/README.md"
+    },
+    {
+      "id": "cipher-maps",
+      "metadata": "records/cipher-maps/record.json",
+      "readme": "records/cipher-maps/README.md"
+    },
+    {
+      "id": "cryptographic-perfect-hash-functions",
+      "metadata": "records/cryptographic-perfect-hash-functions/record.json",
+      "readme": "records/cryptographic-perfect-hash-functions/README.md"
+    },
+    {
+      "id": "cipher-rekeying-via-closures",
+      "metadata": "records/cipher-rekeying-via-closures/record.json",
+      "readme": "records/cipher-rekeying-via-closures/README.md"
+    },
+    {
+      "id": "bernoulli-sets",
+      "metadata": "records/bernoulli-sets/record.json",
+      "readme": "records/bernoulli-sets/README.md"
+    },
+    {
+      "id": "bernoulli-sets-composition",
+      "metadata": "records/bernoulli-sets-composition/record.json",
+      "readme": "records/bernoulli-sets-composition/README.md"
+    },
+    {
+      "id": "bernoulli-binary-classification-measures",
+      "metadata": "records/bernoulli-binary-classification-measures/record.json",
+      "readme": "records/bernoulli-binary-classification-measures/README.md"
+    },
+    {
+      "id": "bernoulli-entropy-space-complexity",
+      "metadata": "records/bernoulli-entropy-space-complexity/record.json",
+      "readme": "records/bernoulli-entropy-space-complexity/README.md"
+    },
+    {
+      "id": "bernoulli-hash-function",
+      "metadata": "records/bernoulli-hash-function/record.json",
+      "readme": "records/bernoulli-hash-function/README.md"
+    },
+    {
+      "id": "bernoulli-perfect-hash-filter",
+      "metadata": "records/bernoulli-perfect-hash-filter/record.json",
+      "readme": "records/bernoulli-perfect-hash-filter/README.md"
+    },
+    {
+      "id": "bernoulli-maps-algebra",
+      "metadata": "records/bernoulli-maps-algebra/record.json",
+      "readme": "records/bernoulli-maps-algebra/README.md"
+    },
+    {
+      "id": "bernoulli-model-data-structures",
+      "metadata": "records/bernoulli-model-data-structures/record.json",
+      "readme": "records/bernoulli-model-data-structures/README.md"
+    },
+    {
+      "id": "bernoulli-algebraic-types",
+      "metadata": "records/bernoulli-algebraic-types/record.json",
+      "readme": "records/bernoulli-algebraic-types/README.md"
+    },
+    {
+      "id": "three-new-problems-erdos-corpus",
+      "metadata": "records/three-new-problems-erdos-corpus/record.json",
+      "readme": "records/three-new-problems-erdos-corpus/README.md"
+    },
+    {
+      "id": "erdos-problems-survival-analysis",
+      "metadata": "records/erdos-problems-survival-analysis/record.json",
+      "readme": "records/erdos-problems-survival-analysis/README.md"
+    },
+    {
+      "id": "coprime-ramsey-numbers",
+      "metadata": "records/coprime-ramsey-numbers/record.json",
+      "readme": "records/coprime-ramsey-numbers/README.md"
+    },
+    {
+      "id": "graph-saturation-small-cycles-paths",
+      "metadata": "records/graph-saturation-small-cycles-paths/record.json",
+      "readme": "records/graph-saturation-small-cycles-paths/README.md"
+    },
+    {
+      "id": "davenport-constants-rank3",
+      "metadata": "records/davenport-constants-rank3/record.json",
+      "readme": "records/davenport-constants-rank3/README.md"
+    },
+    {
+      "id": "rado-numbers-x-plus-y-eq-kz",
+      "metadata": "records/rado-numbers-x-plus-y-eq-kz/record.json",
+      "readme": "records/rado-numbers-x-plus-y-eq-kz/README.md"
+    },
+    {
+      "id": "rado-multiple-equation-families",
+      "metadata": "records/rado-multiple-equation-families/record.json",
+      "readme": "records/rado-multiple-equation-families/README.md"
+    },
+    {
+      "id": "rado-perfect-square-law",
+      "metadata": "records/rado-perfect-square-law/record.json",
+      "readme": "records/rado-perfect-square-law/README.md"
+    },
+    {
+      "id": "de-morgan-formula-size-catalogs",
+      "metadata": "records/de-morgan-formula-size-catalogs/record.json",
+      "readme": "records/de-morgan-formula-size-catalogs/README.md"
+    },
+    {
+      "id": "boolean-complexity-measures-n5",
+      "metadata": "records/boolean-complexity-measures-n5/record.json",
+      "readme": "records/boolean-complexity-measures-n5/README.md"
+    },
+    {
+      "id": "zarankiewicz-numbers-k34",
+      "metadata": "records/zarankiewicz-numbers-k34/record.json",
+      "readme": "records/zarankiewicz-numbers-k34/README.md"
+    },
+    {
+      "id": "knot-invariants-joint-distributions",
+      "metadata": "records/knot-invariants-joint-distributions/record.json",
+      "readme": "records/knot-invariants-joint-distributions/README.md"
+    },
+    {
+      "id": "unified-orbit-dynamics",
+      "metadata": "records/unified-orbit-dynamics/record.json",
+      "readme": "records/unified-orbit-dynamics/README.md"
+    },
+    {
+      "id": "compression-enables-generalization-dreamlog",
+      "metadata": "records/compression-enables-generalization-dreamlog/record.json",
+      "readme": "records/compression-enables-generalization-dreamlog/README.md"
     }
   ],
-  "updated_at": "2026-12-06T05:02:46.101808+00:00"
+  "updated_at": "2026-12-06T13:47:11.928797+00:00"
 }

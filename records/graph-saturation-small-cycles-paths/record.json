@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "graph-saturation-small-cycles-paths",
+  "title": "Graph Saturation Numbers for Small Cycles and Paths: Exact Computations via SAT",
+  "contribution_type": "archival computational combinatorics note",
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/graph-saturation-small-cycles-paths",
+  "summary": "We compute exact graph saturation numbers sat(n, F) for F in {C_4, C_5, P_4, K_4} and small n using SAT-based encoding. Results include sat(n, C_4) for n=5..9, sat(n, C_5) for n=5..8, and sat(n, P_4) for n=4..11 (exhibiting an oscillating floor((n+2)/2) pattern). All K_4 values match the Erdos-Hajnal-Moon formula. Each value is verified by exhibiting a witness saturated graph and proving minimality via UNSAT.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/19210389"
+  },
+  "public_disclosure": {
+    "date": "2026-03-24",
+    "url": "https://zenodo.org/records/19210389",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 19210389); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": null,
+    "archive_publication_date": "2026-03-24",
+    "version_doi": "10.5281/zenodo.19210389",
+    "concept_doi": "10.5281/zenodo.19210388",
+    "zenodo_record": "https://zenodo.org/records/19210389",
+    "upload_type": "publication",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Graph Saturation Numbers for Small Cycles and Paths: Exact Computations via SAT",
+    "year": 2026,
+    "doi": "10.5281/zenodo.19210389",
+    "concept_doi": "10.5281/zenodo.19210388",
+    "url": "https://zenodo.org/records/19210389"
+  },
+  "keywords": [
+    "graph saturation",
+    "extremal graph theory",
+    "SAT solving"
+  ],
+  "artifacts": [
+    {
+      "filename": "saturation_note.pdf",
+      "bytes": 223075,
+      "md5": "9af237324fe9031797f1f0d11b23bdf8",
+      "public_url": "https://zenodo.org/api/records/19210389/files/saturation_note.pdf/content"
+    }
+  ]
+}

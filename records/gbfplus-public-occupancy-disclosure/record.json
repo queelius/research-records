@@ -101,6 +101,11 @@
     "receipt": "publication.json",
     "public_downloads_verified": true
   },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/gbfplus-public-occupancy-disclosure.yaml",
+    "local_record": "~/github/pubs/papers/gbfplus-public-occupancy-disclosure.yaml"
+  },
   "license": {
     "note_and_synthetic_data": "CC-BY-4.0",
     "software": "MIT",

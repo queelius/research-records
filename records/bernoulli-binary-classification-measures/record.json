@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "bernoulli-binary-classification-measures",
+  "title": "Binary classification measures for random approximate sets",
+  "contribution_type": "archival preprint (final frozen Bernoulli series edition)",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/bernoulli-binary-classification-measures",
+  "summary": "Final version (October 2026), with errata; superseded by the monograph Bernoulli Types: Two-Sided Error in Approximate Membership, Retrieval, and Computation, Chapter 7. Distributions, expectations, and variances of binary classification measures (PPV, NPV, accuracy, F1, Youden's J) for the Bernoulli set model, via standard delta-method expansions validated by Monte Carlo; no novelty is claimed for the technique.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/23531308"
+  },
+  "public_disclosure": {
+    "date": "2026-03-19",
+    "url": "https://zenodo.org/records/19104550",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 19104550); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "final-2026-10",
+    "archive_publication_date": "2026-10-21",
+    "version_doi": "10.5281/zenodo.23531308",
+    "concept_doi": "10.5281/zenodo.19104549",
+    "zenodo_record": "https://zenodo.org/records/23531308",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": "1.0.0",
+        "version_doi": "10.5281/zenodo.19104550",
+        "publication_date": "2026-03-19",
+        "zenodo_record": "https://zenodo.org/records/19104550"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Binary classification measures for random approximate sets",
+    "year": 2026,
+    "doi": "10.5281/zenodo.23531308",
+    "concept_doi": "10.5281/zenodo.19104549",
+    "url": "https://zenodo.org/records/23531308",
+    "version": "final-2026-10"
+  },
+  "keywords": [
+    "Bernoulli set",
+    "random approximate types",
+    "probabilistic data structure",
+    "binary classification",
+    "positive predictive value",
+    "F1-score",
+    "delta method"
+  ],
+  "artifacts": [
+    {
+      "filename": "bernoulli_classification_measures.pdf",
+      "bytes": 450210,
+      "md5": "d9b3269b538343cc368e09026ae06e72",
+      "public_url": "https://zenodo.org/api/records/23531308/files/bernoulli_classification_measures.pdf/content"
+    }
+  ]
+}

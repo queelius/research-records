@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "coarsening-synthesis",
+  "title": "One consistency theorem for coarsened-data maximum likelihood: a cross-domain synthesis of the coarsening-at-random framework",
+  "contribution_type": "archival preprint (retired from journal submission)",
+  "category": "Masked series systems & coarsening at random",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/coarsening-synthesis",
+  "summary": "A recurring statistical structure appears, under different names, across reliability, single-cell and spatial genomics, differential privacy, programmatic weak supervision, and electronic-health-record phenotyping. In each, a latent quantity is observed only through a coarsening: a candidate set, a dropout, a noised release, a vote, a diagnostic code.\n\nTwo results recur. The first is seam-free across all six domains: an augmented-candidate-set rank condition decides when the latent parameter is identifiable, and a singleton candidate set (a report that pins the latent quantity to a point) restores identifiability by restoring column rank. The singleton wears a different costume in each field (spike-ins, single-cell-resolution probes, gold labels, non-private releases, chart review) but is one mechanism, stated once. The second recurring result is a consistency identity at the maximum-likelihood fit: under the coarsening-at-random conditions C1, C2, C3, the face-value likelihood can be maximized without modeling the coarsening, and the fit reproduces the empirical mean of a coarsening-sufficient statistic at the optimum. This identity has been stated five separate times (cell-total consistency in single-cell data, its spot-level variant in spatial deconvolution, release consistency for differential privacy, agreement consistency for weak supervision, and code-frequency consistency for phenotyping); we state it once and recover each named version as a special case, and we locate its boundary exactly. In a regular exponential family the identity is an exact finite-sample equality; in a location family it is exact for a single report and a population first-moment identity otherwise, with the finite-sample sample-mean form holding exactly only for the Gaussian kernel (which itself sits in the exponential-family regime). The empirical weight is carried by the sibling papers, which are cited rather than re-derived.",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/coarsening/papers/coarsening-synthesis"
+    },
+    "zenodo_record": "https://zenodo.org/records/20633365"
+  },
+  "public_disclosure": {
+    "date": "2026-06-04",
+    "url": "https://zenodo.org/records/20533913",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20533913); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "v0.3.0",
+    "archive_publication_date": "2026-06-10",
+    "version_doi": "10.5281/zenodo.20633365",
+    "concept_doi": "10.5281/zenodo.20533912",
+    "zenodo_record": "https://zenodo.org/records/20633365",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": "v0.1.0",
+        "version_doi": "10.5281/zenodo.20533913",
+        "publication_date": "2026-06-04",
+        "zenodo_record": "https://zenodo.org/records/20533913"
+      },
+      {
+        "version": "v0.2.0",
+        "version_doi": "10.5281/zenodo.20600853",
+        "publication_date": "2026-06-08",
+        "zenodo_record": "https://zenodo.org/records/20600853"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "One consistency theorem for coarsened-data maximum likelihood: a cross-domain synthesis of the coarsening-at-random framework",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20633365",
+    "concept_doi": "10.5281/zenodo.20533912",
+    "url": "https://zenodo.org/records/20633365",
+    "version": "v0.3.0"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/coarsening-synthesis.yaml",
+    "local_record": "~/github/pubs/papers/coarsening-synthesis.yaml",
+    "kind": "journal-article",
+    "program": "coarsening-at-random",
+    "cite_key": "towell2026coarsening-synthesis",
+    "status_as_of_2026_12_06": "retired",
+    "venue_events": [
+      {
+        "date": "2026-06-04",
+        "venue": "Zenodo",
+        "action": "posted",
+        "ids": {
+          "concept_doi": "10.5281/zenodo.20533912",
+          "version_doi": "10.5281/zenodo.20533913"
+        }
+      },
+      {
+        "date": "2026-06-10",
+        "venue": "Zenodo",
+        "action": "posted",
+        "ids": {
+          "version_doi": "10.5281/zenodo.20633365"
+        }
+      },
+      {
+        "date": "2026-06-11",
+        "venue": "Statistical Science",
+        "action": "submitted",
+        "publisher": "Institute of Mathematical Statistics",
+        "ids": {
+          "sts_manuscript": "STS2606-004"
+        }
+      },
+      {
+        "date": "2026-07-03",
+        "venue": "Statistical Science",
+        "action": "rejected",
+        "publisher": "Institute of Mathematical Statistics",
+        "ids": {
+          "sts_manuscript": "STS2606-004"
+        }
+      },
+      {
+        "date": "2026-10-21",
+        "venue": "Statistical Science",
+        "action": "retired",
+        "publisher": "Institute of Mathematical Statistics",
+        "ids": {
+          "sts_manuscript": "STS2606-004"
+        }
+      }
+    ]
+  },
+  "keywords": [
+    "coarsening at random",
+    "masked-data inference",
+    "identifiability",
+    "maximum likelihood",
+    "exponential family",
+    "consistency",
+    "reliability",
+    "single-cell RNA-seq",
+    "spatial transcriptomics",
+    "differential privacy",
+    "weak supervision",
+    "electronic phenotyping"
+  ],
+  "artifacts": [
+    {
+      "filename": "coarsening-synthesis.pdf",
+      "bytes": 315924,
+      "md5": "cfcbdea2f942afd2d81a6161f8092f6e",
+      "public_url": "https://zenodo.org/api/records/20633365/files/coarsening-synthesis.pdf/content"
+    }
+  ]
+}

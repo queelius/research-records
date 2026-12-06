@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "davenport-constants-rank3",
+  "title": "Davenport Constants for Rank-3 Finite Abelian Groups",
+  "contribution_type": "archival computational combinatorics note",
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/davenport-constants-rank3",
+  "summary": "We compute the Davenport constant D(G) for nine rank-3 finite abelian groups by branch-and-bound search with bitmask memoization. Key values include D(Z_4^3)=10, D(Z_3 x Z_3 x Z_6)=10, and D(Z_2 x Z_6 x Z_6)=12. In every case D(G) equals the Gao lower bound D*(G), providing computational evidence for the conjecture that D=D* for all finite abelian groups.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/19211134"
+  },
+  "public_disclosure": {
+    "date": "2026-03-24",
+    "url": "https://zenodo.org/records/19211134",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 19211134); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": null,
+    "archive_publication_date": "2026-03-24",
+    "version_doi": "10.5281/zenodo.19211134",
+    "concept_doi": "10.5281/zenodo.19211133",
+    "zenodo_record": "https://zenodo.org/records/19211134",
+    "upload_type": "publication",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Davenport Constants for Rank-3 Finite Abelian Groups",
+    "year": 2026,
+    "doi": "10.5281/zenodo.19211134",
+    "concept_doi": "10.5281/zenodo.19211133",
+    "url": "https://zenodo.org/records/19211134"
+  },
+  "keywords": [
+    "Davenport constant",
+    "zero-sum theory",
+    "finite abelian groups",
+    "additive combinatorics"
+  ],
+  "artifacts": [
+    {
+      "filename": "davenport_note.pdf",
+      "bytes": 239371,
+      "md5": "cc3793a779e01a6c68161d6f77c95aa4",
+      "public_url": "https://zenodo.org/api/records/19211134/files/davenport_note.pdf/content"
+    }
+  ]
+}

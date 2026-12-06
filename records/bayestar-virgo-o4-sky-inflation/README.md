@@ -1,9 +1,9 @@
-# BAYESTAR-to-Bilby Sky-Area Ratios Are Larger for Three-Detector O4c Maps
+# BAYESTAR and Bilby Sky Areas with and without Virgo in Observing Run O4
 
 - **Author:** Alexander Richard Towell (`0000-0001-6443-9897`, Southern Illinois University Edwardsville)
-- **Latest Version DOI (v1.1.0):** [`10.5281/zenodo.24768770`](https://doi.org/10.5281/zenodo.24768770) (Prior v1.0.0: `10.5281/zenodo.24710966`; Concept DOI: [`10.5281/zenodo.24710965`](https://doi.org/10.5281/zenodo.24710965))
-- **Initial Public Disclosure:** 2026-12-01 (v1.0.0); **v1.1.0 Archived:** 2026-12-03
-- **Status:** Published on Zenodo (v1.1.0); *Research Notes of the AAS* (*RNAAS*) LaTeX submission bundle ready (`rnaas_submission.zip`, 1,458 words including bibliography). Not externally peer-reviewed.
+- **Latest Version DOI (v1.2.0):** [`10.5281/zenodo.24882997`](https://doi.org/10.5281/zenodo.24882997) (Prior v1.0.0: `10.5281/zenodo.24710966`; v1.1.0: `10.5281/zenodo.24768770`; Concept DOI: [`10.5281/zenodo.24710965`](https://doi.org/10.5281/zenodo.24710965))
+- **Initial Public Disclosure:** 2026-12-01 (v1.0.0); **v1.2.0 Archived:** 2026-12-06
+- **Status:** Published on Zenodo (v1.2.0); revised and resubmitted to *Research Notes of the AAS* (*RNAAS*, `AAS84464R1`) on 2026-12-06 (tracked in [`pubs`](https://github.com/queelius/pubs/blob/master/papers/bayestar-virgo-o4-sky-inflation.yaml)). Not externally peer-reviewed.
 
 ## Summary
 

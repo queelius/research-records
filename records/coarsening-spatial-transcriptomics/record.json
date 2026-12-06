@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "coarsening-spatial-transcriptomics",
+  "title": "Coarsening at random for spatial transcriptomics: identifiability conditions for cell-type deconvolution",
+  "contribution_type": "archival preprint",
+  "category": "Masked series systems & coarsening at random",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/coarsening-spatial-transcriptomics",
+  "summary": "Spatial transcriptomics (ST) measures gene expression at spatial positions in tissue, but each measured 'spot' typically aggregates multiple cells of unknown type composition. Recovering per-cell-type expression from spot-level measurements is the deconvolution problem, attacked by methods such as Cell2location, RCTD, Tangram, and CARD. We show that ST deconvolution is an instance of the masked-data identifiability problem from reliability statistics, with each spot acting as a candidate set over cell types and single-cell-resolution platforms (MERFISH, seqFISH+) acting as singleton candidate sets that restore identifiability.\n\nWe establish: (i) a rank-condition for identifiability of cell-type-specific expression from spot-level data, in terms of the spot-by-cell-type composition matrix; (ii) a closed-form bias bound characterizing the cost of marker-gene-set undercoverage; and (iii) a cell-total consistency theorem analogous to the scRNA-seq result, explaining why naive deconvolution methods produce plausible aggregate predictions even when per-cell-type estimates are biased.\n\nA simulation study confirms the rank condition, and application to a public Visium dataset finds the per-entry cell-total residual consistent with the theorem to the Poisson noise floor at the sequencing depth of the dataset. The framework subsumes RCTD, Cell2location, and Tangram as special cases, with an RCTD worked derivation provided in the text, and gives a precise vocabulary for when each method is appropriate. Tangram's empirical observation that 'a few hundred marker genes suffice' is recovered as a corollary of the rank condition.",
+  "sources": {
+    "related_github_urls": [
+      "https://github.com/queelius/spatial-coarsening"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/queelius/spatial-coarsening",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/20422884"
+  },
+  "public_disclosure": {
+    "date": "2026-05-28",
+    "url": "https://zenodo.org/records/20422884",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20422884); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "0.1.0",
+    "archive_publication_date": "2026-05-28",
+    "version_doi": "10.5281/zenodo.20422884",
+    "concept_doi": "10.5281/zenodo.20422883",
+    "zenodo_record": "https://zenodo.org/records/20422884",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Coarsening at random for spatial transcriptomics: identifiability conditions for cell-type deconvolution",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20422884",
+    "concept_doi": "10.5281/zenodo.20422883",
+    "url": "https://zenodo.org/records/20422884",
+    "version": "0.1.0"
+  },
+  "keywords": [
+    "masked-data inference",
+    "coarsening at random",
+    "identifiability",
+    "spatial transcriptomics",
+    "cell-type deconvolution",
+    "MERFISH",
+    "Visium",
+    "RCTD",
+    "Cell2location",
+    "Tangram"
+  ],
+  "artifacts": [
+    {
+      "filename": "spatial-coarsening.pdf",
+      "bytes": 397447,
+      "md5": "cb90ae5c9baacd1a4e3027fc659fa813",
+      "public_url": "https://zenodo.org/api/records/20422884/files/spatial-coarsening.pdf/content"
+    }
+  ]
+}

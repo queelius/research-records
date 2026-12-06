@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "ransomware-icci2025",
+  "title": "Preventing Ransomware Damages using In-Operation Off-Site Backup to Achieve a 10^-8 False-Negative Miss-Detection Rate",
+  "contribution_type": "peer-reviewed conference paper (IEEE ICCI 2025)",
+  "category": "Cybersecurity & systems",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Hiroshi Fujinoki",
+      "affiliation": "Southern Illinois University Edwardsville"
+    },
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    },
+    {
+      "name": "Vamshi Anirudh Thota"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/ransomware-icci2025",
+  "summary": "Proposes an in-operation off-site backup architecture targeting a 10^-8 false-negative miss-detection rate to prevent ransomware damages. Published at IEEE ICCI 2025 (Hiroshi Fujinoki first author, Alexander Towell second author, Vamshi Anirudh Thota third author); IEEE Xplore DOI backfill pending.",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/papers/ransomware-icci2025"
+    }
+  },
+  "public_disclosure": {
+    "date": "2025-01-01",
+    "url": null,
+    "basis": "Earliest indexed public deposit/publication date (IEEE International Conference on Computer and Information (ICCI) 2025); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": "peer_reviewed_venue_accepted_or_published",
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "venue": "IEEE International Conference on Computer and Information (ICCI) 2025",
+    "publication_date": "2025-01-01",
+    "doi": null,
+    "url": null
+  },
+  "license": "See publisher / source repository terms",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Hiroshi Fujinoki",
+      "Alexander Richard Towell",
+      "Vamshi Anirudh Thota"
+    ],
+    "title": "Preventing Ransomware Damages using In-Operation Off-Site Backup to Achieve a 10^-8 False-Negative Miss-Detection Rate",
+    "year": 2025,
+    "doi": null,
+    "concept_doi": null,
+    "url": null,
+    "venue": "IEEE International Conference on Computer and Information (ICCI) 2025"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/ransomware-icci2025.yaml",
+    "local_record": "~/github/pubs/papers/ransomware-icci2025.yaml",
+    "kind": "conference-paper",
+    "program": "ransomware",
+    "cite_key": null,
+    "status_as_of_2026_12_06": "published",
+    "venue_events": [
+      {
+        "date": "2025-01-01",
+        "venue": "IEEE ICCI 2025",
+        "action": "published",
+        "publisher": "IEEE"
+      }
+    ]
+  }
+}

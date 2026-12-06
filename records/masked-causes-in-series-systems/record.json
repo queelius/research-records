@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "masked-causes-in-series-systems",
+  "title": "Masked Causes of Failure in Series Systems: A Likelihood Framework",
+  "contribution_type": "archival foundation paper (tagged as software in concept 18725577)",
+  "category": "Masked series systems & coarsening at random",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/masked-causes-in-series-systems",
+  "summary": "We develop a distribution-agnostic likelihood framework for estimating component reliability from series system data with masked failure causes. Under three sufficient conditions on the masking mechanism (C1: candidate set contains the true cause, C2: symmetric masking, C3: masking independent of lifetime parameters), the unknown masking distribution is eliminated from the likelihood. The resulting likelihood is expressed entirely in terms of component hazard and reliability functions, covering exact, right-censored, left-censored, and interval-censored observations. We establish formal identifiability conditions: a necessary condition showing that diagnostically confounded components cannot be separately identified, and a sufficient condition guaranteeing identifiability when the candidate-set structure has full column rank. We provide instantiations for five common parametric families.",
+  "sources": {
+    "related_github_urls": [
+      "https://github.com/queelius/masked-causes-in-series-systems/tree/v0.2.0"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/queelius/masked-causes-in-series-systems/tree/v0.2.0",
+        "relation": "isSupplementTo",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/20457290"
+  },
+  "public_disclosure": {
+    "date": "2026-02-21",
+    "url": "https://zenodo.org/records/18725578",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 18725578); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "v0.3.0",
+    "archive_publication_date": "2026-05-30",
+    "version_doi": "10.5281/zenodo.20457290",
+    "concept_doi": "10.5281/zenodo.18725577",
+    "zenodo_record": "https://zenodo.org/records/20457290",
+    "upload_type": "software",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": "v0.1.0",
+        "version_doi": "10.5281/zenodo.18725578",
+        "publication_date": "2026-02-21",
+        "zenodo_record": "https://zenodo.org/records/18725578"
+      },
+      {
+        "version": "v0.2.0",
+        "version_doi": "10.5281/zenodo.19024118",
+        "publication_date": "2026-03-14",
+        "zenodo_record": "https://zenodo.org/records/19024118"
+      }
+    ],
+    "consolidated_concept_deposits": [
+      {
+        "concept_doi": "10.5281/zenodo.20414722",
+        "latest_version_doi": "10.5281/zenodo.20414723",
+        "version": "0.1",
+        "publication_date": "2026-05-27",
+        "title": "Distribution-agnostic likelihood for component reliability estimation in series systems with masked causes",
+        "versions_count": 1,
+        "zenodo_record": "https://zenodo.org/records/20414723"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries.",
+    "Multiple historical Zenodo concept families exist for this work and are consolidated here; inspect individual version DOIs when citing exact archived snapshots.",
+    "Consolidated across Zenodo concepts 10.5281/zenodo.18725577 (latest v0.3.0 = 10.5281/zenodo.20457290, 2026-05-30) and 10.5281/zenodo.20414722 (v0.1 = 10.5281/zenodo.20414723, 2026-05-27)."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Masked Causes of Failure in Series Systems: A Likelihood Framework",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20457290",
+    "concept_doi": "10.5281/zenodo.18725577",
+    "url": "https://zenodo.org/records/20457290",
+    "version": "v0.3.0"
+  },
+  "keywords": [
+    "reliability",
+    "series systems",
+    "masked data",
+    "maximum likelihood estimation",
+    "competing risks",
+    "hazard function",
+    "identifiability",
+    "censored data"
+  ],
+  "artifacts": [
+    {
+      "filename": "masked-causes-in-series-systems.pdf",
+      "bytes": 513588,
+      "md5": "2fbca105fa71946a59bac391892ea7d3",
+      "public_url": "https://zenodo.org/api/records/20457290/files/masked-causes-in-series-systems.pdf/content"
+    }
+  ]
+}

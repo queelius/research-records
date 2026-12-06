@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "cognitive-mri-knowledge-networks",
+  "title": "Cognitive MRI of AI Conversations: Analyzing AI Interactions through Semantic Embedding Networks",
+  "contribution_type": "peer-reviewed conference paper (Springer Complex Networks 2025)",
+  "category": "Cognitive MRI & AI conversation networks",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    },
+    {
+      "name": "John Matta",
+      "orcid": "0000-0002-7666-1409",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/cognitive-mri-knowledge-networks",
+  "summary": "Analyzes human-AI interaction histories through semantic embedding networks, introducing the Cognitive MRI framework. Published as an oral paper in Complex Networks & Their Applications XIV (Springer SCI 1265, pp. 315-327; first online 2026-02-25). Accompanied by the Cognitive MRI of AI Conversations Research Compendium on Zenodo (10.5281/zenodo.18778444, concept 10.5281/zenodo.18778376) and the separate chatgpt-complex-net analysis pipeline (10.5281/zenodo.15314235).",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/cmri/papers/knowledge-networks"
+    },
+    "external_url": "https://doi.org/10.1007/978-3-032-16723-1_27"
+  },
+  "public_disclosure": {
+    "date": "2026-02-25",
+    "url": "https://doi.org/10.1007/978-3-032-16723-1_27",
+    "basis": "Earliest indexed public deposit/publication date (Complex Networks & Their Applications XIV (Complex Networks 2025), Springer Studies in Computational Intelligence 1265, pp. 315-327); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": "peer_reviewed_venue_accepted_or_published",
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "venue": "Complex Networks & Their Applications XIV (Complex Networks 2025), Springer Studies in Computational Intelligence 1265, pp. 315-327",
+    "publication_date": "2026-02-25",
+    "doi": "10.1007/978-3-032-16723-1_27",
+    "url": "https://doi.org/10.1007/978-3-032-16723-1_27",
+    "companion_archives": [
+      {
+        "concept_doi": "10.5281/zenodo.18778376",
+        "latest_version_doi": "10.5281/zenodo.18778444",
+        "version": "v2.0.0",
+        "publication_date": "2026-02-26",
+        "title": "Cognitive MRI of AI Conversations: Research Compendium",
+        "upload_type": "other",
+        "zenodo_record": "https://zenodo.org/records/18778444"
+      }
+    ]
+  },
+  "license": "See publisher / source repository terms",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell",
+      "John Matta"
+    ],
+    "title": "Cognitive MRI of AI Conversations: Analyzing AI Interactions through Semantic Embedding Networks",
+    "year": 2026,
+    "doi": "10.1007/978-3-032-16723-1_27",
+    "concept_doi": null,
+    "url": "https://doi.org/10.1007/978-3-032-16723-1_27",
+    "venue": "Complex Networks & Their Applications XIV (Complex Networks 2025), Springer Studies in Computational Intelligence 1265, pp. 315-327"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/cognitive-mri-knowledge-networks.yaml",
+    "local_record": "~/github/pubs/papers/cognitive-mri-knowledge-networks.yaml",
+    "kind": "conference-paper",
+    "program": "cognitive-mri",
+    "cite_key": null,
+    "status_as_of_2026_12_06": "published",
+    "venue_events": [
+      {
+        "date": "2025-10-03",
+        "venue": "Complex Networks 2025",
+        "action": "accepted",
+        "publisher": "Springer",
+        "ids": {
+          "cmt": "41"
+        }
+      },
+      {
+        "date": "2026-02-25",
+        "venue": "Complex Networks 2025",
+        "action": "published",
+        "publisher": "Springer",
+        "ids": {
+          "doi": "10.1007/978-3-032-16723-1_27"
+        }
+      }
+    ]
+  }
+}

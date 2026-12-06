@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "estimating-es-conf-mab",
+  "title": "Estimating How Confidential Encrypted Searches Are Using Moving Average Bootstrap Method",
+  "contribution_type": "peer-reviewed conference paper (IEEE CloudCom 2016)",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    },
+    {
+      "name": "Hiroshi Fujinoki",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/estimating-es-conf-mab",
+  "summary": "Develops confidence intervals for encrypted-search confidentiality using a moving-average bootstrap method. Published in the proceedings of the 2016 IEEE International Conference on Cloud Computing Technology and Science (CloudCom 2016).",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/archived/estimating-es-conf-mab"
+    },
+    "external_url": "https://doi.org/10.1109/CloudCom.2016.0066"
+  },
+  "public_disclosure": {
+    "date": "2016-12-12",
+    "url": "https://doi.org/10.1109/CloudCom.2016.0066",
+    "basis": "Earliest indexed public deposit/publication date (2016 IEEE International Conference on Cloud Computing Technology and Science (CloudCom)); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": "peer_reviewed_venue_accepted_or_published",
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "venue": "2016 IEEE International Conference on Cloud Computing Technology and Science (CloudCom)",
+    "publication_date": "2016-12-12",
+    "doi": "10.1109/CloudCom.2016.0066",
+    "url": "https://doi.org/10.1109/CloudCom.2016.0066"
+  },
+  "license": "See publisher / source repository terms",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell",
+      "Hiroshi Fujinoki"
+    ],
+    "title": "Estimating How Confidential Encrypted Searches Are Using Moving Average Bootstrap Method",
+    "year": 2016,
+    "doi": "10.1109/CloudCom.2016.0066",
+    "concept_doi": null,
+    "url": "https://doi.org/10.1109/CloudCom.2016.0066",
+    "venue": "2016 IEEE International Conference on Cloud Computing Technology and Science (CloudCom)"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/estimating-es-conf-mab.yaml",
+    "local_record": "~/github/pubs/papers/estimating-es-conf-mab.yaml",
+    "kind": "conference-paper",
+    "program": "encrypted-search",
+    "cite_key": null,
+    "status_as_of_2026_12_06": "published",
+    "venue_events": [
+      {
+        "date": "2016-12-12",
+        "venue": "IEEE CloudCom 2016",
+        "action": "published",
+        "publisher": "IEEE",
+        "ids": {
+          "doi": "10.1109/CloudCom.2016.0066"
+        }
+      }
+    ]
+  }
+}

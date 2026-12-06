@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "cognitive-mri-hierarchical-memory",
+  "title": "From Episodes to Abstractions: Latent Hierarchical Memory in 1,908 AI Conversations",
+  "contribution_type": "peer-reviewed conference paper (accepted / in press, ISCS 2026)",
+  "category": "Cognitive MRI & AI conversation networks",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    },
+    {
+      "name": "John Matta",
+      "orcid": "0000-0002-7666-1409",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/cognitive-mri-hierarchical-memory",
+  "summary": "Studies latent hierarchical memory structure across 1,908 AI conversations. Accepted for oral presentation at ISCS 2026 (2026-03-30) and in press as Chapter 12 of Springer Studies in Systems, Decision and Control (SSDC) Volume 709 (eBook ISBN 978-3-032-39646-4; chapter DOI pending publication).",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/cmri/papers/hierarchical-memory"
+    },
+    "external_url": "https://link.springer.com/book/9783032396464"
+  },
+  "public_disclosure": null,
+  "scientific_status": {
+    "human_peer_review": "peer_reviewed_venue_accepted_or_published",
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "in press",
+    "venue": "ISCS 2026 (Sixth International Symposium on Complex Systems), Springer Studies in Systems, Decision and Control (SSDC) Volume 709, Chapter 12",
+    "publication_date": null,
+    "doi": null,
+    "url": "https://link.springer.com/book/9783032396464"
+  },
+  "license": "See publisher / source repository terms",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell",
+      "John Matta"
+    ],
+    "title": "From Episodes to Abstractions: Latent Hierarchical Memory in 1,908 AI Conversations",
+    "year": null,
+    "doi": null,
+    "concept_doi": null,
+    "url": "https://link.springer.com/book/9783032396464",
+    "venue": "ISCS 2026 (Sixth International Symposium on Complex Systems), Springer Studies in Systems, Decision and Control (SSDC) Volume 709, Chapter 12"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/cognitive-mri-hierarchical-memory.yaml",
+    "local_record": "~/github/pubs/papers/cognitive-mri-hierarchical-memory.yaml",
+    "kind": "conference-paper",
+    "program": "cognitive-mri",
+    "cite_key": null,
+    "status_as_of_2026_12_06": "in press",
+    "venue_events": [
+      {
+        "date": "2026-03-14",
+        "venue": "ISCS 2026",
+        "action": "submitted",
+        "publisher": "Springer",
+        "ids": {
+          "cmt": "39"
+        }
+      },
+      {
+        "date": "2026-03-30",
+        "venue": "ISCS 2026",
+        "action": "accepted",
+        "publisher": "Springer",
+        "ids": {
+          "cmt": "39"
+        }
+      }
+    ]
+  }
+}

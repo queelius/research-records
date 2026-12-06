@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "coarsening-scrna-zero-inflation",
+  "title": "Coarsening-at-random conditions for scRNA-seq zero inflation: a reliability-theoretic perspective",
+  "contribution_type": "archival preprint with companion simulation code",
+  "category": "Masked series systems & coarsening at random",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/coarsening-scrna-zero-inflation",
+  "summary": "The single-cell RNA-sequencing (scRNA-seq) community has long debated whether observed zeros reflect biological absence of expression or technical dropout. Jiang et al. (2022) formalize this as a glass ceiling: existing methods cannot distinguish the two sources from observed counts alone. We show that this glass ceiling is an instance of a known identifiability problem from masked-data reliability statistics: the scRNA-seq zero-inflation problem maps directly onto the masked-cause series-system framework, with ERCC spike-ins playing the role of singleton candidate sets that restore identifiability. Importing the C1, C2, C3 coarsening conditions, we derive four theorems: cell-total consistency for the ZINB MLE; form-robustness of spike-in correction across dropout-function families; heterogeneity-robustness under cell-type mixtures; and an explicit first-order bias bound as a function of the spike-in to endogenous capture-efficiency gap. A closed-form expression for the bias coefficient under NB-plus-logistic dropout is derived; its first-order prediction matches simulation at moderate gap magnitudes to within 1 percentage point. A simulation portfolio confirms each theorem. Cell-total consistency holds to numerical precision; matched spike-in correction recovers per-gene means within 2 percent relative bias, mismatched-form within 3 to 6 percent.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/20468532"
+  },
+  "public_disclosure": {
+    "date": "2026-05-27",
+    "url": "https://zenodo.org/records/20414735",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20414735); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "v0.2.0",
+    "archive_publication_date": "2026-05-30",
+    "version_doi": "10.5281/zenodo.20468532",
+    "concept_doi": "10.5281/zenodo.20414734",
+    "zenodo_record": "https://zenodo.org/records/20468532",
+    "upload_type": "publication",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": "0.1",
+        "version_doi": "10.5281/zenodo.20414735",
+        "publication_date": "2026-05-27",
+        "zenodo_record": "https://zenodo.org/records/20414735"
+      }
+    ],
+    "companion_archives": [
+      {
+        "concept_doi": "10.5281/zenodo.20548554",
+        "latest_version_doi": "10.5281/zenodo.20548555",
+        "version": "v1.0.0",
+        "publication_date": "2026-06-04",
+        "title": "scrna-coarsening-sims: simulation and analysis code for scRNA-seq zero inflation as coarsening at random",
+        "upload_type": "software",
+        "zenodo_record": "https://zenodo.org/records/20548555"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries.",
+    "Consolidated with companion simulation and analysis archive scrna-coarsening-sims (10.5281/zenodo.20548555, concept 10.5281/zenodo.20548554)."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Coarsening-at-random conditions for scRNA-seq zero inflation: a reliability-theoretic perspective",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20468532",
+    "concept_doi": "10.5281/zenodo.20414734",
+    "url": "https://zenodo.org/records/20468532",
+    "version": "v0.2.0"
+  },
+  "keywords": [
+    "scRNA-seq",
+    "zero-inflation",
+    "masked-data",
+    "ERCC-spike-ins",
+    "identifiability",
+    "coarsening-at-random",
+    "reliability-statistics"
+  ],
+  "artifacts": [
+    {
+      "filename": "scrna-coarsening.pdf",
+      "bytes": 519543,
+      "md5": "d4166a1b18229c67b3fba2e6fcf04593",
+      "public_url": "https://zenodo.org/api/records/20468532/files/scrna-coarsening.pdf/content"
+    }
+  ]
+}

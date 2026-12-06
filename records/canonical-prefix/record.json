@@ -114,5 +114,11 @@
     "Uniform homogeneous binary subspace sources and a fixed explicit decoder.",
     "Finite checks cover the documented domains and do not establish general correctness on their own.",
     "No native retrieval sampler or confidentiality guarantee."
-  ]
+  ],
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/canonical-prefix.yaml",
+    "local_record": "~/github/pubs/papers/canonical-prefix.yaml",
+    "status_as_of_2026_12_06": "under review at The Computer Journal (COMPJ-2026-10-1485, resubmitted 2026-10-20)"
+  }
 }

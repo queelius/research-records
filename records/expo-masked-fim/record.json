@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "expo-masked-fim",
+  "title": "Statistical Inference for Series Systems from Masked Failure Time Data: The Exponential Case",
+  "contribution_type": "archival paper and reproducible software release",
+  "category": "Masked series systems & coarsening at random",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/expo-masked-fim",
+  "summary": "We consider the problem of estimating component failure rates in series systems when observations consist of system failure times paired with partial information about the failed component. For the case where component lifetimes follow exponential distributions, we derive closed-form expressions for the maximum likelihood estimator, the Fisher information matrix, and establish sufficient statistics. The asymptotic sampling distribution of the estimator is characterized and confidence intervals are provided.",
+  "sources": {
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.15151227",
+        "relation": "isPartOf",
+        "resource_type": "publication-dissertation",
+        "scheme": "doi"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/18676571"
+  },
+  "public_disclosure": {
+    "date": "2026-01-23",
+    "url": "https://zenodo.org/records/18344336",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 18344336); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "v3.2.0",
+    "archive_publication_date": "2026-02-18",
+    "version_doi": "10.5281/zenodo.18676571",
+    "concept_doi": "10.5281/zenodo.18344335",
+    "zenodo_record": "https://zenodo.org/records/18676571",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": "v3.1.1",
+        "version_doi": "10.5281/zenodo.18344336",
+        "publication_date": "2026-01-23",
+        "zenodo_record": "https://zenodo.org/records/18344336"
+      }
+    ]
+  },
+  "license": "MIT",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Statistical Inference for Series Systems from Masked Failure Time Data: The Exponential Case",
+    "year": 2026,
+    "doi": "10.5281/zenodo.18676571",
+    "concept_doi": "10.5281/zenodo.18344335",
+    "url": "https://zenodo.org/records/18676571",
+    "version": "v3.2.0"
+  },
+  "keywords": [
+    "maximum likelihood estimation",
+    "Fisher information matrix",
+    "masked system failure time",
+    "series systems",
+    "exponential distribution",
+    "sufficient statistics",
+    "reliability engineering",
+    "competing risks"
+  ],
+  "artifacts": [
+    {
+      "filename": "queelius/expo-masked-fim-v3.2.0.zip",
+      "bytes": 890057,
+      "md5": "19ea65e1fd2261f60c5012119e1ae67e",
+      "public_url": "https://zenodo.org/api/records/18676571/files/queelius/expo-masked-fim-v3.2.0.zip/content"
+    }
+  ]
+}

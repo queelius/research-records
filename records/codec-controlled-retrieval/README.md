@@ -2,8 +2,10 @@
 
 **Alexander Richard Towell** ([ORCID](https://orcid.org/0000-0001-6443-9897)).
 Curated contribution metadata; PeerJ Computer Science submission **151306**,
-received October 20, 2026. The author **resubmitted November 7** after the
-administrative AI-disclosure correction. Receipt and live portal confirm
+received October 20, 2026. The author resubmitted November 7 after the
+administrative AI-disclosure correction and **resubmitted December 5, 2026**
+(revision `333891`, receipt `2026-12-06T03:56:41Z`) with continuous line
+numbers and clickable reference links. Receipt and live portal confirm
 **Checking by PeerJ staff**; external peer review and acceptance are unconfirmed.
 A discretionary full-waiver request is included; approval remains pending.
 No public evidence archive or DOI is established for this integrated version.

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "coarsening-multiple-instance-learning",
+  "title": "Coarsening at random for multiple instance learning: identifiability conditions for instance-level inference",
+  "contribution_type": "archival preprint",
+  "category": "Masked series systems & coarsening at random",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/coarsening-multiple-instance-learning",
+  "summary": "Multiple instance learning (MIL) trains on bags of instances labelled only at the bag level: a bag is positive when at least one of its instances is positive, and the instance labels are latent. We show that MIL is an instance of the masked-data identifiability problem from reliability statistics: instances are components, bags are candidate sets, the logical-OR bag rule is series aggregation, and singleton bags (instance-level labels) are singleton candidate sets that restore identifiability. We establish a rank condition for identifiability of instance-type positivity and its continuous-feature extension, a bag-prevalence consistency theorem (an IRLS-weighted moment-matching identity at the interior MLE), and a first-order bias bound under aggregation-rule misspecification. The standard-versus-collective MIL taxonomy is recovered as a partition of aggregation rules by support-condition preservation, and a confound between intrinsic instance positivity and the noisy-OR firing rate is identified as the discrete-label analogue of the spike-in capture-efficiency gap in scRNA-seq. Simulation and an application to the MUSK1 and MUSK2 benchmarks confirm the theory.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/20502965"
+  },
+  "public_disclosure": {
+    "date": "2026-06-02",
+    "url": "https://zenodo.org/records/20502965",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20502965); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "0.1.0",
+    "archive_publication_date": "2026-06-02",
+    "version_doi": "10.5281/zenodo.20502965",
+    "concept_doi": "10.5281/zenodo.20502964",
+    "zenodo_record": "https://zenodo.org/records/20502965",
+    "upload_type": "publication",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Coarsening at random for multiple instance learning: identifiability conditions for instance-level inference",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20502965",
+    "concept_doi": "10.5281/zenodo.20502964",
+    "url": "https://zenodo.org/records/20502965",
+    "version": "0.1.0"
+  },
+  "keywords": [
+    "masked-data inference",
+    "coarsening at random",
+    "identifiability",
+    "multiple instance learning",
+    "weak supervision",
+    "noisy-OR",
+    "partial-label learning",
+    "MUSK"
+  ],
+  "artifacts": [
+    {
+      "filename": "main.pdf",
+      "bytes": 461319,
+      "md5": "e0b076833dd0ecc065ef4fd210699811",
+      "public_url": "https://zenodo.org/api/records/20502965/files/main.pdf/content"
+    }
+  ]
+}

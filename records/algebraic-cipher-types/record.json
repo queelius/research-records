@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "algebraic-cipher-types",
+  "title": "Algebraic Cipher Types: Confidentiality Trade-offs in Type Constructors over Trapdoor Computing",
+  "contribution_type": "archival preprint and earlier library/paper release",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/algebraic-cipher-types",
+  "summary": "A functorial framework for structured computation over trapdoor encodings. Develops cipher type constructors (sum, product, function) with explicit confidentiality trade-offs, including the orbit-closure bound on what an adversary can learn from cipher value observations. Establishes the encoding-granularity principle: component-wise encoding leaks correlations across cipher values, joint encoding hides them at storage cost growing as |Y|^k. Provides the formal noise-floor analysis for cipher Boolean composition that cipher-maps defers to (the noise propagation under cipher AND, OR, NOT operations on the cipher Boolean partition).",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/20607285"
+  },
+  "public_disclosure": {
+    "date": "2026-01-26",
+    "url": "https://zenodo.org/records/18371014",
+    "basis": "Earliest indexed public deposit/publication date (Consolidated Zenodo concept 18371013 version 18371014); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": null,
+    "archive_publication_date": "2026-06-09",
+    "version_doi": "10.5281/zenodo.20607285",
+    "concept_doi": "10.5281/zenodo.20607284",
+    "zenodo_record": "https://zenodo.org/records/20607285",
+    "upload_type": "publication",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "consolidated_concept_deposits": [
+      {
+        "concept_doi": "10.5281/zenodo.18371013",
+        "latest_version_doi": "10.5281/zenodo.18371014",
+        "version": "v0.1.1",
+        "publication_date": "2026-01-26",
+        "title": "Algebraic Cipher Types: A Functorial Framework for Secure Computation",
+        "versions_count": 1,
+        "zenodo_record": "https://zenodo.org/records/18371014"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries.",
+    "Multiple historical Zenodo concept families exist for this work and are consolidated here; inspect individual version DOIs when citing exact archived snapshots.",
+    "Consolidated across the June 2026 preprint (10.5281/zenodo.20607285, concept 20607284) and the earlier January 2026 Python library and LaTeX paper release 'Algebraic Cipher Types: A Functorial Framework for Secure Computation' (10.5281/zenodo.18371014, concept 18371013)."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Algebraic Cipher Types: Confidentiality Trade-offs in Type Constructors over Trapdoor Computing",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20607285",
+    "concept_doi": "10.5281/zenodo.20607284",
+    "url": "https://zenodo.org/records/20607285"
+  },
+  "keywords": [
+    "trapdoor computing",
+    "cipher types",
+    "algebraic data types",
+    "type constructors",
+    "functorial framework",
+    "orbit closure",
+    "cipher Boolean",
+    "noise propagation",
+    "quantitative information flow",
+    "privacy-preserving computation"
+  ],
+  "artifacts": [
+    {
+      "filename": "main.pdf",
+      "bytes": 374310,
+      "md5": "af83b59ebbd09efaf8368b42660d222f",
+      "public_url": "https://zenodo.org/api/records/20607285/files/main.pdf/content"
+    }
+  ]
+}

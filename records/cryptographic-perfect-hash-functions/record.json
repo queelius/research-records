@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "cryptographic-perfect-hash-functions",
+  "title": "Cryptographic Perfect Hash Functions: A Theoretical Analysis on Space Efficiency and Algebraic Composition",
+  "contribution_type": "archival preprint and repository release",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/cryptographic-perfect-hash-functions",
+  "summary": "We analyze a theoretical perfect hash function that has three desirable properties: (1) it is a cryptographic hash function; (2) its in-place encoding obtains the theoretical lower-bound for the expected space complexity; and (3) its in-place encoding is a random bit string with maximum entropy. The expected space complexity is log₂(e) - (1/r - 1)log₂(1/(1-r)) bits/element, achieving 1.44 bits/element for minimal perfect hash functions with load factor r=1.",
+  "sources": {
+    "related_github_urls": [
+      "https://github.com/queelius/crypto-perf-hash"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/queelius/crypto-perf-hash",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/18371606"
+  },
+  "public_disclosure": {
+    "date": "2026-01-26",
+    "url": "https://zenodo.org/records/18371606",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 18371606); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "v1.0.0",
+    "archive_publication_date": "2026-01-26",
+    "version_doi": "10.5281/zenodo.18371606",
+    "concept_doi": "10.5281/zenodo.18371605",
+    "zenodo_record": "https://zenodo.org/records/18371606",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Cryptographic Perfect Hash Functions: A Theoretical Analysis on Space Efficiency and Algebraic Composition",
+    "year": 2026,
+    "doi": "10.5281/zenodo.18371606",
+    "concept_doi": "10.5281/zenodo.18371605",
+    "url": "https://zenodo.org/records/18371606",
+    "version": "v1.0.0"
+  },
+  "keywords": [
+    "perfect hash function",
+    "random oracle",
+    "space complexity",
+    "maximum entropy",
+    "cryptographic hash function",
+    "minimal perfect hash",
+    "information theory"
+  ],
+  "artifacts": [
+    {
+      "filename": "queelius/crypto-perf-hash-v1.0.0.zip",
+      "bytes": 2418761,
+      "md5": "66c80d117f6fb1778e7752878c4bfe89",
+      "public_url": "https://zenodo.org/api/records/18371606/files/queelius/crypto-perf-hash-v1.0.0.zip/content"
+    }
+  ]
+}

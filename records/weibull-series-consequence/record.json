@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "weibull-series-consequence",
+  "title": "When Is Model Simplification Safe? Consequence and Detectability for Common-Shape Weibull Series Systems under Masked Data",
+  "contribution_type": "archival preprint (journal rework tracked in pubs)",
+  "category": "Masked series systems & coarsening at random",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/weibull-series-consequence",
+  "summary": "A reliability engineer modeling a Weibull series system must choose between a full model with a separate shape parameter for each component and a parsimonious reduced model that assumes a common shape. We show that the two questions a practitioner cares about, how much accuracy the simplification costs and whether the data can detect that it is wrong, are structurally decoupled. The reduced model's prediction bias is a sample-size-independent population quantity that grows quadratically in the shape coefficient of variation, while the likelihood ratio test's detection power scales with the sample size times that quantity, so the smallest detectable heterogeneity falls as one over the square root of the sample size. We prove a conjugacy identity: at any common-shape point the common-shape constraint yields exactly zero first-order efficiency gain for any functional of the system lifetime distribution. The same identity forces the misspecification bias to be second-order in heterogeneity and explains why, at moderate sample sizes, the full model can have lower mean time-to-failure mean squared error than the reduced model even when the common shape is exactly correct. The practical consequence is a two-regime safety rule, established under right-censored and masked failure data.",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/masked/weibull-series-consequence"
+    },
+    "related_github_urls": [
+      "https://github.com/queelius/weibull-series-consequence"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.18725577",
+        "relation": "isDerivedFrom",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "https://github.com/queelius/weibull-series-consequence",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/20701990"
+  },
+  "public_disclosure": {
+    "date": "2026-06-15",
+    "url": "https://zenodo.org/records/20701990",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20701990); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "2.0.0",
+    "archive_publication_date": "2026-06-15",
+    "version_doi": "10.5281/zenodo.20701990",
+    "concept_doi": "10.5281/zenodo.20701989",
+    "zenodo_record": "https://zenodo.org/records/20701990",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "When Is Model Simplification Safe? Consequence and Detectability for Common-Shape Weibull Series Systems under Masked Data",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20701990",
+    "concept_doi": "10.5281/zenodo.20701989",
+    "url": "https://zenodo.org/records/20701990",
+    "version": "2.0.0"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/weibull-series-consequence.yaml",
+    "local_record": "~/github/pubs/papers/weibull-series-consequence.yaml",
+    "kind": "journal-article",
+    "program": "masked-series-systems",
+    "cite_key": null,
+    "status_as_of_2026_12_06": "in preparation",
+    "venue_events": [
+      {
+        "date": "2026-05-04",
+        "venue": "IEEE Transactions on Reliability (intended)",
+        "action": "in-preparation"
+      }
+    ]
+  },
+  "keywords": [
+    "reliability",
+    "series systems",
+    "masked data",
+    "Weibull distribution",
+    "model selection",
+    "likelihood ratio test",
+    "model misspecification",
+    "focused information criterion",
+    "pretest estimation",
+    "constrained maximum likelihood"
+  ],
+  "artifacts": [
+    {
+      "filename": "paper.pdf",
+      "bytes": 592427,
+      "md5": "0b24a8e5841e3c6d2bd35dbc5a73714c",
+      "public_url": "https://zenodo.org/api/records/20701990/files/paper.pdf/content"
+    }
+  ]
+}

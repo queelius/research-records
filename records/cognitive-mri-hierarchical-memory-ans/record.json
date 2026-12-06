@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "cognitive-mri-hierarchical-memory-ans",
+  "title": "What is personal in an AI conversation history? Concept co-occurrence networks against matched controls and null models",
+  "contribution_type": "journal submission (under review, Applied Network Science)",
+  "category": "Cognitive MRI & AI conversation networks",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    },
+    {
+      "name": "John Matta",
+      "orcid": "0000-0002-7666-1409",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/cognitive-mri-hierarchical-memory-ans",
+  "summary": "Invited extended journal article evaluating concept co-occurrence networks in personal AI conversation histories against matched controls and null models. Submitted to Applied Network Science (ISCS 2026 special collection) on 2026-12-02; single-anonymous peer review pending.",
+  "sources": {
+    "pubs_recorded_repos": {
+      "manuscript": "~/github/cmri/papers/hierarchical-memory-extended"
+    }
+  },
+  "public_disclosure": null,
+  "scientific_status": {
+    "human_peer_review": "under_review_not_confirmed",
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "under review",
+    "venue": "Applied Network Science (ISCS 2026 special collection, Springer Nature)",
+    "publication_date": null,
+    "doi": null,
+    "url": null
+  },
+  "license": "See publisher / source repository terms",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell",
+      "John Matta"
+    ],
+    "title": "What is personal in an AI conversation history? Concept co-occurrence networks against matched controls and null models",
+    "year": null,
+    "doi": null,
+    "concept_doi": null,
+    "url": null,
+    "venue": "Applied Network Science (ISCS 2026 special collection, Springer Nature)"
+  },
+  "lifecycle_tracker": {
+    "repository": "https://github.com/queelius/pubs",
+    "record_url": "https://github.com/queelius/pubs/blob/master/papers/cognitive-mri-hierarchical-memory-ans.yaml",
+    "local_record": "~/github/pubs/papers/cognitive-mri-hierarchical-memory-ans.yaml",
+    "kind": "journal-article",
+    "program": "cognitive-mri",
+    "cite_key": null,
+    "status_as_of_2026_12_06": "under review",
+    "venue_events": [
+      {
+        "date": "2026-10-23",
+        "venue": "Applied Network Science (ISCS 2026 special collection)",
+        "action": "in-preparation",
+        "publisher": "Springer"
+      },
+      {
+        "date": "2026-12-02",
+        "venue": "Applied Network Science (ISCS 2026 special collection)",
+        "action": "submitted",
+        "publisher": "Springer",
+        "ids": {
+          "snapp": "6260eaae-81cb-43af-8dfa-d42d9894515e"
+        }
+      }
+    ]
+  }
+}

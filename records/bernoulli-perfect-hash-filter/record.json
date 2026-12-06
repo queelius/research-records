@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "bernoulli-perfect-hash-filter",
+  "title": "The Perfect Hash Filter: An Efficient Implementation of the Positive Bernoulli Set and Bernoulli Map",
+  "contribution_type": "archival preprint (final frozen Bernoulli series edition)",
+  "category": "Encrypted search, trapdoor computing & Bernoulli model",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/bernoulli-perfect-hash-filter",
+  "summary": "Final version (October 2026), with errata; superseded by the monograph Bernoulli Types: Two-Sided Error in Approximate Membership, Retrieval, and Computation, Chapter 15. The perfect hash filter (PHF): the minimal-perfect-hash-plus-fingerprint filter described by Dietzfelbinger and Pagh (2008), restated as a positive Bernoulli set and map, about log2(e) bits per element above the bound, with a corrected k-perfect false-negative analysis.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/23531323"
+  },
+  "public_disclosure": {
+    "date": "2026-06-09",
+    "url": "https://zenodo.org/records/20602264",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20602264); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "final-2026-10",
+    "archive_publication_date": "2026-10-21",
+    "version_doi": "10.5281/zenodo.23531323",
+    "concept_doi": "10.5281/zenodo.20602263",
+    "zenodo_record": "https://zenodo.org/records/23531323",
+    "upload_type": "publication",
+    "publication_type": "article",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": null,
+        "version_doi": "10.5281/zenodo.20602264",
+        "publication_date": "2026-06-09",
+        "zenodo_record": "https://zenodo.org/records/20602264"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "The Perfect Hash Filter: An Efficient Implementation of the Positive Bernoulli Set and Bernoulli Map",
+    "year": 2026,
+    "doi": "10.5281/zenodo.23531323",
+    "concept_doi": "10.5281/zenodo.20602263",
+    "url": "https://zenodo.org/records/23531323",
+    "version": "final-2026-10"
+  },
+  "keywords": [
+    "Bernoulli set",
+    "random approximate types",
+    "probabilistic data structure",
+    "perfect hash filter",
+    "succinct data structure",
+    "encrypted search"
+  ],
+  "artifacts": [
+    {
+      "filename": "bernoulli-phf.pdf",
+      "bytes": 693448,
+      "md5": "8e16a0a1e66b4a9934ab5c2f70565cda",
+      "public_url": "https://zenodo.org/api/records/23531323/files/bernoulli-phf.pdf/content"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "erdos-problems-survival-analysis",
+  "title": "Mathematical Epidemiology: Survival Analysis of 1,183 Erdos Problems",
+  "contribution_type": "archival working paper",
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/erdos-problems-survival-analysis",
+  "summary": "First application of survival analysis to mathematical problem resolution. Dataset: 1,183 Erdos problems. Kaplan-Meier survival curve (median survival at problem 966), Cox proportional hazards (prize HR=2.70, p<0.0001; formalization HR=0.53; OEIS HR=0.62), Weibull AFT (best fit, prize AF=0.56), competing risks (proved:disproved 3.16:1, Ramsey 1:1), AI changepoint detection (3.73x multiplier).",
+  "sources": {
+    "related_github_urls": [
+      "https://github.com/queelius/computational-explorations"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/queelius/computational-explorations",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ],
+    "zenodo_record": "https://zenodo.org/records/19058655"
+  },
+  "public_disclosure": {
+    "date": "2026-03-17",
+    "url": "https://zenodo.org/records/19058655",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 19058655); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": null,
+    "archive_publication_date": "2026-03-17",
+    "version_doi": "10.5281/zenodo.19058655",
+    "concept_doi": "10.5281/zenodo.19058654",
+    "zenodo_record": "https://zenodo.org/records/19058655",
+    "upload_type": "publication",
+    "publication_type": "workingpaper",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Mathematical Epidemiology: Survival Analysis of 1,183 Erdos Problems",
+    "year": 2026,
+    "doi": "10.5281/zenodo.19058655",
+    "concept_doi": "10.5281/zenodo.19058654",
+    "url": "https://zenodo.org/records/19058655"
+  },
+  "keywords": [
+    "survival analysis",
+    "mathematical sociology",
+    "Erdos problems",
+    "Cox regression",
+    "AI in mathematics"
+  ],
+  "artifacts": [
+    {
+      "filename": "survival_analysis_note.pdf",
+      "bytes": 238291,
+      "md5": "a76ca3665c83ee826766114c0270dd7d",
+      "public_url": "https://zenodo.org/api/records/19058655/files/survival_analysis_note.pdf/content"
+    }
+  ]
+}

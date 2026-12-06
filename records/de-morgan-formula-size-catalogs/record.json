@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "de-morgan-formula-size-catalogs",
+  "title": "De Morgan Formula Size Catalogs for Small Boolean Functions",
+  "contribution_type": "archival computational Boolean complexity note",
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/de-morgan-formula-size-catalogs",
+  "summary": "Version 2 (June 10, 2026): corrected edition. The v1 distribution tables for n=3 and n=4 were erroneous (the n=4 table did not sum to 65,536); both are replaced with the machine-verified distributions, independently re-derived and programmatically checked (n=4 sums to 65,536; hand-checkable entries L(2)=48, L(3)=256, L(16)=114). The two hardest n=3 functions are PARITY_3 and its complement (v1 said six). The parity-formula citation is corrected to Troy Lee (STACS 2007, LNCS 4393, 145-156), with Rychkov (1985) supplying the n^2+3 lower bound used for L(PARITY_5)=28; Huang's theorem is stated correctly as deg(f) <= s(f)^2; prior tabulations by Knuth (TAOCP 4A) and Cox (2011) are now cited and the contribution reframed as archival distributions plus the 114-hardest cross-measure theorem.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/20636170"
+  },
+  "public_disclosure": {
+    "date": "2026-03-24",
+    "url": "https://zenodo.org/records/19211132",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 19211132); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "2",
+    "archive_publication_date": "2026-06-10",
+    "version_doi": "10.5281/zenodo.20636170",
+    "concept_doi": "10.5281/zenodo.19211131",
+    "zenodo_record": "https://zenodo.org/records/20636170",
+    "upload_type": "publication",
+    "publication_type": null,
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5",
+    "prior_versions": [
+      {
+        "version": null,
+        "version_doi": "10.5281/zenodo.19211132",
+        "publication_date": "2026-03-24",
+        "zenodo_record": "https://zenodo.org/records/19211132"
+      }
+    ]
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "De Morgan Formula Size Catalogs for Small Boolean Functions",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20636170",
+    "concept_doi": "10.5281/zenodo.19211131",
+    "url": "https://zenodo.org/records/20636170",
+    "version": "2"
+  },
+  "keywords": [
+    "formula complexity",
+    "circuit complexity",
+    "Boolean functions",
+    "De Morgan formulas"
+  ],
+  "artifacts": [
+    {
+      "filename": "formula_size_note.pdf",
+      "bytes": 209244,
+      "md5": "961b65684c0143f570742370e7b7674d",
+      "public_url": "https://zenodo.org/api/records/20636170/files/formula_size_note.pdf/content"
+    },
+    {
+      "filename": "formula_size_note.tex",
+      "bytes": 9992,
+      "md5": "2dae9d7944d12ac189db53d37dae860f",
+      "public_url": "https://zenodo.org/api/records/20636170/files/formula_size_note.tex/content"
+    },
+    {
+      "filename": "formula_size.bib",
+      "bytes": 2194,
+      "md5": "c641e72b4edb26fc376b677ec355c8ee",
+      "public_url": "https://zenodo.org/api/records/20636170/files/formula_size.bib/content"
+    }
+  ]
+}

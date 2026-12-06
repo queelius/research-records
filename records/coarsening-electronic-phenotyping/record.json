@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "coarsening-electronic-phenotyping",
+  "title": "Electronic phenotyping as coarsening at random: identifiability of clinical states from diagnosis codes",
+  "contribution_type": "archival preprint",
+  "category": "Masked series systems & coarsening at random",
+  "indexed_on": "2026-12-06",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/coarsening-electronic-phenotyping",
+  "summary": "Objective: To formalize identifiability conditions for electronic phenotyping when diagnosis codes are informative of latent clinical severity, and to characterize the bias of code-only and chart-review-calibrated prevalence estimators.\n\nMaterials and Methods: We embed code-based phenotyping in the coarsening-at-random framework: the true clinical state is the latent cause, the observed diagnosis code set is the candidate set, the coding process is the masking mechanism, and a chart-reviewed patient is a singleton candidate set. We identify informative coding (sicker patients are coded more) as the failure of the non-informative-masking condition C2, and we analyze identifiability and bias under this failure.\n\nResults: A glass-ceiling theorem shows that (prevalence, code sensitivity, code specificity) is jointly non-identifiable from code data alone. An identifiability theorem shows that a chart-reviewed subsample covering both classes identifies the coding model and yields the Rogan-Gladen plug-in estimator. A code-frequency consistency theorem shows the fitted model reproduces the empirical code frequency exactly at any interior MLE, so marginal-fit diagnostics are blind to prevalence bias. A bias bound shows the code-only bias is controlled by the severity-coding correlation and the calibrated estimator's residual bias by the case-mix gap. Simulation confirms all four results; the bias sign can flip from negative to positive depending on whether sensitivity deficit or false-positive inflation dominates.\n\nDiscussion: The framework names the failing assumption (C2) and quantifies the bias, unifying Hui-Walter latent class models, Rogan-Gladen correction, and verification-bias correction in one vocabulary.\n\nConclusion: Chart review is a necessity, not a luxury; its identifying value is bounded by case-mix representativeness.",
+  "sources": {
+    "zenodo_record": "https://zenodo.org/records/20422891"
+  },
+  "public_disclosure": {
+    "date": "2026-05-28",
+    "url": "https://zenodo.org/records/20422891",
+    "basis": "Earliest indexed public deposit/publication date (Zenodo version 20422891); earlier unindexed disclosures are not excluded."
+  },
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": false,
+    "indexing_basis": "Catalog backfill from existing public Zenodo deposit metadata and/or ../pubs lifecycle tracker"
+  },
+  "publication": {
+    "state": "published",
+    "version": "0.1.0",
+    "archive_publication_date": "2026-05-28",
+    "version_doi": "10.5281/zenodo.20422891",
+    "concept_doi": "10.5281/zenodo.20422890",
+    "zenodo_record": "https://zenodo.org/records/20422891",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": false,
+    "checksum_source": "zenodo_api_metadata_md5"
+  },
+  "license": "CC-BY-4.0",
+  "ai_assistance": "See the archived manuscript/deposit for work-specific AI-assistance disclosures where applicable. This central catalog entry was compiled and reconciled from Zenodo and ../pubs metadata with Antigravity/Gemini assistance.",
+  "limitations": [
+    "Not established as externally peer-reviewed; a Zenodo DOI or venue submission does not establish correctness, novelty, or peer review.",
+    "Backfilled central index entry from existing Zenodo metadata and/or ../pubs records; this indexing pass did not re-run code, re-verify proofs, or download and SHA-256-verify archived binaries."
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Electronic phenotyping as coarsening at random: identifiability of clinical states from diagnosis codes",
+    "year": 2026,
+    "doi": "10.5281/zenodo.20422891",
+    "concept_doi": "10.5281/zenodo.20422890",
+    "url": "https://zenodo.org/records/20422891",
+    "version": "0.1.0"
+  },
+  "keywords": [
+    "masked-data inference",
+    "coarsening at random",
+    "identifiability",
+    "electronic phenotyping",
+    "EHR",
+    "ICD codes",
+    "latent-class model",
+    "Rogan-Gladen",
+    "chart review",
+    "verification bias"
+  ],
+  "artifacts": [
+    {
+      "filename": "phenotype-coarsening.pdf",
+      "bytes": 364542,
+      "md5": "090de0e9f4f71b8b6da8b42eb3274c29",
+      "public_url": "https://zenodo.org/api/records/20422891/files/phenotype-coarsening.pdf/content"
+    }
+  ]
+}
