@@ -247,6 +247,11 @@
       "id": "hnsw-lossless-heap-pruning-autoslo",
       "metadata": "records/hnsw-lossless-heap-pruning-autoslo/record.json",
       "readme": "records/hnsw-lossless-heap-pruning-autoslo/README.md"
+    },
+    {
+      "id": "hadamard-2396-obstructions",
+      "metadata": "records/hadamard-2396-obstructions/record.json",
+      "readme": "records/hadamard-2396-obstructions/README.md"
     }
   ],
   "updated_at": "2026-12-06T05:02:46.101808+00:00"
