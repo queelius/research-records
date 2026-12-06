@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "hnsw-lossless-heap-pruning-autoslo",
+  "title": "Lossless Heap Pruning, Result-Heap Elimination, and Stagnation-Modulated Stopping for HNSW Vector Search",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897"
+    }
+  ],
+  "ai_assistance": "Substantial AI engineering and editorial assistance (Antigravity for C++17/Python implementation and cluster orchestration; independent read-only OpenAI Codex audits of proofs, C++ edge cases, numerical tables, statistical estimands, and prose). No human peer review is claimed.",
+  "canonical_source": {
+    "commit": "1dc98b0ed20d6b07fca01d2178657bb7b6904547",
+    "owning_workspace": "pareto/candidates/trackA/evolved-search-controllers",
+    "archive_url": "https://zenodo.org/record/24890616",
+    "github_release_mirror": "https://github.com/queelius/research-records/releases/tag/hnsw-lossless-heap-pruning-autoslo/v1.0.0",
+    "github_release_tag": "hnsw-lossless-heap-pruning-autoslo/v1.0.0"
+  },
+  "claim": "Monotonic heap-admission pruning (kb, Theorem 1) and lazy compacted result buffering (LazyR, Theorem 2) preserve exact HNSW Layer-0 trajectories under deterministic lexicographic tie-breaking while lifting near-matched-workload throughput over unpruned stopping to 1.77x-2.03x in AVX2/AVX-512 builds on Intel Xeon Gold 6338 (vs 1.30x-1.36x scalar). One unstopped finite-beam traversal recovers exact stopping distance counts and hit counts for our parameterized stopping family (Theorem 3; 0/12,000 uncapped replay disagreements). Pairing frozen LogStag with a hop-boundary distance budget (NdisCap), result-heap elimination (NoR), linear-time candidate trimming (LazyC), and zero-leakage calibration-only automated arm selection (AutoSLO) inside unmodified upstream nmslib/hnswlib v0.8.0 improves 1T QPS, p95, and p99 simultaneously (all 95% CIs > 1.00x) on 6/10 regimes (up to 1.90x QPS / 1.14x p95 / 1.11x p99 on 1M 768D MS-MARCO v2.1 at -0.08pp recall) and sustains 1.05x-1.86x aggregate QPS across 1-64 concurrent threads.",
+  "assumptions": [
+    "Finite nonnegative dissimilarity d(q, v), shared positive scale s_k = max(d_k, 1e-12), fixed adjacency order, and deterministic lexicographic (distance, ID) tie-breaking for formal Theorems 1-3",
+    "Written proofs and C++ differential unit tests (not a Lean/Coq kernel formalization)",
+    "Upstream nmslib/hnswlib v0.8.0 retains distance-only CompareByFirst ordering and non-seed-reproducible parallel addPoint (all controllers query the identical frozen index binary per regime)",
+    "NoR and LazyC alter the finite-beam search policy; finite-beam replay serves as a calibration surrogate validated directly out of sample"
+  ],
+  "verification": {
+    "kind": "Written proofs (Theorems 1-3), C++/Python differential unit tests, single-index SIMD build ablations, zero-leakage AutoSLO & 1-64T concurrent benchmarks, and independent read-only Codex audits",
+    "pytest_passed": 10,
+    "pytest_skipped": 1,
+    "theorem1_exact_pairs_checked": 360,
+    "theorem3_replay_checks": 12000,
+    "theorem3_replay_disagreements": 0,
+    "formal_kernel_proof": false,
+    "human_peer_review": false,
+    "ai_reviewers": 1,
+    "reproduce": "Unzip hnsw-lossless-heap-pruning-autoslo-v1.0.0.zip and run `pytest -v tests/hnsw/` (requires Linux, g++ C++17+OpenMP, Python 3.12, pytest, numpy). See REPRODUCE.md for figure regeneration, 8-page paper compilation, and full cluster runs."
+  },
+  "source_dependencies": {
+    "upstream_hnswlib": "nmslib/hnswlib v0.8.0 commit 3f342966 (Apache-2.0, unmodified)",
+    "embedding_models": "BAAI/bge-base-en-v1.5 (768D) and BAAI/bge-large-en-v1.5 (1024D)",
+    "datasets": "ANN-Benchmarks SIFT-1M, FMNIST-60K, GloVe-1.18M; Natural Questions; MS-MARCO v2.1"
+  },
+  "limitations": [
+    "Learned comparators use 60-tree scikit-learn GBDTs compiled to C++17 rather than official LightGBM LAET/DARTH codebases",
+    "Finite AutoSLO calibration splits (1,200 fit / 800 validation) exhibit -0.19 to +0.01pp recall shifts on test queries",
+    "Across all 40 concurrent regime/thread points, aggregate QPS spans 1.05x-1.86x and p99 spans 0.71x-1.13x (0.92x-1.10x at 8-64T)",
+    "In-memory FP32 HNSW only; disk-backed SSD page skipping and non-stationary online recalibration remain open",
+    "No human peer review, formal proof-assistant verification, or upstream hnswlib merge is claimed"
+  ],
+  "archival_status": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24890616",
+    "concept_doi": "10.5281/zenodo.24890615",
+    "url": "https://zenodo.org/record/24890616",
+    "files": [
+      {
+        "filename": "hnsw-lossless-heap-pruning-autoslo-v1.0.0.pdf",
+        "bytes": 465195,
+        "sha256": "1040f9d63aa7c4aa5d70ca74b89363b4846762dae4604f06fdcc0c30ba141794",
+        "url": "https://zenodo.org/records/24890616/files/hnsw-lossless-heap-pruning-autoslo-v1.0.0.pdf?download=1",
+        "public_download_verified": true
+      },
+      {
+        "filename": "hnsw-lossless-heap-pruning-autoslo-v1.0.0.zip",
+        "bytes": 5592733,
+        "sha256": "23da0569e8238249ea808c45de049a1822bf7c6f025c848835cb1585a0b63a89",
+        "url": "https://zenodo.org/records/24890616/files/hnsw-lossless-heap-pruning-autoslo-v1.0.0.zip?download=1",
+        "public_download_verified": true
+      },
+      {
+        "filename": "ARCHIVE-NOTE.md",
+        "bytes": 4479,
+        "sha256": "ebb84290b712f493fee6c018f4b114db9ba2181ee97c6721a3cc4b2c3b93a5cf",
+        "url": "https://zenodo.org/records/24890616/files/ARCHIVE-NOTE.md?download=1",
+        "public_download_verified": true
+      },
+      {
+        "filename": "CITATION.cff",
+        "bytes": 1194,
+        "sha256": "2e8533347b45346c98cbf768e0ea636a70645d34d8194856ca4a476b001cb63e",
+        "url": "https://zenodo.org/records/24890616/files/CITATION.cff?download=1",
+        "public_download_verified": true
+      }
+    ],
+    "archive_entries": 134,
+    "publication_date": "2026-12-06",
+    "public_metadata_verified": true,
+    "public_verification_at": "2026-12-06T13:26:22.486413+00:00"
+  },
+  "license": "Apache-2.0 contribution; unmodified vendored nmslib/hnswlib v0.8.0 retains its Apache-2.0 notice.",
+  "predecessors": [
+    "Y. A. Malkov and D. A. Yashunin (TPAMI 2020; nmslib/hnswlib v0.8.0)",
+    "C. Li et al. (SIGMOD 2020, LAET)",
+    "T. Teofili and J. Lin (ECIR 2025, Patience in Proximity)",
+    "M. Chatzakis et al. (PACMMOD 2025 / SIGMOD 2026, DARTH)"
+  ],
+  "first_public_disclosure": {
+    "date": "2026-12-06",
+    "timestamp": "2026-12-06T13:26:22.486413+00:00",
+    "url": "https://zenodo.org/record/24890616",
+    "scope": "Initial public Zenodo preprint and reproducible code/evidence archive (v1.0.0)."
+  },
+  "publication_event": {
+    "public_record_created": "2026-12-06T13:26:10.816198+00:00",
+    "public_record_updated": "2026-12-06T13:26:11.270115+00:00"
+  }
+}

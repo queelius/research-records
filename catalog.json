@@ -242,6 +242,11 @@
       "id": "walsh-hadamard-cogirth",
       "metadata": "records/walsh-hadamard-cogirth/record.json",
       "readme": "records/walsh-hadamard-cogirth/README.md"
+    },
+    {
+      "id": "hnsw-lossless-heap-pruning-autoslo",
+      "metadata": "records/hnsw-lossless-heap-pruning-autoslo/record.json",
+      "readme": "records/hnsw-lossless-heap-pruning-autoslo/README.md"
     }
   ],
   "updated_at": "2026-12-06T05:02:46.101808+00:00"
