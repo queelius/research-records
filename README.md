@@ -1,6 +1,6 @@
 # Research records
 
-**Browse & search online:** [queelius.github.io/research-records](https://queelius.github.io/research-records/) (auto-built from `catalog.json` and `records/*/record.json`, with instant search, category/status filters, one-click BibTeX, [`data.json`](https://queelius.github.io/research-records/data.json), [`pubs.bib`](https://queelius.github.io/research-records/pubs.bib), and [`feed.xml`](https://queelius.github.io/research-records/feed.xml)).
+**Browse & search online:** [queelius.github.io/research-records](https://queelius.github.io/research-records/) (auto-built from `catalog.json` and `records/*/record.json`, with instant search, category/status filters, one-click BibTeX, [`data.json`](https://queelius.github.io/research-records/data.json), [`pubs.bib`](https://queelius.github.io/research-records/pubs.bib), [`feed.xml`](https://queelius.github.io/research-records/feed.xml), and [`llms.txt`](https://queelius.github.io/research-records/llms.txt)).
 
 Public, citable records of research contributions by **Alexander Richard
 Towell** ([ORCID](https://orcid.org/0000-0001-6443-9897)), with collaborators

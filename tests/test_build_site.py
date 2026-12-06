@@ -190,11 +190,67 @@ class TestBuildSiteIntegration(unittest.TestCase):
             payload = build_site.build_site(root, out)
             self.assertEqual(payload["stats"]["total"], 1)
             self.assertEqual(payload["stats"]["with_doi"], 1)
-            for fname in ("index.html", "data.json", "pubs.bib", "feed.xml", ".nojekyll"):
+            for fname in ("index.html", "data.json", "pubs.bib", "feed.xml", "llms.txt", ".nojekyll"):
                 self.assertTrue((out / fname).exists(), f"Missing {fname}")
+            self.assertTrue((out / "records" / "sample-paper" / "index.html").exists())
+            self.assertTrue((out / "records" / "sample-paper" / "record.json").exists())
             # Parse Atom feed XML
             tree = ET.fromstring((out / "feed.xml").read_text(encoding="utf-8"))
             self.assertTrue(tree.tag.endswith("feed"))
+            self.assertIn("Research Records", (out / "llms.txt").read_text(encoding="utf-8"))
+
+            # Visibility filtering: anonymous, private, unlisted, pages_publish=false must never leak
+            hidden_cases = [
+                ("anon-paper", {"visibility": "anonymous"}, {}),
+                ("priv-paper", {"visibility": "private"}, {}),
+                ("unlisted-paper", {"visibility": "unlisted"}, {}),
+                ("nopages-paper", {"pages_publish": False}, {}),
+                ("cat-hidden", {}, {"visibility": "anonymous"}),
+                ("anon-flag", {"anonymous": True}, {}),
+            ]
+            cat_records = [{
+                "id": "sample-paper",
+                "metadata": "records/sample-paper/record.json",
+                "readme": "records/sample-paper/README.md",
+            }]
+            for hid, rec_extra, cat_extra in hidden_cases:
+                hdir = root / "records" / hid
+                hdir.mkdir(parents=True)
+                (hdir / "README.md").write_text(f"# {hid}\n", encoding="utf-8")
+                (hdir / "record.json").write_text(
+                    json.dumps({
+                        "schema_version": 1,
+                        "id": hid,
+                        "title": f"SECRET_TITLE_{hid}",
+                        "summary": f"SECRET_SUMMARY_{hid}",
+                        **rec_extra,
+                    }),
+                    encoding="utf-8",
+                )
+                cat_records.append({
+                    "id": hid,
+                    "metadata": f"records/{hid}/record.json",
+                    "readme": f"records/{hid}/README.md",
+                    **cat_extra,
+                })
+
+            (root / "catalog.json").write_text(
+                json.dumps({"schema_version": 1, "records": cat_records}),
+                encoding="utf-8",
+            )
+            payload_filtered = build_site.build_site(root, out, omit_github_links=True)
+            self.assertEqual(payload_filtered["stats"]["total"], 1)
+            self.assertEqual([r["id"] for r in payload_filtered["records"]], ["sample-paper"])
+            for artifact in ("index.html", "data.json", "pubs.bib", "feed.xml", "llms.txt"):
+                txt = (out / artifact).read_text(encoding="utf-8")
+                for hid, _, _ in hidden_cases:
+                    self.assertNotIn(hid, txt, f"{hid} leaked into {artifact}")
+                    self.assertNotIn(f"SECRET_TITLE_{hid}", txt, f"Title of {hid} leaked into {artifact}")
+            for hid, _, _ in hidden_cases:
+                self.assertFalse((out / "records" / hid).exists(), f"Detail dir created for hidden {hid}")
+            # omit_github_links hides github repo link from header and detail page
+            self.assertNotIn("GitHub Repo", (out / "index.html").read_text(encoding="utf-8"))
+            self.assertNotIn("GitHub README", (out / "records" / "sample-paper" / "index.html").read_text(encoding="utf-8"))
 
             # Duplicate ID check
             (root / "catalog.json").write_text(
@@ -247,6 +303,12 @@ class TestBuildSiteIntegration(unittest.TestCase):
             html_out = (out / "index.html").read_text(encoding="utf-8")
             self.assertIn("Research Records", html_out)
             self.assertIn("catalog-data", html_out)
+            self.assertIn("llms.txt", html_out)
+            llms_out = (out / "llms.txt").read_text(encoding="utf-8")
+            self.assertIn("https://queelius.github.io/research-records/data.json", llms_out)
+            for rec in payload["records"]:
+                self.assertTrue((out / "records" / rec["id"] / "index.html").is_file())
+                self.assertTrue((out / "records" / rec["id"] / "record.json").is_file())
 
 
 if __name__ == "__main__":

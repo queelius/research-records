@@ -32,6 +32,8 @@ jobs:
         run: python3 -m unittest discover -s tests -v
 
       - name: Build static site
+        env:
+          PRIVATE_REPO: ${{ github.event.repository.private }}
         run: python3 scripts/build_site.py --output site
 
       - name: Setup Pages

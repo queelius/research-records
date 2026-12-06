@@ -11,15 +11,39 @@ import argparse
 import datetime as dt
 import html
 import json
+import os
 import pathlib
 import re
+import shutil
 import xml.etree.ElementTree as ET
+from collections import Counter
 from typing import Any
 
 REPO_URL = "https://github.com/queelius/research-records"
 SITE_URL = "https://queelius.github.io/research-records/"
 ORCID_URL = "https://orcid.org/0000-0001-6443-9897"
 DATE_RE = re.compile(r"(?<!\d)(\d{4}(?:-\d{2}(?:-\d{2})?)?)(?!\d)")
+NON_PUBLIC_VISIBILITIES = frozenset({"anonymous", "private", "unlisted", "hidden", "draft"})
+
+
+def is_pages_public(cat_entry: dict[str, Any], raw: dict[str, Any]) -> bool:
+    """Return True iff the record is authorized for the public GitHub Pages site.
+
+    Any record explicitly marked anonymous, private, unlisted, hidden, draft,
+    `anonymous: true`, or `pages_publish: false` (in either catalog.json or
+    record.json) is strictly excluded from all public site artifacts.
+    """
+    for src in (cat_entry, raw):
+        if src.get("pages_publish") is False:
+            return False
+        if src.get("anonymous") is True:
+            return False
+        vis = src.get("visibility")
+        if vis is not None:
+            norm = str(vis).strip().lower()
+            if norm in NON_PUBLIC_VISIBILITIES or norm != "public":
+                return False
+    return True
 
 
 def extract_authors(record: dict[str, Any]) -> list[dict[str, str]]:
@@ -391,6 +415,8 @@ def normalize_record(cat_entry: dict[str, Any], raw: dict[str, Any]) -> dict[str
         "pubs_status": lt.get("status_as_of_2026_12_06"),
         "pubs_url": lt.get("record_url"),
         "cite_key": lt.get("cite_key") or (raw.get("citation") or {}).get("cite_key"),
+        "page_url": f"records/{rid}/",
+        "page_json_url": f"records/{rid}/record.json",
         "record_github_url": f"{REPO_URL}/tree/main/records/{rid}",
         "readme_github_url": f"{REPO_URL}/blob/main/{cat_entry['readme']}",
         "json_github_url": f"{REPO_URL}/blob/main/{cat_entry['metadata']}",
@@ -734,10 +760,11 @@ def render_html(payload: dict[str, Any]) -> str:
         </p>
       </div>
       <nav class="header-links" aria-label="Catalog exports and links">
-        <a href="{REPO_URL}">GitHub Repo</a>
         <a href="pubs.bib" download>BibTeX (.bib)</a>
         <a href="data.json">JSON API</a>
         <a href="feed.xml">Atom Feed</a>
+        <a href="llms.txt">llms.txt</a>
+        {"" if payload.get("omit_github_links") else f'<a href="{REPO_URL}">GitHub Repo</a>'}
       </nav>
     </header>
 
@@ -942,7 +969,7 @@ def render_html(payload: dict[str, Any]) -> str:
           a.orcid ? `${{esc(a.name)}}` : esc(a.name)
         ).join(", ");
 
-        const titleHref = r.url || r.readme_github_url;
+        const titleHref = r.url || r.page_url;
         const shortSum = r.summary.length > 340 ? r.summary.slice(0, 340).replace(/\\s+\\S*$/, "") + "..." : r.summary;
 
         const badges = [];
@@ -962,9 +989,12 @@ def render_html(payload: dict[str, Any]) -> str:
         if (r.concept_doi && r.concept_doi !== r.primary_doi) {{
           links.push(`<a href="https://doi.org/${{encodeURIComponent(r.concept_doi)}}">Concept DOI</a>`);
         }}
-        links.push(`<a href="${{esc(r.readme_github_url)}}">README</a>`);
-        links.push(`<a href="${{esc(r.json_github_url)}}">record.json</a>`);
-        if (r.pubs_url) {{
+        links.push(`<a href="${{esc(r.page_url)}}">Details</a>`);
+        links.push(`<a href="${{esc(r.page_json_url)}}">JSON</a>`);
+        if (!DATA.omit_github_links) {{
+          links.push(`<a href="${{esc(r.readme_github_url)}}">GitHub README</a>`);
+        }}
+        if (r.pubs_url && !DATA.omit_github_links) {{
           links.push(`<a href="${{esc(r.pubs_url)}}">pubs (${{esc(r.pubs_status || "tracked")}})</a>`);
         }}
 
@@ -1074,12 +1104,168 @@ def render_html(payload: dict[str, Any]) -> str:
 """
 
 
-def build_site(repo_root: pathlib.Path, output_dir: pathlib.Path) -> dict[str, Any]:
-    """Generate index.html, data.json, pubs.bib, feed.xml, and .nojekyll into output_dir."""
+def build_llms_txt(payload: dict[str, Any]) -> str:
+    """Build a machine-friendly llms.txt summary for agentic LLMs and crawlers."""
+    st = payload["stats"]
+    records = payload["records"]
+    cat_counts = Counter(r["category"] for r in records)
+
+    lines = [
+        "# Research Records — Alexander Richard Towell",
+        "",
+        f"> Public, citable catalog of {st['total']} research publications, preprints, formal proofs, "
+        f"and reproducible archives by Alexander Richard Towell (ORCID: 0000-0001-6443-9897, "
+        f"Southern Illinois University Edwardsville). Updated {payload['generated_at']}.",
+        "",
+        "## Machine-Readable Endpoints",
+        "",
+        f"- [Full JSON catalog]({SITE_URL}data.json): all {st['total']} public records with normalized metadata, DOIs, statuses, categories, and BibTeX.",
+        f"- [BibTeX bibliography]({SITE_URL}pubs.bib): ready-to-import BibTeX entries for every public record.",
+        f"- [Atom feed]({SITE_URL}feed.xml): Atom 1.0 feed ordered newest-first.",
+        f"- [Searchable web UI]({SITE_URL}): instant search and faceted filtering (supports `?q=...&cat=...&status=...&year=...`).",
+        f"- Per-record static pages & JSON: `{SITE_URL}records/<id>/` and `{SITE_URL}records/<id>/record.json`.",
+        "",
+        "## Summary Statistics",
+        "",
+        f"- Public records: {st['total']}",
+        f"- With persistent DOI: {st['with_doi']}",
+        f"- Peer-reviewed / in press: {st['peer_reviewed']}",
+        f"- Machine-checked formal proofs (Lean 4): {st['formal_verified']}",
+        "",
+        "## Citation and Verification Semantics",
+        "",
+        "- Cite the exact **version DOI** (`version_doi`) for specific archived snapshots; use `concept_doi` for evolving version families.",
+        "- A Zenodo DOI identifies a durable archived snapshot; it does NOT imply external peer review, mathematical correctness, or novelty.",
+        "- Check `peer_reviewed` (boolean), `formal_verified` (boolean), `status_code`, and `limitations` in each `record.json` to distinguish written proofs, formal kernel proofs, finite computation, AI review, and peer-reviewed publication.",
+        "- Records marked `visibility: anonymous | private | unlisted` or `pages_publish: false` are excluded from this public site.",
+        "",
+        "## Categories",
+        "",
+    ]
+    for cat_name, count in cat_counts.most_common():
+        lines.append(f"- {cat_name}: {count}")
+
+    lines.extend(["", "## Recent Public Records", ""])
+    for rec in records[:25]:
+        doi_part = f" (DOI: {rec['primary_doi']})" if rec.get("primary_doi") else ""
+        date_part = f" [{rec['date']}]" if rec.get("date") else ""
+        lines.append(f"- [{rec['title']}]({SITE_URL}records/{rec['id']}/){date_part}{doi_part} — {rec['status_label']}")
+
+    return "\n".join(lines) + "\n"
+
+
+def render_detail_html(entry: dict[str, Any], raw: dict[str, Any], *, omit_github_links: bool = False) -> str:
+    """Render a self-contained static HTML detail page for a single public record."""
+    title_esc = html.escape(entry["title"])
+    authors_str = ", ".join(
+        f"{html.escape(a['name'])} (ORCID {html.escape(a['orcid'])})" if a.get("orcid") else html.escape(a["name"])
+        for a in entry["authors"]
+    )
+    meta_bits = [f"<strong>Authors:</strong> {authors_str}"]
+    if entry.get("date"):
+        meta_bits.append(f"<strong>Date:</strong> {html.escape(entry['date'])}")
+    if entry.get("version"):
+        meta_bits.append(f"<strong>Version:</strong> {html.escape(entry['version'])}")
+    meta_bits.append(f"<strong>Status:</strong> {html.escape(entry['status_label'])}")
+    meta_bits.append(f"<strong>Category:</strong> {html.escape(entry['category'])}")
+    if entry.get("venue"):
+        meta_bits.append(f"<strong>Venue:</strong> {html.escape(entry['venue'])}")
+    if entry.get("primary_doi"):
+        doi_e = html.escape(entry["primary_doi"])
+        meta_bits.append(f'<strong>DOI:</strong> <a href="https://doi.org/{doi_e}">{doi_e}</a>')
+    if entry.get("concept_doi") and entry.get("concept_doi") != entry.get("primary_doi"):
+        cdoi_e = html.escape(entry["concept_doi"])
+        meta_bits.append(f'<strong>Concept DOI:</strong> <a href="https://doi.org/{cdoi_e}">{cdoi_e}</a>')
+
+    links = ['<a href="../../">&larr; All Research Records</a>', '<a href="record.json">Raw record.json</a>']
+    if entry.get("url"):
+        links.append(f'<a href="{html.escape(entry["url"])}">Primary Archive / Publication</a>')
+    if not omit_github_links:
+        links.append(f'<a href="{html.escape(entry["readme_github_url"])}">GitHub README</a>')
+        if entry.get("pubs_url"):
+            links.append(f'<a href="{html.escape(entry["pubs_url"])}">pubs tracker</a>')
+
+    extra_sections: list[str] = []
+    if entry.get("consolidated_dois"):
+        items = "".join(
+            f'<li><a href="https://doi.org/{html.escape(x["doi"])}">{html.escape(x["doi"])}</a>'
+            f' ({html.escape(x["date"])}): {html.escape(x["title"])}</li>'
+            for x in entry["consolidated_dois"]
+        )
+        extra_sections.append(f"<h2>Consolidated Zenodo Deposits</h2><ul>{items}</ul>")
+
+    if entry.get("companion_dois"):
+        items = "".join(
+            f'<li><a href="https://doi.org/{html.escape(x["doi"])}">{html.escape(x["doi"])}</a>'
+            f' ({html.escape(x["date"])}): {html.escape(x["title"])}</li>'
+            for x in entry["companion_dois"]
+        )
+        extra_sections.append(f"<h2>Companion Archives</h2><ul>{items}</ul>")
+
+    lims = raw.get("limitations")
+    if isinstance(lims, list) and lims:
+        items = "".join(f"<li>{html.escape(str(x))}</li>" for x in lims)
+        extra_sections.append(f"<h2>Scope and Limitations</h2><ul>{items}</ul>")
+
+    if entry.get("keywords"):
+        kws = " ".join(f'<span class="kw">#{html.escape(k)}</span>' for k in entry["keywords"])
+        extra_sections.append(f"<h2>Keywords</h2><p>{kws}</p>")
+
+    bib_esc = html.escape(entry["bibtex"])
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title_esc} — Research Records</title>
+  <meta name="description" content="{html.escape(entry['summary'][:240])}">
+  <style>
+    :root {{ --bg:#fafafa; --surface:#fff; --surface-2:#f3f4f6; --border:#e2e8f0; --text:#111827; --muted:#4b5563; --accent:#1d4ed8; }}
+    @media (prefers-color-scheme: dark) {{
+      :root {{ --bg:#0b0f17; --surface:#111827; --surface-2:#1f2937; --border:#263244; --text:#f3f4f6; --muted:#9ca3af; --accent:#60a5fa; }}
+    }}
+    body {{ margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }}
+    a {{ color:var(--accent); text-decoration:none; }} a:hover {{ text-decoration:underline; }}
+    .wrap {{ max-width:860px; margin:0 auto; padding:28px 20px 56px; }}
+    .nav {{ display:flex; flex-wrap:wrap; gap:12px; font-size:0.9rem; margin-bottom:20px; }}
+    article {{ background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:24px; }}
+    h1 {{ margin:0 0 12px; font-size:1.55rem; line-height:1.3; }}
+    h2 {{ margin:22px 0 8px; font-size:1.05rem; }}
+    ul.meta {{ list-style:none; padding:0; margin:0 0 16px; display:flex; flex-direction:column; gap:4px; font-size:0.92rem; color:var(--muted); }}
+    pre {{ background:var(--surface-2); padding:12px; border-radius:8px; overflow-x:auto; font-size:0.82rem; }}
+    .kw {{ display:inline-block; font-size:0.78rem; padding:2px 7px; margin:2px 4px 2px 0; border-radius:5px; background:var(--surface-2); color:var(--muted); }}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">{" &middot; ".join(links)}</nav>
+    <article>
+      <h1>{title_esc}</h1>
+      <ul class="meta">{"".join(f"<li>{b}</li>" for b in meta_bits)}</ul>
+      <h2>Summary</h2>
+      <p>{html.escape(entry["summary"])}</p>
+      {"".join(extra_sections)}
+      <h2>BibTeX</h2>
+      <pre>{bib_esc}</pre>
+    </article>
+  </div>
+</body>
+</html>
+"""
+
+
+def build_site(
+    repo_root: pathlib.Path,
+    output_dir: pathlib.Path,
+    *,
+    omit_github_links: bool = False,
+) -> dict[str, Any]:
+    """Generate index.html, data.json, pubs.bib, feed.xml, llms.txt, and per-record pages into output_dir."""
     catalog_path = repo_root / "catalog.json"
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
 
     records: list[dict[str, Any]] = []
+    public_raw_by_id: dict[str, dict[str, Any]] = {}
     seen_ids: set[str] = set()
     for cat_entry in catalog["records"]:
         rid = str(cat_entry["id"])
@@ -1090,7 +1276,10 @@ def build_site(repo_root: pathlib.Path, output_dir: pathlib.Path) -> dict[str, A
         raw = json.loads(meta_path.read_text(encoding="utf-8"))
         if str(raw.get("id")) != rid:
             raise ValueError(f"Record ID mismatch in {meta_path}: {raw.get('id')} != {rid}")
+        if not is_pages_public(cat_entry, raw):
+            continue
         records.append(normalize_record(cat_entry, raw))
+        public_raw_by_id[rid] = raw
 
     # Sort default order newest-first, then title A-Z
     records.sort(key=lambda r: (r.get("date") or "0000-00-00", r["title"]), reverse=True)
@@ -1107,14 +1296,35 @@ def build_site(repo_root: pathlib.Path, output_dir: pathlib.Path) -> dict[str, A
         "title": catalog.get("title", "Research records"),
         "author_orcid": catalog.get("author_orcid", "0000-0001-6443-9897"),
         "generated_at": generated_at,
+        "omit_github_links": omit_github_links,
         "stats": stats,
         "records": records,
     }
 
     output_dir.mkdir(parents=True, exist_ok=True)
+    # Clean stale per-record outputs so newly hidden/anonymous records never linger
+    records_out = output_dir / "records"
+    if records_out.exists():
+        shutil.rmtree(records_out)
+    records_out.mkdir(parents=True, exist_ok=True)
+
+    for rec in records:
+        rid = rec["id"]
+        rdir = records_out / rid
+        rdir.mkdir(parents=True, exist_ok=True)
+        (rdir / "record.json").write_text(
+            json.dumps(public_raw_by_id[rid], indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+        (rdir / "index.html").write_text(
+            render_detail_html(rec, public_raw_by_id[rid], omit_github_links=omit_github_links),
+            encoding="utf-8",
+        )
+
     (output_dir / "data.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (output_dir / "pubs.bib").write_text("\n\n".join(r["bibtex"] for r in records) + "\n", encoding="utf-8")
     (output_dir / "feed.xml").write_text(build_atom_feed(records, generated_at), encoding="utf-8")
+    (output_dir / "llms.txt").write_text(build_llms_txt(payload), encoding="utf-8")
     (output_dir / "index.html").write_text(render_html(payload), encoding="utf-8")
     (output_dir / ".nojekyll").write_text("", encoding="utf-8")
     return payload
@@ -1124,11 +1334,21 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build static GitHub Pages site from research-records.")
     parser.add_argument("--repo-root", type=pathlib.Path, default=pathlib.Path(__file__).resolve().parent.parent)
     parser.add_argument("--output", type=pathlib.Path, default=pathlib.Path("site"))
+    parser.add_argument(
+        "--omit-github-links",
+        action="store_true",
+        default=os.environ.get("PRIVATE_REPO", "").lower() in ("1", "true", "yes"),
+        help="Omit links to the GitHub repository (for private-repo + public-Pages setups).",
+    )
     args = parser.parse_args(argv)
-    payload = build_site(args.repo_root.resolve(), args.output.resolve())
+    payload = build_site(
+        args.repo_root.resolve(),
+        args.output.resolve(),
+        omit_github_links=args.omit_github_links,
+    )
     st = payload["stats"]
     print(
-        f"Built site in {args.output}: {st['total']} records "
+        f"Built site in {args.output}: {st['total']} public records "
         f"({st['with_doi']} DOI, {st['peer_reviewed']} peer-reviewed/in-press, {st['formal_verified']} Lean-verified)"
     )
     return 0

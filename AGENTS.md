@@ -30,3 +30,26 @@ workspace or research queue for its source projects.
   hashes, and inspect the diff. For new software, add meaningful unit and
   integration tests. Run the relevant source checks before first archival
   publication; state exactly what those checks establish.
+
+## Searchable GitHub Pages catalog, visibility, and auto-sync
+
+- Pushing to `main` runs `.github/workflows/pages.yml`, which executes `make test`
+  and `scripts/build_site.py` to publish the searchable static catalog at
+  `https://queelius.github.io/research-records/` (`data.json`, `pubs.bib`,
+  `feed.xml`, `llms.txt`, and per-record pages `records/<id>/`).
+- **Visibility gating (`visibility` / `pages_publish`):** Records default to
+  `"visibility": "public"`. Setting `"visibility": "anonymous"`, `"private"`,
+  `"unlisted"`, `"hidden"`, `"draft"`, `"anonymous": true`, or
+  `"pages_publish": false` in either `record.json` or `catalog.json` excludes
+  the record from all generated GitHub Pages artifacts (HTML, JSON, BibTeX,
+  Atom, `llms.txt`, and `site/records/`). Never commit truly private or
+  double-blind material while the repository itself is public; keep those in
+  private owning repos or `../pubs`. If the repository is made private (GitHub
+  Pro), the workflow automatically sets `PRIVATE_REPO=true` and omits GitHub
+  repository links from public Pages.
+- **Makefile & systemd user timer:** Run `make test` before committing, `make build`
+  or `make serve` to preview `site/` locally, `make sync-dry` / `make sync` for
+  validated pull-rebase + commit + push, and `make start` / `make stop` /
+  `make status` / `make logs` / `make restart` (`SYNC_INTERVAL=1h` default) to
+  manage the `research-records-sync.timer` systemd user unit. Do WIP edits on a
+  separate branch or commit atomically so the timer does not pick up partial work.
