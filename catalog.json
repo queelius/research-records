@@ -546,7 +546,12 @@
       "id": "correlated-code-judges-peer-prediction",
       "metadata": "records/correlated-code-judges-peer-prediction/record.json",
       "readme": "records/correlated-code-judges-peer-prediction/README.md"
+    },
+    {
+      "id": "mo-68365-branden-interlacing-formalization",
+      "metadata": "records/mo-68365-branden-interlacing-formalization/record.json",
+      "readme": "records/mo-68365-branden-interlacing-formalization/README.md"
     }
   ],
-  "updated_at": "2026-12-06T17:00:46.572121+00:00"
+  "updated_at": "2026-12-06T21:34:33.835159+00:00"
 }

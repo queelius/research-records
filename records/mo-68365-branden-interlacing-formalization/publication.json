@@ -1,0 +1,30 @@
+{
+  "record_id": 24907430,
+  "version_doi": "10.5281/zenodo.24907430",
+  "concept_doi": "10.5281/zenodo.24907429",
+  "url": "https://zenodo.org/records/24907430",
+  "published_at": "2026-12-06T21:34:33.835159+00:00",
+  "files": [
+    {
+      "filename": "CITATION.cff",
+      "bytes": 778,
+      "sha256": "eac1196abeb1e942a415c5e427b61e5147468f8e54c17e09ec249d173c5ffc80",
+      "download_url": "https://zenodo.org/api/records/24907430/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 5005,
+      "sha256": "6d7507de0c57014885a89fd97f339204055b0c2540d949ea1db37ce9218f62f6",
+      "download_url": "https://zenodo.org/api/records/24907430/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "mo-68365-branden-lean4-v1.0.0.zip",
+      "bytes": 63851,
+      "sha256": "3f30a281026d691c5975d217d4c3b4bffcfbcec5280fd4276f870ed89918655d",
+      "download_url": "https://zenodo.org/api/records/24907430/files/mo-68365-branden-lean4-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ]
+}
