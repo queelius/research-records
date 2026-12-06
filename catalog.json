@@ -222,6 +222,12 @@
       "id": "oeis-a135064-a5-quintic-lucas-formalization",
       "metadata": "records/oeis-a135064-a5-quintic-lucas-formalization/record.json",
       "readme": "records/oeis-a135064-a5-quintic-lucas-formalization/README.md"
+    },
+    {
+      "id": "oeis-a290653-tutte-triangle-dissection-formalization",
+      "metadata": "records/oeis-a290653-tutte-triangle-dissection-formalization/record.json",
+      "readme": "records/oeis-a290653-tutte-triangle-dissection-formalization/README.md"
     }
-  ]
+  ],
+  "updated_at": "2026-12-06T05:02:46.101808+00:00"
 }

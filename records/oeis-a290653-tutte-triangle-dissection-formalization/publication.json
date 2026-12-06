@@ -1,0 +1,34 @@
+{
+  "record_id": 24885920,
+  "version_doi": "10.5281/zenodo.24885920",
+  "concept_doi": "10.5281/zenodo.24885919",
+  "url": "https://zenodo.org/records/24885920",
+  "published_at": "2026-12-06T05:02:44.263028+00:00",
+  "verified_at": "2026-12-06T05:02:46.101808+00:00",
+  "proof_sha256": "ef3f5f7c6c7b0b309f037282736a848375777c7f5ff20898d581b74030431d0c",
+  "statement_sha256": "d8e6d542be9fef4e8e4e08cbb102158729cee1393c52048b7604caa36a031415",
+  "generator_sha256": "c4eb4c584b61401c34c49ac860b11d341695ed4afdf6153df59ab6fb88770852",
+  "artifacts": [
+    {
+      "filename": "README.md",
+      "bytes": 5690,
+      "sha256": "caae4ba79ede2270bc7bee17d257675192078f950d7947f1e108380db8bb4b36",
+      "download_url": "https://zenodo.org/api/records/24885920/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 703,
+      "sha256": "c7c285162e4721070447175fb45762d5a26613f717d09024c2dd63c7092bc676",
+      "download_url": "https://zenodo.org/api/records/24885920/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "oeis-a290653-tutte-triangle-dissection-formalization-v1.0.0.zip",
+      "bytes": 84347,
+      "sha256": "3b7437d49386646a68be1da8be90a7afc7ab4d37a37c506fca367fb90baadb0f",
+      "download_url": "https://zenodo.org/api/records/24885920/files/oeis-a290653-tutte-triangle-dissection-formalization-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ]
+}

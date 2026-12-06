@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "id": "oeis-a290653-tutte-triangle-dissection-formalization",
+  "title": "Lean 4 Formalization of OEIS A290653: Tutte's 1948 Conjecture on the Smallest Perfect Equilateral Triangle Dissection",
+  "contribution_type": "formalization of known published theorem",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "473b6e61e480d76c99ca5dd1234e600a6001555f",
+    "record_path": "proofs/oeis-a290653.lean",
+    "source_commit_scope": "Archived Lean 4.33.1 proof, C++ witness generator, and ledger entry matching PR #203778 on lefttosolve2/open-math-agents."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/oeis-a290653-tutte-triangle-dissection-formalization",
+  "claim": "Self-contained Lean 4.33.1 formalization of the theorem recorded at OEIS A290653 (conjectured by W. T. Tutte in 1948; proved computationally by A. Dr\u00e1pal and C. H\u00e4m\u00e4l\u00e4inen in 2010, arXiv:0910.5199): IsLeast {n : \u2115 | 2 \u2264 n \u2227 HasPerfectDissection n} 15. Formalizes a known published theorem; no new mathematical theorem, upstream PR merge, or independent human peer review is claimed.",
+  "scope": {
+    "target_id": "oeis-a290653",
+    "target_declaration": "OMA.S_oeis_a290653.main",
+    "proof_lines": 6954,
+    "proof_bytes": 396187,
+    "proof_sha256": "ef3f5f7c6c7b0b309f037282736a848375777c7f5ff20898d581b74030431d0c",
+    "statement_sha256": "d8e6d542be9fef4e8e4e08cbb102158729cee1393c52048b7604caa36a031415",
+    "generator_sha256": "c4eb4c584b61401c34c49ac860b11d341695ed4afdf6153df59ab6fb88770852",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_commit": "e7bdcd3e5c1819c1b3116eb37a4a7188e0cf783b",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/203778",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial proof architecture design, C++ linear-combination witness generator development, Lean 4 formalization, official checker replay and negative controls on SIUE cn19, PR submission, and archive preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "Original conjecture: W. T. Tutte, Proc. Cambridge Philos. Soc. 44 (1948), 463-482. Original computational proof: A. Dr\u00e1pal & C. H\u00e4m\u00e4l\u00e4inen, Discrete Appl. Math. 158 (2010), 1479-1495 (arXiv:0910.5199). OEIS entry: A290653. Upstream Lean statement statements/oeis-a290653.lean: @Robertboy18; existence witness adapted from @HainanZhao and upstream reductions/oeis-a290653.R1.lean in lefttosolve2/open-math-agents (Apache-2.0).",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Formalizes a known published theorem (Tutte 1948; Dr\u00e1pal & H\u00e4m\u00e4l\u00e4inen 2010) rather than an open conjecture.",
+    "Upstream PR #203778 was open and queued at archive time; upstream merge is not claimed by this archive.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay; rebuilding Mathlib from source was not tested.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24885920",
+    "concept_doi": "10.5281/zenodo.24885919",
+    "record_id": 24885920,
+    "url": "https://zenodo.org/records/24885920",
+    "publication_date": "2026-12-06",
+    "published_at": "2026-12-06T05:02:44.263028+00:00",
+    "verified_at": "2026-12-06T05:02:46.101808+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "README.md",
+      "bytes": 5690,
+      "sha256": "caae4ba79ede2270bc7bee17d257675192078f950d7947f1e108380db8bb4b36",
+      "download_url": "https://zenodo.org/api/records/24885920/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 703,
+      "sha256": "c7c285162e4721070447175fb45762d5a26613f717d09024c2dd63c7092bc676",
+      "download_url": "https://zenodo.org/api/records/24885920/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "oeis-a290653-tutte-triangle-dissection-formalization-v1.0.0.zip",
+      "bytes": 84347,
+      "sha256": "3b7437d49386646a68be1da8be90a7afc7ab4d37a37c506fca367fb90baadb0f",
+      "download_url": "https://zenodo.org/api/records/24885920/files/oeis-a290653-tutte-triangle-dissection-formalization-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "open_math_agents_rev": "e7bdcd3e5c1819c1b3116eb37a4a7188e0cf783b",
+    "replay_job": "j-dc4d4e2a",
+    "negative_controls_job": "j-17b8e135",
+    "replay_node": "siue-cn19-7288",
+    "verdict": "accepted",
+    "compile_time_sec": 524,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "negative_controls": [
+      "sorry injection into OMA.solution (rejected by tools/lint.py)",
+      "corrupted wit6 witness coefficient -1 -> 1 (rejected by Lean kernel decide)",
+      "mutated target statement 15 -> 14 (rejected by tools/lint.py)"
+    ],
+    "public_downloads_match": true,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false
+  },
+  "public_disclosures": {
+    "github_pr_opened_at": "2026-12-06T04:57:46Z",
+    "github_pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/203778",
+    "ledger_archive_commit": "https://github.com/queelius/lefttosolve-ledger/commit/473b6e61e480d76c99ca5dd1234e600a6001555f",
+    "zenodo_published_at": "2026-12-06T05:02:44.263028+00:00",
+    "zenodo_publication_date": "2026-12-06"
+  },
+  "history": [
+    {
+      "at": "2026-12-06T04:55:38Z",
+      "event": "Passed official tools/lint.py + tools/check.sh on SIUE cn19 (job j-dc4d4e2a, 524s, axioms [propext, Classical.choice, Quot.sound])."
+    },
+    {
+      "at": "2026-12-06T04:57:46Z",
+      "event": "Opened clean 1-commit PR #203778 on lefttosolve2/open-math-agents and archived proof + C++ witness generator in queelius/lefttosolve-ledger (473b6e6)."
+    },
+    {
+      "at": "2026-12-06T05:02:44.263028+00:00",
+      "event": "Published self-contained v1.0.0 archive on Zenodo after 3 negative controls (job j-17b8e135); all public downloads byte-verified.",
+      "version_doi": "10.5281/zenodo.24885920",
+      "concept_doi": "10.5281/zenodo.24885919"
+    }
+  ]
+}
