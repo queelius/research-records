@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "nih-open-access-hybrid-licensing",
+  "title": "Hybrid open access after the NIH ended its publication embargo",
+  "contribution_type": "empirical bibliometric comparison with held-out journals",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claim": "In 75 held-out subscription journals, the hybrid access gap for US-affiliated NIH-tagged articles widened by 13.92 percentage points in July–December 2025 relative to the 2023–2024 baseline. The corresponding adjusted Crossref licensing change was 13.78 points in 73 eligible journals over July 2025–June 2026 versus 2024.",
+  "predecessor_credit": [
+    {
+      "description": "Haining Wang, matched analysis of release timing in PubMed Central.",
+      "url": "https://arxiv.org/abs/2609.14842v2"
+    },
+    {
+      "description": "Huebinger, Hertz, and Coute, model of potential APC costs.",
+      "url": "https://doi.org/10.1001/jamainternmed.2026.3463"
+    },
+    {
+      "description": "ScholCommLab publisher price dataset.",
+      "url": "https://doi.org/10.7910/DVN/AZ985C"
+    }
+  ],
+  "source": {
+    "owning_project": "discovery",
+    "canonical_public_source": "https://zenodo.org/api/records/24706757/files/nih-open-access-reproducibility.zip/content",
+    "source_git_commit": null,
+    "source_identity_note": "The release ZIP and its internal input manifest identify the source bytes."
+  },
+  "verification": {
+    "archive_original_pins": 8,
+    "display_tables_byte_identical": 17,
+    "figure_files_byte_identical": 6,
+    "extracted_archive_tests": 28,
+    "public_files_verified": 6,
+    "public_receipt": "publication.json"
+  },
+  "limitations": [
+    "The study measures bibliographic funding and licensing markers, with incomplete funding identification.",
+    "Journal publisher and metadata practices can cross the holdout split.",
+    "The comparison uses publication cohorts. The policy applies by acceptance date.",
+    "Article-level payments, payer identity and release dates in PubMed Central were unobserved."
+  ],
+  "publication": {
+    "state": "published",
+    "archive_publication_date": "2026-12-01",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24706757",
+    "concept_doi": "10.5281/zenodo.24706756",
+    "zenodo_record": "https://zenodo.org/records/24706757",
+    "public_downloads_verified": true,
+    "human_peer_review": false
+  },
+  "public_disclosure": {
+    "date": "2026-12-01",
+    "url": "https://doi.org/10.5281/zenodo.24706757",
+    "scope": "Zenodo release of the preprint, supplement, and reproducibility files."
+  },
+  "license": {
+    "original_data_and_numerical_summaries": "CC0-1.0",
+    "original_code": "MIT",
+    "manuscript_and_figures": "Copyright Alexander Richard Towell"
+  },
+  "ai_assistance": "Substantial Antigravity/Gemini and OpenAI Codex assistance in design, data acquisition, code, simulation, verification, figures and writing.",
+  "artifacts": [
+    {
+      "filename": "nih-open-access-reproducibility.zip",
+      "bytes": 11244828,
+      "sha256": "25a881300d3bb092973fa773140982129f051f40e7d4906dcb555691c36dbca4",
+      "url": "https://zenodo.org/api/records/24706757/files/nih-open-access-reproducibility.zip/content"
+    },
+    {
+      "filename": "hybrid-open-access-after-the-nih-embargo.pdf",
+      "bytes": 346761,
+      "sha256": "31791dcb7078a20ae6403377f0ca4fffc88b67eeb2c4b4977dcbaf7f249a3c57",
+      "url": "https://zenodo.org/api/records/24706757/files/hybrid-open-access-after-the-nih-embargo.pdf/content"
+    },
+    {
+      "filename": "supplementary-information.pdf",
+      "bytes": 288738,
+      "sha256": "5342cb711b7cfd73f5bdeecfedfbcc1de784db0fae621be650aa9a38837397ed",
+      "url": "https://zenodo.org/api/records/24706757/files/supplementary-information.pdf/content"
+    },
+    {
+      "filename": "RIGHTS.md",
+      "bytes": 1825,
+      "sha256": "fc9a5f6d7c0f4cd21b13b6c45d81ec7cf7b662cba89d1cc2c0f5e94a03c4ca00",
+      "url": "https://zenodo.org/api/records/24706757/files/RIGHTS.md/content"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 657,
+      "sha256": "3862ea402577dfab418764579ba3759b28316804612523664b90b774266e07b4",
+      "url": "https://zenodo.org/api/records/24706757/files/CITATION.cff/content"
+    },
+    {
+      "filename": "verification.json",
+      "bytes": 1350,
+      "sha256": "9bdc8ba8e1129ef357658e7bc71c09995ce8678d30130a0a5e8c492eaec17eab",
+      "url": "https://zenodo.org/api/records/24706757/files/verification.json/content"
+    }
+  ]
+}

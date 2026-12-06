@@ -1,0 +1,46 @@
+{
+  "version_doi": "10.5281/zenodo.24706757",
+  "zenodo_record": "https://zenodo.org/records/24706757",
+  "concept_doi": "10.5281/zenodo.24706756",
+  "date": "2026-12-01",
+  "version": "1.0.0",
+  "verified_at": "2026-12-01T05:08:09.105684+00:00",
+  "public_files": [
+    {
+      "filename": "nih-open-access-reproducibility.zip",
+      "bytes": 11244828,
+      "sha256": "25a881300d3bb092973fa773140982129f051f40e7d4906dcb555691c36dbca4",
+      "url": "https://zenodo.org/api/records/24706757/files/nih-open-access-reproducibility.zip/content"
+    },
+    {
+      "filename": "hybrid-open-access-after-the-nih-embargo.pdf",
+      "bytes": 346761,
+      "sha256": "31791dcb7078a20ae6403377f0ca4fffc88b67eeb2c4b4977dcbaf7f249a3c57",
+      "url": "https://zenodo.org/api/records/24706757/files/hybrid-open-access-after-the-nih-embargo.pdf/content"
+    },
+    {
+      "filename": "supplementary-information.pdf",
+      "bytes": 288738,
+      "sha256": "5342cb711b7cfd73f5bdeecfedfbcc1de784db0fae621be650aa9a38837397ed",
+      "url": "https://zenodo.org/api/records/24706757/files/supplementary-information.pdf/content"
+    },
+    {
+      "filename": "RIGHTS.md",
+      "bytes": 1825,
+      "sha256": "fc9a5f6d7c0f4cd21b13b6c45d81ec7cf7b662cba89d1cc2c0f5e94a03c4ca00",
+      "url": "https://zenodo.org/api/records/24706757/files/RIGHTS.md/content"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 657,
+      "sha256": "3862ea402577dfab418764579ba3759b28316804612523664b90b774266e07b4",
+      "url": "https://zenodo.org/api/records/24706757/files/CITATION.cff/content"
+    },
+    {
+      "filename": "verification.json",
+      "bytes": 1350,
+      "sha256": "9bdc8ba8e1129ef357658e7bc71c09995ce8678d30130a0a5e8c492eaec17eab",
+      "url": "https://zenodo.org/api/records/24706757/files/verification.json/content"
+    }
+  ]
+}

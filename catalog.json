@@ -9,6 +9,11 @@
       "readme": "records/canonical-prefix/README.md"
     },
     {
+      "id": "nih-open-access-hybrid-licensing",
+      "metadata": "records/nih-open-access-hybrid-licensing/record.json",
+      "readme": "records/nih-open-access-hybrid-licensing/README.md"
+    },
+    {
       "id": "pequalnp-contributions",
       "metadata": "records/pequalnp-contributions/record.json",
       "readme": "records/pequalnp-contributions/README.md"
