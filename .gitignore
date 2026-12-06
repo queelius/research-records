@@ -1,6 +1,8 @@
 .staging/
 .venv/
 __pycache__/
+.coverage
+site/
 .zenodo.toml
 .env
 .env.*
