@@ -1,0 +1,40 @@
+{
+  "id": 24898968,
+  "doi": "10.5281/zenodo.24898968",
+  "conceptdoi": "10.5281/zenodo.24898967",
+  "created": "2026-12-06T16:58:47.420976+00:00",
+  "publication_date": "2026-12-06",
+  "verified_utc": "2026-12-06T16:58:54.164188+00:00",
+  "files": [
+    {
+      "filename": "README.md",
+      "url": "https://zenodo.org/api/records/24898968/files/README.md/content",
+      "sha256": "bd98925ad84d70f63ef0ae6e6b01f6d569a9e1ddc851c49c06b4abc5681bdc08",
+      "bytes": 1569
+    },
+    {
+      "filename": "SHA256SUMS",
+      "url": "https://zenodo.org/api/records/24898968/files/SHA256SUMS/content",
+      "sha256": "81622e329194e6cb9c3e7eae2fbbe2d437aa952a589e4cc44abb9ce9c9d13298",
+      "bytes": 360
+    },
+    {
+      "filename": "correlated-code-judges-peer-prediction.pdf",
+      "url": "https://zenodo.org/api/records/24898968/files/correlated-code-judges-peer-prediction.pdf/content",
+      "sha256": "0000e15e7628a580d7e7c72b8fc0db0760d620756d7c3eac2d56da0c14be8dd9",
+      "bytes": 252243
+    },
+    {
+      "filename": "paper2-evidence-json.zip",
+      "url": "https://zenodo.org/api/records/24898968/files/paper2-evidence-json.zip/content",
+      "sha256": "c883f886a9b7ae123da885b48ba753066ae2f4542df7afd27db26bb44c373bb0",
+      "bytes": 144575
+    },
+    {
+      "filename": "paper2-source.zip",
+      "url": "https://zenodo.org/api/records/24898968/files/paper2-source.zip/content",
+      "sha256": "d3d4473685d86ef09a756d5a7fef37bca487ab390e7318a92cffd3966fed1b70",
+      "bytes": 77647
+    }
+  ]
+}

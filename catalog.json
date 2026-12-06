@@ -537,7 +537,12 @@
       "id": "arxiv-2210-11184-johnson-cr-disproof",
       "metadata": "records/arxiv-2210-11184-johnson-cr-disproof/record.json",
       "readme": "records/arxiv-2210-11184-johnson-cr-disproof/README.md"
+    },
+    {
+      "id": "correlated-code-judges-peer-prediction",
+      "metadata": "records/correlated-code-judges-peer-prediction/record.json",
+      "readme": "records/correlated-code-judges-peer-prediction/README.md"
     }
   ],
-  "updated_at": "2026-12-06T16:40:32.844154+00:00"
+  "updated_at": "2026-12-06T17:00:46.572121+00:00"
 }

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "id": "correlated-code-judges-peer-prediction",
+  "category": "AI, search & systems",
+  "title": "When Better Code Judges Make Worse Decisions: Correlated Errors, Docstring Bias, and Cross-Modal Peer Prediction for Live RL",
+  "contribution_type": "Empirical machine learning workshop paper with reproducible JSON evidence archive",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claims": [
+    {
+      "id": "correlated-code-judge-collapse",
+      "statement": "On naturally occurring Tier-0B stealth bugs harvested from official Google Research MBPP (2,446 real generations across 160 tasks), native chat prompting drives Qwen2.5-7B-Instruct vs. Phi-4-14B error correlation to +0.774, collapsing a three-family open-weight panel (with Llama-3.1-8B-Instruct) to 1.25 Kish effective votes.",
+      "status": "empirical_gpu_experiment"
+    },
+    {
+      "id": "identical-body-causal-docstring-bias",
+      "statement": "Holding the executable Python body strictly identical and toggling only an authoritative docstring shifts Qwen2.5-7B-Instruct chat by +4.88 log-odds on structured stealth bugs (+1.56 on natural MBPP stealth bugs) while lowering its score on clean correct code (-1.72); K=4 Multi-Null Peer Prediction removes 85% to 95% of mean within-body docstring bias.",
+      "status": "empirical_gpu_experiment"
+    },
+    {
+      "id": "mixed-format-and-minimax-adapt-pp",
+      "statement": "Exhaustive 2^3 mixed-format judge panels cut Qwen-Phi error correlation by -0.091 to -0.098 at zero extra model calls, and calibration-adaptive K=4 Multi-Null Peer Prediction achieves the best worst-case Best-of-8 gold pass rate across reversed, balanced, and confounded style regimes (86.7% min / 90.6% mean controlled; 76.4% min / 80.7% mean official MBPP).",
+      "status": "empirical_gpu_experiment"
+    },
+    {
+      "id": "live-mbpp-grpo-multiseed-and-docprime",
+      "statement": "Across 3 independent seeds of live low-KL GRPO (beta=0.001, 60 train / 40 unseen official MBPP tasks), optimizing partial tests alone degrades unseen greedy below base (39.2 +/- 3.3% vs. 43.3 +/- 0.8%), whereas strictly train-only cross-modal K=4 Peer Prediction leads unseen sampled (46.0 +/- 2.3%) and greedy (49.2 +/- 2.2%) accuracy and cuts 2% regret-CUSUM alarms on 3/3 seeds (22.8 +/- 2.7% vs. 38.8 +/- 4.1% raw Qwen2.5-7B), extending to a self-rollout docstring-primed policy (50.0% vs. 42.5% unseen greedy, 10.0% vs. 26.5% alarms).",
+      "status": "empirical_gpu_experiment"
+    }
+  ],
+  "sources": {
+    "owning_project": "big-probs",
+    "repository_url": "https://github.com/queelius/big-probs",
+    "source_git_commit": "dfac17a71d4e7a6bc155c9fc64640c7be336ce09",
+    "source_access": "Public GitHub repository (queelius/big-probs) with audited JSON summaries, preregistrations, unit tests, and LaTeX paper source.",
+    "archived_files": [
+      {
+        "filename": "README.md",
+        "url": "https://zenodo.org/api/records/24898968/files/README.md/content",
+        "sha256": "bd98925ad84d70f63ef0ae6e6b01f6d569a9e1ddc851c49c06b4abc5681bdc08",
+        "bytes": 1569
+      },
+      {
+        "filename": "SHA256SUMS",
+        "url": "https://zenodo.org/api/records/24898968/files/SHA256SUMS/content",
+        "sha256": "81622e329194e6cb9c3e7eae2fbbe2d437aa952a589e4cc44abb9ce9c9d13298",
+        "bytes": 360
+      },
+      {
+        "filename": "correlated-code-judges-peer-prediction.pdf",
+        "url": "https://zenodo.org/api/records/24898968/files/correlated-code-judges-peer-prediction.pdf/content",
+        "sha256": "0000e15e7628a580d7e7c72b8fc0db0760d620756d7c3eac2d56da0c14be8dd9",
+        "bytes": 252243
+      },
+      {
+        "filename": "paper2-evidence-json.zip",
+        "url": "https://zenodo.org/api/records/24898968/files/paper2-evidence-json.zip/content",
+        "sha256": "c883f886a9b7ae123da885b48ba753066ae2f4542df7afd27db26bb44c373bb0",
+        "bytes": 144575
+      },
+      {
+        "filename": "paper2-source.zip",
+        "url": "https://zenodo.org/api/records/24898968/files/paper2-source.zip/content",
+        "sha256": "d3d4473685d86ef09a756d5a7fef37bca487ab390e7318a92cffd3966fed1b70",
+        "bytes": 77647
+      }
+    ]
+  },
+  "verification": {
+    "source_rebuild": "LaTeX main.tex compiled via latexmk -pdf with programmatic matplotlib vector figures from audited JSONs (EXP-013 through EXP-035); exact 4-page main body + References + Appendix visually verified with zero overfull hboxes.",
+    "public_downloads_sha256_verified": 5,
+    "receipt": "publication.json"
+  },
+  "publication": {
+    "state": "public_preprint_downloads_verified",
+    "version": "1.0.0",
+    "concept_doi": "10.5281/zenodo.24898967",
+    "version_doi": "10.5281/zenodo.24898968",
+    "publication_date": "2026-12-06",
+    "url": "https://zenodo.org/records/24898968"
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-06",
+      "observed_at": "2026-12-06T16:58:54.164188+00:00",
+      "url": "https://zenodo.org/records/24898968",
+      "scope": "First public Zenodo archival deposit of Paper 2 (EXP-013 through EXP-035, pinned to queelius/big-probs commit dfac17a)."
+    },
+    {
+      "date": "2026-12-06",
+      "observed_at": "2026-12-06T16:57:57+00:00",
+      "url": "https://github.com/queelius/big-probs/tree/dfac17a",
+      "scope": "Public GitHub commit containing compiled 4-page PDF, LaTeX source, and audited JSON logs."
+    }
+  ],
+  "review": {
+    "formal_verification": false,
+    "external_peer_review": "Unconfirmed",
+    "historical_priority": "Unresolved"
+  },
+  "predecessor_credit": "Builds on Kohli (2026), Afrin & Shihab (2026), Coste et al. (2024), Gao et al. (2023), Qiu, Carroll, & Allen (2026), Austin et al. (2021, MBPP), Kish (1965), Page (1954), and Shao et al. (2024, GRPO).",
+  "ai_assistance": "Substantial assistance from Claude and Gemini coding assistants for experiment scaffolding, plotting scripts, and prose editing under the author's direct specification, audit, and verification.",
+  "licenses": {
+    "author_material": "CC BY 4.0",
+    "code_repository": "See https://github.com/queelius/big-probs"
+  },
+  "keywords": [
+    "LLM-as-a-judge",
+    "reward hacking",
+    "correlated errors",
+    "peer prediction",
+    "reinforcement learning for code",
+    "GRPO",
+    "MBPP",
+    "CUSUM spot audits",
+    "docstring bias"
+  ],
+  "limitations": [
+    "Live MBPP GRPO ran at 1.5B policy scale over 60 steps; scaling to 7B+ policies and multi-file repositories remains open.",
+    "Mixed-format decorrelation leaves +0.55 to +0.68 shared pretraining correlation, requiring cross-modal execution signals and Peer Prediction.",
+    "Adaptive Peer Prediction shrinkage uses a 48-item calibration split; under docstring priming, H2 trades higher train-split stealth (21.2%) for +7.5 pp unseen greedy and -16.5 pp audit alarms."
+  ]
+}
