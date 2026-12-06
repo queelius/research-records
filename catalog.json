@@ -212,6 +212,11 @@
       "id": "bayestar-virgo-o4-sky-inflation",
       "metadata": "records/bayestar-virgo-o4-sky-inflation/record.json",
       "readme": "records/bayestar-virgo-o4-sky-inflation/README.md"
+    },
+    {
+      "id": "oeis-a135064-a5-quintic-lucas-formalization",
+      "metadata": "records/oeis-a135064-a5-quintic-lucas-formalization/record.json",
+      "readme": "records/oeis-a135064-a5-quintic-lucas-formalization/README.md"
     }
   ]
 }

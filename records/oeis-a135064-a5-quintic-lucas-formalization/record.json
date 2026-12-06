@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "id": "oeis-a135064-a5-quintic-lucas-formalization",
+  "title": "Lean 4 Formalization of OEIS A135064: Galois Group A_5 for x^5 - 10nx^2 - 24n and the Odd-Indexed Lucas Bisection",
+  "contribution_type": "formalization of known published theorem",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "bfef429",
+    "record_path": "proofs/oeis-a135064.lean",
+    "source_commit_scope": "Archived Lean 4.33.1 proof and ledger entry matching PR #202569 on lefttosolve2/open-math-agents."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/oeis-a135064-a5-quintic-lucas-formalization",
+  "claim": "Self-contained, purely algebraic Lean 4.33.1 formalization of the theorem recorded at OEIS A135064 (originally proved by Siman Wong, Proc. AMS 145 (2017), 3741-3754): for every positive integer n, the quintic x^5 - 10*n*x^2 - 24*n over Q has Galois group isomorphic to A_5 iff n = F_{2k} + F_{2k+2} with k != 1. Formalizes a known published result; no new mathematics, upstream merge, or human peer review claimed.",
+  "scope": {
+    "target_id": "oeis-a135064",
+    "target_declaration": "OMA.S_oeis_a135064.main",
+    "proof_lines": 2488,
+    "proof_bytes": 122252,
+    "proof_sha256": "e1c0289b6c33006e539e83f4491a7a0f55cf004db0874714e6dbba479edb1ddb",
+    "statement_sha256": "93c7de1a87c95b1746808d50c9b0ead897f5a3b0b82a2661235da77dbe939343",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_commit": "de1ff4871f2fe35ca3316b4ea9af0443dbbe97da",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/202569",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial formalization, Groebner normalizer and polynomial-certificate design, Lean 4 proof engineering, verification replay on SIUE cn19, PR submission, and archive preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "Original mathematical theorem: Siman Wong, Proc. Amer. Math. Soc. 145 (2017), 3741-3754 (DOI: 10.1090/proc/13514). OEIS entry: A135064. Lean statement statements/oeis-a135064.lean: @max-otc in lefttosolve2/open-math-agents (Apache-2.0).",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Formalizes a known published theorem (Siman Wong, 2017) rather than an open conjecture.",
+    "Upstream PR #202569 was open and queued at archive time; upstream merge is not claimed by this archive.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay; rebuilding Mathlib from source was not tested.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24884353",
+    "concept_doi": "10.5281/zenodo.24884352",
+    "record_id": 24884353,
+    "url": "https://zenodo.org/records/24884353",
+    "publication_date": "2026-12-06",
+    "published_at": "2026-12-06T03:06:30.833145+00:00",
+    "verified_at": "2026-12-06T03:06:33.182903+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "README.md",
+      "bytes": 4786,
+      "sha256": "ce92f1ae5a13986768dbb73e56f8b6fa43a80f65cc82f51f5fdd59ccde869895",
+      "download_url": "https://zenodo.org/api/records/24884353/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "oeis-a135064-a5-quintic-lucas-formalization-v1.0.0.zip",
+      "bytes": 39020,
+      "sha256": "e5bdef35f3a44b5de3a831014b567a2d293c3922f1717088653eb83d91eba4e0",
+      "download_url": "https://zenodo.org/api/records/24884353/files/oeis-a135064-a5-quintic-lucas-formalization-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 736,
+      "sha256": "eee553828f694478536823a9f93ff7a881eced7295d7a8b1dfded99ac429ac5a",
+      "download_url": "https://zenodo.org/api/records/24884353/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "open_math_agents_rev": "de1ff4871f2fe35ca3316b4ea9af0443dbbe97da",
+    "replay_job": "j-5c851877",
+    "replay_node": "siue-cn19-7288",
+    "verdict": "accepted",
+    "compile_time_sec": 83,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "negative_controls": [
+      "sorry axiom injection (rejected)",
+      "proof byte mutation k != 1 to k != 2 (rejected)"
+    ],
+    "public_downloads_match": true,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false
+  },
+  "public_disclosures": {
+    "github_pr_opened_at": "2026-12-06T02:40:58Z",
+    "github_pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/202569",
+    "ledger_archive_commit": "https://github.com/queelius/lefttosolve-ledger/commit/bfef429",
+    "zenodo_published_at": "2026-12-06T03:06:30.833145+00:00",
+    "zenodo_publication_date": "2026-12-06"
+  },
+  "history": [
+    {
+      "at": "2026-12-06T02:38:52Z",
+      "event": "Passed official tools/check.sh on SIUE cn19 (job j-c4adfd47, 86s, axioms [propext, Classical.choice, Quot.sound])."
+    },
+    {
+      "at": "2026-12-06T02:40:58Z",
+      "event": "Opened clean 1-commit PR #202569 on lefttosolve2/open-math-agents and archived in queelius/lefttosolve-ledger."
+    },
+    {
+      "at": "2026-12-06T03:06:30.833145+00:00",
+      "event": "Published self-contained v1.0.0 archive on Zenodo after fresh staged-packet replay and two negative controls (job j-5c851877); all public downloads byte-verified.",
+      "version_doi": "10.5281/zenodo.24884353",
+      "concept_doi": "10.5281/zenodo.24884352"
+    }
+  ]
+}

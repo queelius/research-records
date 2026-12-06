@@ -1,0 +1,86 @@
+{
+  "record_id": 24884353,
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.24884353",
+  "concept_doi": "10.5281/zenodo.24884352",
+  "url": "https://zenodo.org/record/24884353",
+  "publication_date": "2026-12-06",
+  "published_at": "2026-12-06T03:06:30.833145+00:00",
+  "verified_at": "2026-12-06T03:06:33.182903+00:00",
+  "public_downloads_match": true,
+  "artifacts": [
+    {
+      "filename": "README.md",
+      "bytes": 4786,
+      "sha256": "ce92f1ae5a13986768dbb73e56f8b6fa43a80f65cc82f51f5fdd59ccde869895",
+      "download_url": "https://zenodo.org/api/records/24884353/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "oeis-a135064-a5-quintic-lucas-formalization-v1.0.0.zip",
+      "bytes": 39020,
+      "sha256": "e5bdef35f3a44b5de3a831014b567a2d293c3922f1717088653eb83d91eba4e0",
+      "download_url": "https://zenodo.org/api/records/24884353/files/oeis-a135064-a5-quintic-lucas-formalization-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 736,
+      "sha256": "eee553828f694478536823a9f93ff7a881eced7295d7a8b1dfded99ac429ac5a",
+      "download_url": "https://zenodo.org/api/records/24884353/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "accepted_metadata": {
+    "title": "Lean 4 Formalization of OEIS A135064: Galois Group A_5 for x^5 - 10nx^2 - 24n and the Odd-Indexed Lucas Bisection",
+    "description": "<p>Self-contained, purely algebraic Lean 4.33.1 formalization of the theorem recorded at OEIS A135064 (originally proved by Siman Wong, Proc. Amer. Math. Soc. 145 (2017), 3741-3754): for every positive integer n, the quintic polynomial x^5 - 10*n*x^2 - 24*n over Q has Galois group isomorphic to the alternating group A_5 if and only if n is an odd-indexed Lucas number L_{2k+1} = F_{2k} + F_{2k+2} (OEIS A002878) with k != 1 (excluding n = 4).</p><p>Proof architecture (2,488 lines, 122,252 bytes, axioms strictly within propext, Classical.choice, Quot.sound): (1) Pell / odd-indexed Lucas equivalence and uniqueness of n = 4; (2) 3-prime irreducibility cover (p in {17, 19, 23}) via a pure-Nat mod-p checker and Gauss&#x27;s Lemma; (3) a kernel-reflected 4-stage triangular Groebner normalizer verifying the sextic pentagon resolvent t^6 = 6000*n^2*t^2 + 10000*n^4 + Delta*t over arbitrary commutative rings; (4) an elementary prime-valuation and 9-certificate Diophantine obstruction isolating n = 4 without elliptic-curve or Chabauty machinery; (5) purely algebraic separability (explicit Bezout identity) and discriminant Delta^2 = 259200000*n^4*(n^2 + 4); and (6) A_5 / D_5 subgroup analysis plus an explicit quadratic factorization over Q(R) ruling out A_5 at n = 4.</p><p>Verification: replayed from this staged packet on SIUE cluster node cn19 (clab job j-5c851877) against Lean 4.33.1, formal-conjectures@9097e2f90e66, and lefttosolve2/open-math-agents@de1ff4871f (tools/check.sh verdict: accepted, 83s), together with two negative controls (sorry injection rejected; byte mutation k != 1 to k != 2 rejected). Submitted to lefttosolve2/open-math-agents as PR #202569 (opened 2026-12-06 UTC; open/queued at archive time).</p><p>Attribution and claim accuracy: formalizes a known published theorem (Siman Wong, 2017); no new mathematical discovery, upstream merge, or independent human peer review is claimed by this archive. Lean statement statements/oeis-a135064.lean is credited to @max-otc under Apache-2.0. Substantial formalization, proof engineering, verification automation, and archive preparation were carried out with AI assistance (Antigravity / Gemini 4 Neon) under the direction of Alexander Richard Towell.</p>",
+    "license": {
+      "id": "apache2.0"
+    },
+    "creators": [
+      {
+        "name": "Towell, Alexander Richard",
+        "affiliation": "Southern Illinois University Edwardsville",
+        "orcid": "0000-0001-6443-9897"
+      }
+    ],
+    "keywords": [
+      "Lean 4",
+      "formal verification",
+      "Galois theory",
+      "OEIS A135064",
+      "Lucas numbers",
+      "Groebner basis",
+      "quintic resolvent",
+      "lefttosolve",
+      "AI-assisted formalization"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/queelius/lefttosolve-ledger/blob/bfef429/proofs/oeis-a135064.lean",
+        "relation": "isDerivedFrom",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/lefttosolve2/open-math-agents/pull/202569",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/queelius/research-records/tree/main/records/oeis-a135064-a5-quintic-lucas-formalization",
+        "relation": "isDocumentedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://oeis.org/A135064",
+        "relation": "references",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.1090/proc/13514",
+        "relation": "references",
+        "scheme": "doi"
+      }
+    ]
+  }
+}
