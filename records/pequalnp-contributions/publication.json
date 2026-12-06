@@ -1,16 +1,16 @@
 {
-  "version": "4.0.0",
+  "version": "5.0.0",
   "concept_doi": "10.5281/zenodo.24694734",
-  "version_doi": "10.5281/zenodo.24891671",
-  "record_id": 24891671,
-  "url": "https://zenodo.org/records/24891671",
-  "published_at": "2026-12-06T14:03:20.634048+00:00",
-  "verified_at": "2026-12-06T14:03:25.894908+00:00",
-  "ledger_commit": "ef52b419d19b3c4655ce185603ebd4c750651291",
-  "upstream_commit": "bfe4ce9a68ef24ab1c77b60453fe7a48a9126f0c",
+  "version_doi": "10.5281/zenodo.24894742",
+  "record_id": 24894742,
+  "url": "https://zenodo.org/records/24894742",
+  "published_at": "2026-12-06T15:25:39.737808+00:00",
+  "verified_at": "2026-12-06T15:25:50.681626+00:00",
+  "ledger_commit": "4d03fa44f8d209f060ec57b07a6563b34f785d4d",
+  "upstream_commit": "fe06c84df7aaed02d18a7b010fbfd1a404404f5a",
   "counts": {
-    "accepted_upstream_merged": 20,
-    "submitted_open_pr": 34,
+    "accepted_upstream_merged": 49,
+    "submitted_open_pr": 5,
     "earmarked_zero_pr": 28,
     "independent_verified": 45,
     "total_lean_verified_proofs": 127
@@ -18,23 +18,23 @@
   "files": [
     {
       "filename": "CITATION.cff",
-      "bytes": 726,
-      "sha256": "55f6efa3bf530e81ccefefd2b0c92481165306655cef1f1aa8d3694f75e0293d",
-      "download_url": "https://zenodo.org/api/records/24891671/files/CITATION.cff/content",
+      "bytes": 722,
+      "sha256": "1d9498ed457ea0c4fe83b4519e337dcfdca0ef2f0facc9d66553920f8117c874",
+      "download_url": "https://zenodo.org/api/records/24894742/files/CITATION.cff/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 5291,
-      "sha256": "80ca9a7ec69324640cb31b31c3c41b6f54b0b211cab98316ce78d6622627ba38",
-      "download_url": "https://zenodo.org/api/records/24891671/files/README.md/content",
+      "bytes": 5263,
+      "sha256": "24eb414eea77cd72fbd38a04dbec68270596ac549e81d6f769e902b349b2b9ba",
+      "download_url": "https://zenodo.org/api/records/24894742/files/README.md/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
-      "filename": "pequalnp-contributions-v4.0.0.zip",
-      "bytes": 2768353,
-      "sha256": "79455786aa41543dabeb434ea32604f55b3cf23cbe0f3cc454b9dcea8d0818cf",
-      "download_url": "https://zenodo.org/api/records/24891671/files/pequalnp-contributions-v4.0.0.zip/content",
+      "filename": "pequalnp-contributions-v5.0.0.zip",
+      "bytes": 2767532,
+      "sha256": "2a8af16e6dbce572e12122e3605535b22020850a666fa4d915d1ffa55f8a812d",
+      "download_url": "https://zenodo.org/api/records/24894742/files/pequalnp-contributions-v5.0.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     }
   ]
