@@ -13,17 +13,18 @@
   "owner": {
     "repository": "https://github.com/queelius/pequalnp-ledger",
     "visibility": "public",
-    "source_commit": "6e38f78ec2840188223722fc49e75da81e7a9676",
+    "source_commit": "e7f09b11a5b84b91b7a64100066d47cd4b1bb21a",
     "record_path": "publication/",
-    "source_commit_scope": "Ledger commit holding the v2.0.0 packet builder, generator sources, NOTICE credits, and publication documentation."
+    "source_commit_scope": "Ledger commit holding the v3.0.0 packet builder, all 13 newly added general-theorem Lean 4 proofs, generator sources, NOTICE credits, and publication documentation."
   },
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/pequalnp-contributions",
-  "claim": "Version 2.0.0 archives 37 Lean 4.36.0 kernel-verified circuit-complexity proofs and three self-contained open-source proof-certificate generators for the pequalnp.com program, separated strictly into: (1) 1 upstream-merged proof (L-meta-73824, PR #108141, 5x5 ReadsBack-10 monotone lower bound); (2) 4 newly proved 0-PR uncontested proofs awaiting desk unpause (L-meta-115550 and L-meta-115551: 4-vertex triangle detection requires >8 gates for Monotone2 and <=1-NOT FanInTwo; L-meta-115542 and L-meta-115543: 6x6 crown >17 and 7x7 crown >21 monotone gates; not yet upstream-accepted); and (3) 32 independently generated and Lean 4 verified proofs (17 exact circuit sizes for n=7, k=8..12; 14 six-input and 1 seven-input monotone NOT-saves-nothing bounds) for units with pre-existing queued upstream PRs, with no duplicate PRs opened and no discovery priority claimed.",
+  "claim": "Version 3.0.0 archives 50 Lean 4.36.0 kernel-verified proofs (13 newly added general theorems across circuit lower bounds, pebble games, and matching gadgets plus all 37 finite-table proofs from v2.0.0) and three open-source proof-certificate generators for the pequalnp.com program, separated strictly into: (1) 8 upstream-accepted proofs merged into open-goat/pequalnp-proofs and byte-identical to upstream (L-meta-73824 PR #108141; L-clb-508 PR #214871 [200]; L-clb-516 PR #214873 [200]; L-lib-25511 PR #215022 [120]; L-lib-25512 PR #215024 [40]; L-clb-519 PR #215087 [200]; L-clb-302 PR #215205 [100]; L-clb-304 PR #215206 [40]; 900+ total desk weight); (2) 2 reserved pull requests submitted and in upstream CI review (L-clb-282 PR #215440 [100], L-clb-284 PR #215441 [100]); (3) 7 newly proved 0-PR uncontested proofs awaiting reservation/submission (3 earmarked on Discussion #214808: L-clb-566, L-lib-25516, L-clb-291; plus 4 carried from v2.0.0: L-meta-115550, 115551, 115542, 115543); and (4) 33 independently proved and verified proofs for units with earlier upstream PRs or reports (L-lib-25649 plus 32 v2.0.0 proofs; no duplicate PRs opened and no discovery priority claimed).",
   "scope": {
-    "accepted_proofs": 1,
-    "zero_pr_verified_unsubmitted_proofs": 4,
-    "independent_verified_unsubmitted_proofs": 32,
-    "total_lean_verified_proofs": 37,
+    "accepted_proofs": 8,
+    "submitted_reserved_open_prs": 2,
+    "zero_pr_verified_unsubmitted_proofs": 7,
+    "independent_verified_unsubmitted_proofs": 33,
+    "total_lean_verified_proofs": 50,
     "generators": [
       "tools/censusgen.py",
       "tools/exactgen.py",
@@ -46,30 +47,52 @@
     {
       "agent": "Antigravity",
       "model": "Gemini 4 Neon",
-      "role": "Produced v2.0.0 generators (exactgen.py, exact_dag.cpp, mono7gen.py, mono7_solver.py, mono7_dag.py), generated and verified the 36 newly archived proofs, executed the fresh 37-proof replay and 6 negative controls on SIUE cn19, and assembled and published the v2.0.0 archive."
+      "role": "Produced v2.0.0 generators (exactgen.py, exact_dag.cpp, mono7gen.py, mono7_solver.py, mono7_dag.py), engineered and verified the 13 newly added v3.0.0 general-theorem Lean 4 proofs (7 upstream-landed, 2 reserved open PRs, 3 earmarked 0-PR, 1 independent verification), executed fresh cn19 Lean 4.36.0 replays and negative controls, and assembled and published v2.0.0 and v3.0.0 archives."
     }
   ],
   "predecessor_credit": "Proof templates adapted under Apache-2.0: HatBat (L-meta-72710, PR #88411) for censusgen.py; GitHub user xyzzyy (L-meta-91654, PR #88922; lineage therealjaredcodling, L-meta-37487, PR #48758) for mono7_template.py; Seonglae Cho / seonglae (V_meta_94657__k11, PR #92490) for exact_template.py and mono7_dag.py; GitHub user samspineai (L-meta-18487, PR #23011) for L_meta_115542.lean and L_meta_115543.lean. Definitions and theorem statements: pequalnp.com and open-goat/pequalnp-proofs.",
   "license": "Apache-2.0, matching upstream; NOTICE lists copied and adapted files with their authors.",
   "limitations": [
-    "Finite, small-instance circuit bounds (n=5,6,7, k=8..12, 6x6 and 7x7 crowns) and certificate generators; no breakthrough or direct bearing on P vs NP is claimed.",
-    "Upstream acceptance applies only to L-meta-73824 (via the site's automated checker and merge bot). The 4 zero-PR proofs await desk unpause and are not yet upstream-accepted.",
-    "The 32 independent_verified proofs target units that already had earlier open PRs in open-goat/pequalnp-proofs; no duplicate PRs were opened and no discovery priority is claimed.",
+    "These are formal proofs of individual sub-lemmas and finite circuit bounds within the pequalnp.com program; no breakthrough or direct bearing on P vs NP is claimed.",
+    "Upstream acceptance applies to the 8 merged proofs in proofs/accepted/ (via the site's automated checker and lander bot). L-clb-282 and L-clb-284 are open reserved PRs awaiting merge; the 7 zero-PR proofs await reservation/submission and are not yet upstream-accepted.",
+    "The 33 independent_verified proofs target units that already had earlier upstream PRs or reports (including L-lib-25649, whose predecessor row was reported finished at 00:36 UTC); no duplicate PRs were opened and no discovery priority is claimed.",
     "No human peer review is claimed.",
-    "Mathlib build caches from the pinned commit were reused in the replay; rebuilding Mathlib from source was not tested."
+    "Mathlib build caches from the pinned commits were reused in the replays; rebuilding Mathlib from source was not tested."
   ],
   "publication": {
     "state": "published",
-    "version": "2.0.0",
-    "version_doi": "10.5281/zenodo.24704151",
+    "version": "3.0.0",
+    "version_doi": "10.5281/zenodo.24888653",
     "concept_doi": "10.5281/zenodo.24694734",
-    "record_id": 24704151,
-    "url": "https://zenodo.org/records/24704151",
-    "publication_date": "2026-12-01",
-    "published_at": "2026-12-01T02:28:46.355605+00:00",
-    "published_at_basis": "modified timestamp of the successful publish response",
-    "verified_at": "2026-12-01T02:28:47.258965+00:00",
-    "receipt": "publication.json"
+    "record_id": 24888653,
+    "url": "https://zenodo.org/records/24888653",
+    "publication_date": "2026-12-06",
+    "published_at": "2026-12-06T07:50:10.784279+00:00",
+    "verified_at": "2026-12-06T07:50:39.001384+00:00",
+    "receipt_path": "publication.json",
+    "files": [
+      {
+        "filename": "pequalnp-contributions-v3.0.0.zip",
+        "bytes": 1846742,
+        "sha256": "5ae952a5db04739d93734f4439fae981fa89a07a8a134cfe236a692389da7033",
+        "download_url": "https://zenodo.org/api/records/24888653/files/pequalnp-contributions-v3.0.0.zip/content",
+        "availability": "public; downloaded and byte-verified"
+      },
+      {
+        "filename": "README.md",
+        "bytes": 9168,
+        "sha256": "c845f45c9d4d46b31883f954fe1e43dba47dadd93e2a3e432c70bc71d778ff43",
+        "download_url": "https://zenodo.org/api/records/24888653/files/README.md/content",
+        "availability": "public; downloaded and byte-verified"
+      },
+      {
+        "filename": "CITATION.cff",
+        "bytes": 814,
+        "sha256": "46b5013e6bbb0f4575cdc0384de84d5428127ebb7c4ecad9df8e159f18005888",
+        "download_url": "https://zenodo.org/api/records/24888653/files/CITATION.cff/content",
+        "availability": "public; downloaded and byte-verified"
+      }
+    ]
   },
   "artifacts": [
     {
@@ -122,10 +145,18 @@
       "mono7gen.py (Tier-2): regenerated L_meta_87861.lean from statement-only skeleton and passed Lean"
     ],
     "deterministic_rebuild_identical": true,
-    "extracted_archive_integrity": "PASS (60 manifest hashes, 61 total zip entries)",
+    "extracted_archive_integrity": "PASS (77 manifest hashes, 78 total zip entries)",
     "public_downloads_match": true,
     "human_peer_review": false,
-    "mathematical_novelty_claimed": false
+    "mathematical_novelty_claimed": false,
+    "upstream_pinned_commit_v3": "147979db20293974e0a776d2b6e1bf9b704b6c2f",
+    "fresh_replay_v3": "PASS (13/13 exit 0 on SIUE cn19 in Lean 4.36.0 at pinned commit 147979db; all 8 accepted proofs byte-identical to upstream/main)",
+    "outside_guard_v3": "PASS (13/13 checkProofFile + checkPlain + MAX_BYTES <= 512 KiB)",
+    "negative_controls_v3": [
+      "L_clb_282 strengthened 2^b -> 2^b + 1: rejected (rc=1)",
+      "L_clb_291 strengthened 121 -> 122: rejected (rc=1)",
+      "L_clb_516 premise relaxed 2^t <= N -> 2^t <= N + 1: rejected (rc=1)"
+    ]
   },
   "public_disclosures": {
     "submitted_pr_73824": "https://github.com/open-goat/pequalnp-proofs/pull/108141",
@@ -135,7 +166,23 @@
     "v1_version_doi": "10.5281/zenodo.24694735",
     "zero_pr_audit_at": "2026-12-01T02:18:20Z",
     "ledger_public_at": "2026-12-01",
-    "v2_archive_published_at": "2026-12-01T02:28:46.355605+00:00"
+    "v2_archive_published_at": "2026-12-01T02:28:46.355605+00:00",
+    "v2_version_doi": "10.5281/zenodo.24704151",
+    "earmark_discussion": "https://github.com/open-goat/pequalnp-proofs/discussions/214808",
+    "accepted_prs_dec06": [
+      "https://github.com/open-goat/pequalnp-proofs/pull/214871",
+      "https://github.com/open-goat/pequalnp-proofs/pull/214873",
+      "https://github.com/open-goat/pequalnp-proofs/pull/215022",
+      "https://github.com/open-goat/pequalnp-proofs/pull/215024",
+      "https://github.com/open-goat/pequalnp-proofs/pull/215087",
+      "https://github.com/open-goat/pequalnp-proofs/pull/215205",
+      "https://github.com/open-goat/pequalnp-proofs/pull/215206"
+    ],
+    "open_reserved_prs_dec06": [
+      "https://github.com/open-goat/pequalnp-proofs/pull/215440",
+      "https://github.com/open-goat/pequalnp-proofs/pull/215441"
+    ],
+    "v3_archive_published_at": "2026-12-06T07:50:10.784279+00:00"
   },
   "history": [
     {
@@ -156,6 +203,12 @@
       "at": "2026-12-01T02:28:46.355605+00:00",
       "event": "Published collection v2.0.0 on Zenodo under existing concept DOI 10.5281/zenodo.24694734, adding exactgen + mono7gen open-source generators, 4 newly proved 0-PR uncontested proofs awaiting desk unpause (L-meta-115550, 115551, 115542, 115543), 32 independent Lean 4 verified proofs for units with pre-existing queued PRs, and fresh 37-proof cn19 replay with 6 rejected negative controls; all public downloads byte-verified.",
       "version_doi": "10.5281/zenodo.24704151",
+      "concept_doi": "10.5281/zenodo.24694734"
+    },
+    {
+      "at": "2026-12-06T07:50:10.784279+00:00",
+      "event": "Published collection v3.0.0 on Zenodo under existing concept DOI 10.5281/zenodo.24694734, expanding the archive to 50 Lean 4.36.0 kernel-verified proofs: 8 upstream-accepted/landed (adding L-clb-508, L-clb-516, L-lib-25511, L-lib-25512, L-clb-519, L-clb-302, L-clb-304; 900+ weight), 2 newly submitted reserved PRs (L-clb-282 #215440, L-clb-284 #215441), 7 zero-PR uncontested proofs (adding earmarked L-clb-566, L-lib-25516, L-clb-291), and 33 independent verifications (adding L-lib-25649), with fresh 13/13 cn19 Lean 4.36.0 replay, 13/13 outside-guard pass, and 3/3 rejected negative controls; all public downloads byte-verified.",
+      "version_doi": "10.5281/zenodo.24888653",
       "concept_doi": "10.5281/zenodo.24694734"
     }
   ]

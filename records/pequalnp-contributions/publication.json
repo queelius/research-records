@@ -1,37 +1,37 @@
 {
   "schema_version": 1,
-  "record_id": 24704151,
-  "version": "2.0.0",
-  "version_doi": "10.5281/zenodo.24704151",
+  "record_id": 24888653,
+  "version": "3.0.0",
+  "version_doi": "10.5281/zenodo.24888653",
   "concept_doi": "10.5281/zenodo.24694734",
-  "url": "https://zenodo.org/records/24704151",
+  "url": "https://zenodo.org/records/24888653",
   "state": "published",
-  "publication_date": "2026-12-01",
-  "published_at": "2026-12-01T02:28:46.355605+00:00",
-  "verified_at": "2026-12-01T02:28:47.258965+00:00",
+  "publication_date": "2026-12-06",
+  "published_at": "2026-12-06T07:50:10.784279+00:00",
+  "verified_at": "2026-12-06T07:50:39.001384+00:00",
   "public_metadata_http_status": 200,
   "public_metadata_authenticated": false,
   "all_public_downloads_match": true,
   "files": [
     {
-      "filename": "CITATION.cff",
-      "bytes": 797,
-      "sha256": "a0962127f87e9306d1ca50eb73d9bef3631e1f9afe436293b6ac46fb2c55302c",
-      "download_url": "https://zenodo.org/api/records/24704151/files/CITATION.cff/content",
+      "filename": "pequalnp-contributions-v3.0.0.zip",
+      "bytes": 1846742,
+      "sha256": "5ae952a5db04739d93734f4439fae981fa89a07a8a134cfe236a692389da7033",
+      "download_url": "https://zenodo.org/api/records/24888653/files/pequalnp-contributions-v3.0.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 8590,
-      "sha256": "345d10a5108075e0cf3c639a12839b220209c029466940264bb0b9e6972cd958",
-      "download_url": "https://zenodo.org/api/records/24704151/files/README.md/content",
+      "bytes": 9168,
+      "sha256": "c845f45c9d4d46b31883f954fe1e43dba47dadd93e2a3e432c70bc71d778ff43",
+      "download_url": "https://zenodo.org/api/records/24888653/files/README.md/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
-      "filename": "pequalnp-contributions-v2.0.0.zip",
-      "bytes": 1748200,
-      "sha256": "95acea15747bd747bbfab620ffba8ce90424fa163746b8709554fddf86333032",
-      "download_url": "https://zenodo.org/api/records/24704151/files/pequalnp-contributions-v2.0.0.zip/content",
+      "filename": "CITATION.cff",
+      "bytes": 814,
+      "sha256": "46b5013e6bbb0f4575cdc0384de84d5428127ebb7c4ecad9df8e159f18005888",
+      "download_url": "https://zenodo.org/api/records/24888653/files/CITATION.cff/content",
       "availability": "public; downloaded and byte-verified"
     }
   ]
