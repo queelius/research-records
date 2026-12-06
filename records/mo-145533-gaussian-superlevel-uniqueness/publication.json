@@ -1,0 +1,21 @@
+{
+  "record_id": 24908737,
+  "version_doi": "10.5281/zenodo.24908737",
+  "concept_doi": "10.5281/zenodo.24908736",
+  "url": "https://zenodo.org/records/24908737",
+  "published_at": "2026-12-06",
+  "files": [
+    {
+      "filename": "mo-145533-lean4-proof-v1.0.0.zip",
+      "bytes": 63695
+    },
+    {
+      "filename": "README.md",
+      "bytes": 4503
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 827
+    }
+  ]
+}
