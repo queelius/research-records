@@ -527,7 +527,12 @@
       "id": "mo-436279-sun-zeta5-formalization",
       "metadata": "records/mo-436279-sun-zeta5-formalization/record.json",
       "readme": "records/mo-436279-sun-zeta5-formalization/README.md"
+    },
+    {
+      "id": "auditable-coprocessor-placement-routing",
+      "metadata": "records/auditable-coprocessor-placement-routing/record.json",
+      "readme": "records/auditable-coprocessor-placement-routing/README.md"
     }
   ],
-  "updated_at": "2026-12-06T14:04:13.706449+00:00"
+  "updated_at": "2026-12-06T15:35:06.789074+00:00"
 }

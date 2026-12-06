@@ -1,0 +1,40 @@
+{
+  "id": 24895065,
+  "doi": "10.5281/zenodo.24895065",
+  "conceptdoi": "10.5281/zenodo.24895064",
+  "created": "2026-12-06T15:33:25.755713+00:00",
+  "publication_date": "2026-12-06",
+  "verified_utc": "2026-12-06T15:33:30.432623+00:00",
+  "files": [
+    {
+      "filename": "README.md",
+      "url": "https://zenodo.org/api/records/24895065/files/README.md/content",
+      "sha256": "f74e664f3731f3b6502e09702ed8e1709196780aae435a1060ec237d1f12b893",
+      "bytes": 1679
+    },
+    {
+      "filename": "SHA256SUMS",
+      "url": "https://zenodo.org/api/records/24895065/files/SHA256SUMS/content",
+      "sha256": "7b5f69c703619434eb7585d51279445307196064a62f1894ee09f1bb24c15d4c",
+      "bytes": 361
+    },
+    {
+      "filename": "auditable-coprocessor-placement-routing.pdf",
+      "url": "https://zenodo.org/api/records/24895065/files/auditable-coprocessor-placement-routing.pdf/content",
+      "sha256": "a54ba074c82eb50d9fa497c6a6afd98218b6312d60649f7cc63aafb5f208bc21",
+      "bytes": 216709
+    },
+    {
+      "filename": "paper1-evidence-json.zip",
+      "url": "https://zenodo.org/api/records/24895065/files/paper1-evidence-json.zip/content",
+      "sha256": "59a9c01a7b3274a3866c41084f25c038fb92285f8b17391c8c41a34ec1e248bc",
+      "bytes": 124223
+    },
+    {
+      "filename": "paper1-source.zip",
+      "url": "https://zenodo.org/api/records/24895065/files/paper1-source.zip/content",
+      "sha256": "1ddbb65765e2571b8304f00898e5fa3ee2578e80266871b1a45fd9d0ac3abaf9",
+      "bytes": 61298
+    }
+  ]
+}

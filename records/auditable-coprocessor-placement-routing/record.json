@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "auditable-coprocessor-placement-routing",
+  "category": "AI, search & systems",
+  "title": "What Survives When We Erase the Answer? Interface Placement, Auditable Small-Model Co-Processing, and Full-Cost Routing",
+  "contribution_type": "Empirical machine learning workshop paper with reproducible JSON evidence archive",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claims": [
+    {
+      "id": "placement-law-and-echo",
+      "statement": "Across four open-weight model families (Qwen2.5-1.5B, SmolLM2-1.7B, Llama-3.1-8B-Instruct, Phi-4-14B), prepending ephemeral thoughts before the prompt eliminates Induction-Head open-tag echo (0% vs. 55% to 100% under stem-restored inline placement) and beats both clean inline (+12 to +37 pp GSM8K, +34 to +89 pp cloze) and stem-restored inline (+13 to +31 pp GSM8K; all p_bonf12 <= 2.93e-3).",
+      "status": "empirical_gpu_experiment"
+    },
+    {
+      "id": "unleakable-auditable-coprocessor",
+      "statement": "On n=240 mathematically un-leakable two-stage arithmetic problems where Stage 2 is hidden from the 1.5B writer, unsupervised on-policy RL notes lift frozen 9.5x-larger Phi-4-14B to 60.4% vs. 0.0% wrong-subtotal (p = 4.48e-44), beating equal-FLOPs Phi-4 self-CoT (46.2%) by +14.2 pp, while bare unjustified oracle subtotals score 0.0% to 2.5% across all three frozen instruct readers.",
+      "status": "empirical_gpu_experiment"
+    },
+    {
+      "id": "appearance-based-trust-without-verification",
+      "statement": "On a 6-rung Auditable-Trust Ladder (n=240), climbing from bare subtotals to equations and prose lifts Qwen2.5-7B (5.8% to 69.6%) and Phi-4-14B (0.0% to 73.8%), yet injecting one subtle Step-1 arithmetic slip yields near-zero verification selectivity (0.0% to 4.6% error catch vs. 40.8% to 63.7% blind copy even at 128 tokens), proving appearance-based trust without independent verification.",
+      "status": "empirical_gpu_experiment"
+    },
+    {
+      "id": "full-cost-routing-and-format-narrowing-inversion",
+      "statement": "Under 100%-charged single-pass KV-shared FLOP accounting on pure GSM8K, surface and self-supervised routers beat 2x-larger Qwen2.5-3B dense below 1.0x FLOPs (19.5% at 0.752x and 20.0% at 0.786x vs. 17.5%), whereas exact 0-digit matched 4-sided die twins cause self-supervised counterfactual likelihood probes to invert (AUC = 0.026) via format narrowing.",
+      "status": "empirical_gpu_experiment"
+    }
+  ],
+  "sources": {
+    "owning_project": "big-probs",
+    "repository_url": "https://github.com/queelius/big-probs",
+    "source_git_commit": "e32b9926e735eafb02053d7989ed1c55e2264783",
+    "source_access": "Public GitHub repository (queelius/big-probs) with audited JSON summaries, preregistrations, unit tests, and LaTeX paper source.",
+    "archived_files": [
+      {
+        "filename": "README.md",
+        "url": "https://zenodo.org/api/records/24895065/files/README.md/content",
+        "sha256": "f74e664f3731f3b6502e09702ed8e1709196780aae435a1060ec237d1f12b893",
+        "bytes": 1679
+      },
+      {
+        "filename": "SHA256SUMS",
+        "url": "https://zenodo.org/api/records/24895065/files/SHA256SUMS/content",
+        "sha256": "7b5f69c703619434eb7585d51279445307196064a62f1894ee09f1bb24c15d4c",
+        "bytes": 361
+      },
+      {
+        "filename": "auditable-coprocessor-placement-routing.pdf",
+        "url": "https://zenodo.org/api/records/24895065/files/auditable-coprocessor-placement-routing.pdf/content",
+        "sha256": "a54ba074c82eb50d9fa497c6a6afd98218b6312d60649f7cc63aafb5f208bc21",
+        "bytes": 216709
+      },
+      {
+        "filename": "paper1-evidence-json.zip",
+        "url": "https://zenodo.org/api/records/24895065/files/paper1-evidence-json.zip/content",
+        "sha256": "59a9c01a7b3274a3866c41084f25c038fb92285f8b17391c8c41a34ec1e248bc",
+        "bytes": 124223
+      },
+      {
+        "filename": "paper1-source.zip",
+        "url": "https://zenodo.org/api/records/24895065/files/paper1-source.zip/content",
+        "sha256": "1ddbb65765e2571b8304f00898e5fa3ee2578e80266871b1a45fd9d0ac3abaf9",
+        "bytes": 61298
+      }
+    ]
+  },
+  "verification": {
+    "source_rebuild": "LaTeX main.tex compiled via latexmk -pdf with programmatic matplotlib vector figures from audited JSONs (EXP-014 through EXP-034); exact 4-page main body + References + Appendix visually verified.",
+    "public_downloads_sha256_verified": 5,
+    "receipt": "publication.json"
+  },
+  "publication": {
+    "state": "public_preprint_downloads_verified",
+    "version": "1.0.0",
+    "concept_doi": "10.5281/zenodo.24895064",
+    "version_doi": "10.5281/zenodo.24895065",
+    "publication_date": "2026-12-06",
+    "url": "https://zenodo.org/records/24895065"
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-06",
+      "observed_at": "2026-12-06T15:33:30.432623+00:00",
+      "url": "https://zenodo.org/records/24895065",
+      "scope": "First public Zenodo archival deposit of Paper 1 (EXP-014 through EXP-034, pinned to queelius/big-probs commit e32b992)."
+    },
+    {
+      "date": "2026-12-06",
+      "observed_at": "2026-12-06T14:33:41+00:00",
+      "url": "https://github.com/queelius/big-probs/tree/e32b992",
+      "scope": "Public GitHub commit containing compiled 4-page PDF, LaTeX source, and audited JSON logs."
+    }
+  ],
+  "review": {
+    "formal_verification": false,
+    "external_peer_review": "Unconfirmed",
+    "historical_priority": "Unresolved"
+  },
+  "predecessor_credit": "Builds on and contrasts against Quiet-STaR (Zelikman et al., 2024), RPT (Dong et al., 2025), RLPT (Li et al., 2025), RLP (NVIDIA Research, 2026), GenRead (Yu et al., 2023), Coconut (Hao et al., 2025), and LoopRPT (Tang et al., 2026).",
+  "ai_assistance": "Substantial assistance from Claude and Gemini coding assistants for experiment scaffolding, plotting scripts, and prose editing under the author's direct specification, audit, and verification.",
+  "licenses": {
+    "author_material": "CC BY 4.0",
+    "code_repository": "See https://github.com/queelius/big-probs"
+  },
+  "keywords": [
+    "large language models",
+    "reinforcement pre-training",
+    "ephemeral prepended context",
+    "induction heads",
+    "small-model co-processing",
+    "auditable trust",
+    "verification selectivity",
+    "test-time compute routing"
+  ],
+  "limitations": [
+    "Co-processor benchmarks cover arithmetic, symbolic pointers, GSM8K, SVAMP, and MATH-500; non-mathematical domains remain open.",
+    "External SVAMP and MATH-500 evaluations used one run per writer-reader pair (two-stage Phi-4 RL dominance replicated across two independent seeds).",
+    "Negative results identify two open problems: training big readers for selective step verification and normalizing counterfactual likelihood routing against support compression."
+  ]
+}
