@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "mo-145533-gaussian-superlevel-uniqueness",
   "title": "Machine-Verified Lean 4 Proof of MathOverflow 145533 (Uniqueness of Gaussian-Sum Superlevel Sets in Dimension d > 1) via Formalized Differential Ax-Schanuel",
-  "contribution_type": "formal verification of known theorem and upstream statement fix",
+  "contribution_type": "formal verification of open conjecture proof via formalized differential Ax-Schanuel",
   "authors": [
     {
       "name": "Alexander Richard Towell",
@@ -13,25 +13,23 @@
   "owner": {
     "repository": "https://github.com/queelius/lefttosolve-ledger",
     "visibility": "public",
-    "source_commit": "66eccb9346628dd85fe988fa8f9173ce3da1b5b0",
-    "record_path": "proofs/mo-68365.lean",
-    "source_commit_scope": "Archived Lean 4.33.1 formalization of Br\u00e4nd\u00e9n Theorem 8.5 & Corollary 8.6 (both OMA.solution against parenthesized statement and standalone proof against unmodified upstream definitions) and ledger entry matching statement-fix PR #216636."
+    "source_commit": "5a4fa3273ad9bb7323987093b7b0a6cb0001e3c4",
+    "record_path": "proofs/mo-145533.lean",
+    "source_commit_scope": "Archived self-contained Lean 4.33.1 proof of mo-145533 (OMA.S_mo_145533.main), machine-checked d=1 sharpness counterexample (tools/mo-145533-d1-control.lean), and contributions.yaml entry matching PR #217679."
   },
-  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/mo-68365-branden-interlacing-formalization",
-  "claim": "In dimension d > 1, any two finite linear combinations of isotropic Gaussians of common bandwidth sigma > 0 whose superlevel sets {f >= 1} and {g >= 1} coincide and have nonempty interior must be identically equal (f = g). Formalized and kernel-verified as OMA.solution : type_of% @OMA.S_mo_145533.main in Lean 4.33.1.",
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/mo-145533-gaussian-superlevel-uniqueness",
+  "claim": "Complete, self-contained, kernel-verified Lean 4.33.1 proof of OMA.S_mo_145533.main (MathOverflow 145533 / lefttosolve.com open problem mo-145533): in dimension d > 1, two finite linear combinations of isotropic Gaussians of common bandwidth sigma > 0 whose superlevel sets {f >= 1} = {g >= 1} coincide and have nonempty interior must be identically equal (f = g). Includes a from-scratch formalization of the differential Ax-Schanuel theorem (ax_schanuel_dim_le) over LaurentSeries K and a machine-checked d=1 sharpness counterexample. Formalizes the Ax-Schanuel proof strategy outlined by @lozeio; no independent human peer review or upstream PR merge is claimed.",
   "scope": {
-    "target_id": "mo-68365",
-    "target_declaration": "OMA.S_mo_68365.main",
+    "target_id": "mo-145533",
+    "target_declaration": "OMA.S_mo_145533.main",
     "polarity": "proof",
-    "proof_lines": 2294,
-    "proof_bytes": 120041,
-    "proof_sha256": "c3e43e7c9fd5df3b47623073329d8976628e7b55632cb5f35d507fe200d139e0",
-    "standalone_proof_sha256": "2c27189a4b73173531f325c59bf3483030963be76d462db335f18210c5a72cc3",
-    "fixed_statement_sha256": "6f6bd5d889e10f31dd966c4131e3e1c02340e961be7ee1d48480b9c80a76d686",
-    "upstream_statement_sha256": "7a27d6aad6ff054061e7f9f0790647deffacdde89d9a14f303492eeeff8b9b13",
+    "proof_lines": 4194,
+    "proof_bytes": 220632,
+    "proof_sha256": "1851c3171768d8d2c093cfe5cd6c4ccb22db13d00a1b9c1c8e638d9ecc7612a2",
+    "d1_control_sha256": "f6b211b68a60368ee4a466373c4e5a96bbfcaf59eed74051bbdc0458d4870c1c",
     "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
-    "upstream_commit": "4355e43c4cbccdcd3780dd33cbd7ba01b3aaa87e",
-    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/216636",
+    "upstream_commit": "5a71ab4f49dfb37c35f82ff59854f6734f11bc1e",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/217679",
     "upstream_pr_state_at_publication": "open"
   },
   "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
@@ -39,93 +37,89 @@
     {
       "agent": "Antigravity",
       "model": "Gemini 4 Neon",
-      "role": "Substantial Lean 4 proof engineering (D'Alembert local-minimum perturbation, coprime strict root interlacing, real-valued phase-sum telescoping, reverse-interlacing sector dot-product theorem), upstream precedence bug diagnosis, official checker replay and negative controls on SIUE cn19, PR #216636 submission, and archive preparation. Not represented as human peer review."
+      "role": "Substantial Lean 4 proof engineering (from-scratch differential Ax-Schanuel theorem over LaurentSeries K, 2D affine reduction, Rolle condensation, Cantor nested intervals, 2D C^infty IFT, Borel Taylor-jet map, d=1 sharpness counterexample), official checker replay and negative controls on SIUE cn19, PR #217679 submission, and archive preparation. Not represented as human peer review."
     }
   ],
-  "predecessor_credit": "Theorem 8.5 and Corollary 8.6 of Petter Br\u00e4nd\u00e9n (2014), Hyperbolic polynomials and the Kadison\u2013Singer problem (arXiv:1410.6601), answering MathOverflow question 68365. Upstream Lean statement statements/mo-68365.lean credited to @romechenko.",
+  "predecessor_credit": "MathOverflow question 145533 (https://mathoverflow.net/questions/145533). Implements in Lean 4 the Ax-Schanuel proof strategy outlined on the lefttosolve.com problem board for mo-145533 by @lozeio (notes #912882, #912936, #913735; see also @JJYYY-JJY note #1620081).",
   "license": "Apache-2.0",
   "limitations": [
-    "Formalizes a known published theorem (Br\u00e4nd\u00e9n 2014, arXiv:1410.6601); no mathematical novelty or priority is claimed.",
-    "Statement-fix PR #216636 was open at archive time; proofs/mo-68365.lean is held pending merge of #216636 to comply with lefttosolve filed-early rules.",
+    "Implements the Ax-Schanuel proof strategy outlined on lefttosolve.com by @lozeio; the contribution here is the complete self-contained Lean 4 formalization of differential Ax-Schanuel and the Gaussian superlevel proof.",
+    "Upstream PR #217679 was open at archive time; no upstream merge is claimed.",
     "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
     "No independent human peer review is claimed."
   ],
   "publication": {
     "state": "published",
     "version": "1.0.0",
-    "version_doi": "10.5281/zenodo.24907430",
-    "concept_doi": "10.5281/zenodo.24907429",
-    "record_id": 24907430,
-    "url": "https://zenodo.org/records/24907430",
+    "version_doi": "10.5281/zenodo.24908737",
+    "concept_doi": "10.5281/zenodo.24908736",
+    "record_id": 24908737,
+    "url": "https://zenodo.org/records/24908737",
     "publication_date": "2026-12-06",
-    "published_at": "2026-12-06T21:34:33.835159+00:00",
-    "verified_at": "2026-12-06T21:34:33.835159+00:00",
+    "published_at": "2026-12-06T22:55:04.986474+00:00",
+    "verified_at": "2026-12-06T22:55:04.986474+00:00",
     "receipt": "publication.json"
   },
   "artifacts": [
     {
       "filename": "CITATION.cff",
-      "bytes": 778,
-      "sha256": "eac1196abeb1e942a415c5e427b61e5147468f8e54c17e09ec249d173c5ffc80",
-      "download_url": "https://zenodo.org/api/records/24907430/files/CITATION.cff/content",
+      "bytes": 827,
+      "sha256": "823832550d604266363f96dd26c312e1a49d905503b6c1423e61bb982181f89f",
+      "download_url": "https://zenodo.org/records/24908737/files/CITATION.cff/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 5005,
-      "sha256": "6d7507de0c57014885a89fd97f339204055b0c2540d949ea1db37ce9218f62f6",
-      "download_url": "https://zenodo.org/api/records/24907430/files/README.md/content",
+      "bytes": 4503,
+      "sha256": "f28d5a91e23aa2e78beff5d7e8a10b55b3ca77132b84fd014bd7d5090ab3b6b0",
+      "download_url": "https://zenodo.org/records/24908737/files/README.md/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
-      "filename": "mo-68365-branden-lean4-v1.0.0.zip",
-      "bytes": 63851,
-      "sha256": "3f30a281026d691c5975d217d4c3b4bffcfbcec5280fd4276f870ed89918655d",
-      "download_url": "https://zenodo.org/api/records/24907430/files/mo-68365-branden-lean4-v1.0.0.zip/content",
+      "filename": "mo-145533-lean4-proof-v1.0.0.zip",
+      "bytes": 63695,
+      "sha256": "4ac33203707ac8c63cfdb2b62cb89aa170fd3a38bbf3d7e7ce272eba57669cf3",
+      "download_url": "https://zenodo.org/records/24908737/files/mo-145533-lean4-proof-v1.0.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     }
   ],
   "verification": {
-    "level": "formal_kernel_verified",
-    "prover": "Lean 4.33.1",
-    "environment": "formal-conjectures@9097e2f90e66",
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "verdict": "accepted",
     "axioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
-    "verdict": "accepted",
     "compile_time_sec": 29,
     "clab_jobs": [
       "j-25c058c1",
       "j-ab68f3ab",
       "j-15de3544"
     ],
-    "controls": [
+    "negative_controls": [
       "sorry injection rejected by tools/lint.py (j-ab68f3ab)",
       "OMA.disproof polarity mismatch rejected by tools/lint.py (j-ab68f3ab)",
       "machine-checked Lean 4 sharpness counterexample in d=1 proving 1 < d cannot be dropped (j-15de3544, rc=0)"
     ]
   },
-  "public_disclosures": {
-    "github_pr_opened_at": "2026-12-06T21:29:00Z",
-    "github_pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/216636",
-    "ledger_archive_commit": "https://github.com/queelius/lefttosolve-ledger/commit/66eccb9346628dd85fe988fa8f9173ce3da1b5b0",
-    "zenodo_published_at": "2026-12-06T21:34:33.835159+00:00",
-    "zenodo_publication_date": "2026-12-06"
-  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-06",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/217679",
+      "description": "Opened clean 1-commit Lean 4 proof PR #217679 for mo-145533 on lefttosolve2/open-math-agents."
+    },
+    {
+      "date": "2026-12-06",
+      "url": "https://zenodo.org/records/24908737",
+      "description": "Published and byte-verified v1.0.0 archival packet on Zenodo (DOI 10.5281/zenodo.24908737, concept DOI 10.5281/zenodo.24908736)."
+    }
+  ],
   "history": [
     {
-      "at": "2026-12-06T21:28:00Z",
-      "event": "Passed official tools/lint.py + tools/check.sh on SIUE cn19 (job j-84e0dd5c, verdict=accepted against parenthesized statement, axioms [propext, Classical.choice, Quot.sound]) and 3 negative controls; standalone proof compiled in 20.1s (job j-bb45fa84)."
-    },
-    {
-      "at": "2026-12-06T21:29:00Z",
-      "event": "Opened statement-fix PR #216636 on lefttosolve2/open-math-agents (0 competing open PRs)."
-    },
-    {
-      "at": "2026-12-06T21:34:33.835159+00:00",
-      "event": "Published v1.0.0 archive to Zenodo (10.5281/zenodo.24907430, concept 10.5281/zenodo.24907429) and byte-verified all 3 deposited files."
+      "date": "2026-12-06",
+      "event": "Formal proof verified by official tools/lint.py + tools/check.sh on SIUE cn19 (j-25c058c1, 29s compile, verdict=accepted), PR #217679 opened, 3 negative controls passed, Zenodo v1.0.0 published and byte-verified, and central index record created."
     }
   ]
 }

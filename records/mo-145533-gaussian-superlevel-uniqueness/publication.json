@@ -1,21 +1,33 @@
 {
   "record_id": 24908737,
+  "concept_rec_id": 24908736,
   "version_doi": "10.5281/zenodo.24908737",
   "concept_doi": "10.5281/zenodo.24908736",
   "url": "https://zenodo.org/records/24908737",
-  "published_at": "2026-12-06",
-  "files": [
+  "version": "1.0.0",
+  "published_at": "2026-12-06T22:55:04.986474+00:00",
+  "verified_at": "2026-12-06T22:55:04.986474+00:00",
+  "artifacts": [
     {
-      "filename": "mo-145533-lean4-proof-v1.0.0.zip",
-      "bytes": 63695
+      "filename": "CITATION.cff",
+      "bytes": 827,
+      "sha256": "823832550d604266363f96dd26c312e1a49d905503b6c1423e61bb982181f89f",
+      "download_url": "https://zenodo.org/records/24908737/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 4503
+      "bytes": 4503,
+      "sha256": "f28d5a91e23aa2e78beff5d7e8a10b55b3ca77132b84fd014bd7d5090ab3b6b0",
+      "download_url": "https://zenodo.org/records/24908737/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
     },
     {
-      "filename": "CITATION.cff",
-      "bytes": 827
+      "filename": "mo-145533-lean4-proof-v1.0.0.zip",
+      "bytes": 63695,
+      "sha256": "4ac33203707ac8c63cfdb2b62cb89aa170fd3a38bbf3d7e7ce272eba57669cf3",
+      "download_url": "https://zenodo.org/records/24908737/files/mo-145533-lean4-proof-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
     }
   ]
 }
