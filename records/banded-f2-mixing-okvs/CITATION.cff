@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you cite this preprint or verification archive, please use the metadata below."
+type: article
+title: "Finite-Band Mixing, the alpha_c = ln 2 Local-Row-Space Phase Transition, and Query-Budget Thresholds in Banded F_2-Linear Retrieval"
+version: "1.0.0"
+date-released: "2026-12-06"
+doi: "10.5281/zenodo.24890044"
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+    affiliation: "Southern Illinois University Edwardsville"
+    email: "lex@metafunctor.com"
+license: CC-BY-4.0
+keywords:
+  - "Ribbon retrieval"
+  - "BuRR"
+  - "oblivious key-value stores"
+  - "RB-OKVS"
+  - "random banded matrices"
+  - "GF(2) linear systems"
+  - "phase transition"
+  - "query-budget leakage"

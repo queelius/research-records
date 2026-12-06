@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "id": "rate-distortion-two-sided-amq",
+  "title": "Closing the Computational Gap in Two-Sided Approximate Membership: Rate-Distortion Optimal Filters in Linear and Polynomial Time",
+  "contribution_type": "Algorithms and data-structures preprint with deterministic C/Python verification",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claims": [
+    {
+      "id": "two-stage-kl-decomposition",
+      "statement": "Factoring a two-sided (eps, omega)-AMQ into a Stage-1 lossy selector (p1 = eps * 2^r) and a Stage-2 succinct one-sided retrieval filter (p2 = 2^(-r)) achieves n*D_KL(1-omega||eps) + eta*n bits in linear time with an eps-independent Stage-1 factor, and n*D_KL + O(n(log log n)^2/log n) bits in O(n^(1+c)) time with O(1) worst-case queries.",
+      "status": "written_proof"
+    },
+    {
+      "id": "flat-argmax-poisson-curvature",
+      "statement": "Storing fixed w-bit argmax seeds in a contiguous packed array eliminates Golomb-Rice coding overhead and rank/select pointers, incurring an exact asymptotic Poisson Jensen curvature penalty Delta w_Poisson = I(q)^2 I''(q) / (2 (I'(q))^2 ln 2) bits/bucket.",
+      "status": "written_proof_and_empirical_check"
+    },
+    {
+      "id": "chunked-siegel-derandomization",
+      "statement": "A zero-pointer chunked layout with Siegel n^(delta')-wise independent hashing removes the random-oracle assumption in the word-RAM model using O(n^(1/2) log n) = o(n/log n) extra bits, preserving exact single-shot non-member FPR eps and uniform per-element marginal FNR <= omega.",
+      "status": "written_proof"
+    },
+    {
+      "id": "real-ribbon-benchmarks",
+      "statement": "A deterministic C-accelerated end-to-end W=64 Ribbon implementation beats apples-to-apples Ribbon-backed Hash-Gated Subsampling by -0.219 to -0.302 bpk at 7.3-18.4 ns/query with exact empirical FPR on 10^6 negative queries per configuration.",
+      "status": "reproducible_benchmark"
+    }
+  ],
+  "sources": {
+    "owning_project": "compact-channels",
+    "owning_path": "proposals/t1-rate-distortion-amq",
+    "source_git_commit": "c1be7fff5f23e3047c236c264cbea14b61db1837",
+    "source_access": "Owning repository is private. The Zenodo deposit provides the complete 10-page author preprint, LaTeX source, and deterministic verification archive.",
+    "archived_files": [
+      {
+        "filename": "CITATION.cff",
+        "url": "https://zenodo.org/api/records/24890010/files/CITATION.cff/content",
+        "sha256": "5c88d2c1d776c53ebb2115dda32d25b96fcdfd1e666546e544c3a1cf25c1746f",
+        "bytes": 758
+      },
+      {
+        "filename": "README.md",
+        "url": "https://zenodo.org/api/records/24890010/files/README.md/content",
+        "sha256": "2ca4872db1cf80451d1f796e7fe8d4c54171e0080743e70db518e90d227cda05",
+        "bytes": 3112
+      },
+      {
+        "filename": "SHA256SUMS",
+        "url": "https://zenodo.org/api/records/24890010/files/SHA256SUMS/content",
+        "sha256": "fabdee64772f88bbb3f7451406f1402d84e8f7e9b16812431412bf609cde1d8f",
+        "bytes": 362
+      },
+      {
+        "filename": "rate-distortion-two-sided-amq-source.zip",
+        "url": "https://zenodo.org/api/records/24890010/files/rate-distortion-two-sided-amq-source.zip/content",
+        "sha256": "edbba49a7f3828dfdf81c30e48774aeb368096e739043f212ef80c696b3c777a",
+        "bytes": 37497
+      },
+      {
+        "filename": "rate-distortion-two-sided-amq.pdf",
+        "url": "https://zenodo.org/api/records/24890010/files/rate-distortion-two-sided-amq.pdf/content",
+        "sha256": "8bff7709f851e5be80c00e89299064929f9100e5f60e0b5f3b4f029f8cedc127",
+        "bytes": 829769
+      }
+    ]
+  },
+  "verification": {
+    "source_rebuild": "Extracted LaTeX source compiled to 10 pages and matched staged PDF 100% by pdftotext.",
+    "script": "python3 experiments/verify_and_benchmark.py",
+    "staged_replay": "passed (99.07s, C -O3 kernel + W=64 Ribbon solver + ablations 1-3)",
+    "public_downloads_sha256_verified": 5,
+    "receipt": "publication.json"
+  },
+  "limitations": [
+    "Maximum theoretical space gain over Hash-Gated Subsampling is bounded by ((1-eps)/e) log_2 e < 0.5307 bpk.",
+    "Linear-time build constant grows super-exponentially in 1/eta.",
+    "Practical C benchmarks use SplitMix64 rather than Siegel expander tables.",
+    "Written proofs and deterministic benchmarks only; not machine-checked in a proof assistant and not externally peer-reviewed."
+  ],
+  "publication": {
+    "state": "public_preprint_downloads_verified",
+    "version": "1.0.0",
+    "concept_doi": "10.5281/zenodo.24890009",
+    "version_doi": "10.5281/zenodo.24890010",
+    "publication_date": "2026-12-06",
+    "url": "https://zenodo.org/records/24890010"
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-06",
+      "observed_at": "2026-12-06T13:12:38.920745+00:00",
+      "url": "https://zenodo.org/records/24890010",
+      "scope": "First public Zenodo archival release of this exact 10-page preprint and self-contained reproducible verification packet."
+    }
+  ],
+  "review": {
+    "formal_verification": false,
+    "external_peer_review": "None (unrefereed working preprint)"
+  },
+  "predecessor_credit": "Builds directly on Guo and Li (arXiv:2602.00906, 2026) for the rate-distortion lower bound, Pagh and Rodler (ESA 2001), Dietzfelbinger/Pagh/Walzer/Dillinger et al. (Ribbon/BuRR, 2008-2026), Lehmann et al. (CONSENSUS, ESA 2025), and Siegel (2004).",
+  "ai_assistance": "Substantial AI assistance (Google Antigravity / Gemini and OpenAI Codex) in exploration, proof auditing, C-accelerated benchmark implementation, and drafting, directed and audited by Alexander Richard Towell. AI review is not human peer review.",
+  "licenses": {
+    "manuscript_and_documentation": "CC BY 4.0",
+    "code_and_scripts": "Apache-2.0"
+  },
+  "keywords": [
+    "approximate membership queries",
+    "two-sided Bloom filters",
+    "rate-distortion",
+    "succinct data structures",
+    "Ribbon retrieval",
+    "flat argmax",
+    "Poisson curvature",
+    "Siegel hashing"
+  ]
+}

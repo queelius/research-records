@@ -1,0 +1,52 @@
+{
+  "id": 24890044,
+  "doi": "10.5281/zenodo.24890044",
+  "conceptdoi": "10.5281/zenodo.24890043",
+  "created": "2026-12-06T13:10:51.048130+00:00",
+  "publication_date": "2026-12-06",
+  "verified_utc": "2026-12-06T13:12:38.920745+00:00",
+  "duplicate_check": {
+    "public_pages": [
+      100
+    ],
+    "public_total": 100,
+    "draft_pages": [
+      100,
+      51
+    ],
+    "draft_total": 151,
+    "duplicate_matches": []
+  },
+  "files": [
+    {
+      "filename": "CITATION.cff",
+      "url": "https://zenodo.org/api/records/24890044/files/CITATION.cff/content",
+      "sha256": "7c512bc726136dcccdb54876148093e3751f15f65cda8e8838f949c18fb0c3ff",
+      "bytes": 742
+    },
+    {
+      "filename": "README.md",
+      "url": "https://zenodo.org/api/records/24890044/files/README.md/content",
+      "sha256": "1c5807cc396ff201fa6f4d1ad6e8152fdcf57e2ee128d83726b6a2e5074ecfeb",
+      "bytes": 3062
+    },
+    {
+      "filename": "SHA256SUMS",
+      "url": "https://zenodo.org/api/records/24890044/files/SHA256SUMS/content",
+      "sha256": "c260f176ea5fe2604fc48f6c856ec3e6c624266f8cb0e3ce425602210799e98d",
+      "bytes": 346
+    },
+    {
+      "filename": "banded-f2-mixing-okvs-source.zip",
+      "url": "https://zenodo.org/api/records/24890044/files/banded-f2-mixing-okvs-source.zip/content",
+      "sha256": "8a10b37f452d82b07d57595365516fc89d6a8f715ed7832bb5abbf40bd57e66e",
+      "bytes": 42452
+    },
+    {
+      "filename": "banded-f2-mixing-okvs.pdf",
+      "url": "https://zenodo.org/api/records/24890044/files/banded-f2-mixing-okvs.pdf/content",
+      "sha256": "7e7dd1d2eb3a6e0b648357bf28073376fe03f3461416b1185e7257dfd3043138",
+      "bytes": 714936
+    }
+  ]
+}

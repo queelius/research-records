@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you cite this preprint or verification archive, please use the metadata below."
+type: article
+title: "Walsh-Hadamard Rearrangement and Weighted Matroid Cogirth Maximization on the Boolean Cube"
+version: "1.0.0"
+date-released: "2026-12-06"
+doi: "10.5281/zenodo.24890059"
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+    affiliation: "Southern Illinois University Edwardsville"
+    email: "lex@metafunctor.com"
+license: CC-BY-4.0
+keywords:
+  - "Walsh-Hadamard transform"
+  - "matroid cogirth"
+  - "binary projective geometry"
+  - "binary linear codes"
+  - "combinatorial optimization"
+  - "NP-completeness"
+  - "approximation algorithms"
+  - "Plotkin-Griesmer bound"

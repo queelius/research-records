@@ -1,0 +1,52 @@
+{
+  "id": 24890059,
+  "doi": "10.5281/zenodo.24890059",
+  "conceptdoi": "10.5281/zenodo.24890058",
+  "created": "2026-12-06T13:11:12.528263+00:00",
+  "publication_date": "2026-12-06",
+  "verified_utc": "2026-12-06T13:12:38.920745+00:00",
+  "duplicate_check": {
+    "public_pages": [
+      100
+    ],
+    "public_total": 100,
+    "draft_pages": [
+      100,
+      51
+    ],
+    "draft_total": 151,
+    "duplicate_matches": []
+  },
+  "files": [
+    {
+      "filename": "CITATION.cff",
+      "url": "https://zenodo.org/api/records/24890059/files/CITATION.cff/content",
+      "sha256": "92633d3f0dfef6589fc8c384aa45b1587193989d078b121d6a04507510c5cdc8",
+      "bytes": 741
+    },
+    {
+      "filename": "README.md",
+      "url": "https://zenodo.org/api/records/24890059/files/README.md/content",
+      "sha256": "e423e9d1a650d6c57d4344e3222e85586b18d4f9590f5dfc1945ddcea6add691",
+      "bytes": 3103
+    },
+    {
+      "filename": "SHA256SUMS",
+      "url": "https://zenodo.org/api/records/24890059/files/SHA256SUMS/content",
+      "sha256": "ca97e804fada988100a39bd02a897aa98766d6351e50203ca2f325c8d4891cc7",
+      "bytes": 348
+    },
+    {
+      "filename": "walsh-hadamard-cogirth-source.zip",
+      "url": "https://zenodo.org/api/records/24890059/files/walsh-hadamard-cogirth-source.zip/content",
+      "sha256": "0442b4d4e1dae0ee2b92f6d3ed802e3293255b6df40d08aac3965eb9612b42de",
+      "bytes": 41222
+    },
+    {
+      "filename": "walsh-hadamard-cogirth.pdf",
+      "url": "https://zenodo.org/api/records/24890059/files/walsh-hadamard-cogirth.pdf/content",
+      "sha256": "8f07ce63631d97de52a9ae845ea8e09cc76ed6b29a499d52c4bd9ebf077e0b1b",
+      "bytes": 696835
+    }
+  ]
+}

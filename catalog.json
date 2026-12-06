@@ -227,6 +227,21 @@
       "id": "oeis-a290653-tutte-triangle-dissection-formalization",
       "metadata": "records/oeis-a290653-tutte-triangle-dissection-formalization/record.json",
       "readme": "records/oeis-a290653-tutte-triangle-dissection-formalization/README.md"
+    },
+    {
+      "id": "rate-distortion-two-sided-amq",
+      "metadata": "records/rate-distortion-two-sided-amq/record.json",
+      "readme": "records/rate-distortion-two-sided-amq/README.md"
+    },
+    {
+      "id": "banded-f2-mixing-okvs",
+      "metadata": "records/banded-f2-mixing-okvs/record.json",
+      "readme": "records/banded-f2-mixing-okvs/README.md"
+    },
+    {
+      "id": "walsh-hadamard-cogirth",
+      "metadata": "records/walsh-hadamard-cogirth/record.json",
+      "readme": "records/walsh-hadamard-cogirth/README.md"
     }
   ],
   "updated_at": "2026-12-06T05:02:46.101808+00:00"

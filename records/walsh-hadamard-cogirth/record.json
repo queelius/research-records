@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "id": "walsh-hadamard-cogirth",
+  "title": "Walsh-Hadamard Rearrangement and Weighted Matroid Cogirth Maximization on the Boolean Cube",
+  "contribution_type": "Combinatorics, coding theory, and algorithms preprint with deterministic verification",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claims": [
+    {
+      "id": "parseval-skewness-and-halfcut",
+      "statement": "Cut mean and variance are permutation invariants across origin-fixed bijections, ||m||_2^2 > (2/K)n^2 forces d* < n/2, and the one-sided optimum beats every two-sided l_inf WHT minimizer by Theta(sqrt(K)) on (1^(K/2), 0^(K/2)).",
+      "status": "written_proof_and_exhaustive_small_k_check"
+    },
+    {
+      "id": "universality-dichotomy-k4",
+      "statement": "Reverse-lexicographic placement is universally optimal for all m in R_(>=0)^K when k in {1,2,3}, whereas no universally optimal bijection exists for any k >= 4.",
+      "status": "written_proof_and_exhaustive_check"
+    },
+    {
+      "id": "strong-np-completeness-and-twosided-reduction",
+      "statement": "WH-COGIRTH is strongly NP-complete in explicit dimension K = 2^k via 3-PARTITION (two giant weights), and two-sided l_inf WHT rearrangement on F_2^(k-1) reduces exactly to one-sided cogirth on F_2^k.",
+      "status": "written_proof_and_witness_check"
+    },
+    {
+      "id": "universal-potential-approximation-and-integrality-gap",
+      "statement": "A deterministic O(K^2 log K) FWHT exponential-potential algorithm constructs a single weight-independent bijection achieving d*(phi_pot; m) >= (1/(log_2 k + 4)) U_sub(m) for every nonincreasing m in R_(>=0)^K, closing the worst-case integrality gap of U_sub across all nonnegative profiles at exact Theta(log k).",
+      "status": "written_proof_and_empirical_check"
+    }
+  ],
+  "sources": {
+    "owning_project": "compact-channels",
+    "owning_path": "proposals/t3-walsh-hadamard-cogirth",
+    "source_git_commit": "c1be7fff5f23e3047c236c264cbea14b61db1837",
+    "source_access": "Owning repository is private. The Zenodo deposit provides the complete 10-page author preprint, LaTeX source, and deterministic verification archive.",
+    "archived_files": [
+      {
+        "filename": "CITATION.cff",
+        "url": "https://zenodo.org/api/records/24890059/files/CITATION.cff/content",
+        "sha256": "92633d3f0dfef6589fc8c384aa45b1587193989d078b121d6a04507510c5cdc8",
+        "bytes": 741
+      },
+      {
+        "filename": "README.md",
+        "url": "https://zenodo.org/api/records/24890059/files/README.md/content",
+        "sha256": "e423e9d1a650d6c57d4344e3222e85586b18d4f9590f5dfc1945ddcea6add691",
+        "bytes": 3103
+      },
+      {
+        "filename": "SHA256SUMS",
+        "url": "https://zenodo.org/api/records/24890059/files/SHA256SUMS/content",
+        "sha256": "ca97e804fada988100a39bd02a897aa98766d6351e50203ca2f325c8d4891cc7",
+        "bytes": 348
+      },
+      {
+        "filename": "walsh-hadamard-cogirth-source.zip",
+        "url": "https://zenodo.org/api/records/24890059/files/walsh-hadamard-cogirth-source.zip/content",
+        "sha256": "0442b4d4e1dae0ee2b92f6d3ed802e3293255b6df40d08aac3965eb9612b42de",
+        "bytes": 41222
+      },
+      {
+        "filename": "walsh-hadamard-cogirth.pdf",
+        "url": "https://zenodo.org/api/records/24890059/files/walsh-hadamard-cogirth.pdf/content",
+        "sha256": "8f07ce63631d97de52a9ae845ea8e09cc76ed6b29a499d52c4bd9ebf077e0b1b",
+        "bytes": 696835
+      }
+    ]
+  },
+  "verification": {
+    "source_rebuild": "Extracted LaTeX source compiled to 10 pages and matched staged PDF 100% by pdftotext.",
+    "script": "python3 experiments/verify_and_benchmark.py",
+    "staged_replay": "passed (3.01s; exhaustive K=8 Fano 3000/3000 checks, k=4,5 obstructions, K=16 3-PARTITION witnesses, 474 step-vector checks, K=16..256 benchmarks)",
+    "public_downloads_sha256_verified": 5,
+    "receipt": "publication.json"
+  },
+  "limitations": [
+    "Existence of a poly(K)-time Omega(1)-approximation against d*_OPT(m) bypassing U_sub remains open.",
+    "Complexity of two-sided l_inf WHT rearrangement in N = 2^(k-1) and extensions to PG(k-1,q) (q > 2) remain open.",
+    "Written proofs and deterministic Python verification only; not formally machine-checked and not externally peer-reviewed."
+  ],
+  "publication": {
+    "state": "public_preprint_downloads_verified",
+    "version": "1.0.0",
+    "concept_doi": "10.5281/zenodo.24890058",
+    "version_doi": "10.5281/zenodo.24890059",
+    "publication_date": "2026-12-06",
+    "url": "https://zenodo.org/records/24890059"
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-06",
+      "observed_at": "2026-12-06T13:12:38.920745+00:00",
+      "url": "https://zenodo.org/records/24890059",
+      "scope": "First public Zenodo archival release of this exact 10-page preprint and self-contained reproducible verification packet."
+    }
+  ],
+  "review": {
+    "formal_verification": false,
+    "external_peer_review": "None (unrefereed working preprint)"
+  },
+  "predecessor_credit": "Builds on Plotkin (1960), Griesmer (1960), Edmonds (1965), Belov-Logachev-Sandimirov (1974), Rothaus (1976), MacWilliams-Sloane (1977), Hamada (1993), Knagenhjelm-Agrell (1996), Dodunekov-Simonis (1998), and Singer (1938).",
+  "ai_assistance": "Substantial AI assistance (Google Antigravity / Gemini and OpenAI Codex) in mathematical exploration, proof verification, deterministic benchmark coding, citation verification, and drafting, directed and audited by Alexander Richard Towell. AI review is not human peer review.",
+  "licenses": {
+    "manuscript_and_documentation": "CC BY 4.0",
+    "code_and_scripts": "Apache-2.0"
+  },
+  "keywords": [
+    "Walsh-Hadamard transform",
+    "matroid cogirth",
+    "binary projective geometry",
+    "binary linear codes",
+    "combinatorial optimization",
+    "NP-completeness",
+    "approximation algorithms",
+    "Plotkin-Griesmer bound"
+  ]
+}

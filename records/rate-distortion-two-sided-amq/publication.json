@@ -1,0 +1,52 @@
+{
+  "id": 24890010,
+  "doi": "10.5281/zenodo.24890010",
+  "conceptdoi": "10.5281/zenodo.24890009",
+  "created": "2026-12-06T13:10:15.842437+00:00",
+  "publication_date": "2026-12-06",
+  "verified_utc": "2026-12-06T13:12:38.920745+00:00",
+  "duplicate_check": {
+    "public_pages": [
+      100
+    ],
+    "public_total": 100,
+    "draft_pages": [
+      100,
+      51
+    ],
+    "draft_total": 151,
+    "duplicate_matches": []
+  },
+  "files": [
+    {
+      "filename": "CITATION.cff",
+      "url": "https://zenodo.org/api/records/24890010/files/CITATION.cff/content",
+      "sha256": "5c88d2c1d776c53ebb2115dda32d25b96fcdfd1e666546e544c3a1cf25c1746f",
+      "bytes": 758
+    },
+    {
+      "filename": "README.md",
+      "url": "https://zenodo.org/api/records/24890010/files/README.md/content",
+      "sha256": "2ca4872db1cf80451d1f796e7fe8d4c54171e0080743e70db518e90d227cda05",
+      "bytes": 3112
+    },
+    {
+      "filename": "SHA256SUMS",
+      "url": "https://zenodo.org/api/records/24890010/files/SHA256SUMS/content",
+      "sha256": "fabdee64772f88bbb3f7451406f1402d84e8f7e9b16812431412bf609cde1d8f",
+      "bytes": 362
+    },
+    {
+      "filename": "rate-distortion-two-sided-amq-source.zip",
+      "url": "https://zenodo.org/api/records/24890010/files/rate-distortion-two-sided-amq-source.zip/content",
+      "sha256": "edbba49a7f3828dfdf81c30e48774aeb368096e739043f212ef80c696b3c777a",
+      "bytes": 37497
+    },
+    {
+      "filename": "rate-distortion-two-sided-amq.pdf",
+      "url": "https://zenodo.org/api/records/24890010/files/rate-distortion-two-sided-amq.pdf/content",
+      "sha256": "8bff7709f851e5be80c00e89299064929f9100e5f60e0b5f3b4f029f8cedc127",
+      "bytes": 829769
+    }
+  ]
+}
