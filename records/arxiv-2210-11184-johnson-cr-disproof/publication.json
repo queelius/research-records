@@ -1,0 +1,30 @@
+{
+  "record_id": 24898368,
+  "version_doi": "10.5281/zenodo.24898368",
+  "concept_doi": "10.5281/zenodo.24898367",
+  "url": "https://zenodo.org/records/24898368",
+  "published_at": "2026-12-06T16:40:32.844154+00:00",
+  "files": [
+    {
+      "filename": "README.md",
+      "bytes": 4972,
+      "sha256": "5935bd9db27e80947f0a8a6eaf091147ceaabf20b733c3d27ce231dc7c70cd78",
+      "download_url": "https://zenodo.org/api/records/24898368/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 829,
+      "sha256": "74fda4f423fd117bf729a5cd7dc1741a8746718716ea8499e8373b6f99de7664",
+      "download_url": "https://zenodo.org/api/records/24898368/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "arxiv-2210.11184-lean4-disproof-v1.0.0.zip",
+      "bytes": 36195,
+      "sha256": "a12e5fce2dea4fc10ec1302a18883d02a641da5b311ffc39d7cea0b2a4fb095c",
+      "download_url": "https://zenodo.org/api/records/24898368/files/arxiv-2210.11184-lean4-disproof-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ]
+}

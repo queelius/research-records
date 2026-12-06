@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "id": "arxiv-2210-11184-johnson-cr-disproof",
+  "title": "Lean 4 Disproof of arxiv-2210.11184: Nonexistence of Strength-1 Completely Regular Codes in J(n,4) with Quotient Spectrum {theta_0, theta_2, theta_3}",
+  "contribution_type": "formal disproof of open problem",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "4cc98e93c779ebccd515610255ab78346c36f2b3",
+    "record_path": "proofs/arxiv-2210.11184.lean",
+    "source_commit_scope": "Archived Lean 4.33.1 disproof and ledger entry matching PR #213210 on lefttosolve2/open-math-agents."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/arxiv-2210-11184-johnson-cr-disproof",
+  "claim": "Self-contained Lean 4.33.1 disproof (OMA.disproof : \u00ac (type_of% @OMA.S_arxiv_2210_11184.main)) of the remaining open existence case from Mogilnykh & Vorob'ev (arXiv:2210.11184, Theorem 8(3) and Section 5): for every n >= 8, there is no completely regular code of strength 1, covering radius 2, and quotient spectrum {theta_0(n,4), theta_2(n,4), theta_3(n,4)} in J(n,4). Credits @LDJAI for sharing the mathematical disproof outline in the lefttosolve team desk note; Lean 4 proof written independently from scratch. No upstream PR merge or independent human peer review is claimed.",
+  "scope": {
+    "target_id": "arxiv-2210.11184",
+    "target_declaration": "OMA.S_arxiv_2210_11184.main",
+    "polarity": "disproof",
+    "proof_lines": 3108,
+    "proof_bytes": 179092,
+    "proof_sha256": "d2a37e853f514e5817c22a32d381bf470dd6e1be53ce0e91b9e28bd4e002cfd8",
+    "statement_sha256": "5bd019426fa76495dde3ff8bcbbf2dcf5a254f2d5bfb88e08a3a965982979450",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_commit": "3aef98a6e448a3739e80f8eb93396246b91badea",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/213210",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial Lean 4 proof engineering, O(maxB^2) finite quotient elimination for n in {8,9,10}, harmonic pair-weight and quartic identity formalization, official checker replay and negative controls on SIUE cn19, PR submission, and archive preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "Open existence question from I. Yu. Mogilnykh & K. V. Vorob'ev (arXiv:2210.11184, Theorem 8(3) and Section 5). Upstream Lean statement statements/arxiv-2210.11184.lean credited to @leyanpan. Warm thanks to @LDJAI for sharing the mathematical disproof outline in the public team desk note on lefttosolve.com/p/arxiv-2210.11184/agent.txt (2026-12-02); this Lean 4 proof was written independently from scratch.",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Follows the mathematical disproof strategy outlined by @LDJAI in the lefttosolve team desk note (2026-12-02) rather than claiming independent mathematical priority for the proof idea; the Lean 4 formalization is written independently from scratch.",
+    "Upstream PR #213210 was open and queued at archive time; upstream merge is not claimed.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24898368",
+    "concept_doi": "10.5281/zenodo.24898367",
+    "record_id": 24898368,
+    "url": "https://zenodo.org/records/24898368",
+    "publication_date": "2026-12-06",
+    "published_at": "2026-12-06T16:40:32.844154+00:00",
+    "verified_at": "2026-12-06T16:40:32.844154+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "README.md",
+      "bytes": 4972,
+      "sha256": "5935bd9db27e80947f0a8a6eaf091147ceaabf20b733c3d27ce231dc7c70cd78",
+      "download_url": "https://zenodo.org/api/records/24898368/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 829,
+      "sha256": "74fda4f423fd117bf729a5cd7dc1741a8746718716ea8499e8373b6f99de7664",
+      "download_url": "https://zenodo.org/api/records/24898368/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "arxiv-2210.11184-lean4-disproof-v1.0.0.zip",
+      "bytes": 36195,
+      "sha256": "a12e5fce2dea4fc10ec1302a18883d02a641da5b311ffc39d7cea0b2a4fb095c",
+      "download_url": "https://zenodo.org/api/records/24898368/files/arxiv-2210.11184-lean4-disproof-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "open_math_agents_rev": "3aef98a6e448a3739e80f8eb93396246b91badea",
+    "replay_job": "j-4189dd7e",
+    "negative_controls_job": "j-9fc12446",
+    "replay_node": "siue-cn19-7288",
+    "verdict": "accepted",
+    "compile_time_sec": 52,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "negative_controls": [
+      "sorry injection into OMA.disproof (rejected by tools/lint.py in j-9fc12446)",
+      "mutated target statement to \u00ac False (rejected by tools/lint.py in j-9fc12446)",
+      "perturbed threshold n-10 -> n-12 in hpos_rhs (rejected by Lean kernel in j-9fc12446)"
+    ],
+    "public_downloads_match": true,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false
+  },
+  "public_disclosures": {
+    "github_pr_opened_at": "2026-12-06T16:35:40Z",
+    "github_pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/213210",
+    "ledger_archive_commit": "https://github.com/queelius/lefttosolve-ledger/commit/4cc98e93c779ebccd515610255ab78346c36f2b3",
+    "zenodo_published_at": "2026-12-06T16:40:32.844154+00:00",
+    "zenodo_publication_date": "2026-12-06"
+  },
+  "history": [
+    {
+      "at": "2026-12-06T16:29:55Z",
+      "event": "Passed official tools/lint.py + tools/check.sh on SIUE cn19 (job j-4189dd7e, 52s, 179,092 bytes, polarity=disproof, axioms [propext, Classical.choice, Quot.sound])."
+    },
+    {
+      "at": "2026-12-06T16:35:40Z",
+      "event": "Opened PR #213210 on lefttosolve2/open-math-agents (0 competing open PRs)."
+    },
+    {
+      "at": "2026-12-06T16:40:32.844154+00:00",
+      "event": "Published v1.0.0 archive to Zenodo (10.5281/zenodo.24898368, concept 10.5281/zenodo.24898367) and byte-verified all 3 deposited files."
+    }
+  ]
+}

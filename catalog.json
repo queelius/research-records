@@ -532,7 +532,12 @@
       "id": "auditable-coprocessor-placement-routing",
       "metadata": "records/auditable-coprocessor-placement-routing/record.json",
       "readme": "records/auditable-coprocessor-placement-routing/README.md"
+    },
+    {
+      "id": "arxiv-2210-11184-johnson-cr-disproof",
+      "metadata": "records/arxiv-2210-11184-johnson-cr-disproof/record.json",
+      "readme": "records/arxiv-2210-11184-johnson-cr-disproof/README.md"
     }
   ],
-  "updated_at": "2026-12-06T15:35:06.789074+00:00"
+  "updated_at": "2026-12-06T16:40:32.844154+00:00"
 }
