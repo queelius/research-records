@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "id": "arxiv-1905-06208-lmt-gaffke-formalization",
+  "title": "Lean 4 Formalization of Learned-Miller & Thomas (2019) Conjecture 1 / Gaffke (2005) Conjecture (arxiv-1905.06208)",
+  "contribution_type": "formalization of known published theorem",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "2d6b732",
+    "record_path": "proofs/arxiv-1905.06208.lean",
+    "source_commit_scope": "Archived Lean 4.33.1 proof and ledger entry matching PR #205893 on lefttosolve2/open-math-agents."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/arxiv-1905-06208-lmt-gaffke-formalization",
+  "claim": "Self-contained Lean 4.33.1 formalization of Learned-Miller & Thomas (2019) Conjecture 1 / Gaffke (2005) Conjecture (lefttosolve problem arxiv-1905.06208; proved mathematically by Nikos Vlassis & Philip S. Thomas, July 2026, arXiv:2607.08415). Formalizes a known published theorem; no new mathematical theorem, upstream PR merge, or independent human peer review is claimed.",
+  "scope": {
+    "target_id": "arxiv-1905.06208",
+    "target_declaration": "OMA.S_arxiv_1905_06208.main",
+    "proof_lines": 4688,
+    "proof_bytes": 258081,
+    "proof_sha256": "36c0b6eb6ece2b8f6746a988573bd3690058debe5af1a6f455d7f1157691753e",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/205893",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial proof architecture design, Lean 4 formalization, official checker replay and negative controls on SIUE cn19, PR submission, and archive preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "Conjectured by Norbert Gaffke (2005) and Erik Learned-Miller & Philip S. Thomas (2019, arXiv:1905.06208). Proved mathematically by Nikos Vlassis & Philip S. Thomas (July 2026, arXiv:2607.08415).",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Formalizes a known published theorem rather than an open mathematical conjecture.",
+    "Upstream PR #205893 was open and queued at archive time; upstream merge is not claimed.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24891279",
+    "concept_doi": "10.5281/zenodo.24891278",
+    "record_id": 24891279,
+    "url": "https://zenodo.org/records/24891279",
+    "publication_date": "2026-12-06",
+    "published_at": "2026-12-06T14:04:13.706449+00:00",
+    "verified_at": "2026-12-06T14:04:13.706449+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "README.md",
+      "bytes": 7534,
+      "sha256": "fc0134ba982621c3bac0d4211eb15451508342cc23269bb7afb0f68e50f8bc83",
+      "download_url": "https://zenodo.org/api/records/24891279/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 727,
+      "sha256": "7b072d0e2ee96efd65d673afded1c8eb8e17161e45e1d0b2fee9e20e32baed66",
+      "download_url": "https://zenodo.org/api/records/24891279/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "arxiv-1905.06208-lmt-gaffke-formalization-v1.0.0.zip",
+      "bytes": 62259,
+      "sha256": "a04d98faaeb61073c29cb17470672f3fd7adb4619ac05e53a03d1a4f8f673433",
+      "download_url": "https://zenodo.org/api/records/24891279/files/arxiv-1905.06208-lmt-gaffke-formalization-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "replay_job": "j-23e3a59a",
+    "negative_controls_job": "j-cb25af33",
+    "replay_node": "siue-cn19-7288",
+    "verdict": "accepted",
+    "compile_time_sec": 37,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "negative_controls": [
+      "sorry injection into OMA.solution (rejected)",
+      "altered target statement (rejected)",
+      "perturbed bound in lmt_coverage (rejected)"
+    ],
+    "public_downloads_match": true,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false
+  },
+  "public_disclosures": {
+    "github_pr_opened_at": "2026-12-06T08:50:12Z",
+    "github_pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/205893",
+    "ledger_archive_commit": "https://github.com/queelius/lefttosolve-ledger/commit/59fc8475e2f8d3c6be89a0b6ec783075cd527b80",
+    "zenodo_published_at": "2026-12-06T14:04:13.706449+00:00",
+    "zenodo_publication_date": "2026-12-06"
+  },
+  "history": [
+    {
+      "at": "2026-12-06T08:50:12Z",
+      "event": "Passed official tools/lint.py + tools/check.sh on SIUE cn19 (job j-23e3a59a, 37s) and opened PR #205893."
+    },
+    {
+      "at": "2026-12-06T14:04:13.706449+00:00",
+      "event": "Published v1.0.0 archive to Zenodo (10.5281/zenodo.24891279, concept 10.5281/zenodo.24891278) and byte-verified all 3 deposited files."
+    }
+  ]
+}

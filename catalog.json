@@ -517,7 +517,17 @@
       "id": "compression-enables-generalization-dreamlog",
       "metadata": "records/compression-enables-generalization-dreamlog/record.json",
       "readme": "records/compression-enables-generalization-dreamlog/README.md"
+    },
+    {
+      "id": "arxiv-1905-06208-lmt-gaffke-formalization",
+      "metadata": "records/arxiv-1905-06208-lmt-gaffke-formalization/record.json",
+      "readme": "records/arxiv-1905-06208-lmt-gaffke-formalization/README.md"
+    },
+    {
+      "id": "mo-436279-sun-zeta5-formalization",
+      "metadata": "records/mo-436279-sun-zeta5-formalization/record.json",
+      "readme": "records/mo-436279-sun-zeta5-formalization/README.md"
     }
   ],
-  "updated_at": "2026-12-06T13:47:11.928797+00:00"
+  "updated_at": "2026-12-06T14:04:13.706449+00:00"
 }

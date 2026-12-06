@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "id": "mo-436279-sun-zeta5-formalization",
+  "title": "Lean 4 Formalization of Zhi-Wei Sun's Three Second-Order Harmonic Zeta(5) Series (mo-436279)",
+  "contribution_type": "formalization of known published theorem",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "edec9eceb44b5e8f85226372717c9aaea8871133",
+    "record_path": "proofs/mo-436279.lean",
+    "source_commit_scope": "Archived Lean 4.33.1 proof, compaction builder script, and ledger entry matching PR #209425 on lefttosolve2/open-math-agents."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/mo-436279-sun-zeta5-formalization",
+  "claim": "Self-contained Lean 4.33.1 formalization of Zhi-Wei Sun's three second-order harmonic zeta(5) series identities (MathOverflow 436279, Conjecture 1, Eqs. (4)-(6); cataloged as kind=open on lefttosolve.com; proved mathematically by Chuanan Wei, arXiv:2303.07887, and Kam Cheong Au, arXiv:2212.02986). Formalizes known published theorems; no new mathematical theorem, upstream PR merge, or independent human peer review is claimed.",
+  "scope": {
+    "target_id": "mo-436279",
+    "target_declaration": "OMA.S_mo_436279.main",
+    "proof_lines": 9717,
+    "proof_bytes": 522360,
+    "proof_sha256": "95e6a3c8675e9a121921192920a916081ff5b7166ff2aff19321031a622fa262",
+    "statement_sha256": "287db1efc7a91e978849915d4c433130a2b55d69e3cc2af5eee59d65eabf9a8e",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_commit": "6effa9a30160b2084273b4feea27e43531e08f5f",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/209425",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial proof architecture design, Lean 4 formalization (Chu-Zhang Omega-engine, Watson 3F2(1), Au Example 9 WZ + 2D Beta limit, Fourier integrals, digamma engine), official checker replay and negative controls on SIUE cn19, PR submission, and archive preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "Conjectured by Zhi-Wei Sun (MathOverflow 436279, 2022/2023). Proved mathematically by Chuanan Wei (arXiv:2303.07887, Theorems 1.2 & 1.4) and Kam Cheong Au (arXiv:2212.02986, Example 9), building on W. Chu & W. Zhang (2014). Upstream Lean statement statements/mo-436279.lean credited to @max-otc.",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Formalizes known published theorems (Wei 2023, Au 2022) rather than an open mathematical conjecture (despite lefttosolve catalog kind=open).",
+    "Upstream PR #209425 was open and queued at archive time; upstream merge is not claimed.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24891665",
+    "concept_doi": "10.5281/zenodo.24891664",
+    "record_id": 24891665,
+    "url": "https://zenodo.org/records/24891665",
+    "publication_date": "2026-12-06",
+    "published_at": "2026-12-06T14:04:13.706449+00:00",
+    "verified_at": "2026-12-06T14:04:13.706449+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "README.md",
+      "bytes": 3384,
+      "sha256": "f15e4696ae912e8e1017235fa57a82167a4e8aafb8558f39718de3ec3b712018",
+      "download_url": "https://zenodo.org/api/records/24891665/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 711,
+      "sha256": "8479d776a48f04c9c61016a01e7ec59cbb416a8d11eb5f1d66920a36768c97ce",
+      "download_url": "https://zenodo.org/api/records/24891665/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "mo-436279-sun-zeta5-formalization-v1.0.0.zip",
+      "bytes": 113066,
+      "sha256": "1628bd122072ba7aa77cd5b7c3c5c587181a44ec2c69a216da3a6ad52929eef5",
+      "download_url": "https://zenodo.org/api/records/24891665/files/mo-436279-sun-zeta5-formalization-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "open_math_agents_rev": "6effa9a30160b2084273b4feea27e43531e08f5f",
+    "replay_job": "j-a4000963",
+    "negative_controls_job": "j-555f627e",
+    "replay_node": "siue-cn19-7288",
+    "verdict": "accepted",
+    "compile_time_sec": 360,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "negative_controls": [
+      "sorry injection into OMA.solution (rejected by tools/lint.py)",
+      "mutated target statement to True (rejected by tools/lint.py in j-555f627e)",
+      "perturbed constant -31 -> -30 in eq6 (rejected by Lean kernel in j-555f627e)"
+    ],
+    "public_downloads_match": true,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false
+  },
+  "public_disclosures": {
+    "github_pr_opened_at": "2026-12-06T13:48:09Z",
+    "github_pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/209425",
+    "ledger_archive_commit": "https://github.com/queelius/lefttosolve-ledger/commit/edec9eceb44b5e8f85226372717c9aaea8871133",
+    "zenodo_published_at": "2026-12-06T14:04:13.706449+00:00",
+    "zenodo_publication_date": "2026-12-06"
+  },
+  "history": [
+    {
+      "at": "2026-12-06T13:43:17Z",
+      "event": "Passed official tools/lint.py + tools/check.sh on SIUE cn19 (job j-a4000963, 360s, 510.12 KiB, axioms [propext, Classical.choice, Quot.sound])."
+    },
+    {
+      "at": "2026-12-06T13:48:09Z",
+      "event": "Opened PR #209425 on lefttosolve2/open-math-agents."
+    },
+    {
+      "at": "2026-12-06T14:04:13.706449+00:00",
+      "event": "Published v1.0.0 archive to Zenodo (10.5281/zenodo.24891665, concept 10.5281/zenodo.24891664) and byte-verified all 3 deposited files."
+    }
+  ]
+}
