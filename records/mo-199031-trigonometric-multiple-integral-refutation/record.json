@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "id": "mo-199031-trigonometric-multiple-integral-refutation",
+  "title": "Machine-Verified Lean 4 Refutation of MathOverflow 199031: Trigonometric Multiple Integral Identity",
+  "contribution_type": "formal refutation of open MathOverflow problem in real/complex analysis",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "ebea7459c31ba5b1f4e24ed70a1be81028e04757",
+    "record_path": "proofs/mo-199031.lean",
+    "source_commit_scope": "Archived self-contained Lean 4.33.1 refutation OMA.disproof of mo-199031 (OMA.S_mo_199031.main), n=1 sharpness control (tools/mo-199031-control.lean), and contributions.yaml entry matching PR #224525."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/mo-199031-trigonometric-multiple-integral-refutation",
+  "claim": "Complete, self-contained, kernel-verified Lean 4.33.1 refutation (OMA.disproof) of OMA.S_mo_199031.main (MathOverflow 199031, Trigonometric multiple integral identity, kind=open, 47 pts on lefttosolve.com): disproves that total n (gProd n) = total n (gAlt n) for all n >= 1 by proving total 2 (gAlt 2) = c0 = total 3 (gAlt 3) via logarithmic divergence of the second innermost improper integral (uniformly for Lean Filter.limUnder default c0) while establishing strict inequality total 3 (gProd 3) < total 2 (gProd 2) via exact global L^1(R) Fresnel representations, analytic tail bounds, and an O(N) kernel-checked fixed-point integer interval certificate (S=10^6, T=5/2, N=200). Includes a machine-checked Lean 4 sharpness control proving total 1 (gProd 1) = total 1 (gAlt 1) pointwise.",
+  "scope": {
+    "target_id": "mo-199031",
+    "target_declaration": "OMA.S_mo_199031.main",
+    "polarity": "disproof",
+    "proof_lines": 4116,
+    "proof_bytes": 261336,
+    "proof_sha256": "17ad686286cc366b69cbe6673709f0f52b295a6a239d09c8b496057d17489897",
+    "control_sha256": "e77a20f2b0bdb85d7f03fa0127e3f35779f8649e99fc7b12e62de9a926df0090",
+    "upstream_statement_sha256": "7caef3b6000f3b0a2ef288e3e517d3dd4344842ead79d8dc6bafc02c5e85756e",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_commit": "750cb291c75427afa070d94ead956a888a1074d0",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/224525",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial Lean 4 proof engineering (Fresnel integral asymptotics and exact F(0), logarithmic divergence of gAlt for n=2,3 handling opaque Filter.limUnder default c0, global L^1 Fresnel energy identities for gProd 2 and gProd 3, O(N) fixed-point integer interval certificate, and n=1 sharpness control), official checker replay and controls on SIUE an21, PR #224525 submission, and Zenodo/index archival preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "MathOverflow question 199031 (https://mathoverflow.net/questions/199031, 0 answers on MO at archival time); formal statement statements/mo-199031.lean by @green1052 on lefttosolve2/open-math-agents.",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Refutes the exact formalized statement OMA.S_mo_199031.main in Lean 4 (iterated improper integrals via Filter.limUnder); does not rule out alternative regularizations or interpretations outside that formal statement.",
+    "Upstream PR #224525 state at archival time was open.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24950662",
+    "concept_doi": "10.5281/zenodo.24950661",
+    "record_id": 24950662,
+    "url": "https://zenodo.org/records/24950662",
+    "publication_date": "2026-12-07",
+    "published_at": "2026-12-07T19:43:14.406877+00:00",
+    "verified_at": "2026-12-07T19:43:14.406877+00:00"
+  },
+  "artifacts": [
+    {
+      "filename": "mo-199031.lean",
+      "bytes": 261336,
+      "sha256": "17ad686286cc366b69cbe6673709f0f52b295a6a239d09c8b496057d17489897",
+      "download_url": "https://zenodo.org/records/24950662/files/mo-199031.lean/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "mo-199031-control.lean",
+      "bytes": 536,
+      "sha256": "e77a20f2b0bdb85d7f03fa0127e3f35779f8649e99fc7b12e62de9a926df0090",
+      "download_url": "https://zenodo.org/records/24950662/files/mo-199031-control.lean/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 5389,
+      "sha256": "d7fc67599204ae929f56a79a29299b2e518213fcf74033cbe40b7cf5989f22e3",
+      "download_url": "https://zenodo.org/records/24950662/files/README.md/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 574,
+      "sha256": "a684654747926a0125404cc07689dd3e9ae9ae4c37d82ed18aa22d009620c785",
+      "download_url": "https://zenodo.org/records/24950662/files/CITATION.cff/content",
+      "availability": "public; MD5-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "verdict": "accepted",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compile_time_sec": 172,
+    "clab_jobs": [
+      "j-5dbb96dc",
+      "j-ce8f0b13"
+    ],
+    "negative_controls": [
+      "sorry injection in proofs/mo-199031.lean rejected by tools/lint.py (forbidden: sorry)",
+      "OMA.solution wrong-polarity target rejected by tools/check.sh (j-ce8f0b13)",
+      "machine-checked Lean 4 sharpness control proving total 1 (gProd 1) = total 1 (gAlt 1) pointwise (j-ce8f0b13, rc=0)"
+    ]
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-07",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/224525",
+      "description": "Opened clean 1-commit Lean 4 disproof PR #224525 for mo-199031 on lefttosolve2/open-math-agents."
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://zenodo.org/records/24950662",
+      "description": "Published and MD5-verified v1.0.0 archival packet on Zenodo (DOI 10.5281/zenodo.24950662, concept DOI 10.5281/zenodo.24950661)."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-07",
+      "event": "Verified OMA.disproof via tools/check.sh (j-5dbb96dc), submitted PR #224525, passed 3 controls (j-ce8f0b13 + local sorry lint), and published Zenodo 10.5281/zenodo.24950662."
+    }
+  ]
+}
