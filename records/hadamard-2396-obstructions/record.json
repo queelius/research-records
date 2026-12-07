@@ -9,26 +9,26 @@
       "affiliation": "Southern Illinois University Edwardsville"
     }
   ],
-  "ai_assistance": "Substantial AI assistance (Antigravity / Gemini) in proof engineering, Lean 4 formalization, C++20 OpenMP verification scripting, and archival packaging under Alexander Richard Towell's direction. All 42 formal declarations are independently machine-checked by the Lean 4.33.1 kernel. Not human peer review.",
+  "ai_assistance": "Substantial AI assistance (Antigravity / Gemini) in discovering the 599-inertia obstruction, Lean 4 formalization, C++20 OpenMP verification scripting, and archival packaging under Alexander Richard Towell's direction. All 51 formal declarations are independently machine-checked by the Lean 4.33.1 kernel. Not human peer review.",
   "canonical_source": {
-    "url": "https://doi.org/10.5281/zenodo.24899011",
+    "url": "https://doi.org/10.5281/zenodo.24916196",
     "concept_url": "https://doi.org/10.5281/zenodo.24890630",
     "owning_workspace": "prove2me_workspace (private campaign archive)",
     "public_git_remote": false,
-    "note": "The Zenodo v1.1.0 archive supplies the canonical immutable public source snapshot under concept DOI 10.5281/zenodo.24890630."
+    "note": "The Zenodo v1.2.0 archive supplies the canonical immutable public source snapshot under concept DOI 10.5281/zenodo.24890630."
   },
-  "claim": "Exact algebraic, group-theoretic, and exhaustive finite-quotient obstruction theorems for Hadamard matrices of order 2396 = 4 * 599: (1) no cyclic Goethals-Seidel array over ZMod 599 is invariant under any multiplier subgroup H <= (ZMod 599)* with |H| > 2; (2) for Legendre pairs of length 1197 = 9 * 7 * 19, Lean 4 unconditionally proves nonexistence for any multiplier u == 2 (mod 3), any swap symmetry, any subgroup transitive mod 3/7/19, u = 400, u = 316, and any subgroup with |H| > 27 (728/800 subgroups), and proves unconditionally (legendre1197_order_gt_18_gives_H399_compress) that any subgroup with |H| > 18 forces |H| = 27 and produces an H399-invariant compressed Legendre pair on ZMod 399 (H399 = <58, 232>). Exhaustive C++20 OpenMP verification (verify_order27.cpp: 327,624 feasible Z_133 vectors -> 16 unordered PAF=-18 pairs = 4 canonical orbits -> 330,794,928 Z_399 lifts -> 0 exact PAF=-6 hits, cross-checked at Z_57 with 0 hits) eliminates all 9 remaining order-27 subgroups (737/800 subgroups total; NO multiplier subgroup of order > 18 survives, leaving only 63 subgroups of orders in {1,2,3,4,6,9,12,18}); (3) Spence(46 x 13) |H_13| = 12 is impossible (22264 > 2344) and |H_13| = 6 satisfies 5*n11 + 7*n13 = 90; (4) Border-12 (ZMod 4 x ZMod 149) is impossible for |H_149| in {37, 74, 148}.",
+  "claim": "Exact algebraic, group-theoretic, and exhaustive finite-quotient obstruction theorems for Hadamard matrices of order 2396 = 4 * 599: (1) no cyclic Goethals-Seidel array over ZMod 599 is invariant under any multiplier subgroup H <= (ZMod 599)* with |H| > 2; (2) for Legendre pairs of length 1197 = 9 * 7 * 19, Lean 4 unconditionally proves nonexistence for any multiplier u == 2 (mod 3), u == -1 (mod 7) (via 599-inertia in F_{599^3}), u == -1 (mod 19) (via 599-inertia in F_{599^9} and Rabin irreducibility of the degree-9 real cyclotomic minimal polynomial), ANY even-order multiplier subgroup (no_legendre1197_even_order, pure Lean 4), swap symmetry, transitive mod 3/7/19, u = 400, u = 316, and |H| > 27, and proves unconditionally (legendre1197_order_gt_18_gives_H399_compress) that |H| > 18 forces an H399-invariant compressed pair on ZMod 399. Combined with exhaustive C++20 OpenMP verification eliminating all 9 non-400 order-27 subgroups (330,794,928 Z_399 lifts, 0 hits), 769 / 800 subgroups of (ZMod 1197)* are eliminated, leaving ONLY 31 surviving subgroups, all of odd order |H| in {1, 3, 9} (legendre1197_surviving_order_mem_of_no_H399); (3) Spence(46 x 13) |H_13| = 12 is impossible and |H_13| = 6 satisfies 5*n11 + 7*n13 = 90; (4) Border-12 (ZMod 4 x ZMod 149) is impossible for |H_149| in {37, 74, 148}.",
   "assumptions": [
     "Structured Hadamard construction definitions formalized in Hadamard2396Obstructions.lean (IsCyclicGS599, IsLegendrePair1197, IsH399CompressedPair, Spence 46x13 46-compression, Border-12 149-compression)",
     "Finite C++20 OpenMP verification (verify_order27.cpp) uses double-precision DFT PSD pre-filtering (threshold 2396 + 1e-4) followed by exact 64-bit integer PAF verification"
   ],
   "verification": {
-    "kind": "Lean 4 kernel-checked formal proofs (42 owned declarations) plus reproducible C++20 OpenMP exhaustive Z_133 -> Z_399 and Z_57 quotient verification",
+    "kind": "Lean 4 kernel-checked formal proofs (51 owned declarations, including unconditional 599-inertia elimination of all even-order subgroups) plus reproducible C++20 OpenMP exhaustive Z_133 -> Z_399 and Z_57 quotient verification",
     "lean": "4.33.1",
     "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
     "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
-    "owned_declarations": 42,
-    "source_sha256": "22d44a380034fa11668315d09fae8af8f47cafc601e66458af117479359ddd76",
+    "owned_declarations": 51,
+    "source_sha256": "68e5b627e210329ac02b2e73bf6fda6a324ead56d25dd33f1a048d4bab8c62b7",
     "axioms": [
       "propext",
       "Classical.choice",
@@ -47,33 +47,33 @@
   ],
   "archival_status": {
     "state": "published",
-    "version": "1.1.0",
-    "version_doi": "10.5281/zenodo.24899011",
+    "version": "1.2.0",
+    "version_doi": "10.5281/zenodo.24916196",
     "concept_doi": "10.5281/zenodo.24890630",
-    "url": "https://zenodo.org/records/24899011",
-    "publication_date": "2026-12-06",
+    "url": "https://zenodo.org/records/24916196",
+    "publication_date": "2026-12-07",
     "public_metadata_verified": true,
-    "public_verification_at": "2026-12-06T17:00:27.250639+00:00",
+    "public_verification_at": "2026-12-07T05:18:57.936886+00:00",
     "files": [
       {
-        "filename": "hadamard-2396-obstructions-v1.1.0.zip",
-        "bytes": 32036,
-        "sha256": "e3e18f8b066b54fbadd44e1a6b60aa1d7e2e698fffda6d77e47b8a0b3e5a1713",
-        "url": "https://zenodo.org/records/24899011/files/hadamard-2396-obstructions-v1.1.0.zip?download=1",
-        "public_download_verified": true
-      },
-      {
-        "filename": "CITATION.cff",
-        "bytes": 595,
-        "sha256": "9909913b913d8fd81232f24ba4c2fc471ca7e0a866a389af7b0089c3ae3523e9",
-        "url": "https://zenodo.org/records/24899011/files/CITATION.cff?download=1",
+        "filename": "hadamard-2396-obstructions-v1.2.0.zip",
+        "bytes": 47410,
+        "sha256": "08d8de9225d91df11f2fd637916a422c55c7f1886d95204b63e2629356b76529",
+        "url": "https://zenodo.org/records/24916196/files/hadamard-2396-obstructions-v1.2.0.zip?download=1",
         "public_download_verified": true
       },
       {
         "filename": "README.md",
-        "bytes": 4856,
-        "sha256": "57db840102773caca8cca7672bf62e21b2dac12e9aedd63b03beb368be668808",
-        "url": "https://zenodo.org/records/24899011/files/README.md?download=1",
+        "bytes": 5619,
+        "sha256": "7763a95abedffb0e8f71556a0f6b297b548cccfae9ebe838a1ffe0541fd37a84",
+        "url": "https://zenodo.org/records/24916196/files/README.md?download=1",
+        "public_download_verified": true
+      },
+      {
+        "filename": "CITATION.cff",
+        "bytes": 558,
+        "sha256": "fd5f408ebfaa52fbdfeaa69f8172ae71410ea9d03807e62be99ca545baa21ded",
+        "url": "https://zenodo.org/records/24916196/files/CITATION.cff?download=1",
         "public_download_verified": true
       }
     ]
@@ -89,9 +89,9 @@
     "scope": "Initial public Zenodo release v1.0.0 containing 33 Lean 4 declarations and finite computational eliminations."
   },
   "publication_event": {
-    "public_record_created": "2026-12-06T17:00:27.250639+00:00",
-    "version": "1.1.0",
-    "version_doi": "10.5281/zenodo.24899011",
+    "public_record_created": "2026-12-07T05:18:57.936886+00:00",
+    "version": "1.2.0",
+    "version_doi": "10.5281/zenodo.24916196",
     "concept_doi": "10.5281/zenodo.24890630"
   },
   "version_history": [
@@ -108,6 +108,13 @@
       "url": "https://zenodo.org/records/24899011",
       "publication_date": "2026-12-06",
       "scope": "42 Lean 4 declarations (exact H399 399-compression reduction for all |H| > 18) + exhaustive C++20 OpenMP Z_133 -> Z_399 & Z_57 verification eliminating all 13 order-27 subgroups (737/800 total; no subgroup of order > 18 survives)."
+    },
+    {
+      "version": "1.2.0",
+      "version_doi": "10.5281/zenodo.24916196",
+      "url": "https://zenodo.org/records/24916196",
+      "publication_date": "2026-12-07",
+      "scope": "51 Lean 4 declarations: unconditional 599-inertia proofs on ZMod 7 (F_{599^3}) and ZMod 19 (F_{599^9} via Rabin test) proving no_legendre1197_even_order (ALL even-order subgroups of (ZMod 1197)* eliminated purely in Lean 4) and legendre1197_surviving_order_mem_of_no_H399 (769/800 subgroups eliminated; only 31 odd-order subgroups of order in {1, 3, 9} remain)."
     }
   ]
 }
