@@ -1,38 +1,31 @@
 {
-  "version": "1.1.0",
-  "record_id": 24934212,
-  "version_doi": "10.5281/zenodo.24934212",
+  "version": "1.2.0",
+  "record_id": 24941972,
+  "version_doi": "10.5281/zenodo.24941972",
   "concept_doi": "10.5281/zenodo.24928099",
-  "url": "https://zenodo.org/records/24934212",
-  "published_at": "2026-12-07T12:40:32.595531+00:00",
-  "verified_at": "2026-12-07T12:40:32.595531+00:00",
+  "url": "https://zenodo.org/records/24941972",
+  "published_at": "2026-12-07T14:57:01.269732+00:00",
+  "verified_at": "2026-12-07T14:57:02.958743+00:00",
   "artifacts": [
     {
-      "filename": "schaefer-graph-ramsey-pi2p-lean4-v1.1.0.zip",
-      "bytes": 22791,
-      "sha256": "43f662d982200cd9a68990edf232f5728a6449a3d09673712e9f86687265a448",
-      "download_url": "https://zenodo.org/api/records/24934212/files/schaefer-graph-ramsey-pi2p-lean4-v1.1.0.zip/content",
-      "availability": "public; downloaded and byte-verified"
-    },
-    {
-      "filename": "CITATION.cff",
-      "bytes": 617,
-      "sha256": "ab06f03bb5c59abd369dfc141bd2c0616ccab4bf41f3a1795f0751c8c3e0195a",
-      "download_url": "https://zenodo.org/api/records/24934212/files/CITATION.cff/content",
-      "availability": "public; downloaded and byte-verified"
-    },
-    {
-      "filename": "StarCliqueReduction.lean",
-      "bytes": 65663,
-      "sha256": "864803ad81009b0d150f248a3da5ed2269bb56755dde7b0fc9470de6361d24de",
-      "download_url": "https://zenodo.org/api/records/24934212/files/StarCliqueReduction.lean/content",
+      "filename": "schaefer-graph-ramsey-pi2p-lean4-v1.2.0.zip",
+      "bytes": 43279,
+      "sha256": "009a99b58356acf9b78bd2926f1318940d9f7fb3018cf7c328c39007f50b3304",
+      "download_url": "https://zenodo.org/api/records/24941972/files/schaefer-graph-ramsey-pi2p-lean4-v1.2.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 2785,
-      "sha256": "5c1caf4acc146b6e241e382792ff275e7ca614c6e1e4e45665e53e9da0c6f7fb",
-      "download_url": "https://zenodo.org/api/records/24934212/files/README.md/content",
+      "bytes": 3167,
+      "sha256": "8769016bfa2aa3a2570f6dd01c3cb7a3ef7dad1989b573d8c4e114a5e56fb379",
+      "download_url": "https://zenodo.org/api/records/24941972/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 551,
+      "sha256": "ab4ddffa0c267065eddebce8206d8e4ace7ec90250fb0067dcc0ff7f22d9318f",
+      "download_url": "https://zenodo.org/api/records/24941972/files/CITATION.cff/content",
       "availability": "public; downloaded and byte-verified"
     }
   ]
