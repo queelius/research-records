@@ -556,7 +556,12 @@
       "id": "mo-145533-gaussian-superlevel-uniqueness",
       "metadata": "records/mo-145533-gaussian-superlevel-uniqueness/record.json",
       "readme": "records/mo-145533-gaussian-superlevel-uniqueness/README.md"
+    },
+    {
+      "id": "prove2me-ckr-monotone-clique-lower-bound",
+      "metadata": "records/prove2me-ckr-monotone-clique-lower-bound/record.json",
+      "readme": "records/prove2me-ckr-monotone-clique-lower-bound/README.md"
     }
   ],
-  "updated_at": "2026-12-06T21:34:33.835159+00:00"
+  "updated_at": "2026-12-07T07:42:59.550995+00:00"
 }

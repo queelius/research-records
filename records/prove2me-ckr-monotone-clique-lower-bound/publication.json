@@ -1,0 +1,30 @@
+{
+  "record_id": 24919592,
+  "version_doi": "10.5281/zenodo.24919592",
+  "concept_doi": "10.5281/zenodo.24919591",
+  "url": "https://zenodo.org/record/24919592",
+  "published_at": "2026-12-07T07:42:15.135729+00:00",
+  "files": [
+    {
+      "filename": "README.md",
+      "bytes": 4383,
+      "sha256": "ed77f52c144b832e7737d331b942608858981f7a171abe49219886270648d67b",
+      "download_url": "https://zenodo.org/api/records/24919592/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "ckr-monotone-clique-lean4-v1.0.0.zip",
+      "bytes": 107270,
+      "sha256": "338b705f85921eb7568b0e9457df7fae0aa9e008ce52ea848c7035038b0b4c6a",
+      "download_url": "https://zenodo.org/api/records/24919592/files/ckr-monotone-clique-lean4-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 613,
+      "sha256": "22f43cad615bee5078bccda7e4de684d9d5d43a366e08f204c8198fe5dbc18dd",
+      "download_url": "https://zenodo.org/api/records/24919592/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ]
+}
