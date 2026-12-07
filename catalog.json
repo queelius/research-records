@@ -565,7 +565,13 @@
     {
       "id": "prove2me-schaefer-graph-ramsey-pi2p",
       "metadata": "records/prove2me-schaefer-graph-ramsey-pi2p/record.json",
-      "readme": "records/prove2me-schaefer-graph-ramsey-pi2p/README.md"
+      "readme": "records/prove2me-schaefer-graph-ramsey-pi2p/README.md",
+      "title": "Lean 4 Formalization of Schaefer (2001): Graph Arrowing, Strong Arrowing in Pi_2^p, and Star-Clique Reduction",
+      "version": "1.1.0",
+      "version_doi": "10.5281/zenodo.24934212",
+      "concept_doi": "10.5281/zenodo.24928099",
+      "url": "https://zenodo.org/records/24934212",
+      "publication_date": "2026-12-07"
     },
     {
       "id": "prove2me-param-complexity-fpt-xp",

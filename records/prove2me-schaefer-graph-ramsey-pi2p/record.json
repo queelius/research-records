@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "prove2me-schaefer-graph-ramsey-pi2p",
-  "title": "Lean 4 Formalization of Schaefer (2001): Graph Arrowing and Strong Arrowing in Pi_2^p",
+  "title": "Lean 4 Formalization of Schaefer (2001): Graph Arrowing, Strong Arrowing in Pi_2^p, and Star-Clique Reduction",
   "contribution_type": "formalization",
   "authors": [
     {
@@ -12,7 +12,7 @@
   ],
   "owner": "queelius",
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-schaefer-graph-ramsey-pi2p",
-  "claim": "Complete Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalization proving both Pi_2^p membership theorems of Schaefer (2001), Graph Ramsey Theory and the Polynomial Hierarchy, over the published one-tape Turing machine framework (CookPvsNP / BudgetCoreExchange.Sigma2P / SchaeferGraphRamsey.Pi2P): SchaeferGraphRamsey.arrowing_in_pi2 (theorem 21cceadd-8281-566f-8a95-ee725a5c4894, submission 22936dbe-0d7d-4642-b2ce-2273b07bd104) and SchaeferGraphRamsey.strongArrowing_in_pi2 (theorem 8e520439-0dc1-541e-a09e-08a616149535, submission 03aff2c6-fd8f-456e-ba9b-9da80a15f31d). Includes a reusable, fully verified k-head PointerMachine-to-one-tape-TM compiler (PointerMachine.inP_of_pointerMachine), an imperative pointer-machine DSL (PMProg), and a polynomial-time relational checker (M_checkRel) with zero sorry and standard Lean axioms ([propext, Classical.choice, Quot.sound]).",
+  "claim": "Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalization of Schaefer (2001), Graph Ramsey Theory and the Polynomial Hierarchy. Includes Prove2Me-accepted Pi_2^p membership proofs for SchaeferGraphRamsey.arrowing_in_pi2 (21cceadd) and SchaeferGraphRamsey.strongArrowing_in_pi2 (8e520439) via a reusable verified k-head PointerMachine-to-one-tape-TM compiler, AND (v1.1.0) StarCliqueReduction.lean, a self-contained Lean 4 kernel-verified proof of the polynomial-size combinatorial reduction StronglyArrows (RedGraph Phi p) (starGraph p) (cliqueGraph (2a+m+1)) <-> forall x, exists y, Phi.eval x y for all p >= 2 (zero sorry, axioms [propext, Classical.choice, Quot.sound]).",
   "scope": {
     "platform": "Prove2Me",
     "mission_id": "e4140665-1c06-4356-89db-4d0b06ea4a8d",
@@ -48,42 +48,49 @@
   "predecessor_credit": "Classical complexity theorems of M. Schaefer (2001), Graph Ramsey Theory and the Polynomial Hierarchy, JCSS 62(2):290-322. Target statements SchaeferGraphRamsey.arrowing_in_pi2 and SchaeferGraphRamsey.strongArrowing_in_pi2 hosted on Prove2Me.",
   "license": "Apache-2.0",
   "limitations": [
-    "Formalizes known published Pi_2^p membership results (Schaefer 2001); no mathematical novelty or priority is claimed.",
-    "Establishes Pi_2^p membership (arrowing_in_pi2 and strongArrowing_in_pi2) only; Pi_2^p-hardness is separate.",
+    "Formalizes known published results from Schaefer (2001); no mathematical novelty or priority is claimed.",
+    "v1.1.0 proves both Pi_2^p membership theorems (accepted on Prove2Me) and the full combinatorial QCNF3-to-strong-star-clique arrowing reduction for all p >= 2 (kernel-verified in Lean 4.33.1); encoding the graph generator as a polynomial-time Turing machine for Prove2Me milestone strong_star_clique_pi2_complete (576d0655) is ongoing.",
     "No independent human peer review is claimed; verification rests on the Lean 4.33.1 kernel and Prove2Me automated acceptance."
   ],
   "publication": {
     "state": "published",
-    "version": "1.0.0",
-    "version_doi": "10.5281/zenodo.24928100",
+    "version": "1.1.0",
+    "version_doi": "10.5281/zenodo.24934212",
     "concept_doi": "10.5281/zenodo.24928099",
-    "record_id": 24928100,
-    "url": "https://zenodo.org/records/24928100",
+    "record_id": 24934212,
+    "url": "https://zenodo.org/records/24934212",
     "publication_date": "2026-12-07",
-    "published_at": "2026-12-07T10:41:11.544495+00:00",
-    "verified_at": "2026-12-07T10:41:11.544495+00:00",
+    "published_at": "2026-12-07T12:40:32.595531+00:00",
+    "verified_at": "2026-12-07T12:40:32.595531+00:00",
     "receipt": "publication.json"
   },
   "artifacts": [
     {
-      "filename": "schaefer-graph-ramsey-pi2p-lean4-v1.0.0.zip",
-      "bytes": 225333,
-      "sha256": "9e6df161b36143483c4cf845f3e48c4351f31d064ec5931b7eda0a9ad4ce5e6f",
-      "download_url": "https://zenodo.org/api/records/24928100/files/schaefer-graph-ramsey-pi2p-lean4-v1.0.0.zip/content",
+      "filename": "schaefer-graph-ramsey-pi2p-lean4-v1.1.0.zip",
+      "bytes": 22791,
+      "sha256": "43f662d982200cd9a68990edf232f5728a6449a3d09673712e9f86687265a448",
+      "download_url": "https://zenodo.org/api/records/24934212/files/schaefer-graph-ramsey-pi2p-lean4-v1.1.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "CITATION.cff",
-      "bytes": 671,
-      "sha256": "c39c17a041db2e0011c39b1bd119ec2c0c12eb7c71ce5daf63c35cb6078c39ba",
-      "download_url": "https://zenodo.org/api/records/24928100/files/CITATION.cff/content",
+      "bytes": 617,
+      "sha256": "ab06f03bb5c59abd369dfc141bd2c0616ccab4bf41f3a1795f0751c8c3e0195a",
+      "download_url": "https://zenodo.org/api/records/24934212/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "StarCliqueReduction.lean",
+      "bytes": 65663,
+      "sha256": "864803ad81009b0d150f248a3da5ed2269bb56755dde7b0fc9470de6361d24de",
+      "download_url": "https://zenodo.org/api/records/24934212/files/StarCliqueReduction.lean/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 4071,
-      "sha256": "1ea8ea690690d1610f9107233210f72c211d7573de3a60d896c3e690ea60df43",
-      "download_url": "https://zenodo.org/api/records/24928100/files/README.md/content",
+      "bytes": 2785,
+      "sha256": "5c1caf4acc146b6e241e382792ff275e7ca614c6e1e4e45665e53e9da0c6f7fb",
+      "download_url": "https://zenodo.org/api/records/24934212/files/README.md/content",
       "availability": "public; downloaded and byte-verified"
     }
   ],
@@ -106,7 +113,9 @@
     ],
     "public_downloads_match": true,
     "human_peer_review": false,
-    "mathematical_novelty_claimed": false
+    "mathematical_novelty_claimed": false,
+    "star_clique_reduction_clab_job": "j-5c54c552",
+    "star_clique_reduction_sha256": "864803ad81009b0d150f248a3da5ed2269bb56755dde7b0fc9470de6361d24de"
   },
   "public_disclosures": {
     "prove2me_accepted_at": "2026-12-07T10:30:06.801241+00:00",
@@ -115,7 +124,8 @@
       "https://prove2.me/theorems/8e520439-0dc1-541e-a09e-08a616149535"
     ],
     "zenodo_published_at": "2026-12-07T10:41:11.544495+00:00",
-    "zenodo_publication_date": "2026-12-07"
+    "zenodo_publication_date": "2026-12-07",
+    "zenodo_v1_1_0_published_at": "2026-12-07T12:40:32.595531+00:00"
   },
   "history": [
     {
@@ -129,6 +139,10 @@
     {
       "at": "2026-12-07T10:41:11.544495+00:00",
       "event": "Published v1.0.0 archive to Zenodo (10.5281/zenodo.24928100, concept 10.5281/zenodo.24928099) and byte-verified all 3 public downloads unauthenticated."
+    },
+    {
+      "at": "2026-12-07T12:40:32.595531+00:00",
+      "event": "Published v1.1.0 to Zenodo (10.5281/zenodo.24934212, concept 10.5281/zenodo.24928099) adding Lean 4.33.1 kernel-verified StarCliqueReduction.lean (CLAB j-5c54c552, zero sorry, axioms [propext, Classical.choice, Quot.sound]) and byte-verified all 4 public downloads unauthenticated."
     }
   ]
 }
