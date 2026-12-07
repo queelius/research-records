@@ -66,21 +66,23 @@
   "concept_doi": "10.5281/zenodo.24956964",
   "version_doi": "10.5281/zenodo.24957742",
   "doi": "10.5281/zenodo.24957742",
-  "zenodo_record_id": 24956965,
-  "zenodo_url": "https://zenodo.org/records/24956965",
+  "zenodo_record_id": "24957742",
+  "zenodo_url": "https://zenodo.org/records/24957742",
   "canonical_url": "https://zenodo.org/records/24956965",
   "visibility": "public",
   "pages_publish": true,
   "publication": {
     "state": "published",
-    "version": "1.0.0",
-    "version_doi": "10.5281/zenodo.24956965",
+    "version": "1.1.0",
+    "version_doi": "10.5281/zenodo.24957742",
     "concept_doi": "10.5281/zenodo.24956964",
     "record_id": 24956965,
     "url": "https://zenodo.org/records/24956965",
     "publication_date": "2026-12-07",
     "published_at": "2026-12-07T22:39:21.063304+00:00",
-    "verified_at": "2026-12-07T22:39:21.063304+00:00"
+    "verified_at": "2026-12-07T22:39:21.063304+00:00",
+    "zenodo_record_id": "24957742",
+    "zenodo_url": "https://zenodo.org/records/24957742"
   },
   "artifacts": [
     {
@@ -142,6 +144,13 @@
     {
       "at": "2026-12-07T22:39:21.063304+00:00",
       "event": "Prove2Me ACCEPTED 4 foundational milestones of mission 3c793571 (lemma_2_2, lemma_2_13, lemma_2_15, lemma_5_5; Prove2Me #836-#839). Published v1.0.0 to Zenodo (10.5281/zenodo.24956965, concept 10.5281/zenodo.24956964) and verified unauthenticated SHA-256 on all 3 public files."
+    },
+    {
+      "date": "2026-12-07",
+      "event": "version_published",
+      "version": "1.1.0",
+      "doi": "10.5281/zenodo.24957742",
+      "notes": "Added Prove2Me-accepted Lean 4 proof of StabExtentRank.lemma_2_9 (10abbe09, sub ff39e861, #840) and reusable Clifford-gate kernel library (hGate, sGate, fanoutCNOT); unauthenticated SHA-256 verified."
     }
   ],
   "keywords": [
