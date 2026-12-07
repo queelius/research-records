@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "prove2me-schaefer-graph-ramsey-pi2p",
-  "title": "Lean 4 Formalization of Schaefer's Graph Ramsey Theory in the Polynomial Hierarchy (Pi_2^p Membership, Star-Clique Reduction, and Explicit TM Poly-Time Transfer)",
+  "title": "Lean 4 Formalization of Schaefer's Graph Ramsey Theory in the Polynomial Hierarchy (Pi_2^p Membership, Cook-Levin Pi_2^p Tableau Reduction, Star-Clique Reduction, and Explicit TM Poly-Time Transfer)",
   "contribution_type": "formalization",
   "authors": [
     {
@@ -12,7 +12,7 @@
   ],
   "owner": "queelius",
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-schaefer-graph-ramsey-pi2p",
-  "claim": "Two Prove2Me-accepted Lean 4.33.1 proofs (arrowing_in_pi2, strongArrowing_in_pi2) plus two standalone kernel-verified hardness-pipeline modules: StarCliqueReduction.lean (v1.1.0, CLAB j-5c54c552: semantic QCNF3-to-StronglyArrows equivalence for all p>=2) and StarCliqueToStrongArrowing.lean (v1.2.0, CLAB j-0459d584: explicit 1-tape CookPvsNP.TM proving PolyReducible (strongStarCliqueLanguage p) strongArrowingLanguage and strongArrowing_pi2Hard_of_starClique). Zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
+  "claim": "Two Prove2Me-accepted Lean 4.33.1 proofs (arrowing_in_pi2, strongArrowing_in_pi2) plus three standalone kernel-verified hardness-pipeline modules: StarCliqueReduction.lean (v1.1.0, CLAB j-5c54c552), StarCliqueToStrongArrowing.lean (v1.2.0, CLAB j-0459d584), and Pi2TableauQCNF3.lean (v1.3.0, CLAB j-e25f44b5, 50s: complete 2,320-line Cook-Levin Pi_2^p 1-tape TM tableau reduction to QCNF3 composed with the star-clique reduction proving pi2_iff_redGraph_stronglyArrows). Zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
   "scope": {
     "platform": "Prove2Me",
     "mission_id": "e4140665-1c06-4356-89db-4d0b06ea4a8d",
@@ -49,41 +49,41 @@
   "license": "Apache-2.0",
   "limitations": [
     "Formalizes known published results from Schaefer (2001); no mathematical novelty or priority is claimed.",
-    "v1.1.0 proves both Pi_2^p membership theorems (accepted on Prove2Me) and the full combinatorial QCNF3-to-strong-star-clique arrowing reduction for all p >= 2 (kernel-verified in Lean 4.33.1); encoding the graph generator as a polynomial-time Turing machine for Prove2Me milestone strong_star_clique_pi2_complete (576d0655) is ongoing.",
+    "v1.3.0 proves both Pi_2^p membership theorems (accepted on Prove2Me), the complete semantic Cook-Levin Pi_2^p TM-tableau-to-QCNF3-to-strong-star-clique reduction (pi2_iff_redGraph_stronglyArrows), and the explicit 1-tape TM star-clique-to-strong-arrowing transfer; proving PolyTimeComputable for the tableau-to-graph generator to close Prove2Me milestone strong_star_clique_pi2_complete (576d0655) is ongoing.",
     "No independent human peer review is claimed; verification rests on the Lean 4.33.1 kernel and Prove2Me automated acceptance."
   ],
   "publication": {
     "state": "published",
-    "version": "1.2.0",
-    "version_doi": "10.5281/zenodo.24941972",
+    "version": "1.3.0",
+    "version_doi": "10.5281/zenodo.24947896",
     "concept_doi": "10.5281/zenodo.24928099",
-    "record_id": 24941972,
-    "url": "https://zenodo.org/records/24941972",
+    "record_id": 24947896,
+    "url": "https://zenodo.org/records/24947896",
     "publication_date": "2026-12-07",
-    "published_at": "2026-12-07T14:57:01.269732+00:00",
-    "verified_at": "2026-12-07T14:57:02.958743+00:00",
+    "published_at": "2026-12-07T18:28:15+00:00",
+    "verified_at": "2026-12-07T18:29:35.027912+00:00",
     "receipt": "publication.json"
   },
   "artifacts": [
     {
-      "filename": "schaefer-graph-ramsey-pi2p-lean4-v1.2.0.zip",
-      "bytes": 43279,
-      "sha256": "009a99b58356acf9b78bd2926f1318940d9f7fb3018cf7c328c39007f50b3304",
-      "download_url": "https://zenodo.org/api/records/24941972/files/schaefer-graph-ramsey-pi2p-lean4-v1.2.0.zip/content",
+      "filename": "schaefer-graph-ramsey-pi2p-lean4-v1.3.0.zip",
+      "bytes": 55010,
+      "sha256": "097f952aa920041cbf5e3a71985d3dca2b1068df53b8eefd5b2086cc177b9928",
+      "download_url": "https://zenodo.org/api/records/24947896/files/schaefer-graph-ramsey-pi2p-lean4-v1.3.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 3167,
-      "sha256": "8769016bfa2aa3a2570f6dd01c3cb7a3ef7dad1989b573d8c4e114a5e56fb379",
-      "download_url": "https://zenodo.org/api/records/24941972/files/README.md/content",
+      "bytes": 2795,
+      "sha256": "e79cc93e48e5b8b79e82c1a13a07e2fa34ac560a8b21de2fc2ee7a89ea861391",
+      "download_url": "https://zenodo.org/api/records/24947896/files/README.md/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "CITATION.cff",
-      "bytes": 551,
-      "sha256": "ab4ddffa0c267065eddebce8206d8e4ace7ec90250fb0067dcc0ff7f22d9318f",
-      "download_url": "https://zenodo.org/api/records/24941972/files/CITATION.cff/content",
+      "bytes": 571,
+      "sha256": "eeef2543aba1de3dce4473fe95fda99f365fc820626d83a621acaa14bc083a59",
+      "download_url": "https://zenodo.org/api/records/24947896/files/CITATION.cff/content",
       "availability": "public; downloaded and byte-verified"
     }
   ],
@@ -93,7 +93,8 @@
     "bundle_verify_clab_jobs": [
       "j-8ed9d447",
       "j-9a818013",
-      "j-0459d584"
+      "j-0459d584",
+      "j-e25f44b5"
     ],
     "platform_verdict": "ACCEPTED",
     "platform_submission_ids": [
@@ -109,7 +110,9 @@
     "human_peer_review": false,
     "mathematical_novelty_claimed": false,
     "star_clique_reduction_clab_job": "j-5c54c552",
-    "star_clique_reduction_sha256": "864803ad81009b0d150f248a3da5ed2269bb56755dde7b0fc9470de6361d24de"
+    "star_clique_reduction_sha256": "864803ad81009b0d150f248a3da5ed2269bb56755dde7b0fc9470de6361d24de",
+    "pi2_tableau_qcnf3_clab_job": "j-e25f44b5",
+    "pi2_tableau_qcnf3_sha256": "494e68ca467ca5642994d6e7dfb3a6ca6708165983d6377848df86a344ad3ffa"
   },
   "public_disclosures": {
     "prove2me_accepted_at": "2026-12-07T10:30:06.801241+00:00",
@@ -119,7 +122,8 @@
     ],
     "zenodo_published_at": "2026-12-07T10:41:11.544495+00:00",
     "zenodo_publication_date": "2026-12-07",
-    "zenodo_v1_1_0_published_at": "2026-12-07T12:40:32.595531+00:00"
+    "zenodo_v1_1_0_published_at": "2026-12-07T12:40:32.595531+00:00",
+    "zenodo_v1_3_0_published_at": "2026-12-07T18:28:15+00:00"
   },
   "history": [
     {
@@ -141,13 +145,17 @@
     {
       "at": "2026-12-07T14:57:01.269732+00:00",
       "event": "Published v1.2.0 to Zenodo (10.5281/zenodo.24941972, concept 10.5281/zenodo.24928099) adding Lean 4.33.1 kernel-verified StarCliqueToStrongArrowing.lean (CLAB j-0459d584, 43s, zero sorry, standard axioms) and byte-verified all 3 public downloads unauthenticated."
+    },
+    {
+      "at": "2026-12-07T18:28:15+00:00",
+      "event": "Published v1.3.0 to Zenodo (10.5281/zenodo.24947896, concept 10.5281/zenodo.24928099) adding Lean 4.33.1 kernel-verified Pi2TableauQCNF3.lean (CLAB j-e25f44b5, 50s, zero sorry, axioms [propext, Classical.choice, Quot.sound]) and byte-verified all 3 public downloads unauthenticated."
     }
   ],
-  "version": "1.2.0",
-  "version_doi": "10.5281/zenodo.24941972",
-  "doi": "10.5281/zenodo.24941972",
-  "zenodo_record_id": 24941972,
-  "zenodo_url": "https://zenodo.org/records/24941972",
-  "canonical_url": "https://zenodo.org/records/24941972",
-  "summary": "Lean 4.33.1 formalization of Schaefer (2001): Prove2Me-accepted Pi_2^p membership proofs (arrowing_in_pi2, strongArrowing_in_pi2), semantic star-clique strong-arrowing equivalence, and explicit 1-tape TM polynomial-time reduction transferring Pi_2^p-hardness."
+  "version": "1.3.0",
+  "version_doi": "10.5281/zenodo.24947896",
+  "doi": "10.5281/zenodo.24947896",
+  "zenodo_record_id": 24947896,
+  "zenodo_url": "https://zenodo.org/records/24947896",
+  "canonical_url": "https://zenodo.org/records/24947896",
+  "summary": "Lean 4.33.1 formalization of Schaefer (2001): Prove2Me-accepted Pi_2^p membership proofs, kernel-verified Cook-Levin Pi_2^p TM-tableau-to-QCNF3-to-strong-star-clique equivalence (pi2_iff_redGraph_stronglyArrows), and explicit 1-tape TM polynomial-time transfer."
 }
