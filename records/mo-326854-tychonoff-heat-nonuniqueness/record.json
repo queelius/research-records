@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "mo-326854-tychonoff-heat-nonuniqueness",
+  "title": "Machine-Verified Lean 4 Formalization of Tychonoff's 1935 Non-Uniqueness Solution for the 1D Heat / Kolmogorov Equation (mo-326854)",
+  "contribution_type": "formal verification of classical PDE non-uniqueness theorem (Tychonoff 1935)",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "056bc2fbce0035d6dd28cf6e0c0f79a5ec71978c",
+    "record_path": "proofs/mo-326854.lean",
+    "source_commit_scope": "Archived self-contained, zero-warning Lean 4.33.1 formalization of Tychonoff's 1935 classical solution for OMA.S_mo_326854.main with genuine positive-time witness u(1, 0) = exp(-1) != 0."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/mo-326854-tychonoff-heat-nonuniqueness",
+  "claim": "Complete, self-contained, zero-warning, kernel-verified Lean 4.33.1 formalization of Tychonoff's (1935) classical nonzero solution u(t, x) = sum_{n>=0} g^(n)(t)/(2n)! * x^(2n) (g(t) = exp(-1/t^2) for t > 0) to the 1D heat/Kolmogorov equation u_t = u_xx with u(0, x) = 0 on [0, infty) x R, proving OMA.S_mo_326854.main with positive-time witness u(1, 0) = exp(-1) != 0 via Cauchy integral bounds on exp(-1/z^2) and Weierstrass M-test termwise differentiation.",
+  "scope": {
+    "target_id": "mo-326854",
+    "target_declaration": "OMA.S_mo_326854.main",
+    "polarity": "proof",
+    "proof_lines": 772,
+    "proof_bytes": 41488,
+    "proof_sha256": "fc5e6eedc08132852e7411ced9c49e949a918ef54ce93093ae4b6e6c8313aaf7",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_pr_state_at_publication": "not_filed_competing_pr_222815_used_negative_time_loophole"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial Lean 4 proof engineering (real-complex iteratedDeriv bridge, Cauchy circle-integral derivative bounds on exp(-1/z^2), Weierstrass M-test termwise differentiation and continuity, uniform t -> 0+ vanishing), official checker replay on SIUE an21, and archive preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "Classical construction due to A. N. Tychonoff (1935). MathOverflow question 326854 (https://mathoverflow.net/questions/326854). Formal statement statements/mo-326854.lean by @dzako on lefttosolve2/open-math-agents.",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Formalizes a known classical theorem (Tychonoff 1935), not a new mathematical discovery.",
+    "Not filed as a competing PR on lefttosolve2/open-math-agents because PR #222815 was opened first exploiting a missing 0 < t constraint in statements/mo-326854.lean.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24944607",
+    "concept_doi": "10.5281/zenodo.24944606",
+    "record_id": 24944607,
+    "url": "https://zenodo.org/records/24944607",
+    "publication_date": "2026-12-07",
+    "published_at": "2026-12-07T16:28:00+00:00",
+    "verified_at": "2026-12-07T16:28:00+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "mo-326854.lean",
+      "bytes": 41488,
+      "sha256": "fc5e6eedc08132852e7411ced9c49e949a918ef54ce93093ae4b6e6c8313aaf7",
+      "download_url": "https://zenodo.org/records/24944607/files/mo-326854.lean/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 2869,
+      "sha256": "fe692fbcffae67e927548ec2bfe7ec757c9e1e49e28a6cd08f0aff8c49525438",
+      "download_url": "https://zenodo.org/records/24944607/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "verdict": "accepted",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compile_time_sec": 27,
+    "clab_jobs": [
+      "j-8ecef827"
+    ]
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-07",
+      "url": "https://zenodo.org/records/24944607",
+      "description": "Published and byte-verified v1.0.0 archival packet on Zenodo (DOI 10.5281/zenodo.24944607, concept DOI 10.5281/zenodo.24944606)."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-07",
+      "event": "Genuine Tychonoff (1935) Lean 4 formalization verified by official tools/lint.py + tools/check.sh on SIUE an21 (j-8ecef827, 26.62s Lean / 33.79s total, 0 warnings, verdict=accepted), archived in lefttosolve-ledger, published and byte-verified on Zenodo (10.5281/zenodo.24944607), and indexed in research-records."
+    }
+  ]
+}
