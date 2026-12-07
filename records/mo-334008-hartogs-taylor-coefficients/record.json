@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "mo-334008-hartogs-taylor-coefficients",
+  "title": "Machine-Verified Lean 4 Proof of MathOverflow 334008: Holomorphicity of Partial Taylor Coefficients in Hartogs' Lemma",
+  "contribution_type": "formal verification of open MathOverflow problem in several complex variables",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "d55fb7f4f4d25bfea35f1af804260614c893721e",
+    "record_path": "proofs/mo-334008.lean",
+    "source_commit_scope": "Archived self-contained Lean 4.33.1 proof of mo-334008 (OMA.S_mo_334008.main), conjugation sharpness control (tools/mo-334008-conj-control.lean), and contributions.yaml entry matching PR #222271."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/mo-334008-hartogs-taylor-coefficients",
+  "claim": "Complete, self-contained, kernel-verified Lean 4.33.1 proof of OMA.S_mo_334008.main (MathOverflow 334008 / lefttosolve.com open problem mo-334008): for every m, r > 0, R > 0, jointly holomorphic function f on polydisc m r R, and multi-index k, the partial Taylor coefficient taylorCoeff m k f is both DifferentiableOn C and AnalyticOnNhd C on Metric.ball 0 R. Includes a machine-checked sharpness control showing z * conj w (holomorphic in z for each fixed w, not jointly holomorphic) yields non-holomorphic taylorCoeff.",
+  "scope": {
+    "target_id": "mo-334008",
+    "target_declaration": "OMA.S_mo_334008.main",
+    "polarity": "proof",
+    "proof_lines": 451,
+    "proof_bytes": 25842,
+    "proof_sha256": "723c7d6bd345863b91c9632dfb562f92bec63cc3b353a742aec4f321dec29571",
+    "conj_control_sha256": "7608bb69bfa1e17a1857cb90bec43322f1e2eaeaf4af531d08b6ad06bff0e670",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_commit": "6809e22184a671f40acbeb5d4bc4332ed30b8e23",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/222271",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial Lean 4 proof engineering (induction on m, Cauchy integral formula for iteratedDeriv, uniform 1D Cauchy coordinate derivative bounds, pointwise-limit AEStronglyMeasurable, parametric differentiation under the integral, conjugation sharpness control), official checker replay and negative controls on SIUE an21, PR #222271 submission, and archive preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "MathOverflow question 334008 (https://mathoverflow.net/questions/334008). Formal statement statements/mo-334008.lean on lefttosolve2/open-math-agents. Thanks to @sbkoth for lefttosolve.com board note #1284575 outlining the parametric circle integral route.",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Establishes the exact formalized statement OMA.S_mo_334008.main in Lean 4.",
+    "Upstream PR #222271 state at archival time was open.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24940923",
+    "concept_doi": "10.5281/zenodo.24940922",
+    "record_id": 24940923,
+    "url": "https://zenodo.org/records/24940923",
+    "publication_date": "2026-12-07",
+    "published_at": "2026-12-07T14:43:00+00:00",
+    "verified_at": "2026-12-07T14:43:00+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "mo-334008.lean",
+      "bytes": 25842,
+      "sha256": "723c7d6bd345863b91c9632dfb562f92bec63cc3b353a742aec4f321dec29571",
+      "download_url": "https://zenodo.org/records/24940923/files/mo-334008.lean/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "mo-334008-conj-control.lean",
+      "bytes": 2248,
+      "sha256": "7608bb69bfa1e17a1857cb90bec43322f1e2eaeaf4af531d08b6ad06bff0e670",
+      "download_url": "https://zenodo.org/records/24940923/files/mo-334008-conj-control.lean/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 3492,
+      "sha256": "af435f96bae1496259ac445123143b1af0f4814daa490e7326ebbc30f8465af8",
+      "download_url": "https://zenodo.org/records/24940923/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "verdict": "accepted",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compile_time_sec": 17,
+    "clab_jobs": [
+      "j-ef28be13",
+      "j-203985e6",
+      "j-39de8160"
+    ],
+    "negative_controls": [
+      "sorry injection rejected by tools/lint.py (j-203985e6)",
+      "OMA.disproof wrong-polarity target rejected by tools/check.sh (j-203985e6)",
+      "machine-checked Lean 4 sharpness control proving z * conj w fails holomorphicity of taylorCoeff (j-39de8160, rc=0)"
+    ]
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-07",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/222271",
+      "description": "Opened clean 1-commit Lean 4 proof PR #222271 for mo-334008 on lefttosolve2/open-math-agents."
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://zenodo.org/records/24940923",
+      "description": "Published and byte-verified v1.0.0 archival packet on Zenodo (DOI 10.5281/zenodo.24940923, concept DOI 10.5281/zenodo.24940922)."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-07",
+      "event": "Formal proof verified by official tools/lint.py + tools/check.sh on SIUE an21 (j-ef28be13, 17.3s Lean / 24.9s total, verdict=accepted), PR #222271 opened, 3 negative/sharpness controls passed (j-203985e6, j-39de8160), Zenodo v1.0.0 published and byte-verified (10.5281/zenodo.24940923), and central index record created."
+    }
+  ]
+}
