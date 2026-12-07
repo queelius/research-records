@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "mo-132786-regression-contrast-scan",
+  "title": "Machine-Verified Lean 4 Proof of MathOverflow 132786: Polynomial-Size Two-Intercept Regression Contrast Scan and Exact Calibration",
+  "contribution_type": "formal verification of open MathOverflow problem in mathematical statistics",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "c9211d7d056396c01282607a25b7210b5674e9dc",
+    "record_path": "proofs/mo-132786.lean",
+    "source_commit_scope": "Archived self-contained Lean 4.33.1 proof of mo-132786 (OMA.S_mo_132786.main), sigma=0 sharpness control (tools/mo-132786-control.lean), and contributions.yaml entry matching PR #222769."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/mo-132786-regression-contrast-scan",
+  "claim": "Complete, self-contained, kernel-verified Lean 4.33.1 proof of OMA.S_mo_132786.main (MathOverflow 132786 / lefttosolve.com open problem mo-132786): proves the crossing-slope candidate family has size at most (n*(n-1)/2 + 1)*(n-1) with every candidate nonempty and proper, proves exact attainment of alternativeRSS and nullRSS over all proper subsets via orthogonal projection in EuclideanSpace, establishes Borel measurability and affine/scale invariance of gain for sigma > 0, and proves tie-safe finite-sample level-correctness of both upper-tail pValue and exchangeable Monte Carlo calibration. Includes a machine-checked sharpness control showing sigma = 0 breaks gain invariance.",
+  "scope": {
+    "target_id": "mo-132786",
+    "target_declaration": "OMA.S_mo_132786.main",
+    "polarity": "proof",
+    "proof_lines": 952,
+    "proof_bytes": 48520,
+    "proof_sha256": "fb0f38388577be069e4d97ba27593e71b26ffb6b4bd7c0c1be8f553cbb4ae9b2",
+    "control_sha256": "9b00ff021b360b74d61de17f5ee3e4ee5985c7526c7cf428ecce024f9dfb28d7",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_commit": "6b85ca7d5cc4d47da9a198ecd6bfc56199c44434",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/222769",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial Lean 4 proof engineering (crossing-slope combinatorics, orthogonal-projection attainment and continuity, affine/scale invariance, tie-safe upper-tail and exchangeable Monte Carlo calibration, and sigma=0 sharpness control), official checker replay and controls on SIUE an21, PR #222769 submission, and archive preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "MathOverflow question 132786 (https://mathoverflow.net/questions/132786). Formal statement statements/mo-132786.lean on lefttosolve2/open-math-agents (board notes by @seionwon acknowledged).",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Establishes the exact formalized statement OMA.S_mo_132786.main in Lean 4.",
+    "Upstream PR #222769 state at archival time was open.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24943844",
+    "concept_doi": "10.5281/zenodo.24943843",
+    "record_id": 24943844,
+    "url": "https://zenodo.org/records/24943844",
+    "publication_date": "2026-12-07",
+    "published_at": "2026-12-07T16:05:00+00:00",
+    "verified_at": "2026-12-07T16:05:00+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "mo-132786.lean",
+      "bytes": 48520,
+      "sha256": "fb0f38388577be069e4d97ba27593e71b26ffb6b4bd7c0c1be8f553cbb4ae9b2",
+      "download_url": "https://zenodo.org/records/24943844/files/mo-132786.lean/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "mo-132786-control.lean",
+      "bytes": 5834,
+      "sha256": "9b00ff021b360b74d61de17f5ee3e4ee5985c7526c7cf428ecce024f9dfb28d7",
+      "download_url": "https://zenodo.org/records/24943844/files/mo-132786-control.lean/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 3435,
+      "sha256": "2c79619cf13df4b249668de4a2d286a8b2a678c3d25e4f97ac9307ce78afa0c0",
+      "download_url": "https://zenodo.org/records/24943844/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "verdict": "accepted",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compile_time_sec": 12,
+    "clab_jobs": [
+      "j-2d6bbf60",
+      "j-2107f610",
+      "j-f7aed430"
+    ],
+    "negative_controls": [
+      "sorry injection rejected by tools/lint.py (j-2107f610)",
+      "OMA.disproof wrong-polarity target rejected by tools/check.sh (j-2107f610)",
+      "machine-checked Lean 4 sharpness control proving sigma = 0 breaks gain invariance (j-f7aed430, rc=0)"
+    ]
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-07",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/222769",
+      "description": "Opened clean 1-commit Lean 4 proof PR #222769 for mo-132786 on lefttosolve2/open-math-agents."
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://zenodo.org/records/24943844",
+      "description": "Published and byte-verified v1.0.0 archival packet on Zenodo (DOI 10.5281/zenodo.24943844, concept DOI 10.5281/zenodo.24943843)."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-07",
+      "event": "Formal proof verified by official tools/lint.py + tools/check.sh on SIUE an21 (j-2d6bbf60, 12.29s Lean / 19.74s total, verdict=accepted), PR #222769 opened, 3 negative/sharpness controls passed (j-2107f610, j-f7aed430), Zenodo v1.0.0 published and byte-verified (10.5281/zenodo.24943844), and central index record created."
+    }
+  ]
+}

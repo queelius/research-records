@@ -587,6 +587,11 @@
       "id": "mo-402576-multivariate-variation-diminution",
       "metadata": "records/mo-402576-multivariate-variation-diminution/record.json",
       "readme": "records/mo-402576-multivariate-variation-diminution/README.md"
+    },
+    {
+      "id": "mo-132786-regression-contrast-scan",
+      "metadata": "records/mo-132786-regression-contrast-scan/record.json",
+      "readme": "records/mo-132786-regression-contrast-scan/README.md"
     }
   ],
   "updated_at": "2026-12-07T10:41:11.544495+00:00"
