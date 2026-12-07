@@ -13,8 +13,8 @@
   "owner": "queelius",
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-stabilizer-extent-clifford-rank",
   "claim": "Four Prove2Me-accepted Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalizations of foundational lemmas from Sinha and Lovitz (arXiv:2610.06819v1) for Prove2Me Mission 3c793571-c6d6-4710-931f-f9a030c95f78: StabExtentRank.lemma_2_2 (0698bb9a, sub 28e3cef3), StabExtentRank.lemma_2_13 (b60e349b, sub 32f7f2c5), StabExtentRank.lemma_2_15 (1b5d7e1f, sub 89f7a865), and StabExtentRank.lemma_5_5 (a0688cfb, sub 5a1e6491) \u2014 all ACCEPTED 2026-12-07T22:30Z (Prove2Me #836-#839). Zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
-  "summary": "Four Prove2Me-accepted Lean 4.33.1 proofs for the Stabilizer Extent & Clifford Rank mission (3c793571): Pauli trace & transpose (Lemma 2.2), overlap/extent-fidelity bound (Lemma 2.13), normalized function-norm inequalities (Lemma 2.15), and quantitative logarithmic inversion (Lemma 5.5).",
-  "abstract": "Machine-verified Lean 4.33.1 formalizations of four foundational lemmas from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1), verified and accepted against Prove2Me Mission 3c793571-c6d6-4710-931f-f9a030c95f78: Pauli trace orthogonality and transpose symmetry (Lemma 2.2), the stabilizer overlap and extent-fidelity bound (Lemma 2.13, via computational basis stabilizer membership and unitary norm preservation), elementary normalized function-norm inequalities on F_2^n -> C (Lemma 2.15), and quantitative logarithmic inversion (Lemma 5.5). Standard Lean 4 axioms only.",
+  "summary": "Five Prove2Me-accepted Lean 4.33.1 formalizations (Lemmas 2.2, 2.9, 2.13, 2.15, and 5.5) for Sinha and Lovitz (arXiv:2610.06819v1), plus a reusable Clifford-gate kernel library.",
+  "abstract": "Kernel-checked Lean 4.33.1 formalizations of five milestones (5/34) from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1), verified and accepted on Prove2Me (mission 3c793571): Lemma 2.2 (Pauli trace and transpose identities, 0698bb9a), Lemma 2.9 (Pauli postselection, 10abbe09; v1.1.0, together with a reusable Clifford-gate library for Hadamard, phase, and CNOT fanout unitaries), Lemma 2.13 (overlap and extent-fidelity bound, b60e349b), Lemma 2.15 (elementary function-norm inequalities, 1b5d7e1f), and Lemma 5.5 (logarithmic inversion, a0688cfb).",
   "scope": {
     "platform": "Prove2Me",
     "mission_id": "3c793571-c6d6-4710-931f-f9a030c95f78",
@@ -62,10 +62,10 @@
   ],
   "created_date": "2026-12-07",
   "published_date": "2026-12-07",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "concept_doi": "10.5281/zenodo.24956964",
-  "version_doi": "10.5281/zenodo.24956965",
-  "doi": "10.5281/zenodo.24956965",
+  "version_doi": "10.5281/zenodo.24957742",
+  "doi": "10.5281/zenodo.24957742",
   "zenodo_record_id": 24956965,
   "zenodo_url": "https://zenodo.org/records/24956965",
   "canonical_url": "https://zenodo.org/records/24956965",
@@ -84,25 +84,22 @@
   },
   "artifacts": [
     {
-      "filename": "CITATION.cff",
-      "bytes": 634,
-      "sha256": "eaf20a297e6c12ca543d2d24b8551f53a94c1f6c23a680f90dd563045efc4821",
-      "download_url": "https://zenodo.org/api/records/24956965/files/CITATION.cff/content",
-      "availability": "public; downloaded and byte-verified"
+      "name": "stabilizer-extent-clifford-rank-lean4-v1.1.0.zip",
+      "sha256": "f778905e753cf9b6d5d6e81b03bf4120fa315518c5822f57dc97041f0ef063fe",
+      "size_bytes": 27056,
+      "url": "https://zenodo.org/api/records/24957742/files/stabilizer-extent-clifford-rank-lean4-v1.1.0.zip/content"
     },
     {
-      "filename": "README.md",
-      "bytes": 3651,
-      "sha256": "d32a382ef31531184928470e858ed2abe16330a50d51c1dcf7a51bb3808437ae",
-      "download_url": "https://zenodo.org/api/records/24956965/files/README.md/content",
-      "availability": "public; downloaded and byte-verified"
+      "name": "README.md",
+      "sha256": "457f925f15cfb2f97741788c47dcc0416c792c4471f4ef30ddbd70fc795f2c2d",
+      "size_bytes": 2723,
+      "url": "https://zenodo.org/api/records/24957742/files/README.md/content"
     },
     {
-      "filename": "stabilizer-extent-clifford-rank-lean4-v1.0.0.zip",
-      "bytes": 8604,
-      "sha256": "86e5021e1700a33687884d14370c5c7f84ba40a44866202d3d70f7df2aba9012",
-      "download_url": "https://zenodo.org/api/records/24956965/files/stabilizer-extent-clifford-rank-lean4-v1.0.0.zip/content",
-      "availability": "public; downloaded and byte-verified"
+      "name": "CITATION.cff",
+      "sha256": "d2c28d1ab2162f8c3ffd81887ee4847f9b2ecac90f90dd50fb972516f1cefb09",
+      "size_bytes": 538,
+      "url": "https://zenodo.org/api/records/24957742/files/CITATION.cff/content"
     }
   ],
   "verification": {
