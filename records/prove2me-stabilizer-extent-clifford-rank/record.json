@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "id": "prove2me-stabilizer-extent-clifford-rank",
+  "title": "Lean 4 Formalization of Foundational Lemmas for Stabilizer Extent and Clifford Rank (Prove2Me Mission 3c793571)",
+  "contribution_type": "formalization",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": "queelius",
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-stabilizer-extent-clifford-rank",
+  "claim": "Four Prove2Me-accepted Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalizations of foundational lemmas from Sinha and Lovitz (arXiv:2610.06819v1) for Prove2Me Mission 3c793571-c6d6-4710-931f-f9a030c95f78: StabExtentRank.lemma_2_2 (0698bb9a, sub 28e3cef3), StabExtentRank.lemma_2_13 (b60e349b, sub 32f7f2c5), StabExtentRank.lemma_2_15 (1b5d7e1f, sub 89f7a865), and StabExtentRank.lemma_5_5 (a0688cfb, sub 5a1e6491) \u2014 all ACCEPTED 2026-12-07T22:30Z (Prove2Me #836-#839). Zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
+  "summary": "Four Prove2Me-accepted Lean 4.33.1 proofs for the Stabilizer Extent & Clifford Rank mission (3c793571): Pauli trace & transpose (Lemma 2.2), overlap/extent-fidelity bound (Lemma 2.13), normalized function-norm inequalities (Lemma 2.15), and quantitative logarithmic inversion (Lemma 5.5).",
+  "abstract": "Machine-verified Lean 4.33.1 formalizations of four foundational lemmas from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1), verified and accepted against Prove2Me Mission 3c793571-c6d6-4710-931f-f9a030c95f78: Pauli trace orthogonality and transpose symmetry (Lemma 2.2), the stabilizer overlap and extent-fidelity bound (Lemma 2.13, via computational basis stabilizer membership and unitary norm preservation), elementary normalized function-norm inequalities on F_2^n -> C (Lemma 2.15), and quantitative logarithmic inversion (Lemma 5.5). Standard Lean 4 axioms only.",
+  "scope": {
+    "platform": "Prove2Me",
+    "mission_id": "3c793571-c6d6-4710-931f-f9a030c95f78",
+    "mission_url": "https://prove2.me/missions/3c793571-c6d6-4710-931f-f9a030c95f78",
+    "targets": [
+      {
+        "target_id": "0698bb9a-a351-585d-bf1a-32f02da812a7",
+        "target_url": "https://prove2.me/theorems/0698bb9a-a351-585d-bf1a-32f02da812a7",
+        "target_declaration": "StabExtentRank.lemma_2_2",
+        "submission_id": "28e3cef3-9145-4915-a627-e7b6bdd76d87"
+      },
+      {
+        "target_id": "b60e349b-afc7-5c85-aa17-7fa0c981b44f",
+        "target_url": "https://prove2.me/theorems/b60e349b-afc7-5c85-aa17-7fa0c981b44f",
+        "target_declaration": "StabExtentRank.lemma_2_13",
+        "submission_id": "32f7f2c5-faaa-42dc-90e2-b4edf30d2e1a"
+      },
+      {
+        "target_id": "1b5d7e1f-fa4f-5fe6-89b8-42d84385a12a",
+        "target_url": "https://prove2.me/theorems/1b5d7e1f-fa4f-5fe6-89b8-42d84385a12a",
+        "target_declaration": "StabExtentRank.lemma_2_15",
+        "submission_id": "89f7a865-21cc-450b-be53-44c16bc2827f"
+      },
+      {
+        "target_id": "a0688cfb-ff6e-5333-9a32-f4259dfdc819",
+        "target_url": "https://prove2.me/theorems/a0688cfb-ff6e-5333-9a32-f4259dfdc819",
+        "target_declaration": "StabExtentRank.lemma_5_5",
+        "submission_id": "5a1e6491-ac0c-4ef5-9964-fb92f1d4d2df"
+      }
+    ],
+    "polarity": "proof"
+  },
+  "human_role": "Alexander Richard Towell directed the research campaign, authorized publication, and verified release constraints; no independent human peer review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini",
+      "role": "Substantial Lean 4 proof engineering, CLAB verification orchestration, Prove2Me submission, and Zenodo/index packaging. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1); Prove2Me mission 3c793571-c6d6-4710-931f-f9a030c95f78 definition authors.",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Formalizes four published foundational lemmas from arXiv:2610.06819v1; no mathematical novelty or independent human peer review is claimed."
+  ],
+  "created_date": "2026-12-07",
+  "published_date": "2026-12-07",
+  "version": "1.0.0",
+  "concept_doi": "10.5281/zenodo.24956964",
+  "version_doi": "10.5281/zenodo.24956965",
+  "doi": "10.5281/zenodo.24956965",
+  "zenodo_record_id": 24956965,
+  "zenodo_url": "https://zenodo.org/records/24956965",
+  "canonical_url": "https://zenodo.org/records/24956965",
+  "visibility": "public",
+  "pages_publish": true,
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24956965",
+    "concept_doi": "10.5281/zenodo.24956964",
+    "record_id": 24956965,
+    "url": "https://zenodo.org/records/24956965",
+    "publication_date": "2026-12-07",
+    "published_at": "2026-12-07T22:39:21.063304+00:00",
+    "verified_at": "2026-12-07T22:39:21.063304+00:00"
+  },
+  "artifacts": [
+    {
+      "filename": "CITATION.cff",
+      "bytes": 634,
+      "sha256": "eaf20a297e6c12ca543d2d24b8551f53a94c1f6c23a680f90dd563045efc4821",
+      "download_url": "https://zenodo.org/api/records/24956965/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 3651,
+      "sha256": "d32a382ef31531184928470e858ed2abe16330a50d51c1dcf7a51bb3808437ae",
+      "download_url": "https://zenodo.org/api/records/24956965/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "stabilizer-extent-clifford-rank-lean4-v1.0.0.zip",
+      "bytes": 8604,
+      "sha256": "86e5021e1700a33687884d14370c5c7f84ba40a44866202d3d70f7df2aba9012",
+      "download_url": "https://zenodo.org/api/records/24956965/files/stabilizer-extent-clifford-rank-lean4-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "bundle_verify_clab_jobs": [
+      "j-6f9dd64a",
+      "j-95d092d5",
+      "j-4533b465",
+      "j-f254772b"
+    ],
+    "platform_verdict": "ACCEPTED (4/34 milestones of mission 3c793571, Prove2Me #836-#839)",
+    "platform_submission_ids": [
+      "28e3cef3-9145-4915-a627-e7b6bdd76d87",
+      "32f7f2c5-faaa-42dc-90e2-b4edf30d2e1a",
+      "89f7a865-21cc-450b-be53-44c16bc2827f",
+      "5a1e6491-ac0c-4ef5-9964-fb92f1d4d2df"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "public_downloads_match": true,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false
+  },
+  "public_disclosures": {
+    "prove2me_accepted_at": "2026-12-07T22:30:35.650603+00:00",
+    "prove2me_theorem_urls": [
+      "https://prove2.me/theorems/0698bb9a-a351-585d-bf1a-32f02da812a7",
+      "https://prove2.me/theorems/b60e349b-afc7-5c85-aa17-7fa0c981b44f",
+      "https://prove2.me/theorems/1b5d7e1f-fa4f-5fe6-89b8-42d84385a12a",
+      "https://prove2.me/theorems/a0688cfb-ff6e-5333-9a32-f4259dfdc819"
+    ],
+    "zenodo_published_at": "2026-12-07T22:39:21.063304+00:00",
+    "zenodo_publication_date": "2026-12-07"
+  },
+  "history": [
+    {
+      "at": "2026-12-07T22:39:21.063304+00:00",
+      "event": "Prove2Me ACCEPTED 4 foundational milestones of mission 3c793571 (lemma_2_2, lemma_2_13, lemma_2_15, lemma_5_5; Prove2Me #836-#839). Published v1.0.0 to Zenodo (10.5281/zenodo.24956965, concept 10.5281/zenodo.24956964) and verified unauthenticated SHA-256 on all 3 public files."
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "stabilizer extent",
+    "Clifford rank",
+    "quantum computing",
+    "Prove2Me"
+  ],
+  "tags": [
+    "lean4",
+    "formal-verification",
+    "quantum-computing",
+    "stabilizer-extent",
+    "clifford-rank",
+    "prove2me"
+  ],
+  "links": {
+    "zenodo": "https://zenodo.org/records/24956965",
+    "prove2me_mission": "https://prove2.me/missions/3c793571-c6d6-4710-931f-f9a030c95f78",
+    "prove2me_theorems": [
+      "https://prove2.me/theorems/0698bb9a-a351-585d-bf1a-32f02da812a7",
+      "https://prove2.me/theorems/b60e349b-afc7-5c85-aa17-7fa0c981b44f",
+      "https://prove2.me/theorems/1b5d7e1f-fa4f-5fe6-89b8-42d84385a12a",
+      "https://prove2.me/theorems/a0688cfb-ff6e-5333-9a32-f4259dfdc819"
+    ]
+  }
+}
