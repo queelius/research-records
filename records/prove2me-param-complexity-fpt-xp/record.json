@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "prove2me-param-complexity-fpt-xp",
-  "title": "Lean 4 Formalization of Parameterized Complexity: FPT Reductions, XP Slice Bounds, and the FPT-Kernelization Equivalence",
+  "title": "Lean 4 Formalization of Parameterized Complexity: FPT, XP, Kernelization, and Fortnow\u2013Santhanam Distillation Covering",
   "contribution_type": "formalization",
   "authors": [
     {
@@ -11,28 +11,64 @@
     }
   ],
   "owner": "queelius",
-  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-schaefer-graph-ramsey-pi2p",
-  "claim": "Seven Prove2Me-accepted Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalizations of parameterized complexity theorems from dos Santos & Souza (Chapter 5), including the mission root ParamComplexity.inFPT_iff_decidable_and_kernelization (c59e0776, sub 014ff588), ParamComplexity.kernelization_of_inFPT (54887146, sub 1a51f16e), ParamComplexity.inFPT_of_decidable_kernelization (b50b45a3, sub 5d1a03d2), ParamComplexity.inXP_imp_poly_solvable_slices (93a8ea9e), ParamComplexity.not_inXP_of_npHard_slice (abdbcff5), ParamComplexity.FPTReduction_trans (bd4f1bb6), and ParamComplexity.inFPT_of_FPTReduction (5a894494). Zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-param-complexity-fpt-xp",
+  "claim": "Seven Prove2Me-accepted Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalizations of parameterized complexity theorems from dos Santos & Souza (Chapter 5) \u2014 including the mission root ParamComplexity.inFPT_iff_decidable_and_kernelization (c59e0776), kernelization_of_inFPT (54887146), inFPT_of_decidable_kernelization (b50b45a3), inXP_imp_poly_solvable_slices (93a8ea9e), not_inXP_of_npHard_slice (abdbcff5), FPTReduction_trans (bd4f1bb6), and inFPT_of_FPTReduction (5a894494) \u2014 plus (new in v1.2.0) standalone kernel-verified FortnowSanthanam.lean proving fortnow_santhanam_cover, unique_split_interval, and orDistillation_nonuniform_cover toward ParamComplexity.np_sub_coNPPoly_of_orDistillation (95b64dd8). Zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
+  "summary": "Seven Prove2Me-accepted Lean 4.33.1 proofs (FPT reductions, XP slices, and the FPT-kernelization equivalence mission root) plus the kernel-verified Fortnow\u2013Santhanam OR-distillation greedy covering core (FortnowSanthanam.lean).",
+  "abstract": "Machine-verified Lean 4.33.1 formalizations of core parameterized complexity theory from V. F. dos Santos & U. S. Souza (Chapter 5) and Fortnow & Santhanam (2008), built against Prove2Me Mission f51ad332-72ba-41a3-9a56-d7a9f4c96624. Includes seven Prove2Me-accepted theorems (including the mission root inFPT_iff_decidable_and_kernelization) and, new in v1.2.0, the zero-sorry Fortnow\u2013Santhanam greedy covering lemma, unambiguous length-interval split theorem, and non-uniform OR-distillation covering theorem (CLAB j-b290221e). Standard axioms only: propext, Classical.choice, Quot.sound.",
   "scope": {
     "platform": "Prove2Me",
-    "mission_id": "e4140665-1c06-4356-89db-4d0b06ea4a8d",
-    "mission_url": "https://prove2.me/missions/e4140665-1c06-4356-89db-4d0b06ea4a8d",
+    "mission_id": "f51ad332-72ba-41a3-9a56-d7a9f4c96624",
+    "mission_url": "https://prove2.me/missions/f51ad332-72ba-41a3-9a56-d7a9f4c96624",
     "targets": [
       {
-        "target_id": "21cceadd-8281-566f-8a95-ee725a5c4894",
-        "target_url": "https://prove2.me/theorems/21cceadd-8281-566f-8a95-ee725a5c4894",
-        "target_declaration": "SchaeferGraphRamsey.arrowing_in_pi2",
-        "submission_id": "22936dbe-0d7d-4642-b2ce-2273b07bd104",
-        "proof_bytes": 438499,
-        "proof_sha256": "63d7c3722eff496a09a6e38e997e6db0e463f0f987bfeef97abc004beca3650c"
+        "target_id": "bd4f1bb6-c9ee-5a1d-9dba-95bdd438cb07",
+        "target_url": "https://prove2.me/theorems/bd4f1bb6-c9ee-5a1d-9dba-95bdd438cb07",
+        "target_declaration": "ParamComplexity.FPTReduction_trans"
       },
       {
-        "target_id": "8e520439-0dc1-541e-a09e-08a616149535",
-        "target_url": "https://prove2.me/theorems/8e520439-0dc1-541e-a09e-08a616149535",
-        "target_declaration": "SchaeferGraphRamsey.strongArrowing_in_pi2",
-        "submission_id": "03aff2c6-fd8f-456e-ba9b-9da80a15f31d",
-        "proof_bytes": 438511,
-        "proof_sha256": "266ffb334ca25c3f933eaa9e54c9ecaaac60b0260305307c35a9ace38b97b1e8"
+        "target_id": "5a894494-138e-5630-9903-d97a96500a8a",
+        "target_url": "https://prove2.me/theorems/5a894494-138e-5630-9903-d97a96500a8a",
+        "target_declaration": "ParamComplexity.inFPT_of_FPTReduction"
+      },
+      {
+        "target_id": "93a8ea9e-8fa7-5f9b-930d-2a7ffc8321ab",
+        "target_url": "https://prove2.me/theorems/93a8ea9e-8fa7-5f9b-930d-2a7ffc8321ab",
+        "target_declaration": "ParamComplexity.inXP_imp_poly_solvable_slices"
+      },
+      {
+        "target_id": "abdbcff5-6abe-5e09-a31b-335ac55b066e",
+        "target_url": "https://prove2.me/theorems/abdbcff5-6abe-5e09-a31b-335ac55b066e",
+        "target_declaration": "ParamComplexity.not_inXP_of_npHard_slice"
+      },
+      {
+        "target_id": "54887146-0a9e-5236-abdf-fa6731254fed",
+        "target_url": "https://prove2.me/theorems/54887146-0a9e-5236-abdf-fa6731254fed",
+        "target_declaration": "ParamComplexity.kernelization_of_inFPT",
+        "submission_id": "1a51f16e-d8f4-45f6-87bd-a269c3a4aed1"
+      },
+      {
+        "target_id": "b50b45a3-1c48-5ff4-b002-e74cb305a8a4",
+        "target_url": "https://prove2.me/theorems/b50b45a3-1c48-5ff4-b002-e74cb305a8a4",
+        "target_declaration": "ParamComplexity.inFPT_of_decidable_kernelization",
+        "submission_id": "5d1a03d2-05e0-495a-aa86-f4a0482630f8"
+      },
+      {
+        "target_id": "c59e0776-9294-513c-a007-e3ca4ba62046",
+        "target_url": "https://prove2.me/theorems/c59e0776-9294-513c-a007-e3ca4ba62046",
+        "target_declaration": "ParamComplexity.inFPT_iff_decidable_and_kernelization",
+        "submission_id": "014ff588-4a34-4c1a-8a43-86bb6adaf2c0"
+      }
+    ],
+    "standalone_verified_modules": [
+      {
+        "module": "FortnowSanthanam.lean",
+        "clab_job": "j-b290221e",
+        "declarations": [
+          "ParamComplexity.FortnowSanthanam.fortnow_santhanam_cover",
+          "ParamComplexity.FortnowSanthanam.unique_split_interval",
+          "ParamComplexity.FortnowSanthanam.orDistillation_nonuniform_cover"
+        ],
+        "target_milestone": "https://prove2.me/theorems/95b64dd8-3086-540c-95f7-7c655533638d"
       }
     ],
     "polarity": "proof"
@@ -42,48 +78,59 @@
     {
       "agent": "Antigravity",
       "model": "Gemini",
-      "role": "Substantial Lean 4 proof engineering (PointerMachine-to-TM compiler, PMProg imperative DSL, ArrowingPi2P reduction, CheckRelPM/CheckRelParts/CheckRelFinal checker, CLAB profiling and optimization), Prove2Me submission, and Zenodo/index packaging. Not represented as human peer review."
+      "role": "Substantial Lean 4 proof engineering (TM2ComputableAux simulation bridge, FPT/XP/kernelization proofs, Fortnow\u2013Santhanam greedy covering and interval-split formalization), CLAB verification orchestration, Prove2Me submission, and Zenodo/index packaging. Not represented as human peer review."
     }
   ],
-  "predecessor_credit": "Classical complexity theorems of M. Schaefer (2001), Graph Ramsey Theory and the Polynomial Hierarchy, JCSS 62(2):290-322. Target statements SchaeferGraphRamsey.arrowing_in_pi2 and SchaeferGraphRamsey.strongArrowing_in_pi2 hosted on Prove2Me.",
+  "predecessor_credit": "V. F. dos Santos & U. S. Souza, Uma introdu\u00e7\u00e3o \u00e0 complexidade parametrizada (Ch. 5); L. Fortnow & R. Santhanam (2008), Infeasibility of instance compression and succinct PCPs for NP; Prove2Me ParamComplexity mission and upstream Kernelization proofs by Soh Kumabe and queelius.",
   "license": "Apache-2.0",
   "limitations": [
-    "Formalizes known published Pi_2^p membership results (Schaefer 2001); no mathematical novelty or priority is claimed.",
-    "Establishes Pi_2^p membership (arrowing_in_pi2 and strongArrowing_in_pi2) only; Pi_2^p-hardness is separate.",
+    "Formalizes known published theorems in parameterized complexity; no mathematical novelty or priority is claimed.",
+    "FortnowSanthanam.lean is Lean 4.33.1 kernel-verified (zero sorry, standard axioms), while the explicit charged multi-stack Turing machine verifier for ParamComplexity.np_sub_coNPPoly_of_orDistillation (95b64dd8) remains in progress.",
     "No independent human peer review is claimed; verification rests on the Lean 4.33.1 kernel and Prove2Me automated acceptance."
   ],
+  "created_date": "2026-12-07",
+  "published_date": "2026-12-07",
+  "version": "1.2.0",
+  "concept_doi": "10.5281/zenodo.24932507",
+  "version_doi": "10.5281/zenodo.24939091",
+  "doi": "10.5281/zenodo.24939091",
+  "zenodo_record_id": 24939091,
+  "zenodo_url": "https://zenodo.org/records/24939091",
+  "canonical_url": "https://zenodo.org/records/24939091",
+  "visibility": "public",
+  "pages_publish": true,
   "publication": {
     "state": "published",
-    "version": "1.1.0",
-    "version_doi": "10.5281/zenodo.24935577",
+    "version": "1.2.0",
+    "version_doi": "10.5281/zenodo.24939091",
     "concept_doi": "10.5281/zenodo.24932507",
-    "record_id": 24935577,
-    "url": "https://zenodo.org/records/24935577",
+    "record_id": 24939091,
+    "url": "https://zenodo.org/records/24939091",
     "publication_date": "2026-12-07",
-    "published_at": "2026-12-07T13:07:57.398856+00:00",
-    "verified_at": "2026-12-07T13:07:57.398856+00:00",
+    "published_at": "2026-12-07T14:02:15.067748+00:00",
+    "verified_at": "2026-12-07T14:02:16.722153+00:00",
     "receipt": "publication.json"
   },
   "artifacts": [
     {
-      "filename": "param-complexity-fpt-xp-lean4-v1.1.0.zip",
-      "bytes": 16074,
-      "sha256": "cff845664caaa22fe093663c247c6375a4976c15df3bf65a5682d6a81ada3bbf",
-      "download_url": "https://zenodo.org/api/records/24935577/files/param-complexity-fpt-xp-lean4-v1.1.0.zip/content",
+      "filename": "param-complexity-fpt-xp-lean4-v1.2.0.zip",
+      "bytes": 25542,
+      "sha256": "0780f9e722089df1ea125a783b3d674103ac0fcb7867e50da98e53b6ca97436f",
+      "download_url": "https://zenodo.org/api/records/24939091/files/param-complexity-fpt-xp-lean4-v1.2.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 2865,
-      "sha256": "fcac5416327a52cce2b75cb164cf7256a2d33dcc2d392da42ad96387462c8bfa",
-      "download_url": "https://zenodo.org/api/records/24935577/files/README.md/content",
+      "bytes": 3709,
+      "sha256": "283105e73a63a2d2f601c96bc1cabc6064cff346474615aceffae6fb947ae0d2",
+      "download_url": "https://zenodo.org/api/records/24939091/files/README.md/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "CITATION.cff",
-      "bytes": 625,
-      "sha256": "7de1d138af4999bd9481d7d5c197af4d1e7fa1ce73f8cc2fc578eb993e0ad4ec",
-      "download_url": "https://zenodo.org/api/records/24935577/files/CITATION.cff/content",
+      "bytes": 586,
+      "sha256": "70ccb8d65b36280e10042e4189020f3efba43be9dba0319c7c374d525fa77ac6",
+      "download_url": "https://zenodo.org/api/records/24939091/files/CITATION.cff/content",
       "availability": "public; downloaded and byte-verified"
     }
   ],
@@ -91,13 +138,15 @@
     "lean": "4.33.1",
     "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
     "bundle_verify_clab_jobs": [
-      "j-8ed9d447",
-      "j-9a818013"
+      "j-d4f0e340",
+      "j-c2ee375c",
+      "j-b290221e"
     ],
-    "platform_verdict": "ACCEPTED",
+    "platform_verdict": "ACCEPTED (7 targets) + kernel-verified FortnowSanthanam.lean",
     "platform_submission_ids": [
-      "22936dbe-0d7d-4642-b2ce-2273b07bd104",
-      "03aff2c6-fd8f-456e-ba9b-9da80a15f31d"
+      "1a51f16e-d8f4-45f6-87bd-a269c3a4aed1",
+      "5d1a03d2-05e0-495a-aa86-f4a0482630f8",
+      "014ff588-4a34-4c1a-8a43-86bb6adaf2c0"
     ],
     "axioms": [
       "propext",
@@ -109,52 +158,43 @@
     "mathematical_novelty_claimed": false
   },
   "public_disclosures": {
-    "prove2me_accepted_at": "2026-12-07T10:30:06.801241+00:00",
+    "prove2me_accepted_at": "2026-12-07T13:05:00+00:00",
     "prove2me_theorem_urls": [
-      "https://prove2.me/theorems/21cceadd-8281-566f-8a95-ee725a5c4894",
-      "https://prove2.me/theorems/8e520439-0dc1-541e-a09e-08a616149535"
+      "https://prove2.me/theorems/bd4f1bb6-c9ee-5a1d-9dba-95bdd438cb07",
+      "https://prove2.me/theorems/5a894494-138e-5630-9903-d97a96500a8a",
+      "https://prove2.me/theorems/93a8ea9e-8fa7-5f9b-930d-2a7ffc8321ab",
+      "https://prove2.me/theorems/abdbcff5-6abe-5e09-a31b-335ac55b066e",
+      "https://prove2.me/theorems/54887146-0a9e-5236-abdf-fa6731254fed",
+      "https://prove2.me/theorems/b50b45a3-1c48-5ff4-b002-e74cb305a8a4",
+      "https://prove2.me/theorems/c59e0776-9294-513c-a007-e3ca4ba62046"
     ],
-    "zenodo_published_at": "2026-12-07T10:41:11.544495+00:00",
+    "zenodo_published_at": "2026-12-07T14:02:15.067748+00:00",
     "zenodo_publication_date": "2026-12-07"
   },
   "history": [
     {
-      "at": "2026-12-07T10:11:36Z",
-      "event": "Optimized single-file candidates passed full proof_workflow verify on CLAB siue-an21-7384 (j-8ed9d447, j-9a818013; axioms [propext, Classical.choice, Quot.sound])."
-    },
-    {
-      "at": "2026-12-07T10:30:06Z",
-      "event": "Prove2Me accepted both SchaeferGraphRamsey.arrowing_in_pi2 (22936dbe) and SchaeferGraphRamsey.strongArrowing_in_pi2 (03aff2c6)."
-    },
-    {
-      "at": "2026-12-07T10:41:11.544495+00:00",
-      "event": "Published v1.0.0 archive to Zenodo (10.5281/zenodo.24928100, concept 10.5281/zenodo.24928099) and byte-verified all 3 public downloads unauthenticated."
+      "at": "2026-12-07T12:15:00Z",
+      "event": "Published v1.0.0 to Zenodo (10.5281/zenodo.24932508, concept 10.5281/zenodo.24932507) with four Prove2Me-accepted FPT/XP proofs."
     },
     {
       "at": "2026-12-07T13:07:57.398856+00:00",
-      "event": "Published v1.1.0 to Zenodo (10.5281/zenodo.24935577, concept 10.5281/zenodo.24932507) adding Prove2Me-accepted kernelization_of_inFPT (#830), inFPT_of_decidable_kernelization (#831), and mission root inFPT_iff_decidable_and_kernelization (#832), and byte-verified all 3 downloads unauthenticated."
+      "event": "Published v1.1.0 to Zenodo (10.5281/zenodo.24935577, concept 10.5281/zenodo.24932507) adding Prove2Me-accepted kernelization_of_inFPT (#830), inFPT_of_decidable_kernelization (#831), and mission root inFPT_iff_decidable_and_kernelization (#832)."
+    },
+    {
+      "at": "2026-12-07T14:02:15.067748+00:00",
+      "event": "Published v1.2.0 to Zenodo (10.5281/zenodo.24939091, concept 10.5281/zenodo.24932507) adding Lean 4.33.1 kernel-verified FortnowSanthanam.lean (CLAB j-b290221e; fortnow_santhanam_cover, unique_split_interval, orDistillation_nonuniform_cover) and byte-verified all 3 public downloads unauthenticated."
     }
   ],
-  "summary": "Four machine-verified Lean 4.33.1 formal proofs establishing FPT-reduction transitivity, FPT closure under FPT-reductions, polynomial-time solvability of fixed-parameter XP slices, and P=NP collapse from an NP-hard slice of an XP problem (dos Santos & Souza, Ch. 5), accepted on Prove2Me.",
-  "abstract": "Four machine-verified Lean 4.33.1 formal proofs establishing the core FPT-reduction closure and XP-slice polynomial-time complexity theorems from V. F. dos Santos and U. S. Souza, Uma introdu\u00e7\u00e3o \u00e0 complexidade parametrizada (Chapter 5), formalized against the MeanCertificates1424.Hardness.Machine (Mathlib Turing.TM2ComputableAux) charged multi-stack Turing machine model and accepted on Prove2Me (Mission f51ad332-72ba-41a3-9a56-d7a9f4c96624). All four proofs compile with zero sorrys and standard axioms only (propext, Classical.choice, Quot.sound).",
-  "created_date": "2026-12-07",
-  "published_date": "2026-12-07",
-  "version": "1.0.0",
-  "concept_doi": "10.5281/zenodo.24932507",
-  "version_doi": "10.5281/zenodo.24932508",
-  "doi": "10.5281/zenodo.24932508",
-  "zenodo_record_id": 24932508,
-  "zenodo_url": "https://zenodo.org/records/24932508",
-  "canonical_url": "https://zenodo.org/records/24932508",
-  "visibility": "public",
-  "pages_publish": true,
   "keywords": [
     "Lean 4",
     "formal verification",
     "parameterized complexity",
     "FPT",
     "XP",
-    "Turing machines",
+    "kernelization",
+    "OR-distillation",
+    "Fortnow-Santhanam",
+    "coNP/poly",
     "Prove2Me"
   ],
   "tags": [
@@ -163,16 +203,22 @@
     "parameterized-complexity",
     "fpt",
     "xp",
+    "kernelization",
+    "fortnow-santhanam",
     "prove2me"
   ],
   "links": {
-    "zenodo": "https://zenodo.org/records/24932508",
+    "zenodo": "https://zenodo.org/records/24939091",
     "prove2me_mission": "https://prove2.me/missions/f51ad332-72ba-41a3-9a56-d7a9f4c96624",
     "prove2me_theorems": [
       "https://prove2.me/theorems/bd4f1bb6-c9ee-5a1d-9dba-95bdd438cb07",
       "https://prove2.me/theorems/5a894494-138e-5630-9903-d97a96500a8a",
       "https://prove2.me/theorems/93a8ea9e-8fa7-5f9b-930d-2a7ffc8321ab",
-      "https://prove2.me/theorems/abdbcff5-6abe-5e09-a31b-335ac55b066e"
+      "https://prove2.me/theorems/abdbcff5-6abe-5e09-a31b-335ac55b066e",
+      "https://prove2.me/theorems/54887146-0a9e-5236-abdf-fa6731254fed",
+      "https://prove2.me/theorems/b50b45a3-1c48-5ff4-b002-e74cb305a8a4",
+      "https://prove2.me/theorems/c59e0776-9294-513c-a007-e3ca4ba62046",
+      "https://prove2.me/theorems/95b64dd8-3086-540c-95f7-7c655533638d"
     ]
   }
 }
