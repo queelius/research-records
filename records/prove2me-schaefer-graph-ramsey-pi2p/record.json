@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "id": "prove2me-schaefer-graph-ramsey-pi2p",
+  "title": "Lean 4 Formalization of Schaefer (2001): Graph Arrowing and Strong Arrowing in Pi_2^p",
+  "contribution_type": "formalization",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": "queelius",
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-schaefer-graph-ramsey-pi2p",
+  "claim": "Complete Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalization proving both Pi_2^p membership theorems of Schaefer (2001), Graph Ramsey Theory and the Polynomial Hierarchy, over the published one-tape Turing machine framework (CookPvsNP / BudgetCoreExchange.Sigma2P / SchaeferGraphRamsey.Pi2P): SchaeferGraphRamsey.arrowing_in_pi2 (theorem 21cceadd-8281-566f-8a95-ee725a5c4894, submission 22936dbe-0d7d-4642-b2ce-2273b07bd104) and SchaeferGraphRamsey.strongArrowing_in_pi2 (theorem 8e520439-0dc1-541e-a09e-08a616149535, submission 03aff2c6-fd8f-456e-ba9b-9da80a15f31d). Includes a reusable, fully verified k-head PointerMachine-to-one-tape-TM compiler (PointerMachine.inP_of_pointerMachine), an imperative pointer-machine DSL (PMProg), and a polynomial-time relational checker (M_checkRel) with zero sorry and standard Lean axioms ([propext, Classical.choice, Quot.sound]).",
+  "scope": {
+    "platform": "Prove2Me",
+    "mission_id": "e4140665-1c06-4356-89db-4d0b06ea4a8d",
+    "mission_url": "https://prove2.me/missions/e4140665-1c06-4356-89db-4d0b06ea4a8d",
+    "targets": [
+      {
+        "target_id": "21cceadd-8281-566f-8a95-ee725a5c4894",
+        "target_url": "https://prove2.me/theorems/21cceadd-8281-566f-8a95-ee725a5c4894",
+        "target_declaration": "SchaeferGraphRamsey.arrowing_in_pi2",
+        "submission_id": "22936dbe-0d7d-4642-b2ce-2273b07bd104",
+        "proof_bytes": 438499,
+        "proof_sha256": "63d7c3722eff496a09a6e38e997e6db0e463f0f987bfeef97abc004beca3650c"
+      },
+      {
+        "target_id": "8e520439-0dc1-541e-a09e-08a616149535",
+        "target_url": "https://prove2.me/theorems/8e520439-0dc1-541e-a09e-08a616149535",
+        "target_declaration": "SchaeferGraphRamsey.strongArrowing_in_pi2",
+        "submission_id": "03aff2c6-fd8f-456e-ba9b-9da80a15f31d",
+        "proof_bytes": 438511,
+        "proof_sha256": "266ffb334ca25c3f933eaa9e54c9ecaaac60b0260305307c35a9ace38b97b1e8"
+      }
+    ],
+    "polarity": "proof"
+  },
+  "human_role": "Alexander Richard Towell directed the research campaign, authorized publication, and verified release constraints; no independent human peer review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini",
+      "role": "Substantial Lean 4 proof engineering (PointerMachine-to-TM compiler, PMProg imperative DSL, ArrowingPi2P reduction, CheckRelPM/CheckRelParts/CheckRelFinal checker, CLAB profiling and optimization), Prove2Me submission, and Zenodo/index packaging. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "Classical complexity theorems of M. Schaefer (2001), Graph Ramsey Theory and the Polynomial Hierarchy, JCSS 62(2):290-322. Target statements SchaeferGraphRamsey.arrowing_in_pi2 and SchaeferGraphRamsey.strongArrowing_in_pi2 hosted on Prove2Me.",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Formalizes known published Pi_2^p membership results (Schaefer 2001); no mathematical novelty or priority is claimed.",
+    "Establishes Pi_2^p membership (arrowing_in_pi2 and strongArrowing_in_pi2) only; Pi_2^p-hardness is separate.",
+    "No independent human peer review is claimed; verification rests on the Lean 4.33.1 kernel and Prove2Me automated acceptance."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24928100",
+    "concept_doi": "10.5281/zenodo.24928099",
+    "record_id": 24928100,
+    "url": "https://zenodo.org/records/24928100",
+    "publication_date": "2026-12-07",
+    "published_at": "2026-12-07T10:41:11.544495+00:00",
+    "verified_at": "2026-12-07T10:41:11.544495+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "schaefer-graph-ramsey-pi2p-lean4-v1.0.0.zip",
+      "bytes": 225333,
+      "sha256": "9e6df161b36143483c4cf845f3e48c4351f31d064ec5931b7eda0a9ad4ce5e6f",
+      "download_url": "https://zenodo.org/api/records/24928100/files/schaefer-graph-ramsey-pi2p-lean4-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 671,
+      "sha256": "c39c17a041db2e0011c39b1bd119ec2c0c12eb7c71ce5daf63c35cb6078c39ba",
+      "download_url": "https://zenodo.org/api/records/24928100/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 4071,
+      "sha256": "1ea8ea690690d1610f9107233210f72c211d7573de3a60d896c3e690ea60df43",
+      "download_url": "https://zenodo.org/api/records/24928100/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "bundle_verify_clab_jobs": [
+      "j-8ed9d447",
+      "j-9a818013"
+    ],
+    "platform_verdict": "ACCEPTED",
+    "platform_submission_ids": [
+      "22936dbe-0d7d-4642-b2ce-2273b07bd104",
+      "03aff2c6-fd8f-456e-ba9b-9da80a15f31d"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "public_downloads_match": true,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false
+  },
+  "public_disclosures": {
+    "prove2me_accepted_at": "2026-12-07T10:30:06.801241+00:00",
+    "prove2me_theorem_urls": [
+      "https://prove2.me/theorems/21cceadd-8281-566f-8a95-ee725a5c4894",
+      "https://prove2.me/theorems/8e520439-0dc1-541e-a09e-08a616149535"
+    ],
+    "zenodo_published_at": "2026-12-07T10:41:11.544495+00:00",
+    "zenodo_publication_date": "2026-12-07"
+  },
+  "history": [
+    {
+      "at": "2026-12-07T10:11:36Z",
+      "event": "Optimized single-file candidates passed full proof_workflow verify on CLAB siue-an21-7384 (j-8ed9d447, j-9a818013; axioms [propext, Classical.choice, Quot.sound])."
+    },
+    {
+      "at": "2026-12-07T10:30:06Z",
+      "event": "Prove2Me accepted both SchaeferGraphRamsey.arrowing_in_pi2 (22936dbe) and SchaeferGraphRamsey.strongArrowing_in_pi2 (03aff2c6)."
+    },
+    {
+      "at": "2026-12-07T10:41:11.544495+00:00",
+      "event": "Published v1.0.0 archive to Zenodo (10.5281/zenodo.24928100, concept 10.5281/zenodo.24928099) and byte-verified all 3 public downloads unauthenticated."
+    }
+  ]
+}

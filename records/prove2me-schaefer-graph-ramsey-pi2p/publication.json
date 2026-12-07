@@ -1,0 +1,26 @@
+{
+  "record_id": 24928100,
+  "concept_doi": "10.5281/zenodo.24928099",
+  "version_doi": "10.5281/zenodo.24928100",
+  "record_url": "https://zenodo.org/records/24928100",
+  "files": [
+    {
+      "filename": "schaefer-graph-ramsey-pi2p-lean4-v1.0.0.zip",
+      "bytes": 225333,
+      "sha256": "9e6df161b36143483c4cf845f3e48c4351f31d064ec5931b7eda0a9ad4ce5e6f",
+      "url": "https://zenodo.org/api/records/24928100/files/schaefer-graph-ramsey-pi2p-lean4-v1.0.0.zip/content"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 671,
+      "sha256": "c39c17a041db2e0011c39b1bd119ec2c0c12eb7c71ce5daf63c35cb6078c39ba",
+      "url": "https://zenodo.org/api/records/24928100/files/CITATION.cff/content"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 4071,
+      "sha256": "1ea8ea690690d1610f9107233210f72c211d7573de3a60d896c3e690ea60df43",
+      "url": "https://zenodo.org/api/records/24928100/files/README.md/content"
+    }
+  ]
+}
