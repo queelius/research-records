@@ -582,6 +582,12 @@
       "version_doi": "10.5281/zenodo.24935577",
       "concept_doi": "10.5281/zenodo.24932507",
       "url": "https://zenodo.org/records/24935577"
+    },
+    {
+      "id": "mo-402576-multivariate-variation-diminution",
+      "metadata": "records/mo-402576-multivariate-variation-diminution/record.json",
+      "readme": "records/mo-436279-sun-zeta5-formalization/README.md",
+      "title": "Machine-Verified Lean 4 Proof of MathOverflow 402576: Multivariate Gaussian Variation Diminution and Counterexamples"
     }
   ],
   "updated_at": "2026-12-07T10:41:11.544495+00:00"

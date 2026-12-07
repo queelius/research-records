@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "mo-402576-multivariate-variation-diminution",
+  "title": "Machine-Verified Lean 4 Proof of MathOverflow 402576: Multivariate Gaussian Variation Diminution and Counterexamples",
+  "contribution_type": "formal verification of open MathOverflow problem in analysis and total positivity",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "90055520fa023c27ff7ab9b73c048da2509879f9",
+    "record_path": "proofs/mo-402576.lean",
+    "source_commit_scope": "Archived self-contained Lean 4.33.1 proof of mo-402576 (OMA.S_mo_402576.main), straight-line sharpness control (tools/mo-402576-control.lean), and contributions.yaml entry matching PR #222689."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/mo-402576-multivariate-variation-diminution",
+  "claim": "Complete, self-contained, kernel-verified Lean 4.33.1 proof of OMA.S_mo_402576.main (MathOverflow 402576 / lefttosolve.com open problem mo-402576): establishes explicit 2D Gaussian heat formulas for polynomial and affine functions, shows {0 < polynomial z} is path-connected while {0 < heat polynomial z} is disconnected, shows the smooth injective curve path u = (sin u, u) produces infinitely many sign changes for heat Prod.fst while monotone affine projections are preserved, proves rotational invariance of the 2D isotropic Gaussian reducing heat f along any straight line to 1D Gaussian convolution of the transverse average, and proves strict total positivity of the exponential kernel and 1D Gaussian variation diminution along every line. Includes a machine-checked sharpness control proving affine 1 0 0 has at most 1 sign change on any line yet alternates arbitrarily along path.",
+  "scope": {
+    "target_id": "mo-402576",
+    "target_declaration": "OMA.S_mo_402576.main",
+    "polarity": "proof",
+    "proof_lines": 1578,
+    "proof_bytes": 84314,
+    "proof_sha256": "d9196d0da9eedb4c8f7f5d83dcca41f235347de93970b07f532830916dac5f39",
+    "control_sha256": "e13a04542720d21ffd21f5656ba0cee58125c1892f6deea5c00b282746fa3680",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_commit": "9643f5eae017c916bdc7b82b34a5d09bf9008a28",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/222689",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial Lean 4 proof engineering (2D Gaussian moments, connectedness/disconnection proofs, rotational invariance of gaussian.prod gaussian, exponential Vandermonde strict total positivity via Rolle's theorem and asymptotics, finite alternating sign-change partition, determinant test-function variation diminution, and sharpness control), official checker replay and controls on SIUE an21, PR #222689 submission, and archive preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "MathOverflow question 402576 (https://mathoverflow.net/questions/402576). Formal statement statements/mo-402576.lean on lefttosolve2/open-math-agents.",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Establishes the exact formalized statement OMA.S_mo_402576.main in Lean 4.",
+    "Upstream PR #222689 state at archival time was open.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24943406",
+    "concept_doi": "10.5281/zenodo.24943405",
+    "record_id": 24943406,
+    "url": "https://zenodo.org/records/24943406",
+    "publication_date": "2026-12-07",
+    "published_at": "2026-12-07T15:46:00+00:00",
+    "verified_at": "2026-12-07T15:46:00+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "mo-402576.lean",
+      "bytes": 84314,
+      "sha256": "d9196d0da9eedb4c8f7f5d83dcca41f235347de93970b07f532830916dac5f39",
+      "download_url": "https://zenodo.org/records/24943406/files/mo-402576.lean/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "mo-402576-control.lean",
+      "bytes": 2342,
+      "sha256": "e13a04542720d21ffd21f5656ba0cee58125c1892f6deea5c00b282746fa3680",
+      "download_url": "https://zenodo.org/records/24943406/files/mo-402576-control.lean/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 3745,
+      "sha256": "1a53cb5e1a67a2bd08e6675c08932dbab21f5572e5c6334ea3af810140e68b5b",
+      "download_url": "https://zenodo.org/records/24943406/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "verdict": "accepted",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compile_time_sec": 33,
+    "clab_jobs": [
+      "j-f2dcd82d",
+      "j-4d48d8a1",
+      "j-274c2a9f"
+    ],
+    "negative_controls": [
+      "sorry injection rejected by tools/lint.py (j-4d48d8a1)",
+      "OMA.disproof wrong-polarity target rejected by tools/check.sh (j-4d48d8a1)",
+      "machine-checked Lean 4 sharpness control proving affine 1 0 0 has at most 1 sign change on any line yet alternates arbitrarily along path (j-274c2a9f, rc=0)"
+    ]
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-07",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/222689",
+      "description": "Opened clean 1-commit Lean 4 proof PR #222689 for mo-402576 on lefttosolve2/open-math-agents."
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://zenodo.org/records/24943406",
+      "description": "Published and byte-verified v1.0.0 archival packet on Zenodo (DOI 10.5281/zenodo.24943406, concept DOI 10.5281/zenodo.24943405)."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-07",
+      "event": "Formal proof verified by official tools/lint.py + tools/check.sh on SIUE an21 (j-f2dcd82d, 32.59s Lean / 40.10s total, verdict=accepted), PR #222689 opened, 3 negative/sharpness controls passed (j-4d48d8a1, j-274c2a9f), Zenodo v1.0.0 published and byte-verified (10.5281/zenodo.24943406), and central index record created."
+    }
+  ]
+}
