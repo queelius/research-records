@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "id": "prove2me-chebyshev-theta-10k",
+  "title": "Formal Lean 4 Proof of Chebyshev's Bound theta(n) < n for 1000 <= n <= 10^4 (Prove2Me 602f7a42)",
+  "contribution_type": "formalization",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": "queelius",
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-chebyshev-theta-10k",
+  "claim": "Self-contained, axiom-clean Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formal proof of LL_DecompF6575.leaf_theta_nat_lt_F6575: for all natural numbers n with 1000 <= n <= 10^4, Chebyshev.theta (n : R) < (n : R). Accepted by Prove2Me (mission 59d12d10-7346-449d-9a43-051bef68b02f, theorem 602f7a42-c74f-5f35-80c7-f7ba7c5fa858, submission c00cb34a-16cb-4cb6-b429-ec8292a2cdc2, ACCEPTED 2026-12-07T21:20:26Z; mission 100% complete with 0 open sub-milestones). Pure import Mathlib, zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
+  "summary": "Prove2Me-accepted Lean 4.33.1 proof of Chebyshev's bound theta(n) < n for 1000 <= n <= 10^4 (602f7a42, sub c00cb34a, #835) via an elementary derivative log bound, a 2*3*5*7 wheel prime filter, and a depth-7 binary-tree kernel rfl certificate.",
+  "abstract": "Self-contained Lean 4.33.1 formalization proving Chebyshev.theta n < n for every natural number n in [1000, 10000] (Prove2Me Mission 59d12d10-7346-449d-9a43-051bef68b02f, Theorem 602f7a42-c74f-5f35-80c7-f7ba7c5fa858, Submission c00cb34a-16cb-4cb6-b429-ec8292a2cdc2). Uses Real.log_two_lt_d9 with the elementary derivative inequality log((1+z)/(1-z)) <= 2z + z^3 on [0, 1/3] to bound each prime's logarithm by an explicit rational logUpper1000(p)/1000, a proved sound 2*3*5*7 wheel divisibility filter overestimating primality, and a depth-7 balanced binary-tree prefix-sum checker (79 kernel rfl lemmas covering [0, 10112), minimum margin > 22.1 at n = 1627). Depends solely on Mathlib with standard axioms [propext, Classical.choice, Quot.sound] and zero sorry.",
+  "scope": {
+    "platform": "Prove2Me",
+    "mission_id": "59d12d10-7346-449d-9a43-051bef68b02f",
+    "mission_url": "https://prove2.me/missions/59d12d10-7346-449d-9a43-051bef68b02f",
+    "targets": [
+      {
+        "target_id": "602f7a42-c74f-5f35-80c7-f7ba7c5fa858",
+        "target_url": "https://prove2.me/theorems/602f7a42-c74f-5f35-80c7-f7ba7c5fa858",
+        "target_declaration": "LL_DecompF6575.leaf_theta_nat_lt_F6575",
+        "submission_id": "c00cb34a-16cb-4cb6-b429-ec8292a2cdc2",
+        "proof_bytes": 48936,
+        "proof_sha256": "2bdf847b248a03f7e236a0e99f3e001ea294b30c9fb9cf72dc6a16b29464b48d"
+      }
+    ],
+    "polarity": "proof"
+  },
+  "human_role": "Alexander Richard Towell directed the research campaign, authorized publication, and verified release constraints; no independent human peer review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini",
+      "role": "Substantial Lean 4 proof engineering (analytic logarithm bound, wheel prime filter, depth-7 binary-tree prefix-sum certificate), CLAB verification orchestration, Prove2Me submission, and Zenodo/index packaging. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "Classical explicit Chebyshev theta bounds by Rosser-Schoenfeld (1962), Schoenfeld (1976), and Dusart; Mathlib Chebyshev.theta library and Prove2Me mission 59d12d10-7346-449d-9a43-051bef68b02f.",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Verifies the specific finite range 1000 <= n <= 10^4 required by Prove2Me theorem 602f7a42-c74f-5f35-80c7-f7ba7c5fa858; no mathematical novelty is claimed.",
+    "No independent human peer review is claimed; verification rests on the Lean 4.33.1 kernel and Prove2Me automated acceptance."
+  ],
+  "created_date": "2026-12-07",
+  "published_date": "2026-12-07",
+  "version": "1.0.0",
+  "concept_doi": "10.5281/zenodo.24954534",
+  "version_doi": "10.5281/zenodo.24954535",
+  "doi": "10.5281/zenodo.24954535",
+  "zenodo_record_id": 24954535,
+  "zenodo_url": "https://zenodo.org/records/24954535",
+  "canonical_url": "https://zenodo.org/records/24954535",
+  "visibility": "public",
+  "pages_publish": true,
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24954535",
+    "concept_doi": "10.5281/zenodo.24954534",
+    "record_id": 24954535,
+    "url": "https://zenodo.org/records/24954535",
+    "publication_date": "2026-12-07",
+    "published_at": "2026-12-07T21:34:26.612011+00:00",
+    "verified_at": "2026-12-07T21:34:26.612011+00:00"
+  },
+  "artifacts": [
+    {
+      "filename": "ChebyshevThetaBound10k.lean",
+      "bytes": 48936,
+      "sha256": "2bdf847b248a03f7e236a0e99f3e001ea294b30c9fb9cf72dc6a16b29464b48d",
+      "download_url": "https://zenodo.org/api/records/24954535/files/ChebyshevThetaBound10k.lean/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 3485,
+      "sha256": "550132d514ddb764b5af6c6ef5be485700c537a50efd98ba93274a75004ec4b1",
+      "download_url": "https://zenodo.org/api/records/24954535/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 609,
+      "sha256": "780c53c0c79eab746447b517973663610f6635d8c5a3e84ede3d1a8f2a0874db",
+      "download_url": "https://zenodo.org/api/records/24954535/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "bundle_verify_clab_jobs": [
+      "j-28d992fa"
+    ],
+    "platform_verdict": "ACCEPTED (mission 59d12d10 root 602f7a42, 0 open sub-milestones, Prove2Me #835)",
+    "platform_submission_ids": [
+      "c00cb34a-16cb-4cb6-b429-ec8292a2cdc2"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "public_downloads_match": true,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false
+  },
+  "public_disclosures": {
+    "prove2me_accepted_at": "2026-12-07T21:20:26.563466+00:00",
+    "prove2me_theorem_urls": [
+      "https://prove2.me/theorems/602f7a42-c74f-5f35-80c7-f7ba7c5fa858"
+    ],
+    "zenodo_published_at": "2026-12-07T21:34:26.612011+00:00",
+    "zenodo_publication_date": "2026-12-07"
+  },
+  "history": [
+    {
+      "at": "2026-12-07T21:34:26.612011+00:00",
+      "event": "Prove2Me ACCEPTED LL_DecompF6575.leaf_theta_nat_lt_F6575 (602f7a42-c74f-5f35-80c7-f7ba7c5fa858, sub c00cb34a-16cb-4cb6-b429-ec8292a2cdc2, #835; mission 59d12d10 complete). Published v1.0.0 to Zenodo (10.5281/zenodo.24954535, concept 10.5281/zenodo.24954534) and verified unauthenticated SHA-256 on all 3 public files."
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "Chebyshev theta function",
+    "prime number bounds",
+    "Prove2Me"
+  ],
+  "tags": [
+    "lean4",
+    "formal-verification",
+    "number-theory",
+    "chebyshev-theta",
+    "prove2me"
+  ],
+  "links": {
+    "zenodo": "https://zenodo.org/records/24954535",
+    "prove2me_mission": "https://prove2.me/missions/59d12d10-7346-449d-9a43-051bef68b02f",
+    "prove2me_theorems": [
+      "https://prove2.me/theorems/602f7a42-c74f-5f35-80c7-f7ba7c5fa858"
+    ]
+  }
+}
