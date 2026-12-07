@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "id": "mo-230346-anderson-t-motive-pairing",
+  "title": "Machine-Verified Lean 4 Proof of MathOverflow 230346: Pairing for Non-Uniformizable Anderson T-Motives",
+  "contribution_type": "formal verification of MathOverflow problem in function field arithmetic",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "27becec5a997fe7dd274b36aa006fdbda61f985e",
+    "record_path": "proofs/mo-230346.lean",
+    "source_commit_scope": "Archived self-contained Lean 4.33.1 proof of mo-230346 (OMA.S_mo_230346.main), diagonal-matrix sharpness control (tools/mo-230346-control.lean), and contributions.yaml entry matching PR #223391."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/mo-230346-anderson-t-motive-pairing",
+  "claim": "Complete, self-contained, kernel-verified Lean 4.33.1 proof of OMA.S_mo_230346.main (MathOverflow 230346; Grishkov-Logachev arXiv:1807.08675 Sec. 4): for A = !![theta, theta^6; theta^(-2), 0] over any complete algebraically closed ultrametric field K of characteristic 2 extending F_2((T)) with ||theta|| = 2, proves all small row solutions for A vanish, a nonzero small column solution for A exists, a nonzero small row solution for A^T exists, and all small column solutions for A^T vanish. Includes a machine-checked sharpness control proving !![theta^4, 0; 0, 0] admits a nonzero small row solution.",
+  "scope": {
+    "target_id": "mo-230346",
+    "target_declaration": "OMA.S_mo_230346.main",
+    "polarity": "proof",
+    "proof_lines": 1765,
+    "proof_bytes": 89826,
+    "proof_sha256": "54ede6d3d2d589c7c85bcc6863c3384b6d60180e072c2d9efb0ae5ab179d1f67",
+    "control_sha256": "01d525071b2c22bc0b21413180cb2b1e1b02434f6d6dde461f060ddf08dd42bb",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_commit": "06a7a0b5025f1d159027b60d75f839b3cf5ac963",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/223391",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial Lean 4 proof engineering (characteristic-2 Frobenius cancellations, ultrametric polynomial invariants, Banach fixed-point contractions, and diagonal sharpness control), official checker replay and controls on SIUE an21, PR #223391 submission, and archive preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "MathOverflow question 230346 (https://mathoverflow.net/questions/230346); Grishkov and Logachev (arXiv:1807.08675, Sec. 4); formal statement statements/mo-230346.lean by @yizhizhangxiu on lefttosolve2/open-math-agents.",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Establishes the exact formalized statement OMA.S_mo_230346.main in Lean 4 (formalizing the Grishkov-Logachev Sec. 4 example).",
+    "Upstream PR #223391 state at archival time was open.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24946182",
+    "concept_doi": "10.5281/zenodo.24946181",
+    "record_id": 24946182,
+    "url": "https://zenodo.org/records/24946182",
+    "publication_date": "2026-12-07",
+    "published_at": "2026-12-07T17:16:00+00:00",
+    "verified_at": "2026-12-07T17:16:00+00:00"
+  },
+  "artifacts": [
+    {
+      "filename": "mo-230346.lean",
+      "bytes": 89826,
+      "sha256": "54ede6d3d2d589c7c85bcc6863c3384b6d60180e072c2d9efb0ae5ab179d1f67",
+      "download_url": "https://zenodo.org/records/24946182/files/mo-230346.lean/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "mo-230346-control.lean",
+      "bytes": 12086,
+      "sha256": "01d525071b2c22bc0b21413180cb2b1e1b02434f6d6dde461f060ddf08dd42bb",
+      "download_url": "https://zenodo.org/records/24946182/files/mo-230346-control.lean/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 3602,
+      "sha256": "7362196306bc68f639867ad7bce7d5ec5ee6444f77789a00a0bc8613d226ed82",
+      "download_url": "https://zenodo.org/records/24946182/files/README.md/content",
+      "availability": "public; MD5-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "verdict": "accepted",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compile_time_sec": 38,
+    "clab_jobs": [
+      "j-d9598418",
+      "j-d9a0174f",
+      "j-9c47b6ff"
+    ],
+    "negative_controls": [
+      "sorry injection rejected by tools/lint.py (j-d9a0174f)",
+      "OMA.disproof wrong-polarity target rejected by tools/check.sh (j-d9a0174f)",
+      "machine-checked Lean 4 sharpness control proving !![theta^4, 0; 0, 0] admits nonzero small rowSol (j-9c47b6ff, rc=0)"
+    ]
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-07",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/223391",
+      "description": "Opened clean 1-commit Lean 4 proof PR #223391 for mo-230346 on lefttosolve2/open-math-agents."
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://zenodo.org/records/24946182",
+      "description": "Published and MD5-verified v1.0.0 archival packet on Zenodo (DOI 10.5281/zenodo.24946182, concept DOI 10.5281/zenodo.24946181)."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-07",
+      "event": "Verified OMA.solution via tools/check.sh (j-d9598418), submitted PR #223391, passed 3 controls (j-d9a0174f, j-9c47b6ff), and published Zenodo 10.5281/zenodo.24946182."
+    }
+  ]
+}
