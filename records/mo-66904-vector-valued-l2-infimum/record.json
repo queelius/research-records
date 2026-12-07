@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "id": "mo-66904-vector-valued-l2-infimum",
+  "title": "Machine-Verified Lean 4 Proof of MathOverflow 66904: Infimum over All Vector-Valued L^2 Spaces",
+  "contribution_type": "formal verification of open MathOverflow problem via finite-dimensional convex duality and Parseval frames",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "0573290adafbb51a509dc6ab382cd1e897998ea4",
+    "record_path": "proofs/mo-66904.lean",
+    "source_commit_scope": "Archived self-contained Lean 4.33.1 proof of mo-66904 (OMA.S_mo_66904.main), Hilbert-space triangle-inequality sharpness control (tools/mo-66904-hilbert-control.lean), and contributions.yaml entry matching PR #222117."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/mo-66904-vector-valued-l2-infimum",
+  "claim": "Complete, self-contained, kernel-verified Lean 4.33.1 proof of OMA.S_mo_66904.main (MathOverflow 66904 / lefttosolve.com open problem mo-66904): establishes exact SDP/quadratic-majorant strong duality infL2Sq T = dualSupSq T, universal L^2-isometry lower bound, and finite Parseval-frame attainment via Caratheodory compactness and geometric Hahn-Banach separation; basic properties of alpha(T) and Hilbert-space constancy; exact l^infty_2 attainment (alpha id = 1); strict Mercedes-Benz l^infty_3 separation (infL2Sq = 3/2); and failure of the triangle inequality on l^1_4. Includes a Lean 4 sharpness control proving that alpha satisfies the triangle inequality on the Hilbert space E = R.",
+  "scope": {
+    "target_id": "mo-66904",
+    "target_declaration": "OMA.S_mo_66904.main",
+    "polarity": "proof",
+    "proof_lines": 24,
+    "proof_bytes": 65870,
+    "proof_sha256": "84e8c1b488ee1e4fce3b4046bb1f69a3b34c7db30b5077a109b3e7d37f68bbfc",
+    "hilbert_control_sha256": "d3fc4f25d487ea14915974d9ed8e53cb43d5a5ace888062a613b06a1de0d78fa",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_commit": "242bbb942f87a6c3f17c61ca7027d8bdbfcb755b",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/222117",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial Lean 4 proof engineering (Caratheodory compactness of convex hull, geometric Hahn-Banach strong duality, finite Parseval-frame attainment, Hilbert-space constancy, explicit l^infty_2/l^infty_3/l^1_4 witnesses and dual certificates, Hilbert sharpness control), official checker replay and negative controls on SIUE cn19, PR #222117 submission, and archive preparation. Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "MathOverflow question 66904 posed by Matthew Daws (2011, https://mathoverflow.net/questions/66904). Formal statement statements/mo-66904.lean contributed on lefttosolve.com by @CydeWeys (PR #170290).",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Establishes the exact formalized finite-dimensional Hilbert-space statement OMA.S_mo_66904.main in Lean 4.",
+    "Upstream PR #222117 state at archival time was open.",
+    "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
+    "No independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24939162",
+    "concept_doi": "10.5281/zenodo.24939161",
+    "record_id": 24939162,
+    "url": "https://zenodo.org/records/24939162",
+    "publication_date": "2026-12-07",
+    "published_at": "2026-12-07T14:06:00+00:00",
+    "verified_at": "2026-12-07T14:06:00+00:00",
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "README.md",
+      "bytes": 3929,
+      "sha256": "c0ccff532fcb852343f83acd5f255db8a6a27c3b08221c4ed8ace04f46273f02",
+      "download_url": "https://zenodo.org/records/24939162/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "mo-66904.lean",
+      "bytes": 65870,
+      "sha256": "84e8c1b488ee1e4fce3b4046bb1f69a3b34c7db30b5077a109b3e7d37f68bbfc",
+      "download_url": "https://zenodo.org/records/24939162/files/mo-66904.lean/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "mo-66904-hilbert-control.lean",
+      "bytes": 3791,
+      "sha256": "d3fc4f25d487ea14915974d9ed8e53cb43d5a5ace888062a613b06a1de0d78fa",
+      "download_url": "https://zenodo.org/records/24939162/files/mo-66904-hilbert-control.lean/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "verification": {
+    "lean": "4.33.1",
+    "formal_conjectures_rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "verdict": "accepted",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compile_time_sec": 30,
+    "clab_jobs": [
+      "j-a5f78376",
+      "j-39fa0b0f"
+    ],
+    "negative_controls": [
+      "sorry injection rejected by tools/lint.py (j-39fa0b0f)",
+      "OMA.disproof wrong-polarity target rejected by tools/check.sh (j-39fa0b0f)",
+      "machine-checked Lean 4 sharpness control proving alpha satisfies the triangle inequality on Hilbert space E = R (j-39fa0b0f, rc=0)"
+    ]
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-07",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/222117",
+      "description": "Opened clean 1-commit Lean 4 proof PR #222117 for mo-66904 on lefttosolve2/open-math-agents."
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://zenodo.org/records/24939162",
+      "description": "Published and byte-verified v1.0.0 archival packet on Zenodo (DOI 10.5281/zenodo.24939162, concept DOI 10.5281/zenodo.24939161)."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-07",
+      "event": "Formal proof verified by official tools/lint.py + tools/check.sh on SIUE cn19 (j-a5f78376, 30s compile, verdict=accepted), PR #222117 opened, 3 negative/sharpness controls passed (j-39fa0b0f), Zenodo v1.0.0 published and byte-verified, and central index record created."
+    }
+  ]
+}

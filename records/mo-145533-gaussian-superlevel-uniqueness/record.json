@@ -30,7 +30,8 @@
     "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
     "upstream_commit": "5a71ab4f49dfb37c35f82ff59854f6734f11bc1e",
     "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/217679",
-    "upstream_pr_state_at_publication": "open"
+    "upstream_pr_state_at_publication": "open",
+    "upstream_pr_state": "merged"
   },
   "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
   "ai_assistance": [
@@ -120,6 +121,10 @@
     {
       "date": "2026-12-06",
       "event": "Formal proof verified by official tools/lint.py + tools/check.sh on SIUE cn19 (j-25c058c1, 29s compile, verdict=accepted), PR #217679 opened, 3 negative controls passed, Zenodo v1.0.0 published and byte-verified, and central index record created."
+    },
+    {
+      "date": "2026-12-07",
+      "event": "PR #217679 merged upstream on lefttosolve2/open-math-agents (2026-12-07T09:24:28Z)."
     }
   ]
 }
