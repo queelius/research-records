@@ -585,9 +585,7 @@
     },
     {
       "id": "mo-402576-multivariate-variation-diminution",
-      "metadata": "records/mo-402576-multivariate-variation-diminution/record.json",
-      "readme": "records/mo-436279-sun-zeta5-formalization/README.md",
-      "title": "Machine-Verified Lean 4 Proof of MathOverflow 402576: Multivariate Gaussian Variation Diminution and Counterexamples"
+      "metadata": "records/mo-402576-multivariate-variation-diminution/record.json"
     }
   ],
   "updated_at": "2026-12-07T10:41:11.544495+00:00"
