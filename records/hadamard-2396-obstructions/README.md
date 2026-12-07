@@ -1,50 +1,36 @@
-# Formally Verified Algebraic Obstructions for Hadamard Matrices of Order 2396
+# Hadamard Matrix Order 2396 (Length-1197 Legendre Pairs): Subgroup Obstructions and Lean 4 Prime-Square Multiplier Theorem (v1.3.0)
 
-**Author:** Alexander Richard Towell (ORCID: [0000-0001-6443-9897](https://orcid.org/0000-0001-6443-9897)), Southern Illinois University Edwardsville  
-**Version:** 1.0.0  
-**License:** Apache-2.0  
-**AI-Assistance Disclosure:** Substantial AI assistance was used (Antigravity / Gemini) for proof engineering, Lean 4 formalization, and C++/Python verification scripts. All formal theorems are machine-checked by the Lean 4.33.1 kernel against Mathlib commit `0df444a360eaa60ab8c11dca51a86af692955474` with standard axioms only (`propext`, `Classical.choice`, `Quot.sound`).
+## What is New in v1.3.0
 
----
+1. **General Prime-Square Multiplier Obstruction Theorem (Lean 4.33.1 Kernel-Verified, Zero `sorry`s):**
+   - **Theorem (`Hadamard2396.PrimeSquareObstruction.no_legendre_pair_prime_sq_invariant`):** For every odd prime $p \ge 3$ and positive integer $m \ge 1$, let $n = p^2 m$ and $h = 1 + pm \in (\mathbb{Z}/n\mathbb{Z})^\times$ (order $p$). Every $\{\pm 1\}$-valued sequence $a$ on $\mathbb{Z}/n\mathbb{Z}$ invariant under multiplication by $h$ satisfies $a(x + pm) = a(x)$ for all $(p-1)pm$ indices $x \not\equiv 0 \pmod p$, forcing
+     $$\mathrm{PAF}_a(pm) \ge (p - 2)pm.$$
+     Consequently, every $h$-invariant pair $(a, b)$ satisfies $\mathrm{PAF}_a(pm) + \mathrm{PAF}_b(pm) \ge 2(p - 2)pm > -2$, and **no Legendre pair of length $n = p^2 m$ can be invariant under any multiplier subgroup containing $1 + pm$**.
+   - **Corollary for $n = 1197 = 3^2 \cdot 133$ (`no_legendre_pair_1197_400`):** For $p = 3, m = 133, h = 400$, every $\langle 400 \rangle$-invariant pair satisfies $\mathrm{PAF}_a(399) + \mathrm{PAF}_b(399) \ge 798 > -2$. This **eliminates the order-3 subgroup $\langle 400 \rangle$ and all 4 elementary abelian $C_3 \times C_3$ order-9 subgroups of $(\mathbb{Z}/1197\mathbb{Z})^\times$ containing $400$** (as well as every larger subgroup containing $400$):
+     - `E9_5` (`m9=3, m7=3, m19=1`): `{1, 58, 172, 400, 457, 571, 799, 856, 970}`
+     - `E9_8` (`m9=3, m7=1, m19=3`): `{1, 64, 106, 400, 463, 505, 799, 862, 904}`
+     - `E9_19` (`m9=3, m7=3, m19=3`): `{1, 121, 277, 400, 520, 676, 799, 919, 1075}`
+     - `E9_20` (`m9=3, m7=3, m19=3`): `{1, 163, 235, 400, 562, 634, 799, 961, 1033}`
+   - Verified in **Lean 4.33.1** (Mathlib rev `0df444a360eaa60ab8c11dca51a86af692955474`), zero `sorry`s, standard axioms only (`propext`, `Classical.choice`, `Quot.sound`), file `PrimeSquareObstruction.lean` (SHA-256 `4c1bcc3c4d90a33fce068fcc88abcf2f4dfac5d59a51e4e871b291eb86f7f918`).
 
-## Summary of Verified Results
+2. **Exact Exhaustive Compression & Direct Search Evidence (Turns 10–12):**
+   - **Exhaustive $\mathbb{Z}/133\mathbb{Z}$ ($7 \times 19$) `PAF = -18` search** (`z133_c9_exact.cpp`, 138.9B lifts per class, self-tested vs direct $O(133^2)$ PAF $< 10^{-12}$): proves that neither $\mathbb{Z}/171\mathbb{Z}$ nor $\mathbb{Z}/133\mathbb{Z}$ compression alone obstructs `S9_01, S9_02, S9_09, S9_10` (`G1`: `4,039,318` exact matches; `G2`: `6,903,306` exact matches).
+   - **64-core direct $\mathbb{Z}/1197\mathbb{Z}$ incremental SA survey across all 22 order-9 subgroups** (`hunt_c9_1197.cpp`, 24.6B moves, self-tested vs direct $O(1197^2)$ PAF): uncovered the sharp energy wall $E \ge 3{,}667{,}328$ on the 4 subgroups containing $400$ (vs $E \in [56{,}960,\, 121{,}536]$ on the remaining 18 order-9 subgroups), directly motivating the analytic theorem above.
 
-Order `2396 = 4 * 599` (with `599` prime, `599 ≡ 3 (mod 4)`, `599 ≡ 2 (mod 3)`) is one of the smallest open orders for Hadamard matrices. This archival packet provides **33 machine-checked Lean 4 declarations** (`Hadamard2396Obstructions.lean`) proving exact algebraic and group-theoretic obstructions across the four principal structured construction families for `H(2396)`, together with finite computational eliminations and controls:
+## Continuity with Earlier Versions (Concept DOI `10.5281/zenodo.24890630`)
 
-### 1. Formally Verified Theorems (`Hadamard2396Obstructions.lean`, Lean 4.33.1)
-1. **Cyclic Goethals–Seidel arrays over `ZMod 599`** (`no_gs599_nontrivial_multiplier`):
-   No cyclic Goethals–Seidel array of order `2396` is invariant under any multiplier subgroup `H ≤ (ZMod 599)ˣ` with `2 < Nat.card H` (eliminating orders `13, 23, 26, 46, 299, 598`).
-2. **Legendre pairs of length `1197 = 9 * 7 * 19`**:
-   - `legendre1197_comp3_eisenstein`: Exact pure-integer 3-compression Eisenstein-norm identity `N(c) + N(d) = 2396`.
-   - `no_legendre1197_mult_mod3_eq2` & `no_legendre1197_symmetric`: No Legendre pair of length `1197` is invariant under any multiplier `u ≡ 2 (mod 3)` (eliminating 550 of all 800 subgroups of `(ZMod 1197)ˣ`, including symmetric pairs `A(-x) = A(x), B(-x) = B(x)`).
-   - `no_legendre1197_swap_pair`: No swap-Legendre pair `B(x) = ± A(α x + s)` exists on `ZMod 1197`.
-   - `no_legendre1197_constant_nonzero_compress`: No divisor compression `m ∣ 1197` (`m > 1`) can be constant on nonzero residues (eliminating 150 further subgroups transitive mod `7`, `9`, or `19`).
-   - `no_legendre1197_mult_400`: `399`-compression Parseval obstruction (`5054 > 2390`) eliminating multiplication by `u = 400` (`23` further subgroups, including the order-81 subgroup `H₈₁` without computer search).
-   - `no_legendre1197_mult_316`: `63`-compression Parseval obstruction (`3150 > 2358`) eliminating multiplication by `u = 316` (`5` further subgroups).
-   - **`no_legendre1197_order_gt_27`**: Universal subgroup order bound — **no Legendre pair of length `1197` is invariant under any subgroup `H ≤ (ZMod 1197)ˣ` with `Nat.card H > 27`**. Together, these formal theorems eliminate **728 of all 800 subgroups (91.0%)** of `(ZMod 1197)ˣ`, leaving only `72` subgroups (`21` maximal, maximum order `27`).
-3. **Spence bordered Goethals–Seidel arrays over `ZMod 46 × ZMod 13`**:
-   - `no_spence46x13_full_mult`: Parseval obstruction (`22264 > 2344`) eliminating `|H₁₃| = 12`.
-   - `spence46x13_q13_parseval_law`: Exact Diophantine Parseval law `5 * n₁₁ + 7 * n₁₃ = 90` for `|H₁₃| = 6`, forcing `(n₁₁, n₁₃) ∈ {(18, 0), (11, 5), (4, 10)}`.
-4. **Border-12 Goethals–Seidel arrays over `ZMod 4 × ZMod 149`**:
-   - `no_border12_parseval`: Parseval obstruction eliminating `|H₁₄₉| ∈ {37, 74, 148}`.
-
-### 2. Finite Computation & Controls
-- `verify_all_subgroups_1197.py` + `subgroup_classification_output.json`:
-  - Positive control: deterministically locates and verifies a genuine length-9 Legendre pair (`3 ∣ 9`) satisfying the 3-compression Parseval (`14`) and Eisenstein-norm (`20`) identities.
-  - Exhaustive lattice enumeration of all `800` subgroups of `(ZMod 1197)ˣ`, verifying the exact partition `550 + 150 + 23 + 5 = 728` formally eliminated vs. `72` surviving (`21` maximal, max order `27`).
-  - Independent Python Stage-1 verification for `H₈₁` (`378,480` sum-1 `Z₆₃` vectors, `25,077` PSD-viable, `0` hits).
-- `search_h27_diag.cpp` + `h27_diag_search_receipt.json`:
-  - Exact OpenMP C++ Stage-1 `Z₆₃` search (`56` threads, `5.70s`) passing the `H₈₁` control (`378,480 / 25,077 / 0`) and exhaustively eliminating **two of the nine remaining maximal order-27 subgroups** (`H27_diag_g58` and `H27_diag_g16`: `536,081,286` sum-1 vectors each, `6,889,287` and `6,893,121` PSD-viable, `0` Stage-1 hits each).
+This release extends v1.0.0–v1.2.0 (`10.5281/zenodo.24916196`), which established complete nonexistence for larger multiplier subgroups and compression obstructions on $\mathbb{Z}/19\mathbb{Z}$, $\mathbb{Z}/57\mathbb{Z}$, and $\mathbb{Z}/63\mathbb{Z}$ for length-1197 Legendre pairs (Prove2Me open target `a322b709-e0af-518e-8fde-9a167ff74084`).
 
 ## Scope & Limitations
-- These results are **structural nonexistence (obstruction) theorems** ruling out specific symmetry classes; they do **not** establish existence or nonexistence of an unrestricted Hadamard matrix of order `2396`.
-- Finite computational eliminations (`H27_diag_g58`, `H27_diag_g16`) use floating-point DFT PSD checks (`2396.01` threshold, `±0.005` tolerance) cross-checked against an independent Python reference on `H₈₁`, and are distinguished from the kernel-checked Lean 4 theorems.
-- A Zenodo DOI supplies a persistent archival record and citation; it does not itself imply peer review or novelty adjudication.
 
-## Contents of `hadamard-2396-obstructions-v1.0.0.zip`
-- `Hadamard2396Obstructions.lean` — Standalone Lean 4.33.1 formalization (33 owned declarations, zero `sorry`)
-- `Audit.lean` — Automated axiom-audit wrapper confirming standard axioms only
-- `verification_receipt.json` — Lean 4.33.1 / Mathlib `0df444a` compilation and axiom audit receipt
-- `verify_all_subgroups_1197.py` & `subgroup_classification_output.json` — Positive control, 800-subgroup lattice classifier, and `H₈₁` control
-- `search_h27_diag.cpp` & `h27_diag_search_receipt.json` — Exact OpenMP C++ Stage-1 solver and exhaustive receipt for `H27_diag_g58` & `H27_diag_g16`
-- `README.md`, `CITATION.cff`, `LICENSE` (Apache-2.0)
+- The Prime-Square Multiplier Obstruction Theorem is a **fully machine-verified Lean 4.33.1 proof** (not merely finite computation) covering all odd primes $p \ge 3$ and $m \ge 1$.
+- Existence or nonexistence of a general (unrestricted or remaining order-9 / order-3) length-1197 Legendre pair remains open.
+
+## Attribution & AI-Assistance Disclosure
+
+- **Author:** Alexander Richard Towell (ORCID: `0000-0001-6443-9897`, Southern Illinois University Edwardsville).
+- **AI-assistance disclosure:** Substantial AI assistance (autonomous research, C++ search engineering, and Lean 4 formalization agents) was used in discovering, computing, and proving these results. The Lean 4 theorem was mechanically checked by the Lean 4.33.1 kernel with zero `sorry`s and standard axioms only.
+
+## License
+
+Apache-2.0.
