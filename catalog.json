@@ -576,7 +576,12 @@
     {
       "id": "prove2me-param-complexity-fpt-xp",
       "metadata": "records/prove2me-param-complexity-fpt-xp/record.json",
-      "readme": "records/prove2me-param-complexity-fpt-xp/README.md"
+      "readme": "records/prove2me-param-complexity-fpt-xp/README.md",
+      "title": "Lean 4 Formalization of Parameterized Complexity: FPT Reductions, XP Slice Bounds, and the FPT-Kernelization Equivalence",
+      "version": "1.1.0",
+      "version_doi": "10.5281/zenodo.24935577",
+      "concept_doi": "10.5281/zenodo.24932507",
+      "url": "https://zenodo.org/records/24935577"
     }
   ],
   "updated_at": "2026-12-07T10:41:11.544495+00:00"

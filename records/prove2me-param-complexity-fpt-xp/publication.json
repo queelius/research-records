@@ -1,0 +1,32 @@
+{
+  "version": "1.1.0",
+  "record_id": 24935577,
+  "version_doi": "10.5281/zenodo.24935577",
+  "concept_doi": "10.5281/zenodo.24932507",
+  "url": "https://zenodo.org/records/24935577",
+  "published_at": "2026-12-07T13:07:57.398856+00:00",
+  "verified_at": "2026-12-07T13:07:57.398856+00:00",
+  "artifacts": [
+    {
+      "filename": "param-complexity-fpt-xp-lean4-v1.1.0.zip",
+      "bytes": 16074,
+      "sha256": "cff845664caaa22fe093663c247c6375a4976c15df3bf65a5682d6a81ada3bbf",
+      "download_url": "https://zenodo.org/api/records/24935577/files/param-complexity-fpt-xp-lean4-v1.1.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 2865,
+      "sha256": "fcac5416327a52cce2b75cb164cf7256a2d33dcc2d392da42ad96387462c8bfa",
+      "download_url": "https://zenodo.org/api/records/24935577/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 625,
+      "sha256": "7de1d138af4999bd9481d7d5c197af4d1e7fa1ce73f8cc2fc578eb993e0ad4ec",
+      "download_url": "https://zenodo.org/api/records/24935577/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ]
+}
