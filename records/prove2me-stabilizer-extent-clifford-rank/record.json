@@ -13,8 +13,8 @@
   "owner": "queelius",
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-stabilizer-extent-clifford-rank",
   "claim": "Four Prove2Me-accepted Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalizations of foundational lemmas from Sinha and Lovitz (arXiv:2610.06819v1) for Prove2Me Mission 3c793571-c6d6-4710-931f-f9a030c95f78: StabExtentRank.lemma_2_2 (0698bb9a, sub 28e3cef3), StabExtentRank.lemma_2_13 (b60e349b, sub 32f7f2c5), StabExtentRank.lemma_2_15 (1b5d7e1f, sub 89f7a865), and StabExtentRank.lemma_5_5 (a0688cfb, sub 5a1e6491) \u2014 all ACCEPTED 2026-12-07T22:30Z (Prove2Me #836-#839). Zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
-  "summary": "Five Prove2Me-accepted Lean 4.33.1 formalizations (Lemmas 2.2, 2.9, 2.13, 2.15, and 5.5) for Sinha and Lovitz (arXiv:2610.06819v1), plus a reusable Clifford-gate kernel library.",
-  "abstract": "Kernel-checked Lean 4.33.1 formalizations of five milestones (5/34) from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1), verified and accepted on Prove2Me (mission 3c793571): Lemma 2.2 (Pauli trace and transpose identities, 0698bb9a), Lemma 2.9 (Pauli postselection, 10abbe09; v1.1.0, together with a reusable Clifford-gate library for Hadamard, phase, and CNOT fanout unitaries), Lemma 2.13 (overlap and extent-fidelity bound, b60e349b), Lemma 2.15 (elementary function-norm inequalities, 1b5d7e1f), and Lemma 5.5 (logarithmic inversion, a0688cfb).",
+  "summary": "Nine Prove2Me-accepted Lean 4.33.1 formalizations (Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15, 3.1, 3.4, and 5.5) plus CLAB-verified & submitted Lemmas 3.2 and 3.3 for Sinha and Lovitz (arXiv:2610.06819v1).",
+  "abstract": "Kernel-checked Lean 4.33.1 formalizations of eleven milestones (9/34 Prove2Me ACCEPTED + 2/34 CLAB-verified & submitted) from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1) for Prove2Me mission 3c793571: accepted Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15, 3.1, 3.4, and 5.5 (Prove2Me #836-#844), plus CLAB Lean 4.33.1 verified and submitted Lemmas 3.2 (code merging, 0ee66240) and 3.3 (state clustering dichotomy, 4ddc3ef8).",
   "scope": {
     "platform": "Prove2Me",
     "mission_id": "3c793571-c6d6-4710-931f-f9a030c95f78",
@@ -62,46 +62,46 @@
   ],
   "created_date": "2026-12-07",
   "published_date": "2026-12-08",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "concept_doi": "10.5281/zenodo.24956964",
-  "version_doi": "10.5281/zenodo.24957742",
-  "doi": "10.5281/zenodo.24957742",
-  "zenodo_record_id": "24957742",
-  "zenodo_url": "https://zenodo.org/records/24957742",
-  "canonical_url": "https://zenodo.org/records/24956965",
+  "version_doi": "10.5281/zenodo.24961400",
+  "doi": "10.5281/zenodo.24961400",
+  "zenodo_record_id": "24961400",
+  "zenodo_url": "https://zenodo.org/records/24961400",
+  "canonical_url": "https://zenodo.org/records/24961400",
   "visibility": "public",
   "pages_publish": true,
   "publication": {
     "state": "published",
-    "version": "1.1.0",
-    "version_doi": "10.5281/zenodo.24957742",
+    "version": "1.3.0",
+    "version_doi": "10.5281/zenodo.24961400",
     "concept_doi": "10.5281/zenodo.24956964",
-    "record_id": 24956965,
-    "url": "https://zenodo.org/records/24956965",
-    "publication_date": "2026-12-07",
-    "published_at": "2026-12-07T22:39:21.063304+00:00",
-    "verified_at": "2026-12-07T22:39:21.063304+00:00",
-    "zenodo_record_id": "24957742",
-    "zenodo_url": "https://zenodo.org/records/24957742"
+    "record_id": 24961400,
+    "url": "https://zenodo.org/records/24961400",
+    "publication_date": "2026-12-08",
+    "published_at": "2026-12-08T02:31:15+00:00",
+    "verified_at": "2026-12-08T02:31:20+00:00",
+    "zenodo_record_id": "24961400",
+    "zenodo_url": "https://zenodo.org/records/24961400"
   },
   "artifacts": [
     {
-      "name": "stabilizer-extent-clifford-rank-lean4-v1.1.0.zip",
-      "sha256": "f778905e753cf9b6d5d6e81b03bf4120fa315518c5822f57dc97041f0ef063fe",
-      "size_bytes": 27056,
-      "url": "https://zenodo.org/api/records/24957742/files/stabilizer-extent-clifford-rank-lean4-v1.1.0.zip/content"
+      "name": "stabilizer-extent-clifford-rank-v1.3.0.zip",
+      "sha256": "c611a7c79c78c8cb357ef621e0a86ff398734884f771c06edc1e49c543d92c75",
+      "size_bytes": 133379,
+      "url": "https://zenodo.org/api/records/24961400/files/stabilizer-extent-clifford-rank-v1.3.0.zip/content"
     },
     {
       "name": "README.md",
-      "sha256": "457f925f15cfb2f97741788c47dcc0416c792c4471f4ef30ddbd70fc795f2c2d",
-      "size_bytes": 2723,
-      "url": "https://zenodo.org/api/records/24957742/files/README.md/content"
+      "sha256": "258e7a286d80bbda20e9a2439b6dc74aa7809596ac033d4455a3f523c506b590",
+      "size_bytes": 2616,
+      "url": "https://zenodo.org/api/records/24961400/files/README.md/content"
     },
     {
       "name": "CITATION.cff",
-      "sha256": "d2c28d1ab2162f8c3ffd81887ee4847f9b2ecac90f90dd50fb972516f1cefb09",
-      "size_bytes": 538,
-      "url": "https://zenodo.org/api/records/24957742/files/CITATION.cff/content"
+      "sha256": "e2155ac84d215747f8bbba792193ee346e2f4b01a0d9b77cfd89f37364019a4f",
+      "size_bytes": 545,
+      "url": "https://zenodo.org/api/records/24961400/files/CITATION.cff/content"
     }
   ],
   "verification": {
@@ -151,6 +151,20 @@
       "version": "1.1.0",
       "doi": "10.5281/zenodo.24957742",
       "notes": "Added Prove2Me-accepted Lean 4 proof of StabExtentRank.lemma_2_9 (10abbe09, sub ff39e861, #840) and reusable Clifford-gate kernel library (hGate, sGate, fanoutCNOT); unauthenticated SHA-256 verified."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "version_published",
+      "version": "1.2.0",
+      "doi": "10.5281/zenodo.24959917",
+      "notes": "Added Prove2Me-accepted Lean 4 proofs of StabExtentRank.lemma_2_4 (10d073a7, #841) and StabExtentRank.lemma_3_1 (cbe612bb, #842); unauthenticated SHA-256 verified."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "version_published",
+      "version": "1.3.0",
+      "doi": "10.5281/zenodo.24961400",
+      "notes": "Added Prove2Me-accepted StabExtentRank.lemma_2_7 (678d2ff9, #843) and StabExtentRank.lemma_3_4 (c38f994d, #844), plus CLAB Lean 4.33.1 verified & submitted StabExtentRank.lemma_3_2 (0ee66240, sub 955816fb) and StabExtentRank.lemma_3_3 (4ddc3ef8, sub 0a79aefa); unauthenticated SHA-256 verified."
     }
   ],
   "keywords": [
