@@ -13,8 +13,8 @@
   "owner": "queelius",
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-stabilizer-extent-clifford-rank",
   "claim": "Four Prove2Me-accepted Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalizations of foundational lemmas from Sinha and Lovitz (arXiv:2610.06819v1) for Prove2Me Mission 3c793571-c6d6-4710-931f-f9a030c95f78: StabExtentRank.lemma_2_2 (0698bb9a, sub 28e3cef3), StabExtentRank.lemma_2_13 (b60e349b, sub 32f7f2c5), StabExtentRank.lemma_2_15 (1b5d7e1f, sub 89f7a865), and StabExtentRank.lemma_5_5 (a0688cfb, sub 5a1e6491) \u2014 all ACCEPTED 2026-12-07T22:30Z (Prove2Me #836-#839). Zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
-  "summary": "Nineteen Lean 4.33.1 formalizations (18/34 Prove2Me ACCEPTED #836-#853 + 1/34 CLAB-verified & submitted) for Sinha and Lovitz (arXiv:2610.06819v1), completing 100% of Section 6 with Magic-State Tensor Powers (Corollary 6.4, c4140492, sub f6b0caec) alongside Main Theorem 1.1 (#849) and the Quantitative Rank-Fidelity Conjecture (Corollary 6.6 #853).",
-  "abstract": "Kernel-checked Lean 4.33.1 formalizations of 18/34 milestones (14/34 Prove2Me ACCEPTED + 4/34 CLAB-verified & submitted) from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1) for Prove2Me mission 3c793571: reconciled Prove2Me ACCEPTED Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15, 3.1, 3.2, 3.3, 3.4, 5.5, Theorem 3.5 (#847), Corollary 3.6 (#848), and Main Theorem 1.1 (#849, c=24), plus CLAB Lean 4.33.1 proof_workflow-verified and submitted Section 6 Theorem 6.1 (552a6446), Corollary 6.2 (3726fc28, c=1/576), Corollary 6.5 (cc326267), and Corollary 6.6 (96229b9d, quantitative rank-fidelity conjecture with C=1, c=24).",
+  "summary": "Twenty Prove2Me ACCEPTED & reconciled Lean 4.33.1 formalizations (20/34 milestones, #836-#855) for Sinha and Lovitz (arXiv:2610.06819v1), opening Section 4 with Section 4.1 eq. (4.3) (Clifford Choi states and lamM (choi A) = lamC A; 1fa0f7d6, sub 682e8247, #855) alongside 100% of Section 2, 100% of Section 3 & Main Theorem 1.1 (#849), Lemma 5.5, and 100% of Section 6.",
+  "abstract": "Kernel-checked Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalizations of 20/34 Prove2Me ACCEPTED & reconciled milestones (#836-#855) from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1), Prove2Me mission 3c793571: 100% of Section 2 (Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15), 100% of Section 3 & Main Theorem 1.1 (Lemmas 3.1-3.4, Theorem 3.5, Corollary 3.6, Main Theorem 1.1 with c=24), Section 4.1 eq. (4.3) (1fa0f7d6, sub 682e8247, #855: maximally entangled stabilizer states = Clifford Choi states and lamM (choi A) = lamC A), Lemma 5.5, and 100% of Section 6 (Theorem 6.1, Corollaries 6.2, 6.4, 6.5, 6.6). Zero sorry, only standard axioms [propext, Classical.choice, Quot.sound].",
   "scope": {
     "platform": "Prove2Me",
     "mission_id": "3c793571-c6d6-4710-931f-f9a030c95f78",
@@ -62,44 +62,47 @@
   ],
   "created_date": "2026-12-07",
   "published_date": "2026-12-08",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "concept_doi": "10.5281/zenodo.24956964",
-  "version_doi": "10.5281/zenodo.24965617",
-  "doi": "10.5281/zenodo.24962689",
-  "zenodo_record_id": 24965617,
-  "zenodo_url": "https://zenodo.org/records/24962689",
-  "canonical_url": "https://zenodo.org/records/24962689",
+  "version_doi": "10.5281/zenodo.24966827",
+  "doi": "10.5281/zenodo.24966827",
+  "zenodo_record_id": 24966827,
+  "zenodo_url": "https://zenodo.org/records/24966827",
+  "canonical_url": "https://zenodo.org/records/24966827",
   "visibility": "public",
   "pages_publish": true,
   "publication": {
     "state": "published",
-    "version": "1.5.0",
-    "version_doi": "10.5281/zenodo.24963843",
+    "version": "1.7.0",
+    "version_doi": "10.5281/zenodo.24966827",
     "concept_doi": "10.5281/zenodo.24956964",
-    "record_id": 24963843,
-    "url": "https://zenodo.org/records/24962689",
+    "record_id": 24966827,
+    "url": "https://zenodo.org/records/24966827",
     "publication_date": "2026-12-08",
-    "published_at": "2026-12-08T03:34:31.973580+00:00",
-    "verified_at": "2026-12-08T03:35:25.305327+00:00",
-    "zenodo_record_id": "24962689",
-    "zenodo_url": "https://zenodo.org/records/24962689",
-    "doi": "10.5281/zenodo.24963843"
+    "published_at": "2026-12-08T07:32:10.099223+00:00",
+    "verified_at": "2026-12-08T07:32:35.680826+00:00",
+    "zenodo_record_id": 24966827,
+    "zenodo_url": "https://zenodo.org/records/24966827",
+    "doi": "10.5281/zenodo.24966827"
   },
   "artifacts": [
     {
-      "filename": "stabilizer-extent-clifford-rank-v1.6.0.zip",
-      "sha256": "05226194f5b0af3f221a4900a552ebb33a44311a398d398139f907a345c430f4",
-      "url": "https://zenodo.org/api/records/24965617/files/stabilizer-extent-clifford-rank-v1.6.0.zip/content"
+      "filename": "stabilizer-extent-clifford-rank-v1.7.0.zip",
+      "sha256": "5ee65ff1396e627891c20565ef1c7f7835b155d3c43a3a2b1039bdcc928bb672",
+      "size_bytes": 214857,
+      "url": "https://zenodo.org/api/records/24966827/files/stabilizer-extent-clifford-rank-v1.7.0.zip/content"
     },
     {
       "filename": "README.md",
-      "sha256": "3a88753d63de6e08323be8356e702e9bcdc9cb972f7b69ed42ded923de86168a",
-      "url": "https://zenodo.org/api/records/24965617/files/README.md/content"
+      "sha256": "58e9178b9e78a4291d4fc9814a01ced8c6e619b5b5587ec8e746973d9becea4a",
+      "size_bytes": 2330,
+      "url": "https://zenodo.org/api/records/24966827/files/README.md/content"
     },
     {
       "filename": "CITATION.cff",
-      "sha256": "d60fcd24032be19fed173bab434202a593ae5ca2b3542d127b0bb09e5874471f",
-      "url": "https://zenodo.org/api/records/24965617/files/CITATION.cff/content"
+      "sha256": "ab5ab770c1e90c68410166f292f5fcb089a897421c1d1ebd73769ea7ef0513c9",
+      "size_bytes": 481,
+      "url": "https://zenodo.org/api/records/24966827/files/CITATION.cff/content"
     }
   ],
   "verification": {
@@ -212,5 +215,15 @@
       "https://prove2.me/theorems/1b5d7e1f-fa4f-5fe6-89b8-42d84385a12a",
       "https://prove2.me/theorems/a0688cfb-ff6e-5333-9a32-f4259dfdc819"
     ]
-  }
+  },
+  "events": [
+    {
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T07:32:35.680826+00:00",
+      "type": "version_published",
+      "version": "1.7.0",
+      "doi": "10.5281/zenodo.24966827",
+      "summary": "Published Zenodo v1.7.0 adding Prove2Me #855 ACCEPTED & reconciled StabExtentRank.section_4_1_eq_4_3 (1fa0f7d6, sub 682e8247; 20/34 mission milestones). Unauthenticated SHA-256 verified on all 3 public files."
+    }
+  ]
 }
