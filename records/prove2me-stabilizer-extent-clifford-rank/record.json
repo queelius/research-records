@@ -13,8 +13,8 @@
   "owner": "queelius",
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-stabilizer-extent-clifford-rank",
   "claim": "Four Prove2Me-accepted Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalizations of foundational lemmas from Sinha and Lovitz (arXiv:2610.06819v1) for Prove2Me Mission 3c793571-c6d6-4710-931f-f9a030c95f78: StabExtentRank.lemma_2_2 (0698bb9a, sub 28e3cef3), StabExtentRank.lemma_2_13 (b60e349b, sub 32f7f2c5), StabExtentRank.lemma_2_15 (1b5d7e1f, sub 89f7a865), and StabExtentRank.lemma_5_5 (a0688cfb, sub 5a1e6491) \u2014 all ACCEPTED 2026-12-07T22:30Z (Prove2Me #836-#839). Zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
-  "summary": "Nine Prove2Me-accepted Lean 4.33.1 formalizations (Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15, 3.1, 3.4, and 5.5) plus CLAB-verified & submitted Lemmas 3.2 and 3.3 for Sinha and Lovitz (arXiv:2610.06819v1).",
-  "abstract": "Kernel-checked Lean 4.33.1 formalizations of eleven milestones (9/34 Prove2Me ACCEPTED + 2/34 CLAB-verified & submitted) from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1) for Prove2Me mission 3c793571: accepted Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15, 3.1, 3.4, and 5.5 (Prove2Me #836-#844), plus CLAB Lean 4.33.1 verified and submitted Lemmas 3.2 (code merging, 0ee66240) and 3.3 (state clustering dichotomy, 4ddc3ef8).",
+  "summary": "Eleven Prove2Me-accepted Lean 4.33.1 formalizations (Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15, 3.1, 3.2, 3.3, 3.4, and 5.5; Prove2Me #836-#846) plus CLAB-verified & submitted Theorem 3.5, Corollary 3.6, and Main Theorem 1.1 for Sinha and Lovitz (arXiv:2610.06819v1).",
+  "abstract": "Kernel-checked Lean 4.33.1 formalizations of fourteen milestones (11/34 Prove2Me ACCEPTED + 3/34 CLAB-verified & submitted) from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1) for Prove2Me mission 3c793571: accepted Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15, 3.1, 3.2, 3.3, 3.4, and 5.5 (Prove2Me #836-#846), plus CLAB Lean 4.33.1 proof_workflow-verified and submitted Theorem 3.5 (462b9c26), Corollary 3.6 (c5d980dd), and Main Theorem 1.1 (41688f8a, explicit universal constant c = 24).",
   "scope": {
     "platform": "Prove2Me",
     "mission_id": "3c793571-c6d6-4710-931f-f9a030c95f78",
@@ -62,46 +62,46 @@
   ],
   "created_date": "2026-12-07",
   "published_date": "2026-12-08",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "concept_doi": "10.5281/zenodo.24956964",
-  "version_doi": "10.5281/zenodo.24961400",
-  "doi": "10.5281/zenodo.24961400",
-  "zenodo_record_id": "24961400",
-  "zenodo_url": "https://zenodo.org/records/24961400",
-  "canonical_url": "https://zenodo.org/records/24961400",
+  "version_doi": "10.5281/zenodo.24962689",
+  "doi": "10.5281/zenodo.24962689",
+  "zenodo_record_id": "24962689",
+  "zenodo_url": "https://zenodo.org/records/24962689",
+  "canonical_url": "https://zenodo.org/records/24962689",
   "visibility": "public",
   "pages_publish": true,
   "publication": {
     "state": "published",
-    "version": "1.3.0",
-    "version_doi": "10.5281/zenodo.24961400",
+    "version": "1.4.0",
+    "version_doi": "10.5281/zenodo.24962689",
     "concept_doi": "10.5281/zenodo.24956964",
-    "record_id": 24961400,
-    "url": "https://zenodo.org/records/24961400",
+    "record_id": 24962689,
+    "url": "https://zenodo.org/records/24962689",
     "publication_date": "2026-12-08",
-    "published_at": "2026-12-08T02:31:15+00:00",
-    "verified_at": "2026-12-08T02:31:20+00:00",
-    "zenodo_record_id": "24961400",
-    "zenodo_url": "https://zenodo.org/records/24961400"
+    "published_at": "2026-12-08T03:34:31.973580+00:00",
+    "verified_at": "2026-12-08T03:35:25.305327+00:00",
+    "zenodo_record_id": "24962689",
+    "zenodo_url": "https://zenodo.org/records/24962689"
   },
   "artifacts": [
     {
-      "name": "stabilizer-extent-clifford-rank-v1.3.0.zip",
-      "sha256": "c611a7c79c78c8cb357ef621e0a86ff398734884f771c06edc1e49c543d92c75",
-      "size_bytes": 133379,
-      "url": "https://zenodo.org/api/records/24961400/files/stabilizer-extent-clifford-rank-v1.3.0.zip/content"
+      "name": "stabilizer-extent-clifford-rank-v1.4.0.zip",
+      "sha256": "2e472cadabe756435ac4b21afcf311ae5dafa124b72d3809731c487f9c707b5d",
+      "size_bytes": 161995,
+      "url": "https://zenodo.org/api/records/24962689/files/stabilizer-extent-clifford-rank-v1.4.0.zip/content"
     },
     {
       "name": "README.md",
-      "sha256": "258e7a286d80bbda20e9a2439b6dc74aa7809596ac033d4455a3f523c506b590",
-      "size_bytes": 2616,
-      "url": "https://zenodo.org/api/records/24961400/files/README.md/content"
+      "sha256": "ef10502b2a6f3b658e85541b37ab71c20170c0137fb044390f0ff975d12c0072",
+      "size_bytes": 2712,
+      "url": "https://zenodo.org/api/records/24962689/files/README.md/content"
     },
     {
       "name": "CITATION.cff",
-      "sha256": "e2155ac84d215747f8bbba792193ee346e2f4b01a0d9b77cfd89f37364019a4f",
-      "size_bytes": 545,
-      "url": "https://zenodo.org/api/records/24961400/files/CITATION.cff/content"
+      "sha256": "6cb3bc3c9c893dfcff54549e41905a168c71706f313bf83f00b46b01ef5b2ca9",
+      "size_bytes": 564,
+      "url": "https://zenodo.org/api/records/24962689/files/CITATION.cff/content"
     }
   ],
   "verification": {
@@ -165,6 +165,13 @@
       "version": "1.3.0",
       "doi": "10.5281/zenodo.24961400",
       "notes": "Added Prove2Me-accepted StabExtentRank.lemma_2_7 (678d2ff9, #843) and StabExtentRank.lemma_3_4 (c38f994d, #844), plus CLAB Lean 4.33.1 verified & submitted StabExtentRank.lemma_3_2 (0ee66240, sub 955816fb) and StabExtentRank.lemma_3_3 (4ddc3ef8, sub 0a79aefa); unauthenticated SHA-256 verified."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "version_published",
+      "version": "1.4.0",
+      "doi": "10.5281/zenodo.24962689",
+      "notes": "Reconciled Prove2Me-accepted StabExtentRank.lemma_3_2 (0ee66240, #845) and StabExtentRank.lemma_3_3 (4ddc3ef8, sub 0a79aefa, #846); proved, CLAB proof_workflow-verified (j-985d67c4, zero sorry, standard axioms), and submitted StabExtentRank.theorem_3_5 (462b9c26, sub a06addae), StabExtentRank.corollary_3_6 (c5d980dd, sub 6342465c), and Main Theorem StabExtentRank.theorem_1_1 (41688f8a, sub 065c43f3, c=24); unauthenticated SHA-256 verified."
     }
   ],
   "keywords": [
@@ -185,7 +192,7 @@
     "prove2me"
   ],
   "links": {
-    "zenodo": "https://zenodo.org/records/24956965",
+    "zenodo": "https://zenodo.org/records/24962689",
     "prove2me_mission": "https://prove2.me/missions/3c793571-c6d6-4710-931f-f9a030c95f78",
     "prove2me_theorems": [
       "https://prove2.me/theorems/0698bb9a-a351-585d-bf1a-32f02da812a7",
