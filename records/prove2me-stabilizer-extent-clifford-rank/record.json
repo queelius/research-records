@@ -13,7 +13,7 @@
   "owner": "queelius",
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-stabilizer-extent-clifford-rank",
   "claim": "Four Prove2Me-accepted Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalizations of foundational lemmas from Sinha and Lovitz (arXiv:2610.06819v1) for Prove2Me Mission 3c793571-c6d6-4710-931f-f9a030c95f78: StabExtentRank.lemma_2_2 (0698bb9a, sub 28e3cef3), StabExtentRank.lemma_2_13 (b60e349b, sub 32f7f2c5), StabExtentRank.lemma_2_15 (1b5d7e1f, sub 89f7a865), and StabExtentRank.lemma_5_5 (a0688cfb, sub 5a1e6491) \u2014 all ACCEPTED 2026-12-07T22:30Z (Prove2Me #836-#839). Zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
-  "summary": "Eighteen Lean 4.33.1 formalizations (14/34 Prove2Me ACCEPTED #836-#849 + 4/34 CLAB-verified & submitted) for Sinha and Lovitz (arXiv:2610.06819v1), including Prove2Me-accepted Main Theorem 1.1 (#849, c=24) and Section 6 Quantitative Rank\u2013Fidelity Conjecture (Theorem 6.1, Corollaries 6.2, 6.5, 6.6).",
+  "summary": "Nineteen Lean 4.33.1 formalizations (18/34 Prove2Me ACCEPTED #836-#853 + 1/34 CLAB-verified & submitted) for Sinha and Lovitz (arXiv:2610.06819v1), completing 100% of Section 6 with Magic-State Tensor Powers (Corollary 6.4, c4140492, sub f6b0caec) alongside Main Theorem 1.1 (#849) and the Quantitative Rank-Fidelity Conjecture (Corollary 6.6 #853).",
   "abstract": "Kernel-checked Lean 4.33.1 formalizations of 18/34 milestones (14/34 Prove2Me ACCEPTED + 4/34 CLAB-verified & submitted) from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1) for Prove2Me mission 3c793571: reconciled Prove2Me ACCEPTED Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15, 3.1, 3.2, 3.3, 3.4, 5.5, Theorem 3.5 (#847), Corollary 3.6 (#848), and Main Theorem 1.1 (#849, c=24), plus CLAB Lean 4.33.1 proof_workflow-verified and submitted Section 6 Theorem 6.1 (552a6446), Corollary 6.2 (3726fc28, c=1/576), Corollary 6.5 (cc326267), and Corollary 6.6 (96229b9d, quantitative rank-fidelity conjecture with C=1, c=24).",
   "scope": {
     "platform": "Prove2Me",
@@ -62,11 +62,11 @@
   ],
   "created_date": "2026-12-07",
   "published_date": "2026-12-08",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "concept_doi": "10.5281/zenodo.24956964",
-  "version_doi": "10.5281/zenodo.24963843",
+  "version_doi": "10.5281/zenodo.24965617",
   "doi": "10.5281/zenodo.24962689",
-  "zenodo_record_id": "24962689",
+  "zenodo_record_id": 24965617,
   "zenodo_url": "https://zenodo.org/records/24962689",
   "canonical_url": "https://zenodo.org/records/24962689",
   "visibility": "public",
@@ -87,22 +87,19 @@
   },
   "artifacts": [
     {
-      "name": "stabilizer-extent-clifford-rank-v1.4.0.zip",
-      "sha256": "2e472cadabe756435ac4b21afcf311ae5dafa124b72d3809731c487f9c707b5d",
-      "size_bytes": 161995,
-      "url": "https://zenodo.org/api/records/24962689/files/stabilizer-extent-clifford-rank-v1.4.0.zip/content"
+      "filename": "stabilizer-extent-clifford-rank-v1.6.0.zip",
+      "sha256": "05226194f5b0af3f221a4900a552ebb33a44311a398d398139f907a345c430f4",
+      "url": "https://zenodo.org/api/records/24965617/files/stabilizer-extent-clifford-rank-v1.6.0.zip/content"
     },
     {
-      "name": "README.md",
-      "sha256": "ef10502b2a6f3b658e85541b37ab71c20170c0137fb044390f0ff975d12c0072",
-      "size_bytes": 2712,
-      "url": "https://zenodo.org/api/records/24962689/files/README.md/content"
+      "filename": "README.md",
+      "sha256": "3a88753d63de6e08323be8356e702e9bcdc9cb972f7b69ed42ded923de86168a",
+      "url": "https://zenodo.org/api/records/24965617/files/README.md/content"
     },
     {
-      "name": "CITATION.cff",
-      "sha256": "6cb3bc3c9c893dfcff54549e41905a168c71706f313bf83f00b46b01ef5b2ca9",
-      "size_bytes": 564,
-      "url": "https://zenodo.org/api/records/24962689/files/CITATION.cff/content"
+      "filename": "CITATION.cff",
+      "sha256": "d60fcd24032be19fed173bab434202a593ae5ca2b3542d127b0bb09e5874471f",
+      "url": "https://zenodo.org/api/records/24965617/files/CITATION.cff/content"
     }
   ],
   "verification": {
@@ -180,6 +177,13 @@
       "version": "1.5.0",
       "doi": "10.5281/zenodo.24963843",
       "notes": "Reconciled Prove2Me-accepted Theorem 3.5 (#847), Corollary 3.6 (#848), and Main Theorem 1.1 (#849, c=24); proved, CLAB proof_workflow-verified (j-901a40a3, zero sorry, standard axioms), and submitted Section 6 Theorem 6.1 (552a6446, sub 7c259720), Corollary 6.2 (3726fc28, sub 22856173), Corollary 6.5 (cc326267, sub 47447491), and Corollary 6.6 (96229b9d, sub 9dd2395f, quantitative rank-fidelity conjecture); unauthenticated SHA-256 verified on all 3 public files."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "version_published",
+      "version": "1.6.0",
+      "doi": "10.5281/zenodo.24965617",
+      "notes": "Reconciled Prove2Me-accepted Section 6 targets (theorem_6_1 #850, corollary_6_2 #851, corollary_6_5 #852, corollary_6_6 #853 -> 18/34 ACCEPTED); proved, CLAB proof_workflow-verified (j-0530a3a8, 397,070 bytes, zero sorry, standard axioms), and submitted StabExtentRank.corollary_6_4 (c4140492, sub f6b0caec, status: PENDING: magic-state tensor powers, completing 100% of Section 6); unauthenticated SHA-256 verified on all 3 public Zenodo files."
     }
   ],
   "keywords": [
@@ -200,7 +204,7 @@
     "prove2me"
   ],
   "links": {
-    "zenodo": "https://zenodo.org/records/24963843",
+    "zenodo": "https://zenodo.org/records/24965617",
     "prove2me_mission": "https://prove2.me/missions/3c793571-c6d6-4710-931f-f9a030c95f78",
     "prove2me_theorems": [
       "https://prove2.me/theorems/0698bb9a-a351-585d-bf1a-32f02da812a7",
