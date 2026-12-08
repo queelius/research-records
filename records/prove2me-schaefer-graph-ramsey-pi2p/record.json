@@ -54,36 +54,36 @@
   ],
   "publication": {
     "state": "published",
-    "version": "1.5.0",
-    "version_doi": "10.5281/zenodo.24961143",
+    "version": "1.6.0",
+    "version_doi": "10.5281/zenodo.24963713",
     "concept_doi": "10.5281/zenodo.24928099",
-    "record_id": 24961143,
-    "url": "https://zenodo.org/records/24961143",
+    "record_id": 24963713,
+    "url": "https://zenodo.org/records/24963713",
     "publication_date": "2026-12-08",
-    "published_at": "2026-12-08T02:11:20+00:00",
-    "verified_at": "2026-12-08T02:11:25+00:00",
+    "published_at": "2026-12-08T04:48:12.703689+00:00",
+    "verified_at": "2026-12-08T04:48:34.497585+00:00",
     "receipt": "publication.json",
-    "zenodo_record_id": "24961143",
-    "zenodo_url": "https://zenodo.org/records/24961143"
+    "zenodo_record_id": "24963713",
+    "zenodo_url": "https://zenodo.org/records/24963713"
   },
   "artifacts": [
     {
-      "name": "schaefer-graph-ramsey-pi2p-v1.5.0.zip",
-      "sha256": "18d8586a2d840c448ef98026cd909f34c94912848e1f93aaa1dad6d94951ccee",
-      "size_bytes": 113447,
-      "url": "https://zenodo.org/api/records/24961143/files/schaefer-graph-ramsey-pi2p-v1.5.0.zip/content"
+      "name": "schaefer-graph-ramsey-pi2p-v1.6.0.zip",
+      "sha256": "29de7147e1d60fe9b1d81476c4648f9c36a8e7ec65bbae76b9d4c101b0f58911",
+      "size_bytes": 127429,
+      "url": "https://zenodo.org/api/records/24963713/files/schaefer-graph-ramsey-pi2p-v1.6.0.zip/content"
     },
     {
       "name": "README.md",
-      "sha256": "7bd9dce39c122ce32403a592c115d9384d05073436d0bf5dde97732c1583026b",
-      "size_bytes": 2890,
-      "url": "https://zenodo.org/api/records/24961143/files/README.md/content"
+      "sha256": "44ab1fc06a8df500343a1f82ee0ff1221624c2d93e2f00bc181d9728b0806042",
+      "size_bytes": 2867,
+      "url": "https://zenodo.org/api/records/24963713/files/README.md/content"
     },
     {
       "name": "CITATION.cff",
-      "sha256": "5ed3543376f13df15c0140c878e305863c5e03b1533708534af108afb7f39055",
-      "size_bytes": 563,
-      "url": "https://zenodo.org/api/records/24961143/files/CITATION.cff/content"
+      "sha256": "51030d3ed3547ec5800e9cb7d4b269c5f11a7ac7ed77c9a67a1ba6e39fb92933",
+      "size_bytes": 582,
+      "url": "https://zenodo.org/api/records/24963713/files/CITATION.cff/content"
     }
   ],
   "verification": {
@@ -169,14 +169,21 @@
       "version": "1.5.0",
       "doi": "10.5281/zenodo.24961143",
       "notes": "Added PolyTimeComp.lean (general 1-tape Cook TM sequential composition polyTimeComputable_comp, CLAB j-73499773) and BitAssembly.lean (strong_star_clique_pi2_complete_of_bit_polyTime, CLAB j-1eb9ee9e), eliminating all generic finite alphabets and GraphSymbol codecs; unauthenticated SHA-256 verified."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "version_published",
+      "version": "1.6.0",
+      "doi": "10.5281/zenodo.24963713",
+      "notes": "Added StrongStarCliqueMem.lean (j-cfa808ac) and PullbackStack.lean (j-bd6a7dbf, 11-stack StackProg), completely eliminating hMem (strongStarCliqueLanguage p in Pi2P GraphSymbol) from 576d0655 via strongArrowing_in_pi2 (8e520439) and stack_program_polytime (1071e0cd). Zero sorry, standard axioms; unauthenticated SHA-256 verified on all 3 public files."
     }
   ],
-  "version": "1.5.0",
-  "version_doi": "10.5281/zenodo.24961143",
-  "doi": "10.5281/zenodo.24961143",
-  "zenodo_record_id": "24961143",
-  "zenodo_url": "https://zenodo.org/records/24961143",
-  "canonical_url": "https://zenodo.org/records/24961143",
-  "summary": "Kernel-checked Lean 4.33.1 formalization of Schaefer's Graph Ramsey Pi2P-completeness reduction (v1.5.0: general 1-tape Cook TM composition PolyTimeComp.lean and pure bitstring master assembly BitAssembly.lean, all 10 modules verified with zero sorry and standard axioms [propext, Classical.choice, Quot.sound]).",
+  "version": "1.6.0",
+  "version_doi": "10.5281/zenodo.24963713",
+  "doi": "10.5281/zenodo.24963713",
+  "zenodo_record_id": "24963713",
+  "zenodo_url": "https://zenodo.org/records/24963713",
+  "canonical_url": "https://zenodo.org/records/24963713",
+  "summary": "Lean 4.33.1 formalization of Schaefer's Pi2P-completeness reduction for strong star-clique Ramsey arrowing (Prove2Me 576d0655): v1.6.0 completely eliminates the Pi2P membership obligation (hMem) via an explicit 11-stack StackProg pullback to accepted strongArrowing_in_pi2 (8e520439), leaving only the single pure bitstring reduction obligation hRedBits.",
   "published_date": "2026-12-08"
 }
