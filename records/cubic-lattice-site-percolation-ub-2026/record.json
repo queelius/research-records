@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "id": "cubic-lattice-site-percolation-ub-2026",
+  "title": "Certified Rigorous Upper Bounds on the Cubic Lattice Site Percolation Threshold via Exact-Integer 3x3x3 Block Renormalization (p_c <= 849/2000 and Extended 4233/10000)",
+  "category": "Mathematical physics & percolation",
+  "keywords": [
+    "site percolation",
+    "cubic lattice",
+    "percolation threshold",
+    "rigorous upper bound",
+    "block renormalization",
+    "Strassen stochastic domination",
+    "exact integer verification",
+    "computer-assisted proof"
+  ],
+  "contribution_type": "certified exact-integer computer-assisted proof of rigorous upper bounds on an open problem in mathematical physics",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "owner": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "visibility": "public",
+    "source_commit": "2f73c10c9759b44e9123bd1623b0cab388fe3059",
+    "record_path": "evidence/cubic-lattice-site-percolation-threshold/run.py",
+    "source_commit_scope": "Archived self-contained 6-link Docker-sandbox-certified verifier (run.py, claim.json, README.md) matching lefttosolve2/open-math-agents PR #225735 (p_c <= 849/2000 = 0.4245), extended 9-link verified certificate (tools/percolation/cert_final_4233.json, p_c <= 4233/10000 = 0.4233), reference exact verifier (verify_direct27_fast.py), literal 2^27 brute-force C++ cross-checker (bruteforce_crosscheck.cpp), and C++ OpenMP builders."
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/cubic-lattice-site-percolation-ub-2026",
+  "claim": "Certified rigorous upper bounds on the site percolation threshold p_c^{site}(Z^3) of the simple cubic lattice via 3x3x3 full-union block renormalization with LP-dual 32-entry monotone scoring and D4-equivariant entry-pattern splitting, bootstrapping from Campanino and Russo (1985) (theta(1/2) > 0): (1) Primary 6-link chain (P in {1, 9}) proving p_c^{site}(Z^3) <= 849/2000 = 0.4245, paired with Georgakopoulos and Panagiotis (2023) lower bound 1261/5000 = 0.2522 (using Barequet and Shalah 2022) for the certified enclosure [1261/5000, 849/2000], verified end-to-end by run.py in exact scaled-integer arithmetic (S = 2^48, pe <= 2.1e-6, me <= 3.1e-6, all 7,579 Dedekind increasing events in {0,1}^5 checked in exact Python int) inside the official 1-CPU / 2 GB Docker sandbox (exit 0 in 403 s; lefttosolve2/open-math-agents PR #225735). (2) Extended 9-link chain (P in {1, 9, 18}) proving p_c^{site}(Z^3) <= 4233/10000 = 0.4233, verified offline in exact integer arithmetic by verify_direct27_fast.py (S = 2^49, pe <= 1.05e-6, me <= 1.20e-6) and independently cross-checked on Link 9 across 8 representative entry classes by a literal zero-D4, zero-Mobius 2^27 brute-force C++ enumerator (bruteforce_crosscheck.cpp, j-4034db25).",
+  "scope": {
+    "target_id": "cubic-lattice-site-percolation-threshold",
+    "claimed_interval": [
+      "1261/5000",
+      "849/2000"
+    ],
+    "extended_verified_upper_bound": "4233/10000",
+    "run_py_bytes": 53484,
+    "run_py_sha256": "f2c76241c6836f10eb75f2330df0c4d69698dff984ee88280a26c3c01e6e7e35",
+    "cert_4233_sha256": "7904b44a02e0a59b459b2862d35b397518b0c42dc6153202b35c7087fc69ce10",
+    "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
+    "upstream_commit": "00dfd95ab0fb645a99498a090ad30850b6086fec",
+    "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/225735",
+    "upstream_pr_state_at_publication": "open"
+  },
+  "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human peer review is claimed.",
+  "ai_assistance": [
+    {
+      "agent": "Antigravity",
+      "model": "Gemini 4 Neon",
+      "role": "Substantial algorithm and proof-verification engineering (LP-dual 32-entry monotone scoring, D4-equivariant P=9/P=18 pattern splitting, C++ OpenMP monotone Tarski builders, exact-integer error-bounded Python/NumPy verifiers, unified 18-bit (seed, float1) compression, literal 2^27 brute-force C++ cross-checker, official Docker sandbox verification, PR #225735 submission, and Zenodo/index archival). Not represented as human peer review."
+    }
+  ],
+  "predecessor_credit": "Campanino and Russo (Ann. Probab. 13 (1985), 478-491, DOI 10.1214/aop/1176993004) for the bootstrap base case p_c^{site}(Z^3) < 1/2; Georgakopoulos and Panagiotis (Combin. Probab. Comput. 32 (2023), 912-955, DOI 10.1017/S0963548323000214) and Barequet and Shalah (Algorithmica 84 (2022), 3559-3586) for the paired lower bound p_c^{site}(Z^3) > 0.2522 = 1261/5000; prior open-math-agents PRs #221404 and #224908 for block-renormalization framing.",
+  "license": "Apache-2.0",
+  "limitations": [
+    "Computer-assisted exact-integer proof verified by two independent Python/NumPy verifiers plus a literal 2^27 brute-force C++ cross-check; not formally mechanized in a proof assistant such as Lean 4.",
+    "Relies on Campanino and Russo (1985) (theta(1/2) > 0) for the bootstrap base case and cites Georgakopoulos and Panagiotis (2023) for the paired lower bound 1261/5000.",
+    "Only the 6-link chain to 849/2000 = 0.4245 fits inside the 600 s 1-CPU Docker sandbox (403 s); the extended 9-link chain to 4233/10000 = 0.4233 required 2,299 s offline on 1 core.",
+    "Upstream PR #225735 state at archival time was open; no independent human peer review is claimed."
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24960496",
+    "concept_doi": "10.5281/zenodo.24960495",
+    "record_id": 24960496,
+    "url": "https://zenodo.org/records/24960496",
+    "publication_date": "2026-12-08",
+    "published_at": "2026-12-08T01:37:03.114960+00:00",
+    "verified_at": "2026-12-08T01:37:03.114960+00:00"
+  },
+  "artifacts": [
+    {
+      "filename": "run.py",
+      "bytes": 53484,
+      "sha256": "f2c76241c6836f10eb75f2330df0c4d69698dff984ee88280a26c3c01e6e7e35",
+      "download_url": "https://zenodo.org/records/24960496/files/run.py/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "claim.json",
+      "bytes": 40,
+      "sha256": "fb0c1bdefa95633c65fcd9e993b3e07131d73a89ce289c7debb3508a883bfabe",
+      "download_url": "https://zenodo.org/records/24960496/files/claim.json/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "SUBMISSION_README.md",
+      "bytes": 12935,
+      "sha256": "7ca83f571cc4a1dbbb4f646c62e8a143d5d2985a5c6dc39286d4ef35681b18cb",
+      "download_url": "https://zenodo.org/records/24960496/files/SUBMISSION_README.md/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "cert_final_4233.json",
+      "bytes": 11624,
+      "sha256": "7904b44a02e0a59b459b2862d35b397518b0c42dc6153202b35c7087fc69ce10",
+      "download_url": "https://zenodo.org/records/24960496/files/cert_final_4233.json/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "verify_direct27_fast.py",
+      "bytes": 27055,
+      "sha256": "39e5764273829aec7782af1a63df56b241c50d2d12079ef02fc5b25499a987a5",
+      "download_url": "https://zenodo.org/records/24960496/files/verify_direct27_fast.py/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "bruteforce_crosscheck.cpp",
+      "bytes": 6594,
+      "sha256": "71e45427f0d6b72f76fa2afd7003592873bbd6391688ccb7ce6e6f4d325d72c0",
+      "download_url": "https://zenodo.org/records/24960496/files/bruteforce_crosscheck.cpp/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "build_hybrid_chain.cpp",
+      "bytes": 19130,
+      "sha256": "992d13a29493ffefa496da017c95ff59705c4d0a19ad02d28bc673097dd45356",
+      "download_url": "https://zenodo.org/records/24960496/files/build_hybrid_chain.cpp/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "build_bridge.cpp",
+      "bytes": 18798,
+      "sha256": "139c1f00c6ed1da32fb441442975fee595a383894b9692adf0ee31d8cc41ca22",
+      "download_url": "https://zenodo.org/records/24960496/files/build_bridge.cpp/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 5618,
+      "sha256": "2ffb35de194036d23d7b39327644335adf002e8ca9ec6d4d6277d9ed8a158a38",
+      "download_url": "https://zenodo.org/records/24960496/files/README.md/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 944,
+      "sha256": "f87809d4d9712f1d732c94a492fc92864ff0a1e7cb74fbce51b4d7ef1a7c8932",
+      "download_url": "https://zenodo.org/records/24960496/files/CITATION.cff/content",
+      "availability": "public; MD5-verified"
+    },
+    {
+      "filename": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "download_url": "https://zenodo.org/records/24960496/files/LICENSE/content",
+      "availability": "public; MD5-verified"
+    }
+  ],
+  "verification": {
+    "verdict": "certified",
+    "sandbox": "Docker (--cpus 1 --memory 2g --network none --read-only, Python 3.12 + numpy==2.2.6 + mpmath==1.3.0)",
+    "sandbox_runtime_sec": 403,
+    "exact_arithmetic": "S = 2^48 (run.py) / S = 2^49 (verify_direct27_fast.py), explicit conservative truncation/rounding error bounds, exhaustive exact Python-int verification over all 7,579 nontrivial Dedekind increasing events in {0,1}^5",
+    "clab_jobs": [
+      "j-30b739e4",
+      "j-8d9f50c0",
+      "j-4034db25"
+    ],
+    "controls": [
+      "Official format check tools/physics_evidence_check.py passed (OK: ready for its check)",
+      "Official Docker sandbox tools/oma.sh check passed (exit 0 in 403 s, exact rational comparison [1261/5000, 849/2000])",
+      "Independent literal 0..2^27-1 brute-force C++ cross-check (bruteforce_crosscheck.cpp, zero D4 reduction, zero Mobius transform, j-4034db25) agreed with exact-integer verifier on Link 9 across 8 representative classes"
+    ]
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-08",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/225735",
+      "description": "Opened clean 1-commit physics-evidence PR #225735 certifying [1261/5000, 849/2000] on lefttosolve2/open-math-agents."
+    },
+    {
+      "date": "2026-12-08",
+      "url": "https://zenodo.org/records/24960496",
+      "description": "Published and MD5-verified v1.0.0 archival packet on Zenodo (DOI 10.5281/zenodo.24960496, concept DOI 10.5281/zenodo.24960495)."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-08",
+      "event": "Verified 6-link chain to 849/2000 = 0.4245 inside official 1-CPU Docker sandbox (403 s), opened PR #225735, archived 6-link submission and extended 9-link 4233/10000 = 0.4233 chain in queelius/lefttosolve-ledger (2f73c10), and published Zenodo 10.5281/zenodo.24960496."
+    }
+  ]
+}
