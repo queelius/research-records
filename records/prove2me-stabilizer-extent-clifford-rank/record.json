@@ -13,8 +13,8 @@
   "owner": "queelius",
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/prove2me-stabilizer-extent-clifford-rank",
   "claim": "Four Prove2Me-accepted Lean 4.33.1 (Mathlib rev 0df444a360eaa60ab8c11dca51a86af692955474) formalizations of foundational lemmas from Sinha and Lovitz (arXiv:2610.06819v1) for Prove2Me Mission 3c793571-c6d6-4710-931f-f9a030c95f78: StabExtentRank.lemma_2_2 (0698bb9a, sub 28e3cef3), StabExtentRank.lemma_2_13 (b60e349b, sub 32f7f2c5), StabExtentRank.lemma_2_15 (1b5d7e1f, sub 89f7a865), and StabExtentRank.lemma_5_5 (a0688cfb, sub 5a1e6491) \u2014 all ACCEPTED 2026-12-07T22:30Z (Prove2Me #836-#839). Zero sorry, standard axioms [propext, Classical.choice, Quot.sound].",
-  "summary": "Eleven Prove2Me-accepted Lean 4.33.1 formalizations (Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15, 3.1, 3.2, 3.3, 3.4, and 5.5; Prove2Me #836-#846) plus CLAB-verified & submitted Theorem 3.5, Corollary 3.6, and Main Theorem 1.1 for Sinha and Lovitz (arXiv:2610.06819v1).",
-  "abstract": "Kernel-checked Lean 4.33.1 formalizations of fourteen milestones (11/34 Prove2Me ACCEPTED + 3/34 CLAB-verified & submitted) from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1) for Prove2Me mission 3c793571: accepted Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15, 3.1, 3.2, 3.3, 3.4, and 5.5 (Prove2Me #836-#846), plus CLAB Lean 4.33.1 proof_workflow-verified and submitted Theorem 3.5 (462b9c26), Corollary 3.6 (c5d980dd), and Main Theorem 1.1 (41688f8a, explicit universal constant c = 24).",
+  "summary": "Eighteen Lean 4.33.1 formalizations (14/34 Prove2Me ACCEPTED #836-#849 + 4/34 CLAB-verified & submitted) for Sinha and Lovitz (arXiv:2610.06819v1), including Prove2Me-accepted Main Theorem 1.1 (#849, c=24) and Section 6 Quantitative Rank\u2013Fidelity Conjecture (Theorem 6.1, Corollaries 6.2, 6.5, 6.6).",
+  "abstract": "Kernel-checked Lean 4.33.1 formalizations of 18/34 milestones (14/34 Prove2Me ACCEPTED + 4/34 CLAB-verified & submitted) from Sinha and Lovitz, Improved bounds on stabilizer extent and Clifford rank (arXiv:2610.06819v1) for Prove2Me mission 3c793571: reconciled Prove2Me ACCEPTED Lemmas 2.2, 2.4, 2.7, 2.9, 2.13, 2.15, 3.1, 3.2, 3.3, 3.4, 5.5, Theorem 3.5 (#847), Corollary 3.6 (#848), and Main Theorem 1.1 (#849, c=24), plus CLAB Lean 4.33.1 proof_workflow-verified and submitted Section 6 Theorem 6.1 (552a6446), Corollary 6.2 (3726fc28, c=1/576), Corollary 6.5 (cc326267), and Corollary 6.6 (96229b9d, quantitative rank-fidelity conjecture with C=1, c=24).",
   "scope": {
     "platform": "Prove2Me",
     "mission_id": "3c793571-c6d6-4710-931f-f9a030c95f78",
@@ -62,9 +62,9 @@
   ],
   "created_date": "2026-12-07",
   "published_date": "2026-12-08",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "concept_doi": "10.5281/zenodo.24956964",
-  "version_doi": "10.5281/zenodo.24962689",
+  "version_doi": "10.5281/zenodo.24963843",
   "doi": "10.5281/zenodo.24962689",
   "zenodo_record_id": "24962689",
   "zenodo_url": "https://zenodo.org/records/24962689",
@@ -73,16 +73,17 @@
   "pages_publish": true,
   "publication": {
     "state": "published",
-    "version": "1.4.0",
-    "version_doi": "10.5281/zenodo.24962689",
+    "version": "1.5.0",
+    "version_doi": "10.5281/zenodo.24963843",
     "concept_doi": "10.5281/zenodo.24956964",
-    "record_id": 24962689,
+    "record_id": 24963843,
     "url": "https://zenodo.org/records/24962689",
     "publication_date": "2026-12-08",
     "published_at": "2026-12-08T03:34:31.973580+00:00",
     "verified_at": "2026-12-08T03:35:25.305327+00:00",
     "zenodo_record_id": "24962689",
-    "zenodo_url": "https://zenodo.org/records/24962689"
+    "zenodo_url": "https://zenodo.org/records/24962689",
+    "doi": "10.5281/zenodo.24963843"
   },
   "artifacts": [
     {
@@ -172,6 +173,13 @@
       "version": "1.4.0",
       "doi": "10.5281/zenodo.24962689",
       "notes": "Reconciled Prove2Me-accepted StabExtentRank.lemma_3_2 (0ee66240, #845) and StabExtentRank.lemma_3_3 (4ddc3ef8, sub 0a79aefa, #846); proved, CLAB proof_workflow-verified (j-985d67c4, zero sorry, standard axioms), and submitted StabExtentRank.theorem_3_5 (462b9c26, sub a06addae), StabExtentRank.corollary_3_6 (c5d980dd, sub 6342465c), and Main Theorem StabExtentRank.theorem_1_1 (41688f8a, sub 065c43f3, c=24); unauthenticated SHA-256 verified."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "version_published",
+      "version": "1.5.0",
+      "doi": "10.5281/zenodo.24963843",
+      "notes": "Reconciled Prove2Me-accepted Theorem 3.5 (#847), Corollary 3.6 (#848), and Main Theorem 1.1 (#849, c=24); proved, CLAB proof_workflow-verified (j-901a40a3, zero sorry, standard axioms), and submitted Section 6 Theorem 6.1 (552a6446, sub 7c259720), Corollary 6.2 (3726fc28, sub 22856173), Corollary 6.5 (cc326267, sub 47447491), and Corollary 6.6 (96229b9d, sub 9dd2395f, quantitative rank-fidelity conjecture); unauthenticated SHA-256 verified on all 3 public files."
     }
   ],
   "keywords": [
@@ -192,7 +200,7 @@
     "prove2me"
   ],
   "links": {
-    "zenodo": "https://zenodo.org/records/24962689",
+    "zenodo": "https://zenodo.org/records/24963843",
     "prove2me_mission": "https://prove2.me/missions/3c793571-c6d6-4710-931f-f9a030c95f78",
     "prove2me_theorems": [
       "https://prove2.me/theorems/0698bb9a-a351-585d-bf1a-32f02da812a7",
