@@ -1,0 +1,36 @@
+{
+  "record_id": 24981035,
+  "concept_record_id": "24981034",
+  "version_doi": "10.5281/zenodo.24981035",
+  "concept_doi": "10.5281/zenodo.24981034",
+  "record_url": "https://zenodo.org/records/24981035",
+  "publication_date": "2026-12-08",
+  "title": "Nine Verified Lower-Bound Improvements for Hales-Jewett Numbers via Generalized Rabung Colourings",
+  "version": "1.0.0",
+  "duplicate_check": {
+    "zen_pages_scanned": 2,
+    "zen_depositions_scanned": 178,
+    "prior_matches": 0
+  },
+  "public_downloads_verified": true,
+  "artifacts": [
+    {
+      "filename": "hales-jewett-rabung-v1.zip",
+      "url": "https://zenodo.org/records/24981035/files/hales-jewett-rabung-v1.zip",
+      "bytes": 17570,
+      "sha256": "8198407b58cf97c9d5bae75cc778eab34386c10ade6ad3526b78aab6093c8af6"
+    },
+    {
+      "filename": "README.md",
+      "url": "https://zenodo.org/records/24981035/files/README.md",
+      "bytes": 4232,
+      "sha256": "dedb141a707225105f4a0bab022843dcdc8e9a6efa24497d8e7601298a2b0a7c"
+    },
+    {
+      "filename": "queelius_2026_rabung_improvements.json",
+      "url": "https://zenodo.org/records/24981035/files/queelius_2026_rabung_improvements.json",
+      "bytes": 3187,
+      "sha256": "9fa3c1ca890d22b1964616eae254878c27c53491879ef0511075fddf0a33670e"
+    }
+  ]
+}

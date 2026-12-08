@@ -633,6 +633,11 @@
       "id": "cubic-lattice-site-percolation-ub-2026",
       "metadata": "records/cubic-lattice-site-percolation-ub-2026/record.json",
       "readme": "records/cubic-lattice-site-percolation-ub-2026/README.md"
+    },
+    {
+      "id": "hales-jewett-rabung-lower-bounds",
+      "metadata": "records/hales-jewett-rabung-lower-bounds/record.json",
+      "readme": "records/hales-jewett-rabung-lower-bounds/README.md"
     }
   ],
   "updated_at": "2026-12-07T10:41:11.544495+00:00"

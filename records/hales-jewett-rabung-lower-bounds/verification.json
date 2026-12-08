@@ -1,0 +1,30 @@
+{
+  "verified_date": "2026-12-08",
+  "source_commit": "007e5c5a8ff8afa0f93bd51eb50e86af6c5c1d94",
+  "commands": [
+    "python3 -O verify.py --self-test",
+    "python3 -O verify.py submissions/queelius_2026_rabung_improvements.json",
+    "python3 scripts/validate.py --lean --verifiers",
+    "pytest -v -rs"
+  ],
+  "results": {
+    "extracted_zip_self_test": "OK: self-test passed (19 baseline + 9 improved certificates verified across 436,488 translates, 4 rejection controls rejected).",
+    "improved_certificates_verified": 9,
+    "baseline_certificates_verified": 19,
+    "new_certificate_translates_checked": 207627,
+    "total_translates_checked": 436488,
+    "rejection_controls_passed_under_python_O": [
+      "composite modulus p=15 rejected",
+      "non-primitive root g=3 mod 13 rejected",
+      "all-even weight set S rejected",
+      "Condition (R) failure S={0,1,2,3} mod 13 rejected"
+    ],
+    "computational_frontier_ci": "passed (48 pytest tests, 0 skipped)"
+  },
+  "search_provenance": {
+    "clab_job_id": "j-b304eecb",
+    "threads": 60,
+    "duration_seconds": 290,
+    "independent_checker": "pure Python 3.12 stdlib (verify.py), completely separate from C++20 search engine"
+  }
+}

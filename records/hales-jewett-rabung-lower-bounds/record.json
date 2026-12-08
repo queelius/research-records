@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "hales-jewett-rabung-lower-bounds",
+  "title": "Nine Verified Lower-Bound Improvements for Hales-Jewett Numbers via Generalized Rabung Colourings",
+  "keywords": [
+    "Hales-Jewett numbers",
+    "Ramsey theory",
+    "Rabung colourings",
+    "power-residue colourings",
+    "lower bounds",
+    "verified certificates"
+  ],
+  "author": {
+    "name": "Alexander Richard Towell",
+    "orcid": "0000-0001-6443-9897"
+  },
+  "contribution": {
+    "claim": "Nine explicit generalized Rabung certificates (t, r, p, g, S) strictly improving nine rows of Table 1 in Mouhib (arXiv:2611.22205v1, 17 Nov 2026): HJ(6,3)>=6692 (+492), HJ(6,4)>=31478 (+8), HJ(7,2)>=1368 (+6), HJ(7,3)>=22370 (+2526), HJ(8,2)>=3362 (+2), HJ(8,3)>=73328 (+10926), HJ(9,2)>=9222 (+1938), HJ(10,2)>=19584 (+3922), and HJ(11,2)>=40232 (+8058), with corresponding one-weight bracket ceilings kappa_ow(t, r) >= p - 1.",
+    "scope": "Independently verified finite certificates over F_p (436,488 translates checked across 19 baseline + 9 improved rows, plus 4 negative rejection controls active under python3 -O). Implication to HJ(t, r) >= p + 1 and kappa_ow(t, r) >= p - 1 follows from Theorem 2 and Proposition 3 of Mouhib (arXiv:2611.22205v1).",
+    "certificates_sha256": "9fa3c1ca890d22b1964616eae254878c27c53491879ef0511075fddf0a33670e"
+  },
+  "source": {
+    "owning_project": "computational-frontier",
+    "development_repository": "https://github.com/queelius/computational-frontier",
+    "development_access": "public",
+    "commit": "007e5c5a8ff8afa0f93bd51eb50e86af6c5c1d94",
+    "canonical_public_source": "https://github.com/queelius/computational-frontier/tree/007e5c5a8ff8afa0f93bd51eb50e86af6c5c1d94/problems/hales-jewett-rabung",
+    "archive_bundle": "https://zenodo.org/records/24981035/files/hales-jewett-rabung-v1.zip"
+  },
+  "evidence": {
+    "improved_rows_count": 9,
+    "baseline_rows_verified": 19,
+    "total_translates_checked": 436488,
+    "new_certificate_translates_checked": 207627,
+    "negative_controls_verified": 4,
+    "python_O_checked": true,
+    "verification_receipt": "verification.json"
+  },
+  "attribution": {
+    "Mouhib_2026": "Younes Mouhib, 'More lower bounds for Hales-Jewett and van der Waerden numbers', arXiv:2611.22205v1 (17 Nov 2026) — Theorem 2, Proposition 3, bitset-prefix elimination method, and Table 1 baseline.",
+    "Rabung_1979": "J. R. Rabung (1979), 'Some uses of the Euclidean algorithm in computing van der Waerden numbers', Math. Comp. 33(145):289-299.",
+    "ai_assistance": "Substantial assistance from Google Antigravity in literature triage, C++20 doubled-bitset search implementation, independent Python verification scripting, and archival packaging."
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-08",
+      "version": "commit-007e5c5",
+      "url": "https://github.com/queelius/computational-frontier/tree/007e5c5a8ff8afa0f93bd51eb50e86af6c5c1d94/problems/hales-jewett-rabung",
+      "scope": "Initial public release of all 9 verified certificates and zero-dependency verifier on queelius/computational-frontier."
+    },
+    {
+      "date": "2026-12-08",
+      "version": "1.0.0",
+      "url": "https://doi.org/10.5281/zenodo.24981035",
+      "scope": "Frozen Zenodo v1.0.0 archival packet with verified public downloads."
+    }
+  ],
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.24981035",
+    "concept_doi": "10.5281/zenodo.24981034",
+    "archive_publication_date": "2026-12-08",
+    "public_downloads_verified": true,
+    "receipt": "publication.json"
+  },
+  "license": "CC-BY-4.0",
+  "limitations": [
+    "No human peer review or Lean 4 formalization of Theorem 2 / Proposition 3 is claimed in this packet.",
+    "The deduction from Condition (R) to HJ(t, r) >= p + 1 and kappa_ow(t, r) >= p - 1 relies on the written proofs of Theorem 2 and Proposition 3 in Mouhib (arXiv:2611.22205v1).",
+    "Improvements are strictly verified relative to Table 1 of arXiv:2611.22205v1 (17 Nov 2026) and do not assert an exhaustive global literature audit beyond that baseline."
+  ],
+  "artifacts": [
+    {
+      "filename": "hales-jewett-rabung-v1.zip",
+      "url": "https://zenodo.org/records/24981035/files/hales-jewett-rabung-v1.zip",
+      "bytes": 17570,
+      "sha256": "8198407b58cf97c9d5bae75cc778eab34386c10ade6ad3526b78aab6093c8af6"
+    },
+    {
+      "filename": "README.md",
+      "url": "https://zenodo.org/records/24981035/files/README.md",
+      "bytes": 4232,
+      "sha256": "dedb141a707225105f4a0bab022843dcdc8e9a6efa24497d8e7601298a2b0a7c"
+    },
+    {
+      "filename": "queelius_2026_rabung_improvements.json",
+      "url": "https://zenodo.org/records/24981035/files/queelius_2026_rabung_improvements.json",
+      "bytes": 3187,
+      "sha256": "9fa3c1ca890d22b1964616eae254878c27c53491879ef0511075fddf0a33670e"
+    }
+  ]
+}
