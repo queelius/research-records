@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "hadamard-2396-obstructions",
-  "title": "Hadamard Matrix Order 2396 (Length-1197 Legendre Pairs): Subgroup Obstructions, Lean 4 Prime-Square Multiplier Theorem, and Exact-Norm Z/7Z & Z/9Z Quotient Witnesses",
+  "title": "Hadamard Matrix Order 2396: Subgroup Obstructions, Lean 4 Prime-Square Multiplier Theorem, and Complete 22/22 Z/9Z & Z/7Z Quotient Witnesses",
   "authors": [
     {
       "name": "Alexander Richard Towell",
@@ -9,13 +9,13 @@
       "affiliation": "Southern Illinois University Edwardsville"
     }
   ],
-  "ai_assistance": "Substantial AI assistance (Antigravity / Gemini) in discovering the 599-inertia obstruction, Lean 4 formalization, C++20 OpenMP verification scripting, and archival packaging under Alexander Richard Towell's direction. All 51 formal declarations are independently machine-checked by the Lean 4.33.1 kernel. Not human peer review.",
+  "ai_assistance": "Substantial AI assistance (Antigravity / Gemini) in discovering the 599-inertia obstruction, Lean 4 formalization, C++20 OpenMP verification and fiber-lifting search code, and archival packaging under Alexander Richard Towell's direction. All 51 formal declarations are independently machine-checked by the Lean 4.33.1 kernel, and all 23 Z/9Z quotient witnesses are independently checked by exact integer arithmetic. Not human peer review.",
   "canonical_source": {
-    "url": "https://doi.org/10.5281/zenodo.24959209",
+    "url": "https://doi.org/10.5281/zenodo.24960588",
     "concept_url": "https://doi.org/10.5281/zenodo.24890630",
     "owning_workspace": "prove2me_workspace (private campaign archive)",
     "public_git_remote": false,
-    "note": "The Zenodo v1.4.0 archive supplies the latest immutable public snapshot under concept DOI 10.5281/zenodo.24890630."
+    "note": "The Zenodo v1.5.0 archive supplies the latest immutable public snapshot under concept DOI 10.5281/zenodo.24890630."
   },
   "claim": "Exact algebraic, group-theoretic, and exhaustive finite-quotient obstruction theorems for Hadamard matrices of order 2396 = 4 * 599: (1) no cyclic Goethals-Seidel array over ZMod 599 is invariant under any multiplier subgroup H <= (ZMod 599)* with |H| > 2; (2) for Legendre pairs of length 1197 = 9 * 7 * 19, Lean 4 unconditionally proves nonexistence for any multiplier u == 2 (mod 3), u == -1 (mod 7) (via 599-inertia in F_{599^3}), u == -1 (mod 19) (via 599-inertia in F_{599^9} and Rabin irreducibility of the degree-9 real cyclotomic minimal polynomial), ANY even-order multiplier subgroup (no_legendre1197_even_order, pure Lean 4), swap symmetry, transitive mod 3/7/19, u = 400, u = 316, and |H| > 27, and proves unconditionally (legendre1197_order_gt_18_gives_H399_compress) that |H| > 18 forces an H399-invariant compressed pair on ZMod 399. Combined with exhaustive C++20 OpenMP verification eliminating all 9 non-400 order-27 subgroups (330,794,928 Z_399 lifts, 0 hits), 769 / 800 subgroups of (ZMod 1197)* are eliminated, leaving ONLY 31 surviving subgroups, all of odd order |H| in {1, 3, 9} (legendre1197_surviving_order_mem_of_no_H399); (3) Spence(46 x 13) |H_13| = 12 is impossible and |H_13| = 6 satisfies 5*n11 + 7*n13 = 90; (4) Border-12 (ZMod 4 x ZMod 149) is impossible for |H_149| in {37, 74, 148}.",
   "assumptions": [
@@ -47,33 +47,33 @@
   ],
   "archival_status": {
     "state": "published",
-    "version": "1.2.0",
-    "version_doi": "10.5281/zenodo.24916196",
+    "version": "1.5.0",
+    "version_doi": "10.5281/zenodo.24960588",
     "concept_doi": "10.5281/zenodo.24890630",
-    "url": "https://zenodo.org/records/24916196",
-    "publication_date": "2026-12-07",
+    "url": "https://zenodo.org/records/24960588",
+    "publication_date": "2026-12-08",
     "public_metadata_verified": true,
-    "public_verification_at": "2026-12-07T05:18:57.936886+00:00",
+    "public_verification_at": "2026-12-08T01:39:15Z",
     "files": [
       {
-        "filename": "hadamard-2396-obstructions-v1.2.0.zip",
-        "bytes": 47410,
-        "sha256": "08d8de9225d91df11f2fd637916a422c55c7f1886d95204b63e2629356b76529",
-        "url": "https://zenodo.org/records/24916196/files/hadamard-2396-obstructions-v1.2.0.zip?download=1",
+        "filename": "hadamard-2396-quotient-witnesses-v1.5.0.zip",
+        "bytes": 17154,
+        "sha256": "87caeb6f3662e8a70e9eaf9ff43d07d357880590071e6c1cb6997e8c0f14fa67",
+        "url": "https://zenodo.org/records/24960588/files/hadamard-2396-quotient-witnesses-v1.5.0.zip?download=1",
         "public_download_verified": true
       },
       {
         "filename": "README.md",
-        "bytes": 5619,
-        "sha256": "7763a95abedffb0e8f71556a0f6b297b548cccfae9ebe838a1ffe0541fd37a84",
-        "url": "https://zenodo.org/records/24916196/files/README.md?download=1",
+        "bytes": 2756,
+        "sha256": "ad39d6356fe4e6ec414d0c1244748c3e03edffdff67ab777d6f2650ad9921082",
+        "url": "https://zenodo.org/records/24960588/files/README.md?download=1",
         "public_download_verified": true
       },
       {
         "filename": "CITATION.cff",
-        "bytes": 558,
-        "sha256": "fd5f408ebfaa52fbdfeaa69f8172ae71410ea9d03807e62be99ca545baa21ded",
-        "url": "https://zenodo.org/records/24916196/files/CITATION.cff?download=1",
+        "bytes": 574,
+        "sha256": "ba258a14a8fcd13d8ee0dbb2a41be70fb2a3f93bc7f4f41d313e4fb9c4b5a8e5",
+        "url": "https://zenodo.org/records/24960588/files/CITATION.cff?download=1",
         "public_download_verified": true
       }
     ]
@@ -89,9 +89,9 @@
     "scope": "Initial public Zenodo release v1.0.0 containing 33 Lean 4 declarations and finite computational eliminations."
   },
   "publication_event": {
-    "public_record_created": "2026-12-07T05:18:57.936886+00:00",
-    "version": "1.2.0",
-    "version_doi": "10.5281/zenodo.24916196",
+    "public_record_created": "2026-12-08T01:39:15Z",
+    "version": "1.5.0",
+    "version_doi": "10.5281/zenodo.24960588",
     "concept_doi": "10.5281/zenodo.24890630"
   },
   "version_history": [
@@ -115,8 +115,22 @@
       "url": "https://zenodo.org/records/24916196",
       "publication_date": "2026-12-07",
       "scope": "51 Lean 4 declarations: unconditional 599-inertia proofs on ZMod 7 (F_{599^3}) and ZMod 19 (F_{599^9} via Rabin test) proving no_legendre1197_even_order (ALL even-order subgroups of (ZMod 1197)* eliminated purely in Lean 4) and legendre1197_surviving_order_mem_of_no_H399 (769/800 subgroups eliminated; only 31 odd-order subgroups of order in {1, 3, 9} remain)."
+    },
+    {
+      "version": "1.4.0",
+      "version_doi": "10.5281/zenodo.24959209",
+      "url": "https://zenodo.org/records/24959209",
+      "publication_date": "2026-12-07",
+      "scope": "Fiber-preserving factor-3 lifting (Z/3Z -> Z/9Z) shattered the E=32 Z/9Z wall on C9_13 Hadamard(2396), producing 4 verified exact-norm Z/9Z witnesses across 3 canonical quads (Q01, Q04, Q09) including first simultaneous Z/7Z-SAT and Z/9Z-SAT quad Q01."
+    },
+    {
+      "version": "1.5.0",
+      "version_doi": "10.5281/zenodo.24960588",
+      "url": "https://zenodo.org/records/24960588",
+      "publication_date": "2026-12-08",
+      "scope": "Complete 22/22 canonical quad classification over Z/9Z (23 independently verified exact-norm witnesses via persistent 12-temp PT fiber-preserving lifting, 276.48B steps), proving all 14 Z/7Z-SAT quads are simultaneously Z/7Z-SAT and Z/9Z-SAT, plus persistent Z/7Z->Z/21Z energy floor reduction from 1440 to 1024 (119.81B steps)."
     }
   ],
-  "version": "1.4.0",
-  "published_date": "2026-12-07"
+  "version": "1.5.0",
+  "published_date": "2026-12-08"
 }
