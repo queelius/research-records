@@ -55,36 +55,35 @@
   "publication": {
     "state": "published",
     "version": "1.3.0",
-    "version_doi": "10.5281/zenodo.24947896",
+    "version_doi": "10.5281/zenodo.24958428",
     "concept_doi": "10.5281/zenodo.24928099",
     "record_id": 24947896,
     "url": "https://zenodo.org/records/24947896",
     "publication_date": "2026-12-07",
     "published_at": "2026-12-07T18:28:15+00:00",
     "verified_at": "2026-12-07T18:29:35.027912+00:00",
-    "receipt": "publication.json"
+    "receipt": "publication.json",
+    "zenodo_record_id": "24958428",
+    "zenodo_url": "https://zenodo.org/records/24958428"
   },
   "artifacts": [
     {
-      "filename": "schaefer-graph-ramsey-pi2p-lean4-v1.3.0.zip",
-      "bytes": 55010,
-      "sha256": "097f952aa920041cbf5e3a71985d3dca2b1068df53b8eefd5b2086cc177b9928",
-      "download_url": "https://zenodo.org/api/records/24947896/files/schaefer-graph-ramsey-pi2p-lean4-v1.3.0.zip/content",
-      "availability": "public; downloaded and byte-verified"
+      "name": "schaefer-graph-ramsey-pi2p-lean4-v1.3.0.zip",
+      "sha256": "ec3aba16d3346f82b869955b561e716cc96273282a880b72ce2f9e8ab247e939",
+      "size_bytes": 73730,
+      "url": "https://zenodo.org/api/records/24958428/files/schaefer-graph-ramsey-pi2p-lean4-v1.3.0.zip/content"
     },
     {
-      "filename": "README.md",
-      "bytes": 2795,
-      "sha256": "e79cc93e48e5b8b79e82c1a13a07e2fa34ac560a8b21de2fc2ee7a89ea861391",
-      "download_url": "https://zenodo.org/api/records/24947896/files/README.md/content",
-      "availability": "public; downloaded and byte-verified"
+      "name": "README.md",
+      "sha256": "e8b0703c698237f10d67947d3d0d44b8155b071f449ee41ea9b5096a94fdf201",
+      "size_bytes": 2648,
+      "url": "https://zenodo.org/api/records/24958428/files/README.md/content"
     },
     {
-      "filename": "CITATION.cff",
-      "bytes": 571,
-      "sha256": "eeef2543aba1de3dce4473fe95fda99f365fc820626d83a621acaa14bc083a59",
-      "download_url": "https://zenodo.org/api/records/24947896/files/CITATION.cff/content",
-      "availability": "public; downloaded and byte-verified"
+      "name": "CITATION.cff",
+      "sha256": "9c904893131d2428b1e217695408e2f5b70181a005242cd27df714876a4c4169",
+      "size_bytes": 541,
+      "url": "https://zenodo.org/api/records/24958428/files/CITATION.cff/content"
     }
   ],
   "verification": {
@@ -149,13 +148,21 @@
     {
       "at": "2026-12-07T18:28:15+00:00",
       "event": "Published v1.3.0 to Zenodo (10.5281/zenodo.24947896, concept 10.5281/zenodo.24928099) adding Lean 4.33.1 kernel-verified Pi2TableauQCNF3.lean (CLAB j-e25f44b5, 50s, zero sorry, axioms [propext, Classical.choice, Quot.sound]) and byte-verified all 3 public downloads unauthenticated."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "version_published",
+      "version": "1.3.0",
+      "doi": "10.5281/zenodo.24958428",
+      "notes": "Completed computable Nat/Bool/List end-to-end semantic reduction pipeline (RedGraphComp, AlphabetBridge, RedGraphBits, TableauBits -> pi2_iff_redGraphHostOrderBits_comp, zero sorry, standard axioms); unauthenticated SHA-256 verified."
     }
   ],
   "version": "1.3.0",
-  "version_doi": "10.5281/zenodo.24947896",
-  "doi": "10.5281/zenodo.24947896",
-  "zenodo_record_id": 24947896,
-  "zenodo_url": "https://zenodo.org/records/24947896",
+  "version_doi": "10.5281/zenodo.24958428",
+  "doi": "10.5281/zenodo.24958428",
+  "zenodo_record_id": "24958428",
+  "zenodo_url": "https://zenodo.org/records/24958428",
   "canonical_url": "https://zenodo.org/records/24947896",
-  "summary": "Lean 4.33.1 formalization of Schaefer (2001): Prove2Me-accepted Pi_2^p membership proofs, kernel-verified Cook-Levin Pi_2^p TM-tableau-to-QCNF3-to-strong-star-clique equivalence (pi2_iff_redGraph_stronglyArrows), and explicit 1-tape TM polynomial-time transfer."
+  "summary": "Kernel-checked Lean 4.33.1 formalization of Schaefer's Graph Ramsey Pi2P-completeness reduction (v1.3.0: complete computable Nat/Bool/List pipeline pi2_iff_redGraphHostOrderBits_comp verified with zero sorry and standard axioms [propext, Classical.choice, Quot.sound]).",
+  "published_date": "2026-12-08"
 }
