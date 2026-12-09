@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "id": "rpsdg-compact-witnesses",
+  "title": "Compact Reverse-Process Witnesses Enable Zero-Teacher Self-Improvement Across Symbolic Integration and Abductive Circuit Diagnosis",
+  "contribution_type": "Empirical machine learning preprint with deterministic programmatic verifiers and public benchmarks",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claims": [
+    {
+      "id": "register-translation-required",
+      "statement": "In a three-scale ablation on Qwen3.5 (0.8B, 2B, 4B), mechanically reversed symbolic steps (Raw-Sym: 4.2-6.3% Real OOD) and direct answers (Direct: 8.5-12.7% Real OOD) severely degrade OOD generalization, whereas forward-register natural-language translation (RPSDG-NL) recovers 6.5x OOD accuracy and matches frontier Forward-Distill.",
+      "status": "reproducible_benchmark"
+    },
+    {
+      "id": "self-rpsdg-compact-beats-rft-and-star",
+      "statement": "Zero-teacher, zero-RL Qwen3.5-4B Self-RPSDG using a ~100-token structural witness raises locked scale-invariant calculus accuracy from 41.0% to 62.3% (+19.0 pts vs forward k=1, exact McNemar p=1.33e-10; +17.3 pts vs 3x forward RFT at 3.73x fewer generated tokens/verified trace, p=5.26e-9; +13.3 pts vs answer-only STaR rationalization, p=7.24e-7) and raises Real OOD integration accuracy (142 problems) from 78.2% to 85.9% while STaR degrades OOD to 75.4%.",
+      "status": "reproducible_benchmark"
+    },
+    {
+      "id": "matched700-trace-quality-isolation",
+      "statement": "Trained on the exact same 700 shared problems for 88 identical gradient steps, matched700_rpsdg beats matched700_star by +15.3 pts on locked eval_clean_300 (63.7% vs 48.3%, p=1.28e-8) and +7.0 pts on Real OOD (87.3% vs 80.3%, p=0.0525; +9.2 pts over Base, p=0.0072) in 18.3% fewer tokens, isolating witness-guided trace quality from dataset size.",
+      "status": "reproducible_benchmark"
+    },
+    {
+      "id": "phase-transition-and-narrator-drift",
+      "statement": "Compact-witness self-improvement exhibits a sharp 2B-to-4B capacity phase transition (2B stays below positive OOD transfer at 52.1% vs 62.7% Base) and Round-2 narrator-role drift where reusing solver-tuned M1 drops narration yield by 12.8 pts relative to frozen M0 (48.6% vs 61.4%; -19.2 pts on Tier 4).",
+      "status": "reproducible_benchmark"
+    },
+    {
+      "id": "abduct-circuit-zero-reward-abduction",
+      "statement": "On AbductCircuit (coupled counterfactual and masked-sensor ambiguity Boolean circuit fault diagnosis), where Base and forward search hit 0.0% and single-cause simulation achieves 0.25% valid-step traces, RPSDG elimination witnesses yield 39.3% zero-hallucination traces and raise unseen triplet verdict accuracy to 14.7% (p=4.60e-4 vs STaR; p=7.33e-5 vs causal trace) with 8.0% masked-sensor ambiguity accuracy (8x deterministic templates).",
+      "status": "reproducible_benchmark"
+    }
+  ],
+  "sources": {
+    "owning_project": "pareto/rev-proc-dgp",
+    "owning_path": "paper/rpsdg_preprint.tex",
+    "source_git_commit": "8ba3a27a8559bf7a11495b3c4602ef44198a3b97",
+    "source_access": "Owning workspace is local/private. The Zenodo deposit provides the complete 9-page CC BY 4.0 preprint, LaTeX source, Apache-2.0 codebase, 16-test verification suite, aggregate JSON summaries, and public 150-task AbductCircuit dev split. Two public datasets are hosted on Hugging Face (queelius/rpsdg-calculus and queelius/abduct-circuit); the 450-task AbductCircuit evaluation split remains private to prevent contamination.",
+    "related_datasets": [
+      {
+        "name": "queelius/rpsdg-calculus",
+        "url": "https://huggingface.co/datasets/queelius/rpsdg-calculus",
+        "license": "Apache-2.0"
+      },
+      {
+        "name": "queelius/abduct-circuit",
+        "url": "https://huggingface.co/datasets/queelius/abduct-circuit",
+        "license": "Apache-2.0"
+      }
+    ],
+    "archived_files": [
+      {
+        "filename": "CITATION.cff",
+        "url": "https://zenodo.org/api/records/24990070/files/CITATION.cff/content",
+        "sha256": "28eb44a903f2fb29f33bdf5669f51f0c01361e704d04e23d5cb4357f0af55a3c",
+        "bytes": 1143
+      },
+      {
+        "filename": "README.md",
+        "url": "https://zenodo.org/api/records/24990070/files/README.md/content",
+        "sha256": "4da12da74b7458a193e02c24b40ca449e2e1e2ca00c0e1100cf9c022d0e7efc7",
+        "bytes": 3095
+      },
+      {
+        "filename": "SHA256SUMS",
+        "url": "https://zenodo.org/api/records/24990070/files/SHA256SUMS/content",
+        "sha256": "fa86c170c4a2cc49f1cfe735d47d0b925356ed4b86cb7905b01993f57417e3f2",
+        "bytes": 350
+      },
+      {
+        "filename": "rpsdg-compact-witnesses-source.zip",
+        "url": "https://zenodo.org/api/records/24990070/files/rpsdg-compact-witnesses-source.zip/content",
+        "sha256": "b440f6092e841c45d6ab5e9c5329c762b575dcefa2a46237e6776ff5158b1318",
+        "bytes": 257406
+      },
+      {
+        "filename": "rpsdg-compact-witnesses.pdf",
+        "url": "https://zenodo.org/api/records/24990070/files/rpsdg-compact-witnesses.pdf/content",
+        "sha256": "df89315d91052da2d46f4c18c439339d9b92b99eb3844c29cd200bc07e481657",
+        "bytes": 659235
+      }
+    ]
+  },
+  "verification": {
+    "source_rebuild": "Extracted LaTeX source compiled to 9 pages and matched staged PDF 100% by pdftotext.",
+    "script": "python3 data/abduct_circuit_public/verify.py data/abduct_circuit_public/data/dev.jsonl && pytest -q tests",
+    "staged_replay": "passed (150/150 AbductCircuit strict certificates = 1.0; 16/16 unit & integration tests passed; exact PDF pdftotext match)",
+    "public_downloads_sha256_verified": 5,
+    "receipt": "publication.json"
+  },
+  "limitations": [
+    "All fine-tuning experiments evaluate the Qwen3.5 model family (0.8B, 2B, 4B); cross-family replication remains future work.",
+    "Compared against 1x and 3x forward rejection sampling and STaR rationalization rather than online GRPO/PPO.",
+    "The 450-task AbductCircuit evaluation split remains private to prevent benchmark contamination; the 150-task dev split and standalone verifier are public.",
+    "Empirical GPU benchmark study with programmatic verifiers; unrefereed working preprint not externally peer-reviewed."
+  ],
+  "publication": {
+    "state": "public_preprint_downloads_verified",
+    "version": "1.0.0",
+    "concept_doi": "10.5281/zenodo.24990069",
+    "version_doi": "10.5281/zenodo.24990070",
+    "publication_date": "2026-12-08",
+    "url": "https://zenodo.org/records/24990070"
+  },
+  "public_disclosures": [
+    {
+      "date": "2024-06-25",
+      "url": "https://metafunctor.com/post/rpsdg/",
+      "scope": "Initial conceptual blog post introducing Reverse-Process Synthetic Data Generation (RPSDG) for mathematical reasoning."
+    },
+    {
+      "date": "2024-07-01",
+      "url": "https://github.com/queelius/RPSDG",
+      "scope": "Initial open-source RPSDG prototype repository."
+    },
+    {
+      "date": "2026-12-07",
+      "url": "https://huggingface.co/datasets/queelius/rpsdg-calculus",
+      "scope": "Curated v1 symbolic integration dataset narrated by Claude Sonnet 5.5 (Apache-2.0)."
+    },
+    {
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/datasets/queelius/abduct-circuit",
+      "scope": "Public 150-task AbductCircuit development split and standalone zero-dependency verifier (Apache-2.0)."
+    },
+    {
+      "date": "2026-12-08",
+      "observed_at": "2026-12-09T00:56:10+00:00",
+      "url": "https://zenodo.org/records/24990070",
+      "scope": "First public Zenodo archival release of the 9-page working preprint and self-contained verification archive (v1.0.0)."
+    }
+  ],
+  "review": {
+    "formal_verification": false,
+    "external_peer_review": "None (unrefereed working preprint)"
+  },
+  "predecessor_credit": "Builds on Lample and Charton (ICLR 2020) for backward symbolic integration generation, Zelikman et al. (NeurIPS 2022, STaR), Yuan et al. (2023, RFT), and Gulcehre et al. / Singh et al. (ReST / ReST-EM, 2023-2024), extending Towell (June 2024 RPSDG note and prototype).",
+  "ai_assistance": "Substantial AI assistance (Google Antigravity / Gemini, Anthropic Claude Sonnet 5.5 for Study 1 narration, and OpenAI Codex for independent experimental-design critique) in implementation, auditing, and drafting, directed and audited by Alexander Richard Towell. AI review is not human peer review.",
+  "licenses": {
+    "manuscript_and_documentation": "CC BY 4.0",
+    "code_and_scripts": "Apache-2.0"
+  },
+  "keywords": [
+    "reverse-process synthetic data generation",
+    "self-improvement",
+    "symbolic integration",
+    "abductive reasoning",
+    "Boolean circuit fault diagnosis",
+    "counterfactual evaluation",
+    "verifiable reasoning traces",
+    "small language models"
+  ]
+}

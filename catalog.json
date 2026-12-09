@@ -638,7 +638,20 @@
       "id": "hales-jewett-rabung-lower-bounds",
       "metadata": "records/hales-jewett-rabung-lower-bounds/record.json",
       "readme": "records/hales-jewett-rabung-lower-bounds/README.md"
+    },
+    {
+      "id": "rpsdg-compact-witnesses",
+      "metadata": "records/rpsdg-compact-witnesses/record.json",
+      "readme": "records/rpsdg-compact-witnesses/README.md",
+      "title": "Compact Reverse-Process Witnesses Enable Zero-Teacher Self-Improvement Across Symbolic Integration and Abductive Circuit Diagnosis",
+      "version": "1.0.0",
+      "version_doi": "10.5281/zenodo.24990070",
+      "concept_doi": "10.5281/zenodo.24990069",
+      "url": "https://zenodo.org/records/24990070",
+      "doi": "10.5281/zenodo.24990070",
+      "zenodo_record_id": "24990070",
+      "zenodo_url": "https://zenodo.org/records/24990070"
     }
   ],
-  "updated_at": "2026-12-07T10:41:11.544495+00:00"
+  "updated_at": "2026-12-09T00:57:04.519631+00:00"
 }
