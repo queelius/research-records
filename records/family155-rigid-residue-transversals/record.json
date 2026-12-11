@@ -27,7 +27,17 @@
     "human_peer_review": false,
     "reproduce": "Run bash reproduce.sh from the pinned upstream supplement. The BeatArXiv verifier separately replays the modulus-four witness under python3 -I -O.",
     "baseline_source_sha256": "28d38bf9dce7404d796124d6c310afbc19d1bc0b015cbe74f8624a9f2a107063",
-    "baseline_beat_arxiv_sha256": "14c31faafb66517e78f6b30cbba219d3bbf3debe317465c8808b71091005a3b9"
+    "baseline_beat_arxiv_sha256": "14c31faafb66517e78f6b30cbba219d3bbf3debe317465c8808b71091005a3b9",
+    "archive_replay": {
+      "source_files_verified": 46,
+      "exact_output_match": true,
+      "command": "JOBS=2 bash reproduce.sh",
+      "python": "3.13.17",
+      "independent_implementations": 2,
+      "summary_sha256": "b77381ffefde01889abc5cad99b44caa60dcfe558b5354fc6611a003c425521a",
+      "tests_per_python_mode": 21,
+      "negative_controls_per_implementation_per_mode": 5
+    }
   },
   "source_dependencies": {
     "repository": "https://github.com/openai/math",
@@ -62,8 +72,8 @@
     "scope": "Benchmark proposal for improving the modulus-four witness. A smaller modulus has yet to be witnessed."
   },
   "archival_status": {
-    "state": "public source",
-    "notes": "The pinned, accepted upstream supplement is the public source of the result."
+    "state": "published",
+    "notes": "The archive contains the immutable corrected file set and a fresh replay."
   },
   "license": "MIT for the original supplement and adapted witness. OpenAI excerpts retain Apache-2.0. The new BeatArXiv verifier is Apache-2.0.",
   "statement_fidelity_correction": {
@@ -72,5 +82,61 @@
     "merge_commit": "b61a6677bd3b947c81d8d6faea12dc757942dd71",
     "claim": "At modulus three, a witness satisfies the published bounded-alphabet Lean predicate after a global shift when the offsets on nonzero residues span at most four in each coordinate. Translating connected components of the useful-pair graph by vectors in 3ℤ³ can produce that span.",
     "scope": "This corrects how a candidate can transfer to the narrower Lean predicate. The BeatArXiv proposal checks the paper’s difference-covering predicate under a separate complete normalization bound."
+  },
+  "corrected_source": {
+    "url": "https://github.com/piiiico/openai-math-counterexamples/tree/b61a6677bd3b947c81d8d6faea12dc757942dd71/rows/155/transversal",
+    "commit": "b61a6677bd3b947c81d8d6faea12dc757942dd71",
+    "disclosed_at": "2026-11-30T06:07:52Z",
+    "merged_at": "2026-12-04T00:15:45Z"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25095476",
+    "concept_doi": "10.5281/zenodo.25095475",
+    "url": "https://zenodo.org/records/25095476",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T15:38:09.828347+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25095476",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 53,
+    "doi_verification": {
+      "checked_at": "2026-12-11T15:38:16.077953+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25095476",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T15:38:10.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family155-rigid-residue-transversals-v1.0.0.zip",
+      "bytes": 248516,
+      "sha256": "052d1033f18eb3427237452710e5f95735157aa786d5581eb33c7d95b002d6f6",
+      "md5": "ad55cab20ce996f8de65544a5a143978",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2639,
+      "sha256": "e4943d79f3a4fb190f84af0d5bc8cf9e6a2c3c57c6a861696e8027656fece157",
+      "md5": "e14e5b03ebf07669f7a50aa9178e7333",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 507,
+      "sha256": "5ec9cab4588b65995592c906084fa7b400b404bd89fdc2a830e46230f8a358bf",
+      "md5": "6b88dae406e8ae23564431ecf60d8a99",
+      "public_download_verified": true
+    }
+  ],
+  "paper_notes": {
+    "draft": true,
+    "head": "5c141bd87c05b3eaa869b8bc0d8436f0952d5f9d",
+    "number": 123,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/123"
   }
 }

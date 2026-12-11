@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25095476",
+  "concept_doi": "10.5281/zenodo.25095475",
+  "url": "https://zenodo.org/records/25095476",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T15:38:09.828347+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25095476",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 53,
+  "doi_verification": {
+    "checked_at": "2026-12-11T15:38:16.077953+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25095476",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T15:38:10.000Z"
+  },
+  "files": [
+    {
+      "filename": "family155-rigid-residue-transversals-v1.0.0.zip",
+      "bytes": 248516,
+      "sha256": "052d1033f18eb3427237452710e5f95735157aa786d5581eb33c7d95b002d6f6",
+      "md5": "ad55cab20ce996f8de65544a5a143978",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2639,
+      "sha256": "e4943d79f3a4fb190f84af0d5bc8cf9e6a2c3c57c6a861696e8027656fece157",
+      "md5": "e14e5b03ebf07669f7a50aa9178e7333",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 507,
+      "sha256": "5ec9cab4588b65995592c906084fa7b400b404bd89fdc2a830e46230f8a358bf",
+      "md5": "6b88dae406e8ae23564431ecf60d8a99",
+      "public_download_verified": true
+    }
+  ]
+}

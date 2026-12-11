@@ -20,3 +20,6 @@ source. The full tiling theorem is outside the scope of these computations.
 [Structured record](record.json)
 
 The modulus-three Lean statement uses five consecutive offset values per coordinate. An offset span of at most four on nonzero residues is enough after a common shift. Component translations can also yield the required span. The BeatArXiv verifier uses its own normalization bound for the paper’s predicate. [Upstream statement correction](https://github.com/piiiico/openai-math-counterexamples/pull/85)
+
+[Archive 1.0.0](https://doi.org/10.5281/zenodo.25095476) · [Concept DOI](https://doi.org/10.5281/zenodo.25095475)
+· [Draft manuscript reference](https://github.com/mathcommunity/oai-math-revised/pull/123) · [Scope and replay](ARCHIVE-NOTE.md)

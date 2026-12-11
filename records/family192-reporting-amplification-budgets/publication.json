@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25095621",
+  "concept_doi": "10.5281/zenodo.25095620",
+  "url": "https://zenodo.org/records/25095621",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T15:37:36.379111+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25095621",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 76,
+  "doi_verification": {
+    "checked_at": "2026-12-11T15:37:45.899342+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25095621",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T15:37:39.000Z"
+  },
+  "files": [
+    {
+      "filename": "family192-reporting-amplification-budgets-v1.0.0.zip",
+      "bytes": 94804,
+      "sha256": "dde42cfb10f91c8b6310b87f9e92b40ca93085e29ade370314bc9f2888ddf11c",
+      "md5": "a248fe9efb44122886838d995b165015",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2291,
+      "sha256": "c1801264e5fdf6680dfeba952e2ee5fa80d12648346292bc82ed7a08e22d9f4c",
+      "md5": "028c156088e92adfe539e35fbe09bf7a",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 424,
+      "sha256": "b4b183eb32415592bf465311fad703dad24e39e955540af7899d511f3c7d2fc0",
+      "md5": "f7cc246cfcdb1727ec668bddffdf3bdd",
+      "public_download_verified": true
+    }
+  ]
+}

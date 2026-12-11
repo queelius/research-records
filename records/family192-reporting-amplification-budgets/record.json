@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "family192-reporting-amplification-budgets",
+  "title": "Explicit reporting, finite-sign transfer, and amplification budgets for Family 192",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claim": "This packet fixes the Gaussian reporting parameters and gives a sufficient averaging count of 2⁵¹² independent signs per input. Each amplification stage on n input signs uses 2⁵¹² n² copies per input, and the final Boolean readout uses n² copies.",
+  "mathematical_scope": "A written derivation uses these budgets to instantiate the source mechanism for any positive integer target A. The exact rational and standalone Arb programs verify its scalar inequalities and small controls.",
+  "limitations": [
+    "The published checks do not evaluate the resulting very large Boolean function or formalize the full quantified claim. The Gaussian and finite-sign bridge and recursive argument appear as written mathematics in the packet."
+  ],
+  "keywords": [
+    "Boolean Fourier analysis",
+    "Gaussian reporting",
+    "amplification",
+    "finite-sign approximation",
+    "exact arithmetic",
+    "Family 192"
+  ],
+  "contribution_type": "Written construction and exact numerical certification",
+  "ai_assistance": "Substantial OpenAI Codex assistance on the original written construction, checkers and fresh replay.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Original reporting and amplification mechanism"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Independent numeric replay and acceptance",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/6#issuecomment-6248789092"
+    }
+  ],
+  "public_disclosure": {
+    "date": "2026-10-17T08:27:34Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/6",
+    "source_commit": "740531f6962d43da2615f7afa384c0180286babf"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "date": "2026-10-18T10:29:31Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/6",
+    "merge_commit": "f5dbddbba543903f5e801c15e066cb2b1f522227"
+  },
+  "license": "MIT for the supplemental programs and prose.",
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/f5dbddbba543903f5e801c15e066cb2b1f522227/rows/192"
+  },
+  "verification": {
+    "source_files_verified": 70,
+    "exact_output_match": true,
+    "command": "uv run --no-project --python 3.10.20 --with python-flint==0.9.0 python reproduce.py",
+    "replayed_commands": 27,
+    "unit_tests": {
+      "Gaussian": 14,
+      "Finite signs": 12,
+      "Amplification": 11
+    },
+    "primary_arithmetic": "Exact rational",
+    "independent_arithmetic": "Arb with python-flint 0.9.0"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25095621",
+    "concept_doi": "10.5281/zenodo.25095620",
+    "url": "https://zenodo.org/records/25095621",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T15:37:36.379111+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25095621",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 76,
+    "doi_verification": {
+      "checked_at": "2026-12-11T15:37:45.899342+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25095621",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T15:37:39.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family192-reporting-amplification-budgets-v1.0.0.zip",
+      "bytes": 94804,
+      "sha256": "dde42cfb10f91c8b6310b87f9e92b40ca93085e29ade370314bc9f2888ddf11c",
+      "md5": "a248fe9efb44122886838d995b165015",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2291,
+      "sha256": "c1801264e5fdf6680dfeba952e2ee5fa80d12648346292bc82ed7a08e22d9f4c",
+      "md5": "028c156088e92adfe539e35fbe09bf7a",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 424,
+      "sha256": "b4b183eb32415592bf465311fad703dad24e39e955540af7899d511f3c7d2fc0",
+      "md5": "f7cc246cfcdb1727ec668bddffdf3bdd",
+      "public_download_verified": true
+    }
+  ],
+  "paper_notes": {
+    "draft": true,
+    "head": "97f079ddae51d3558d91ebe2c2909dbb379fa2e5",
+    "number": 122,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/122"
+  }
+}
