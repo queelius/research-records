@@ -1,31 +1,34 @@
 {
   "schema_version": 1,
   "id": "family132-dyadic-labeling",
-  "title": "Family 132: arbitrary-size dyadic labeling bound in Lean",
+  "title": "Family 132 dyadic tournament labeling and exact parameter thresholds",
   "authors": [
     {
       "name": "Alexander Richard Towell",
       "orcid": "0000-0001-6443-9897"
     }
   ],
-  "ai_assistance": "Substantial OpenAI Codex assistance in formalization, controls, packaging, and a separate statement review; not human peer review. Predecessor written proof developed with Anthropic Claude.",
+  "ai_assistance": "Substantial OpenAI Codex assistance in formalization, controls, packaging, and a separate statement review; not human peer review. Predecessor written proof developed with Anthropic Claude. Anthropic Claude assisted with the parameter substitution audit and OpenAI Codex with the Lean cutoffs.",
   "canonical_source": {
     "url": "https://github.com/piiiico/openai-math-counterexamples/tree/c40c3407cd1d151546469d1060d94326251a7d94/rows/132/lean",
     "commit": "c40c3407cd1d151546469d1060d94326251a7d94",
     "owning_workspace": "math-research/research/family132_lean"
   },
-  "claim": "Every bad subset of a tournament on vertices 1,...,k, with edge label bit_length((i-1) XOR (j-1)), has cardinality at most bit_length(k-1)+1. Bad means all incoming edges at each vertex have one label. The concrete one-based indexing bridge is kernel-checked.",
+  "claim": "Every bad subset of a tournament on vertices 1,...,k, with edge label bit_length((i-1) XOR (j-1)), has cardinality at most bit_length(k-1)+1. Bad means all incoming edges at each vertex have one label. The concrete one-based indexing bridge is kernel-checked. For the explicit parameter substitution with h(M) = Nat.log2(2M²) + 1, (h + 2)² ≤ 4M holds exactly for M ≥ 57. For M ≥ 81, the original ceiling-root label range fits h exactly for M ≥ 290. The widened range max(r,h) meets the square budget.",
   "scope": {
     "formal_proof": true,
     "quantification": "All finite sets and orientations satisfying the stated tournament/bad-set assumptions; no bounded search.",
     "integer_parameter": "Nat.size (k-1); equals ceil(log2 k) for k>0 as a mathematical interpretation, not a separate formal log theorem.",
     "excludes": [
-      "Manuscript parameter substitution t=h+2",
-      "Recurrence interface and full sensitivity separation theorem",
-      "All-h sharpness",
+      "Full sensitivity versus block-sensitivity separation as a kernel theorem",
+      "All-h sharpness of the tournament lemma",
       "Novelty and human peer-review claims"
     ],
-    "census_status": "not-explicit, unchanged"
+    "census_status": "not-explicit, unchanged",
+    "parameter_substitution": {
+      "formal": "Exact integer cutoffs and widened label-range bound.",
+      "written": "The merged audit checks how the two parameters enter the manuscript proof, which supplies the other recurrence hypotheses."
+    }
   },
   "verification": {
     "date": "2026-11-15",
@@ -106,13 +109,26 @@
       "attribution": "Alexander Richard Towell with substantial OpenAI Codex assistance. The original MIT notice and predecessor credits are retained."
     },
     "archive_publication_date": "2026-12-11",
-    "version": "1.0.0",
-    "version_doi": "10.5281/zenodo.25082634",
+    "version": "1.1.0",
+    "version_doi": "10.5281/zenodo.25095302",
     "concept_doi": "10.5281/zenodo.25082633",
-    "url": "https://zenodo.org/records/25082634",
-    "publication_receipt": "publication-v1.0.0.json",
+    "url": "https://zenodo.org/records/25095302",
+    "publication_receipt": "publication-v1.1.0.json",
     "verified_downloads": 3,
-    "verified_manifest_entries": 47
+    "verified_manifest_entries": 44,
+    "state": "published",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T15:26:27.016029+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25095302",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 44,
+    "doi_verification": {
+      "checked_at": "2026-12-11T15:26:32.384201+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25095302",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T15:26:29.000Z"
+    }
   },
   "novelty": "Formalization of an existing argument; no new mathematical theorem claimed.",
   "public_disclosures": [
@@ -135,6 +151,119 @@
       "event": "prove2me_proof_accepted",
       "date": "2026-11-30T06:02:49.878424+00:00",
       "url": "https://prove2.me/theorems/15ef5247-c3ad-5be4-9b56-245668b2c214"
+    },
+    {
+      "event": "parameter_audit_submitted",
+      "date": "2026-11-29T19:59:09Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/58"
+    },
+    {
+      "event": "parameter_audit_merged",
+      "date": "2026-11-30T06:32:14Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/58"
+    },
+    {
+      "event": "parameter_cutoffs_accepted_on_prove2me",
+      "date": "2026-12-11T15:25:49.882875+00:00",
+      "url": "https://prove2.me/theorems/32abbf0c-4d0c-5b72-89df-c35bfcd7491a"
     }
-  ]
+  ],
+  "publication_history": [
+    {
+      "first_public_formalization_date": "2026-11-15",
+      "pull_request": "https://github.com/piiiico/openai-math-counterexamples/pull/51",
+      "status": "merged in OpenAI Math Counterexamples and accepted on Prove2Me",
+      "upstream_accepted": true,
+      "archival_status": "published",
+      "license": "MIT",
+      "merged_at": "2026-11-15T18:33:59Z",
+      "merge_commit": "08114cbaeff981d1b149573d2a1cef22024ecab7",
+      "platform_transfer": {
+        "platform": "Prove2Me",
+        "status": "accepted",
+        "accepted_at": "2026-11-30T06:02:49.878424+00:00",
+        "url": "https://prove2.me/theorems/15ef5247-c3ad-5be4-9b56-245668b2c214",
+        "theorem_id": "15ef5247-c3ad-5be4-9b56-245668b2c214",
+        "theorem_name": "Family132.xor_incoming_label_card_bound",
+        "submission_id": "4a69b9e8-2aae-4cb1-864c-0849352288c9",
+        "proof_sha256": "641837fb906cf3c482040ca4331ac0b0ddcf68f6634fc6a8201d9eed74544e79",
+        "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+        "scope": "One-based arbitrary-size tournament bound for subsets with constant incoming XOR bit-length labels.",
+        "attribution": "Alexander Richard Towell with substantial OpenAI Codex assistance. The original MIT notice and predecessor credits are retained."
+      },
+      "archive_publication_date": "2026-12-11",
+      "version": "1.0.0",
+      "version_doi": "10.5281/zenodo.25082634",
+      "concept_doi": "10.5281/zenodo.25082633",
+      "url": "https://zenodo.org/records/25082634",
+      "publication_receipt": "versions/1.0.0/publication-v1.0.0.json",
+      "verified_downloads": 3,
+      "verified_manifest_entries": 47
+    }
+  ],
+  "artifacts": [
+    {
+      "filename": "family132-dyadic-labeling-v1.1.0.zip",
+      "bytes": 162395,
+      "sha256": "e8e8ac6c7e0a802132dcd137cee492b2a54f8ab312f6142c98c6974641419363",
+      "md5": "7735ac6425532b526b7fb1a77afee45f",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2899,
+      "sha256": "ac1ebec8d20df22381503ad79a75c8510c0454d339096926a5e7c81cd21d808e",
+      "md5": "ba38cce631537a9e3e972f63db7e56c8",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 410,
+      "sha256": "3e7c111cf82379ffa0b48cc892ee1cbbb4864fc58cc03fdf68f2c9a95ba7d242",
+      "md5": "cb7690a599d70b896e38c36507c1bf4d",
+      "public_download_verified": true
+    }
+  ],
+  "parameter_substitution": {
+    "disclosure": "https://github.com/piiiico/openai-math-counterexamples/pull/58",
+    "source_merge": "c309790a9e94b3c1bace12b6f7f7faf4bb66536c",
+    "first_disclosed_at": "2026-11-29T19:59:09Z",
+    "merged_at": "2026-11-30T06:32:14Z",
+    "lean_source": "https://github.com/queelius/openai-math-counterexamples/tree/87d9e87692b566e9ba609feacbdb516ffbb422f3/rows/132/substitution/lean",
+    "lean_commit": "87d9e87692b566e9ba609feacbdb516ffbb422f3",
+    "summary_sha256": "54c3f8b58c4c8089a0f0f7e521c3c005876c8ac661153ae188fc1337f8f9ad82",
+    "python": "3.13.17",
+    "tests_per_mode": {
+      "primary": 32,
+      "independent": 11
+    },
+    "negative_controls_per_mode": {
+      "primary": 6,
+      "independent": 4
+    },
+    "prove2me": {
+      "accepted_at": "2026-12-11T15:25:49.882875+00:00",
+      "submitted_at": "2026-12-11T15:25:07.95801+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "bbcde3f90a68ba1b27d18a1c63e36924b7945a130996a76fcf01fb1ed1366826",
+      "status": "ACCEPTED",
+      "submission_id": "a136a479-6a0b-432e-bae3-355cf53fe704",
+      "target_url": "https://prove2.me/theorems/32abbf0c-4d0c-5b72-89df-c35bfcd7491a",
+      "theorem_id": "32abbf0c-4d0c-5b72-89df-c35bfcd7491a",
+      "verified_readback_at": "2026-12-11T15:25:53.703170+00:00"
+    },
+    "paper_notes": {
+      "draft": true,
+      "head": "136b55c850d1ff972e382dc9e49431791f3ac89b",
+      "number": 119,
+      "state": "OPEN",
+      "url": "https://github.com/mathcommunity/oai-math-revised/pull/119"
+    },
+    "prior_archive_included": {
+      "filename": "family132-xor-labeling-v1.0.0.zip",
+      "sha256": "2ad1f19a42be6452f14a634855d8556bc4ff29bab99f089efa3a9af9f52e32b2"
+    },
+    "attribution": "Alexander Richard Towell with Anthropic Claude assistance on the original exact audit and OpenAI Codex assistance on the Lean proof and archival replay. Pico replayed the original audit and reviewed its submission."
+  }
 }

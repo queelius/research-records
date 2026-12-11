@@ -1,0 +1,65 @@
+{
+  "id": 25082634,
+  "concept_id": "25082633",
+  "title": "Arbitrary-size XOR labeling bound for tournaments in Lean",
+  "publication_date": "2026-12-11",
+  "files": {
+    "family132-xor-labeling-v1.0.0.zip": {
+      "sha256": "2ad1f19a42be6452f14a634855d8556bc4ff29bab99f089efa3a9af9f52e32b2",
+      "size": 73759,
+      "url": "https://zenodo.org/records/25082634/files/family132-xor-labeling-v1.0.0.zip?download=1"
+    },
+    "CITATION.cff": {
+      "sha256": "b98f83352a86a80106d32bbbc14a2bf5d589ae508481daa07df52d77dff56a52",
+      "size": 626,
+      "url": "https://zenodo.org/records/25082634/files/CITATION.cff?download=1"
+    },
+    "ARCHIVE-NOTE.md": {
+      "sha256": "1cb687444c6ca911a3937a33d27055777870292991e9dc4590cf57310aae4d47",
+      "size": 4688,
+      "url": "https://zenodo.org/records/25082634/files/ARCHIVE-NOTE.md?download=1"
+    }
+  },
+  "doi": "10.5281/zenodo.25082634",
+  "concept_doi": "10.5281/zenodo.25082633",
+  "record_url": "https://zenodo.org/records/25082634",
+  "published_observed_at": "2026-12-11T07:56:48.772214+00:00",
+  "archive_manifest_entries": 47,
+  "public_readback_at": "2026-12-11T07:57:20.605218+00:00",
+  "version": "1.0.0",
+  "all_public_files_verified": true,
+  "canonical_source_commit": "08114cbaeff981d1b149573d2a1cef22024ecab7",
+  "public_disclosures": [
+    {
+      "event": "written_proof_submitted",
+      "date": "2026-11-03T16:58:03Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/46"
+    },
+    {
+      "event": "formal_proof_submitted",
+      "date": "2026-11-15T17:11:47Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/51"
+    },
+    {
+      "event": "formal_proof_merged",
+      "date": "2026-11-15T18:33:59Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/51"
+    },
+    {
+      "event": "prove2me_proof_accepted",
+      "date": "2026-11-30T06:02:49.878424+00:00",
+      "url": "https://prove2.me/theorems/15ef5247-c3ad-5be4-9b56-245668b2c214"
+    }
+  ],
+  "fresh_checks": [
+    "Written packet replay and four rejecting controls per Python mode",
+    "Four Lean-wrapper Python tests per mode",
+    "Pinned Lean compilation and standard-axiom audit of upstream source_bad_card_le",
+    "Pinned Lean proof of the exact accepted Prove2Me statement using the accepted proof bytes"
+  ],
+  "duplicate_search": {
+    "account_depositions_searched": 180,
+    "pages": 2,
+    "candidate_matches": 0
+  }
+}

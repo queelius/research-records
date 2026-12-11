@@ -26,3 +26,13 @@ packet, the exact accepted Prove2Me proof, and verification evidence.
 Published on December 11, 2026. All three public files and all 47 manifest
 entries were verified after publication. Use the version DOI for the
 exact packet and the concept DOI for the series. [Version 1.0.0](https://doi.org/10.5281/zenodo.25082634) · [Concept DOI](https://doi.org/10.5281/zenodo.25082633) · [Publication receipt](publication-v1.0.0.json)
+
+## Exact parameter cutoffs
+
+The parameter audit traced the substitution through the manuscript and
+its source assumptions. The Lean follow-up checks the discrete numeric
+cutoffs and the widened label range. Version 1.1.0 adds this packet and
+includes the earlier tournament proof archive byte for byte.
+[Original audit](https://github.com/piiiico/openai-math-counterexamples/pull/58) · [Accepted Lean cutoffs](https://prove2.me/theorems/32abbf0c-4d0c-5b72-89df-c35bfcd7491a)
+· [Archive 1.1.0](https://doi.org/10.5281/zenodo.25095302)
+· [Draft manuscript reference](https://github.com/mathcommunity/oai-math-revised/pull/119)
