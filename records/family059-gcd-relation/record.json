@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "family059-gcd-relation",
-  "title": "Exact weighted GCD verification of the Family 059 product relation",
+  "title": "Exact verification and a Lean proof of the Family 059 finite product relation",
   "contribution_type": "independent exact arithmetic verification",
   "authors": [
     {
@@ -14,8 +14,8 @@
   "ai_assistance": "Substantial OpenAI Codex assistance in checker implementation, proof explanation, testing, prose, packaging and one scoped separate AI review. AI review is not human peer review.",
   "claim": "The supplied 849-coefficient relation at d=3^11 has admissible support, positive coefficient sum E, and both products of Lemma seed:product equal one. A compressed weighted GCD implementation verifies these exact identities without factoring or expanded enormous powers.",
   "mathematical_scope": {
-    "evidence": "Complete finite arithmetic verification with a written algorithm soundness and termination proof.",
-    "formal_proof": false,
+    "evidence": "The original weighted-GCD arithmetic verification has a written soundness argument. The modular Lean proof checks the complete finite-product lemma using supplied factor decompositions.",
+    "formal_proof": true,
     "human_peer_review_claimed": false,
     "full_topology_theorem_checked": false
   },
@@ -93,17 +93,46 @@
   },
   "publication": {
     "state": "published",
-    "version": "1.0.0",
-    "archive_publication_date": "2026-10-23",
-    "published_at_observed": "2026-10-23T08:49:09.181150+00:00",
-    "version_doi": "10.5281/zenodo.23590947",
+    "version": "1.1.0",
+    "version_doi": "10.5281/zenodo.25087859",
     "concept_doi": "10.5281/zenodo.23590946",
-    "url": "https://zenodo.org/records/23590947",
-    "canonical_source": "https://github.com/queelius/openai-math-counterexamples/tree/a5d77069a452d1f6de906234a92a6f08bd7ad17b/rows/059/gcd",
-    "receipt": "publication.json",
-    "public_downloads_verified": true,
-    "archive_manifest_files_verified": 31,
-    "archive_status": "published_and_verified"
+    "url": "https://zenodo.org/records/25087859",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T11:08:03.350530+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25087859",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 19,
+    "doi_verification": {
+      "checked_at": "2026-12-11T11:08:08.445564+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25087859",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T11:08:04.000Z"
+    },
+    "files": [
+      {
+        "filename": "family059-product-relation-v1.1.0.zip",
+        "bytes": 254808,
+        "sha256": "59ff9332254ee5310625e0f1948bb49d10275b2930ed1b222ed9f412681cc989",
+        "md5": "e01a2b0814d1837f0468cafe46eac056",
+        "public_download_verified": true
+      },
+      {
+        "filename": "ARCHIVE-NOTE.md",
+        "bytes": 2398,
+        "sha256": "5cb14a116017b816967c052d9de7dfa79942bad76abf62cdc44d1e798c9625ea",
+        "md5": "8019720303f8d7ece64e1839cdb5736f",
+        "public_download_verified": true
+      },
+      {
+        "filename": "CITATION.cff",
+        "bytes": 546,
+        "sha256": "3a50a91211ee8e6f3c7c539e06ca8b90bc2691d28980c0780b05251c2f5e963d",
+        "md5": "d4fa5281640ca9e56e76c40cadca070e",
+        "public_download_verified": true
+      }
+    ],
+    "receipt": "publication-v1.1.0.json"
   },
   "license": "Archival compilation and archive note Apache-2.0; original contribution code/prose MIT; included OpenAI source Apache-2.0, with component notices preserved.",
   "limitations": [
@@ -118,29 +147,95 @@
       "doi": null,
       "archival_status": "No standalone DOI deposit prepared in this bounded audit. The exact public source commit is citable; any later coherent archive should use a single version family after a duplicate search.",
       "recorded_in_commit": "7bb1e02dcf5ababc862e2045bca1e362cae69475"
+    },
+    {
+      "state": "published",
+      "version": "1.0.0",
+      "archive_publication_date": "2026-10-23",
+      "published_at_observed": "2026-10-23T08:49:09.181150+00:00",
+      "version_doi": "10.5281/zenodo.23590947",
+      "concept_doi": "10.5281/zenodo.23590946",
+      "url": "https://zenodo.org/records/23590947",
+      "canonical_source": "https://github.com/queelius/openai-math-counterexamples/tree/a5d77069a452d1f6de906234a92a6f08bd7ad17b/rows/059/gcd",
+      "receipt": "publication.json",
+      "public_downloads_verified": true,
+      "archive_manifest_files_verified": 31,
+      "archive_status": "published_and_verified",
+      "artifacts": [
+        {
+          "path": "artifacts/family059-gcd-relation-v1.0.0.zip",
+          "filename": "family059-gcd-relation-v1.0.0.zip",
+          "bytes": 273824,
+          "sha256": "da9ea0c85d2f0cad4c128af987297c0e100fbfeeadf2c019b9eba1f786f52199",
+          "download_verified": true
+        },
+        {
+          "path": "records/family059-gcd-relation/ARCHIVE-NOTE.md",
+          "filename": "ARCHIVE-NOTE.md",
+          "bytes": 4308,
+          "sha256": "a7107f856dc42d14a3f7af9895c4f817b516f153b839ad190534342d3cdf2fd9",
+          "download_verified": true
+        },
+        {
+          "path": "records/family059-gcd-relation/CITATION.cff",
+          "filename": "CITATION.cff",
+          "bytes": 1047,
+          "sha256": "26a730cb03ff44fdb2ccdfb258ff8fa50c025085cb9e66f5c04dc5baa55805f6",
+          "download_verified": true
+        }
+      ]
     }
   ],
   "artifacts": [
     {
-      "path": "artifacts/family059-gcd-relation-v1.0.0.zip",
-      "filename": "family059-gcd-relation-v1.0.0.zip",
-      "bytes": 273824,
-      "sha256": "da9ea0c85d2f0cad4c128af987297c0e100fbfeeadf2c019b9eba1f786f52199",
-      "download_verified": true
+      "filename": "family059-product-relation-v1.1.0.zip",
+      "bytes": 254808,
+      "sha256": "59ff9332254ee5310625e0f1948bb49d10275b2930ed1b222ed9f412681cc989",
+      "md5": "e01a2b0814d1837f0468cafe46eac056",
+      "public_download_verified": true
     },
     {
-      "path": "records/family059-gcd-relation/ARCHIVE-NOTE.md",
       "filename": "ARCHIVE-NOTE.md",
-      "bytes": 4308,
-      "sha256": "a7107f856dc42d14a3f7af9895c4f817b516f153b839ad190534342d3cdf2fd9",
-      "download_verified": true
+      "bytes": 2398,
+      "sha256": "5cb14a116017b816967c052d9de7dfa79942bad76abf62cdc44d1e798c9625ea",
+      "md5": "8019720303f8d7ece64e1839cdb5736f",
+      "public_download_verified": true
     },
     {
-      "path": "records/family059-gcd-relation/CITATION.cff",
       "filename": "CITATION.cff",
-      "bytes": 1047,
-      "sha256": "26a730cb03ff44fdb2ccdfb258ff8fa50c025085cb9e66f5c04dc5baa55805f6",
-      "download_verified": true
+      "bytes": 546,
+      "sha256": "3a50a91211ee8e6f3c7c539e06ca8b90bc2691d28980c0780b05251c2f5e963d",
+      "md5": "d4fa5281640ca9e56e76c40cadca070e",
+      "public_download_verified": true
     }
-  ]
+  ],
+  "lean_followup": {
+    "canonical_source": "https://github.com/queelius/openai-math-counterexamples/tree/f5ed28e2151db0412c3a2b39131f444caa5f71a9/rows/059/gcd/lean",
+    "source_commit": "f5ed28e2151db0412c3a2b39131f444caa5f71a9",
+    "first_public_formalization_date": "2026-12-11",
+    "theorem": "Family059.seed_product",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "witness_rows": 849,
+    "negative_controls": [
+      "Incorrect factor list",
+      "Changed exponent"
+    ],
+    "command": "bash reproduce.sh",
+    "archive_version_doi": "10.5281/zenodo.25087859"
+  },
+  "paper_notes_submission": {
+    "venue": "oai-math-revised",
+    "status": "under_review",
+    "paper_url": "https://mathcommunity.github.io/oai-math-revised/papers/Ambiently-homeomorphic-isolated-hypersurfaces-of-multiplicities-two-and-three-September-24-2026/",
+    "pull_request": "https://github.com/mathcommunity/oai-math-revised/pull/102",
+    "scope": "A reference to the exact finite product relation and the archived Lean proof.",
+    "opened_on": "2026-12-11"
+  },
+  "last_updated_at": "2026-12-11T11:09:38.334621+00:00"
 }

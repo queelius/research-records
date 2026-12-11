@@ -2,6 +2,21 @@
 
 Alexander Richard Towell, with substantial OpenAI Codex assistance.
 
+## Lean proof and paper notes, December 11
+
+Lean checks the complete finite-product relation using all 849 published
+coefficients. It checks admissible support and a positive sum. Both products
+are checked through decompositions of small bases and cancellation of
+matching signed exponents. The topological argument is outside this proof.
+[Exact version 1.1.0](https://doi.org/10.5281/zenodo.25087859)
+· [Pinned proof](https://github.com/queelius/openai-math-counterexamples/tree/f5ed28e2151db0412c3a2b39131f444caa5f71a9/rows/059/gcd/lean)
+· [Publication receipt](publication-v1.1.0.json)
+
+The community paper notes have a proposed reference to this archive.
+[Proposed reference](https://github.com/mathcommunity/oai-math-revised/pull/102)
+
+## Original weighted-GCD certificate
+
 The complete supplied relation has 849 nonzero integer coefficients (up to
 140 digits), admissible support and positive sum. Both rational products in
 OpenAI's Lemma `seed:product` equal one at d = 3^11. Our independent checker

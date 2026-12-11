@@ -463,5 +463,14 @@
     }
   ],
   "claim_scope": "The base finite claim and its scope are recorded here; growth, exact-optimizer and formal extensions have their own follow-up entries below.",
-  "last_updated_at": "2026-12-11T09:55:53.487265+00:00"
+  "last_updated_at": "2026-12-11T11:09:38.335483+00:00",
+  "paper_notes_submission": {
+    "venue": "oai-math-revised",
+    "status": "under_review",
+    "paper_url": "https://mathcommunity.github.io/oai-math-revised/papers/A-product-counterexample-to-the-simplex-maximum-for-projection-body-volume-September-24-2026/",
+    "pull_request": "https://github.com/mathcommunity/oai-math-revised/pull/101",
+    "source_commit": "de67535b00bd2469c06a7dec5b2c54cb8e637282",
+    "scope": "A follow-up reference to the accepted maximum theorem and archived recurrence over products of simplices.",
+    "opened_on": "2026-12-11"
+  }
 }

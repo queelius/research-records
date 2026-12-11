@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.1.0",
+  "version_doi": "10.5281/zenodo.25087859",
+  "concept_doi": "10.5281/zenodo.23590946",
+  "url": "https://zenodo.org/records/25087859",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T11:08:03.350530+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25087859",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 19,
+  "doi_verification": {
+    "checked_at": "2026-12-11T11:08:08.445564+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25087859",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T11:08:04.000Z"
+  },
+  "files": [
+    {
+      "filename": "family059-product-relation-v1.1.0.zip",
+      "bytes": 254808,
+      "sha256": "59ff9332254ee5310625e0f1948bb49d10275b2930ed1b222ed9f412681cc989",
+      "md5": "e01a2b0814d1837f0468cafe46eac056",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2398,
+      "sha256": "5cb14a116017b816967c052d9de7dfa79942bad76abf62cdc44d1e798c9625ea",
+      "md5": "8019720303f8d7ece64e1839cdb5736f",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 546,
+      "sha256": "3a50a91211ee8e6f3c7c539e06ca8b90bc2691d28980c0780b05251c2f5e963d",
+      "md5": "d4fa5281640ca9e56e76c40cadca070e",
+      "public_download_verified": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this exact archive version."
+title: "A Lean proof of the Family 059 finite rational product relation"
+type: dataset
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+    affiliation: Southern Illinois University Edwardsville
+version: 1.1.0
+date-released: 2026-12-11
+doi: 10.5281/zenodo.25087859
+url: "https://github.com/queelius/openai-math-counterexamples/tree/f5ed28e2151db0412c3a2b39131f444caa5f71a9/rows/059/gcd/lean"
+license: MIT

@@ -114,3 +114,9 @@ controls on Lean 4.33.1 with pinned Mathlib. All three public downloads
 matched the packaged files. The previously written classification of
 maximizing partitions remains available in the earlier packet.
 [Zenodo archive](https://zenodo.org/records/25084954) · [Exact version DOI](https://doi.org/10.5281/zenodo.25084954) · [Publication receipt](publication-v1.4.0.json)
+
+## Community paper notes
+
+A follow-up reference to the accepted theorem and the unrestricted archive
+is open for review in the community manuscript repository.
+[Proposed reference](https://github.com/mathcommunity/oai-math-revised/pull/101)
