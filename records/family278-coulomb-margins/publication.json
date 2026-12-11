@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25093824",
+  "concept_doi": "10.5281/zenodo.25093823",
+  "url": "https://zenodo.org/records/25093824",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T14:41:17.090455+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25093824",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 70,
+  "doi_verification": {
+    "checked_at": "2026-12-11T14:41:21.109824+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25093824",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T14:41:17.000Z"
+  },
+  "files": [
+    {
+      "filename": "family278-coulomb-margins-v1.0.0.zip",
+      "bytes": 404590,
+      "sha256": "b42b788ae8ae5d23db15ec199f91d76c4a192d1e4be1fdfef3105d7660cb8725",
+      "md5": "f848f023519098690931a3d2aa7b1b99",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2284,
+      "sha256": "84f1541f0bee57b2a1ee067d8283665d99d389aaeb2c44eced4b88b70c000516",
+      "md5": "c2aac46f0eadda986ace5f5c4071f0bb",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 484,
+      "sha256": "742897a7c1ef96876562a16abdba1c3072bf93080b0ebd8920683b736e3b2249",
+      "md5": "0503a978f8e811839a74525bbad95cad",
+      "public_download_verified": true
+    }
+  ]
+}

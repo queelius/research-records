@@ -721,6 +721,11 @@
       "id": "family192-small-cube-bound",
       "metadata": "records/family192-small-cube-bound/record.json",
       "readme": "records/family192-small-cube-bound/README.md"
+    },
+    {
+      "id": "family278-coulomb-margins",
+      "metadata": "records/family278-coulomb-margins/record.json",
+      "readme": "records/family278-coulomb-margins/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"
