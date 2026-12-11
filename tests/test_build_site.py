@@ -94,6 +94,11 @@ class TestExtractionHelpers(unittest.TestCase):
         self.assertEqual(code2, "formalized")
         self.assertEqual(build_site.derive_category(lean_rec), "Formal verification & Lean 4 proofs")
 
+        scoped = {"title": "Cylinder isomorphism", "mathematical_scope": {"formal_proof": True}}
+        self.assertEqual(build_site.derive_status(scoped, {"primary_doi": "10.5281/zenodo.1"})[0], "formalized")
+        scoped["mathematical_scope"]["formal_proof"] = False
+        self.assertEqual(build_site.derive_status(scoped, {"primary_doi": "10.5281/zenodo.1"})[0], "archived")
+
         meta_only = {"id": "m1", "title": "Draft", "contribution_type": "note"}
         code3, _ = build_site.derive_status(meta_only, {"primary_doi": None})
         self.assertEqual(code3, "metadata-only")

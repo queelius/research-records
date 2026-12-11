@@ -227,6 +227,9 @@ def is_formal_verified(record: dict[str, Any]) -> bool:
     ss = record.get("scientific_status") if isinstance(record.get("scientific_status"), dict) else {}
     rev = record.get("review") if isinstance(record.get("review"), dict) else {}
     ver = record.get("verification") if isinstance(record.get("verification"), dict) else {}
+    scope = record.get("mathematical_scope")
+    if isinstance(scope, dict) and scope.get("formal_proof") is True:
+        return True
     if ss.get("formal_verification") is True or rev.get("formal_verification") is True:
         return True
     if ver.get("formal_kernel_proof") is True:
