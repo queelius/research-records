@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "family053-scalar-residue",
+  "title": "Exact scalar-chain audit and Lean residue sign for Family 053",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "exact arithmetic audit and Lean proof",
+  "keywords": [
+    "Pixton completeness",
+    "Chow rings",
+    "exact rational arithmetic",
+    "formal proof",
+    "Lean 4",
+    "residue formula",
+    "Family 053"
+  ],
+  "claim": "Lean proves strict negativity of the normalized scalar in the explicit binomial residue formulas for every positive chi, and that the infinity residue vanishes exactly from chi four on. The earlier exact scalar-chain ledger supplies the preceding algebra and source comparison.",
+  "mathematical_scope": {
+    "formal_proof": true,
+    "formal_scope": "The explicit binomial coefficient expressions after the change of variable.",
+    "checked_ledger_items": 23,
+    "excluded_geometric_inputs": 14,
+    "minimum_positive_chi": 1,
+    "first_chi_with_zero_infinity_term": 4,
+    "infinity_terms_at_chi_one_to_three": [
+      -324,
+      -48,
+      -1
+    ]
+  },
+  "limitations": [
+    "Lean starts from the coefficient expressions. The change of variable is a written derivation. Chow geometry and the localization theorem lie outside this proof."
+  ],
+  "license": "MIT for the contribution and Lean source. The included OpenAI manuscript material retains Apache-2.0.",
+  "ai_assistance": "Substantial Anthropic Claude assistance on the original audit and independent implementation. OpenAI Codex assisted with scoped review, the Lean proof and its verification.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Manuscript, scalar reduction and nonvanishing argument",
+      "source_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Maintainer review and merge",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/69"
+    }
+  ],
+  "public_disclosure": {
+    "date": "2026-11-30T00:44:30Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/69",
+    "source_commit": "5f896b5c32b7f4d624e811af861aa3803ec33585"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "merged_at": "2026-11-30T02:42:26Z",
+    "merge_commit": "5a570b249ec939f90c3ccc972e2399d3749465fc",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/69"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/5a570b249ec939f90c3ccc972e2399d3749465fc/rows/053/scalar-chain",
+    "source_head": "5f896b5c32b7f4d624e811af861aa3803ec33585"
+  },
+  "verification": {
+    "original_audit": "bash reproduce.sh",
+    "independent_implementations": 2,
+    "summary_sha256": "47ca3043380e0142f1b91d723a51ed6dc734fd8163db75b8403ef7b9f3378db4",
+    "negative_controls_per_implementation_per_python_mode": 6,
+    "frozen_original_source_files_verified": 40,
+    "frozen_lean_source_files_verified": 10,
+    "fresh_exact_replay": "2026-12-11"
+  },
+  "lean": {
+    "source": "https://github.com/queelius/openai-math-counterexamples/tree/0be619c47635662b9be0167946e8fc99669a7d15/rows/053/scalar-chain/lean",
+    "source_commit": "0be619c47635662b9be0167946e8fc99669a7d15",
+    "theorem": "Family053.family053_explicit_residue_sign",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "negative_control": "The infinity residue does not vanish at chi three.",
+    "first_public_disclosure_date": "2026-12-11",
+    "platform": {
+      "accepted_at": "2026-12-11T12:42:08.235549+00:00",
+      "submitted_at": "2026-12-11T12:41:25.65708+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "09b7f192c759d97ea88299f68dd799f8d2627baf673ba0776e2f02e1327562c1",
+      "status": "ACCEPTED",
+      "submission_id": "0d21b76c-1c40-450c-b049-d076b8c30416",
+      "target_url": "https://prove2.me/theorems/29a5b475-7b16-5597-ad97-50601eb0c09c",
+      "theorem_id": "29a5b475-7b16-5597-ad97-50601eb0c09c",
+      "verified_readback_at": "2026-12-11T12:42:56.023866+00:00"
+    }
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25090899",
+    "concept_doi": "10.5281/zenodo.25090898",
+    "url": "https://zenodo.org/records/25090899",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T12:45:02.529221+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25090899",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 59,
+    "doi_verification": {
+      "checked_at": "2026-12-11T12:45:48.007205+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25090899",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T12:45:04.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family053-scalar-residue-v1.0.0.zip",
+      "bytes": 254234,
+      "sha256": "5ba27fb7e1c5e003a402cd96a369a053fcc21a626c4775da8691fab4f6492189",
+      "md5": "d68491cb7462f7659828677942dc2651",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2611,
+      "sha256": "4d1833145b1365cd91cdb9e9a79207a0d4b4341976895503e0114bda7e5ee66d",
+      "md5": "d4ea495b2bebfc2771888f6e22a87150",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 492,
+      "sha256": "ddb521129d6ec61494c17b08c96baa7b5a75886e4266e65a5854cb6b5f89a0c8",
+      "md5": "580e19629115917c882781396766bc52",
+      "public_download_verified": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25090899",
+  "concept_doi": "10.5281/zenodo.25090898",
+  "url": "https://zenodo.org/records/25090899",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T12:45:02.529221+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25090899",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 59,
+  "doi_verification": {
+    "checked_at": "2026-12-11T12:45:48.007205+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25090899",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T12:45:04.000Z"
+  },
+  "files": [
+    {
+      "filename": "family053-scalar-residue-v1.0.0.zip",
+      "bytes": 254234,
+      "sha256": "5ba27fb7e1c5e003a402cd96a369a053fcc21a626c4775da8691fab4f6492189",
+      "md5": "d68491cb7462f7659828677942dc2651",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2611,
+      "sha256": "4d1833145b1365cd91cdb9e9a79207a0d4b4341976895503e0114bda7e5ee66d",
+      "md5": "d4ea495b2bebfc2771888f6e22a87150",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 492,
+      "sha256": "ddb521129d6ec61494c17b08c96baa7b5a75886e4266e65a5854cb6b5f89a0c8",
+      "md5": "580e19629115917c882781396766bc52",
+      "public_download_verified": true
+    }
+  ]
+}
