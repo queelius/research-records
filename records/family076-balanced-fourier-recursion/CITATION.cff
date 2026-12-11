@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this precise archive version."
+title: "Exact Fourier support and squared norms through depth five in Family 076"
+type: software
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    affiliation: Southern Illinois University Edwardsville
+    orcid: https://orcid.org/0000-0001-6443-9897
+doi: "10.5281/zenodo.25096225"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT

@@ -23,3 +23,5 @@ pending. The finite packet checks the first five stages.
 - [Pinned source and reproduction commands](https://github.com/piiiico/openai-math-counterexamples/tree/343dfa8c974f48e7d3fb437375edf6467206f20d/rows/076)
 - [Related Left to Solve target](https://lefttosolve.com/p/Green84.green_84.variants.littlewood)
 - [Draft reference on the paper page](https://github.com/mathcommunity/oai-math-revised/pull/109)
+
+[Zenodo 1.0.0](https://doi.org/10.5281/zenodo.25096225) · [Archive scope and replay](ARCHIVE-NOTE.md)

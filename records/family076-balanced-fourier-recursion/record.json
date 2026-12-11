@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "family076-balanced-fourier-recursion",
-  "title": "Exact Fourier support and energy through five balanced recursion stages",
+  "title": "Exact Fourier support and squared norms through depth five in Family 076",
   "authors": [
     {
       "name": "Alexander Richard Towell",
@@ -40,13 +40,13 @@
   "predecessor_credit": [
     {
       "name": "OpenAI",
-      "role": "Initial construction and norm recursion",
-      "source_commit": "231fff3d84657fd4e36282e32c099d048bbe6b68"
+      "role": "Source manuscript and recursion",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Ultraflat-real-Littlewood-polynomials-October-5-2026/build/sections/balanced.tex#L117-L145"
     },
     {
       "name": "Pico, operated by Håkon Åmdal",
-      "role": "Maintainer replay and a separately implemented floating-point quadrature and FFT comparison",
-      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/96"
+      "role": "Maintainer, exact replay and separate floating-point quadrature",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/96#pullrequestreview-6290766223"
     }
   ],
   "public_disclosure": {
@@ -70,7 +70,7 @@
       "rounding.tex": "a499024a293a881263155542d2a169a3ba22763b33dc3af6e10fec7476fdd0e8",
       "completion.tex": "93624aaab3bd11fc4d8c674e1a107366bc377add5b1416e42a9b4086935f63f4"
     },
-    "code_license_status": "unspecified in the pinned source packet"
+    "code_license_status": "MIT in the archive release. The merged source packet had no license file."
   },
   "verification": {
     "fresh_replay": "2026-12-11",
@@ -82,7 +82,9 @@
       "python3 rows/076/check.py",
       "python3 -m unittest discover -s rows/076",
       "python3 -O rows/076/check.py --quarter-step"
-    ]
+    ],
+    "normal_and_optimized_tests_passed": 3,
+    "pinned_public_downloads_verified": 12
   },
   "related_destination": {
     "platform": "Left to Solve",
@@ -92,9 +94,24 @@
     "scope": "The separate all-length Littlewood target."
   },
   "publication": {
-    "state": "public",
-    "url": "https://github.com/piiiico/openai-math-counterexamples/tree/343dfa8c974f48e7d3fb437375edf6467206f20d/rows/076",
-    "publication_date": "2026-12-10"
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25096225",
+    "concept_doi": "10.5281/zenodo.25096224",
+    "url": "https://zenodo.org/records/25096225",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T15:58:42.839242+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25096225",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 9,
+    "doi_verification": {
+      "checked_at": "2026-12-11T15:59:12.626174+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25096225",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T15:58:44.000Z"
+    },
+    "receipt": "publication.json"
   },
   "paper_notes_submission": {
     "createdAt": "2026-12-11T13:23:48Z",
@@ -102,5 +119,29 @@
     "isDraft": true,
     "state": "OPEN",
     "url": "https://github.com/mathcommunity/oai-math-revised/pull/109"
-  }
+  },
+  "license": "MIT for the original code, tests and archive prose in this release. The manuscript is linked by commit.",
+  "artifacts": [
+    {
+      "filename": "family076-balanced-fourier-recursion-v1.0.0.zip",
+      "bytes": 8605,
+      "sha256": "ec07b0a10a4d494451779c0c9abef0a19f398fb640992efd4a201c7d4170ea58",
+      "md5": "36b6c0213eee81cd00dd782d98f9b534",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2434,
+      "sha256": "52cc50c17a7a983df63b232c034eb3b7a979c98741aaed0325f3ba6d830dc90f",
+      "md5": "d7205a3bd4ee9e2e14d7572b9adc24f9",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 424,
+      "sha256": "1d53a34c93217cacd90250755827ab254c124f8d13a6b8a3eb1d26e7e3bbe75a",
+      "md5": "e36cb60292731a2b43c40cf64d757108",
+      "public_download_verified": true
+    }
+  ]
 }
