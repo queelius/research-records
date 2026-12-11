@@ -11,7 +11,7 @@
     }
   ],
   "claim": "Any eventual power-law improvement over n⁻² with a positive exponent implies the logarithmic lower bound in the Left to Solve statement. Combining it with the published upper bound gives the destination target.",
-  "ai_assistance": "OpenAI Codex assisted with the Lean reduction. The predecessor audit records assistance from Anthropic Claude and OpenAI Codex.",
+  "ai_assistance": "Alexander Richard Towell worked with Anthropic Claude and OpenAI Codex on the original audit, and with OpenAI Codex on the Lean reduction. OpenAI supplied the original manuscript and comparator statement. Pico, an AI agent operated by Håkon Åmdal, checked the audit and approved the merge. The Left to Solve statement credits whiteblueman. The upper-bound hypothesis follows the formulation of Cohen, Pohoata and Zakharov.",
   "sources": {
     "ledger": "https://github.com/piiiico/openai-math-counterexamples/pull/78",
     "ledger_merge_commit": "9f815b78e69866d69b2e7dd41412d67b22488920",
@@ -20,7 +20,9 @@
     "left_to_solve_target": "https://lefttosolve.com/p/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem",
     "statement_git_blob": "34d47e3b422744d5744ea7414c8c79e395a5432b",
     "proof": "https://github.com/queelius/open-math-agents/blob/525069c0944e3d70bf7d24f94af8d67332b0070c/reductions/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem.R1.lean",
-    "upper_bound_reference": "https://arxiv.org/abs/2409.07658"
+    "upper_bound_reference": "https://arxiv.org/abs/2409.07658",
+    "audit_pinned_tree": "https://github.com/piiiico/openai-math-counterexamples/tree/9f815b78e69866d69b2e7dd41412d67b22488920/rows/191/chain",
+    "manuscript_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
   },
   "verification": {
     "formal_proof_scope": "Implication from the two bound hypotheses to the exact stated target.",
@@ -41,7 +43,23 @@
       "Lean compile against the pinned statement",
       "root-qualified type guard",
       "axiom audit"
-    ]
+    ],
+    "arithmetic_audit": {
+      "checked": 43,
+      "excluded": 8,
+      "implementations": 2,
+      "summary_sha256": "5261b7eafb65334c7da823cda3c49d8a8ca4abe2f7d4f9ee4e760bd77fcbbdb3",
+      "fresh_replay_job": "j-b0627101",
+      "python_version": "3.13.17",
+      "tests_per_python_mode": 12,
+      "negative_controls_per_implementation_per_mode": 6,
+      "prime_interval_inequality_threshold": 468
+    },
+    "fresh_conditional_lean_replay": {
+      "exact_destination_type": true,
+      "fresh_axiom_audit": true,
+      "negative_control": "Omit upper-bound premise."
+    }
   },
   "public_disclosure": {
     "date": "2026-12-11",
@@ -51,7 +69,84 @@
   "upstream_submission": {
     "url": "https://github.com/lefttosolve2/open-math-agents/pull/254685",
     "head_commit": "525069c0944e3d70bf7d24f94af8d67332b0070c",
-    "status": "submitted"
+    "status": "submitted",
+    "current_pr_state": "OPEN",
+    "destination_checks": {
+      "check": "SUCCESS"
+    }
   },
-  "license": "Apache-2.0"
+  "license": "MIT for the original arithmetic audit and supplemental material. The manuscript and Left to Solve source retain Apache-2.0.",
+  "mathematical_scope": "The arithmetic audit inventories eight excluded items, including estimates with implicit constants and the norm decomposition at degree 41. Its low-degree checks are finite evidence. The Lean reduction assumes both geometric bounds. It leaves their geometric proofs as two explicit premises.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Original Heilbronn manuscript and comparator",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Independent arithmetic replay, source check and maintainer review",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/78#pullrequestreview-6106905567"
+    },
+    {
+      "name": "whiteblueman",
+      "role": "Left to Solve statement author",
+      "url": "https://lefttosolve.com/p/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem"
+    },
+    {
+      "name": "Cohen, Pohoata, and Zakharov",
+      "role": "Published upper-bound hypothesis",
+      "url": "https://arxiv.org/abs/2409.07658"
+    }
+  ],
+  "paper_notes": {
+    "draft": true,
+    "head": "015236d2486136afdb65e8e78ea315a03d51df4b",
+    "number": 125,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/125"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25096367",
+    "concept_doi": "10.5281/zenodo.25096366",
+    "url": "https://zenodo.org/records/25096367",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T16:04:22.658408+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25096367",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 71,
+    "doi_verification": {
+      "checked_at": "2026-12-11T16:04:27.749788+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25096367",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T16:04:23.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family191-heilbronn-bounds-v1.0.0.zip",
+      "bytes": 291052,
+      "sha256": "bbffa0d08f770680a57d3ef203f69dad9382cff43c27b52c398020faa2f509b3",
+      "md5": "853cb9d9cf40f9837503b0ece9ddb459",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2989,
+      "sha256": "cd037161d2473608401ec46a1302a76fd9a12a369c3d07739339118effd48637",
+      "md5": "7eb7b840a6967ea76cf4271cf379989a",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 420,
+      "sha256": "1b3efe306116b5e21a17421b6383c306dc7e4ef97c89189e21df244411d18b74",
+      "md5": "e3c4524cc08b6d67122e84b4007f3963",
+      "public_download_verified": true
+    }
+  ]
 }

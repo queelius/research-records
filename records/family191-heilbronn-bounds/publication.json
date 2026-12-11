@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25096367",
+  "concept_doi": "10.5281/zenodo.25096366",
+  "url": "https://zenodo.org/records/25096367",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T16:04:22.658408+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25096367",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 71,
+  "doi_verification": {
+    "checked_at": "2026-12-11T16:04:27.749788+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25096367",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T16:04:23.000Z"
+  },
+  "files": [
+    {
+      "filename": "family191-heilbronn-bounds-v1.0.0.zip",
+      "bytes": 291052,
+      "sha256": "bbffa0d08f770680a57d3ef203f69dad9382cff43c27b52c398020faa2f509b3",
+      "md5": "853cb9d9cf40f9837503b0ece9ddb459",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2989,
+      "sha256": "cd037161d2473608401ec46a1302a76fd9a12a369c3d07739339118effd48637",
+      "md5": "7eb7b840a6967ea76cf4271cf379989a",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 420,
+      "sha256": "1b3efe306116b5e21a17421b6383c306dc7e4ef97c89189e21df244411d18b74",
+      "md5": "e3c4524cc08b6d67122e84b4007f3963",
+      "public_download_verified": true
+    }
+  ]
+}
