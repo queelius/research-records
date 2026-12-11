@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "family118-bin-packing-encoding",
+  "title": "Exact bin-packing pattern encoding and cover threshold for Family 118",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "Exact finite verification and a kernel-checked Lean follow-up",
+  "keywords": [
+    "bin packing",
+    "configuration linear program",
+    "radix encoding",
+    "complexity reductions",
+    "exact enumeration",
+    "Lean 4"
+  ],
+  "claim": "For five items and radix at least 21, the primary score in the bin-packing reduction is zero exactly for the four table patterns. At rho = 1/8, the exact normalized cutoff for the last cover-size inequality is 219 + √45657. The paper’s printed construction parameter at rho = 1/8 is 960K.",
+  "mathematical_scope": {
+    "formal_proof": true,
+    "ledger_items": 46,
+    "multisets": 6188,
+    "subclasses": 13,
+    "zero_score_patterns": 4,
+    "radix_lower_bound": 21,
+    "rho": "1/8",
+    "scalar_cutoff": "219 + sqrt(45657)",
+    "least_integer_multiple_for_scalar_step": 433,
+    "printed_construction_multiple": 960
+  },
+  "limitations": [
+    "The exact cutoff concerns the final scalar inequality with the normalized denominator positive.",
+    "The bin-packing reduction and complexity consequences are in the source manuscript."
+  ],
+  "ai_assistance": "Substantial Anthropic Claude assistance on the original ledger, both implementations and exposition. OpenAI Codex assisted with review, Lean formalization and archival verification.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Original manuscript and construction",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Maintainer replay, independent parameter arithmetic, and census correction",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/73#pullrequestreview-6106882739"
+    }
+  ],
+  "license": "MIT for the contribution. Included OpenAI manuscript files retain Apache-2.0.",
+  "public_disclosure": {
+    "date": "2026-11-30T02:29:03Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/73",
+    "source_commit": "d2ae74c69ebdf1c8944c31005ac47f3fc98b322b"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "date": "2026-11-30T04:27:47Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/73",
+    "merge_commit": "569e58477aab073380371d98235294e290a46f87",
+    "maintainer_reviewed_at": "2026-11-30T04:26:45Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/569e58477aab073380371d98235294e290a46f87/rows/118/ledger",
+    "lean_source": "https://github.com/queelius/openai-math-counterexamples/tree/d3c9ed4b63fc341ef3751850996937506c7bf443/rows/118/ledger/lean",
+    "lean_commit": "d3c9ed4b63fc341ef3751850996937506c7bf443",
+    "census_correction": "https://github.com/piiiico/openai-math-counterexamples/pull/84",
+    "separate_np_hardness_theorem": "https://prove2.me/theorems/fad9f5e4-1ac6-4b6e-b658-301561d0288a"
+  },
+  "verification": {
+    "command": "JOBS=4 bash reproduce.sh",
+    "replay_date": "2026-12-11",
+    "python_version": "3.13.17",
+    "independent_implementations": 2,
+    "tests_per_python_mode": 19,
+    "negative_controls_per_implementation_per_mode": 6,
+    "source_files_verified": 42,
+    "summary_sha256": "2a63a0ade73da43209eade0901c24f576aec844c17c66da39cb86f55e46771a3",
+    "lean": {
+      "command": "bash lean/reproduce.sh",
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "theorems": [
+        "Family118.four_patterns",
+        "Family118.cover_threshold",
+        "Family118.source_parameters"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "rejection_control": "A normalized cutoff of 432 is insufficient"
+    }
+  },
+  "platform": {
+    "prove2me": {
+      "accepted_at": "2026-12-11T14:47:13.795763+00:00",
+      "submitted_at": "2026-12-11T14:46:08.311352+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "af1237426b77fa5923958b4120251a0b4b114a1b947e532152d6ac18b95dc46e",
+      "status": "ACCEPTED",
+      "submission_id": "6bce9590-86fc-4740-ba93-b1cc3bd85b93",
+      "target_url": "https://prove2.me/theorems/943962a8-5276-5a9a-bc41-3d7415e48962",
+      "theorem_id": "943962a8-5276-5a9a-bc41-3d7415e48962",
+      "verified_readback_at": "2026-12-11T14:47:16.544156+00:00"
+    }
+  },
+  "paper_notes": {
+    "draft": true,
+    "head": "c5d2ef2d3046e1459de2fb607dc2b2524aa33c0a",
+    "number": 114,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/114"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25093826",
+    "concept_doi": "10.5281/zenodo.25093825",
+    "url": "https://zenodo.org/records/25093826",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T14:47:34.785042+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25093826",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 61,
+    "doi_verification": {
+      "checked_at": "2026-12-11T14:47:39.834919+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25093826",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T14:47:35.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family118-bin-packing-encoding-v1.0.0.zip",
+      "bytes": 259547,
+      "sha256": "da8d75c9faccaaeee71869fe8cc43aa3d01521f8606c9619b89d558a003b0495",
+      "md5": "7baee0a9f2d932265a2fc3b9b8f1e807",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2529,
+      "sha256": "aa5dc239bf89a074d2e71b7dfe252dcacf200fe341e791431853688c589171a3",
+      "md5": "c081a666d327596cb151c326bd1b857e",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 488,
+      "sha256": "54a973615d1752be566049eff5bdc2fc3d901e6b064432dfc9bb85200e7449b9",
+      "md5": "bfaa78e049f313ab955be621739a5e0a",
+      "public_download_verified": true
+    }
+  ]
+}

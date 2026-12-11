@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25093826",
+  "concept_doi": "10.5281/zenodo.25093825",
+  "url": "https://zenodo.org/records/25093826",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T14:47:34.785042+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25093826",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 61,
+  "doi_verification": {
+    "checked_at": "2026-12-11T14:47:39.834919+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25093826",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T14:47:35.000Z"
+  },
+  "files": [
+    {
+      "filename": "family118-bin-packing-encoding-v1.0.0.zip",
+      "bytes": 259547,
+      "sha256": "da8d75c9faccaaeee71869fe8cc43aa3d01521f8606c9619b89d558a003b0495",
+      "md5": "7baee0a9f2d932265a2fc3b9b8f1e807",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2529,
+      "sha256": "aa5dc239bf89a074d2e71b7dfe252dcacf200fe341e791431853688c589171a3",
+      "md5": "c081a666d327596cb151c326bd1b857e",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 488,
+      "sha256": "54a973615d1752be566049eff5bdc2fc3d901e6b064432dfc9bb85200e7449b9",
+      "md5": "bfaa78e049f313ab955be621739a5e0a",
+      "public_download_verified": true
+    }
+  ]
+}

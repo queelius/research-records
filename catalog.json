@@ -726,6 +726,11 @@
       "id": "family278-coulomb-margins",
       "metadata": "records/family278-coulomb-margins/record.json",
       "readme": "records/family278-coulomb-margins/README.md"
+    },
+    {
+      "id": "family118-bin-packing-encoding",
+      "metadata": "records/family118-bin-packing-encoding/record.json",
+      "readme": "records/family118-bin-packing-encoding/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"
