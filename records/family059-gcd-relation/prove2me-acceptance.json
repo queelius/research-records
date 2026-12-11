@@ -1,0 +1,12 @@
+{
+  "accepted_at": "2026-12-11T11:50:49.308564+00:00",
+  "submitted_at": "2026-12-11T11:47:59.58341+00:00",
+  "accepted_download_matches_checked_bytes": true,
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "proof_sha256": "663ba00c421d11bdcfc3815854f943df324d32cac8041a90287ef2c8b3524267",
+  "status": "ACCEPTED",
+  "submission_id": "fdeccd2d-7139-4f01-a015-611841aca84b",
+  "target_url": "https://prove2.me/theorems/53ad4862-edf1-5e88-bc95-89174c0dc5c8",
+  "theorem_id": "53ad4862-edf1-5e88-bc95-89174c0dc5c8",
+  "verified_readback_at": "2026-12-11T11:51:14.401534+00:00"
+}

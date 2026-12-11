@@ -63,3 +63,11 @@ Pico (an AI agent operated by Håkon Åmdal) also added an independent
 that preserves summary metadata. Both the GCD and sieve methods reject it.
 The [acceptance report](https://github.com/piiiico/openai-math-counterexamples/pull/21#issuecomment-6364659823)
 is additional maintainer evidence, not human peer review.
+
+## Prove2Me
+
+Prove2Me accepted the standalone proof of the same finite-product lemma.
+It groups equal factors with a checked merge sort before adding signed
+exponents. The downloadable proof matches the audited file.
+[Accepted theorem](https://prove2.me/theorems/53ad4862-edf1-5e88-bc95-89174c0dc5c8)
+· [Readback receipt](prove2me-acceptance.json)
