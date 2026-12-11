@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "id": "family192-small-cube-bound",
+  "title": "Exact small-cube bounds for the square-root Boolean degree problem",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "Exact finite computation and written proof of the mathematical reductions",
+  "keywords": [
+    "Boolean functions",
+    "Fourier analysis",
+    "real multilinear degree",
+    "exact enumeration",
+    "linear programming duality",
+    "Family 192"
+  ],
+  "claim": "For every n from 1 through 11, the maximum signed singleton Fourier sum divided by square-root real degree among nonconstant Boolean functions on n signs is exactly 1. A dictator attains it. Coordinate flips give the same maximum for absolute singleton sums. At n = 12 the only possible strict violation has degree 5 and singleton sum 9/4, yielding squared ratio 81/80.",
+  "mathematical_scope": {
+    "formal_proof": false,
+    "max_dimension_with_proved_exact_ratio": 11,
+    "exact_ratio": 1,
+    "first_unresolved_dimension": 12,
+    "only_unresolved_degree": 5,
+    "only_unresolved_singleton_sum": "9/4",
+    "squared_ratio_if_witness_exists": "81/80",
+    "rational_dual_certificates": 55
+  },
+  "limitations": [
+    "The written argument and exact computation leave the twelve-variable existence case unresolved.",
+    "The individual computational steps are independently replayed. The reductions are presented as written proofs."
+  ],
+  "ai_assistance": "Substantial Anthropic Claude assistance on derivation, independent C implementation, checking and exposition. OpenAI Codex assisted with scoped review, fresh replay and the BeatArXiv verifier.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Source theorem and original square-root degree question",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Enumeration through four variables, maintainer replay and separate ARM portability verification",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/61#pullrequestreview-6105148816"
+    },
+    {
+      "name": "S. Kudin and E. Pašalić",
+      "role": "Earlier degree-two and degree-three majority bounds",
+      "url": "https://doi.org/10.1016/j.dam.2020.11.005"
+    }
+  ],
+  "license": "MIT for the contribution. Included OpenAI manuscript files retain Apache-2.0.",
+  "public_disclosure": {
+    "date": "2026-11-29T19:24:32Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/54",
+    "source_commit": "731391225374f8fd8cf3843279964e9caf5947ba"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "date": "2026-11-29T20:28:17Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/54",
+    "merge_commit": "8d084003bba8365cd2c583b0c006ca397ba10d28",
+    "review": "https://github.com/piiiico/openai-math-counterexamples/pull/54#pullrequestreview-6104642737"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/3e88b2fd41b5ade5affcc196875728c8641a8d0d/rows/192/small_n",
+    "portability_followup": {
+      "date": "2026-11-29T20:45:18Z",
+      "merged_at": "2026-11-29T22:33:40Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/61",
+      "merge_commit": "3e88b2fd41b5ade5affcc196875728c8641a8d0d"
+    }
+  },
+  "verification": {
+    "command": "INDEPENDENT=1 OMP_NUM_THREADS=8 bash reproduce.sh",
+    "replay_date": "2026-12-11",
+    "python_version": "3.12.12",
+    "gcc_version": "13.3.0",
+    "architectures": {
+      "fresh_replay": "x86-64",
+      "maintainer_portability_replay": "aarch64"
+    },
+    "independent_implementations": 2,
+    "tests_per_python_mode": 33,
+    "separate_independent_tests": 17,
+    "negative_controls_per_mode": {
+      "primary": 6,
+      "independent": 5
+    },
+    "source_files_verified": 24,
+    "summary_sha256": "7f6c7fef227e10728bd4a6577f194d4fe3beef84d577ae0458cfcffaca9bb374"
+  },
+  "platform": {
+    "beatarxiv": {
+      "status": "benchmark_proposed",
+      "pr": 96,
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/96",
+      "commit": "14ef8ebdeed244b9b69e03a47c94fc2161103f8b",
+      "pinned_baseline_squared_ratio": 1,
+      "only_strict_improvement_squared": "81/80"
+    }
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25093495",
+    "concept_doi": "10.5281/zenodo.25093494",
+    "url": "https://zenodo.org/records/25093495",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T14:25:15.777769+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25093495",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 31,
+    "doi_verification": {
+      "checked_at": "2026-12-11T14:25:19.519854+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25093495",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T14:25:16.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family192-small-cube-bound-v1.0.0.zip",
+      "bytes": 89800,
+      "sha256": "f449167485126207dd408bae6893f6d58721efa8c134d28b682626304c0eff7b",
+      "md5": "d84e74a96858e964daea28ce15a3bb5d",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2693,
+      "sha256": "da2784e1aadb9674f643ace44b396586456b973f6ddf619252c0a0ce8d67aa54",
+      "md5": "cd7abd61ea973ecb8e79c2abaaed286a",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 485,
+      "sha256": "3071bed5c06d19a9505237f256dcd006a44e3b9011cb90840170dd882f9f16d0",
+      "md5": "4ccb4a251914f6d263df15ab20558645",
+      "public_download_verified": true
+    }
+  ]
+}
