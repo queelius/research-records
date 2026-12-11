@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "family361-spectral-selection",
+  "title": "A partial-group spectral selection for Family 361 by exact integer arithmetic",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "exact finite verification",
+  "keywords": [
+    "harmonic dimension comparison",
+    "Hopf spectrum",
+    "exact finite arithmetic",
+    "spectral selection",
+    "Family 361"
+  ],
+  "claim": "An explicit partial-group selection for the September 25 harmonic dimension comparison example exceeds the Euclidean comparator. In each selected degree the exact mean eigenvalue lies strictly below k(k+14), which implies the strict mean radial-exponent bound by the written variance argument.",
+  "mathematical_scope": {
+    "formal_proof": false,
+    "proved_by": "exact integer arithmetic and a written proof of the mean implication",
+    "parameters": {
+      "alpha_den": 100000,
+      "alpha_num": 99853,
+      "k": 50000,
+      "q_den": 100,
+      "q_num": 101,
+      "s": 8
+    },
+    "selected_degrees": "2 through 50212",
+    "full_cutoff": 49963,
+    "individually_checked_degrees": 249,
+    "partial_degrees": 233,
+    "selected_dimension": "46785537904676899645365728857267392956181699200186010789105",
+    "euclidean_comparator": "46779709349146362239266126538609505511855492134986686636251",
+    "strict_surplus": "5828555530537406099602318657887444326207065199324152854"
+  },
+  "limitations": [
+    "The packet covers finite spectral selection. The metric, curvature, transmission and growth arguments are outside scope.",
+    "The original written implication and exact arithmetic replay provide the evidence for this partial-group witness. OpenAI’s related Lean proof checks a different selection of complete charge groups."
+  ],
+  "license": "Apache-2.0",
+  "ai_assistance": "Substantial OpenAI Codex assistance in derivation, code, verification, writing and a separate AI review.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Original construction, parameters, spectral formulas and complete-group Lean example",
+      "source_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Shûkichi Tanno",
+      "role": "Hopf-charge decomposition cited by the manuscript"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Census and independent maintainer replay",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/3#issuecomment-6189971130"
+    }
+  ],
+  "public_disclosure": {
+    "date": "2026-10-15T07:07:52Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/3",
+    "source_commit": "c8876731a594566fcb24876f5969dde422e9d63e"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "merged_at": "2026-10-15T10:27:20Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/3",
+    "merge_commit": "210528e3b40c6fb03b212089d8df7c545e9e3f3f",
+    "maintainer_replay": "https://github.com/piiiico/openai-math-counterexamples/pull/3#issuecomment-6189971130"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/210528e3b40c6fb03b212089d8df7c545e9e3f3f/rows/361",
+    "source_head": "c8876731a594566fcb24876f5969dde422e9d63e",
+    "related_complete_group_formalization": "https://prove2.me/theorems/9c379b28-29cd-58fc-b249-d43ebd7967ea"
+  },
+  "verification": {
+    "primary_replay": "python check.py",
+    "independent_replay": "python spectral/review_check.py --method both --certificate spectral/certificate.json",
+    "test_command": "python -m unittest discover -s . -p test_*.py -v",
+    "tests_per_python_mode": 13,
+    "literal_groups_checked": 2490430,
+    "independent_bidegrees_checked": 352463,
+    "certificate_sha256": "d727e20a2df0bf24e0a1710ab9767502fa4dd5407af8d2b6a8a3ea83f09ed543",
+    "frozen_source_files_verified": 12,
+    "controls": [
+      "wrong cutoff",
+      "missing degree",
+      "double middle weight",
+      "altered parameters",
+      "one vector beyond a strict boundary"
+    ]
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25089825",
+    "concept_doi": "10.5281/zenodo.25089824",
+    "url": "https://zenodo.org/records/25089825",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T12:09:21.122798+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25089825",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 15,
+    "doi_verification": {
+      "checked_at": "2026-12-11T12:09:25.050990+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25089825",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T12:09:22.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family361-spectral-selection-v1.0.0.zip",
+      "bytes": 54584,
+      "sha256": "bb5aca16ab89a9439adcfaff015939847b6316e368a4168f543c8d9a3010b396",
+      "md5": "4210525e104b22d7a820cb6ce3d08c78",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2661,
+      "sha256": "d95a3adc8d2d77b806607e7c6a0da6ee9bdde4e062d1ff104fdc88ad60f985ec",
+      "md5": "7dff9d94f6e9c17931be7b96beb5126f",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 580,
+      "sha256": "b2ca4986cd92d4efe4a4816aaa554368f5b2f3469699d19225c5402f827d1ded",
+      "md5": "7ff7ba9a085573881ab5b212229087ac",
+      "public_download_verified": true
+    }
+  ],
+  "paper_notes_submission": {
+    "createdAt": "2026-12-11T12:10:51Z",
+    "headRefOid": "09aed441a79cb2e870a5aad6b8e9a1323ca579d7",
+    "isDraft": true,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/105"
+  }
+}

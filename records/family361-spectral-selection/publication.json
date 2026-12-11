@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25089825",
+  "concept_doi": "10.5281/zenodo.25089824",
+  "url": "https://zenodo.org/records/25089825",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T12:09:21.122798+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25089825",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 15,
+  "doi_verification": {
+    "checked_at": "2026-12-11T12:09:25.050990+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25089825",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T12:09:22.000Z"
+  },
+  "files": [
+    {
+      "filename": "family361-spectral-selection-v1.0.0.zip",
+      "bytes": 54584,
+      "sha256": "bb5aca16ab89a9439adcfaff015939847b6316e368a4168f543c8d9a3010b396",
+      "md5": "4210525e104b22d7a820cb6ce3d08c78",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2661,
+      "sha256": "d95a3adc8d2d77b806607e7c6a0da6ee9bdde4e062d1ff104fdc88ad60f985ec",
+      "md5": "7dff9d94f6e9c17931be7b96beb5126f",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 580,
+      "sha256": "b2ca4986cd92d4efe4a4816aaa554368f5b2f3469699d19225c5402f827d1ded",
+      "md5": "7ff7ba9a085573881ab5b212229087ac",
+      "public_download_verified": true
+    }
+  ]
+}

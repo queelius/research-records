@@ -671,6 +671,11 @@
       "id": "family049-integral-companion",
       "metadata": "records/family049-integral-companion/record.json",
       "readme": "records/family049-integral-companion/README.md"
+    },
+    {
+      "id": "family361-spectral-selection",
+      "metadata": "records/family361-spectral-selection/record.json",
+      "readme": "records/family361-spectral-selection/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"
