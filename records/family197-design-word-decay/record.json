@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "id": "family197-design-word-decay",
+  "title": "Explicit type table and word-decay certificate for Family 197",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "exact finite verification and written proof",
+  "keywords": [
+    "Singer difference set",
+    "finite projective plane",
+    "word-mass decay",
+    "torsion-free group algebra",
+    "Family 197",
+    "exact finite verification"
+  ],
+  "claim": "For the original order-128 instance, the explicit Singer-plane type table at m = 13 has 214,669 and 198,156 vertices in the two classes. Its exact type counts verify label balance and parity. The word-decay certificate gives the constant 71589573988/72026254783 and a least word length of 3653 for the stated decay comparison.",
+  "mathematical_scope": {
+    "formal_proof": false,
+    "plane_order": 128,
+    "assignment_parameter_m": 13,
+    "type_table_class_sizes": [
+      214669,
+      198156
+    ],
+    "alphabet_size": 16520,
+    "error_bound_rational": "8537349/16513",
+    "word_decay_constant": "71589573988/72026254783",
+    "least_word_length_for_stated_decay_comparison": 3653,
+    "checked_comparison": "4 * |T| * lambda^(h-1) ≤ lambda^(h/2)"
+  },
+  "limitations": [
+    "The packet verifies deterministic inputs of the order-128 construction. Random matchings, girth and the choice of the final group lie outside its scope."
+  ],
+  "ai_assistance": "Substantial Anthropic Claude assistance on the original exact checkers and writing. OpenAI Codex assisted with review and archival verification.",
+  "license": "MIT for the contribution. Included OpenAI manuscript material retains Apache-2.0.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Manuscript, underlying construction and turn weights",
+      "source_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Census and non-author replay, including a separate field-modulus mutation",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/56"
+    }
+  ],
+  "public_disclosure": {
+    "date": "2026-11-29T19:44:10Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/56",
+    "source_commit": "4ee4091ac62d7c7dbd3351203829524cc692ac3d"
+  },
+  "claim_request": {
+    "date": "2026-11-29T19:42:16Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/issues/55"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "merged_at": "2026-11-30T04:24:22Z",
+    "merge_commit": "edc066be1e457cdf3d0e1c0a3eef44f1afda90a1",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/56",
+    "maintainer_reviewed_at": "2026-11-29T20:24:15Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/edc066be1e457cdf3d0e1c0a3eef44f1afda90a1/rows/197/design",
+    "related_work": [
+      {
+        "author": "Alec Kriebel",
+        "url": "https://aleckriebel.com/research/sharp-dyadic-threshold-random-cone/",
+        "reported_scope": "The least dyadic order for decay using the unchanged seven-extra model turn weights."
+      }
+    ]
+  },
+  "verification": {
+    "command": "bash reproduce.sh",
+    "fresh_replay": "2026-12-11",
+    "python_version": "3.13.15",
+    "independent_implementations": 2,
+    "tests_per_python_mode": 22,
+    "negative_controls_per_implementation_per_python_mode": 5,
+    "source_files_verified": 29,
+    "summary_sha256": "1dbf3f357c734da667bd050da1534363d35c7af0bd9c2cf51629c90fa47e5318"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25092416",
+    "concept_doi": "10.5281/zenodo.25092415",
+    "url": "https://zenodo.org/records/25092416",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T13:43:06.447161+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25092416",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 34,
+    "doi_verification": {
+      "checked_at": "2026-12-11T13:43:10.467478+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25092416",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T13:43:07.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family197-design-word-decay-v1.0.0.zip",
+      "bytes": 79734,
+      "sha256": "61eba03189b61c085bbd2d2db4a08afa8cb305894f663286f25e7302d9021fad",
+      "md5": "0d3be1f6581939fc79040dde6ab78dfa",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2265,
+      "sha256": "e4f4f28c6f4fdf91643e35467ac9b2d0e06c41b41c1bb43dea1b61aa2333c5c4",
+      "md5": "926be4fce50a91bfb6683b0b27c00c06",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 469,
+      "sha256": "f0230e7d91612b1a6b54144308555e2875a9b0ea314bf4bdb74d29b755ee040e",
+      "md5": "d9859fa5b17ce6cc695ad1a502af8756",
+      "public_download_verified": true
+    }
+  ],
+  "paper_notes_submission": {
+    "createdAt": "2026-12-11T13:44:15Z",
+    "headRefOid": "760a6b99e7bc2abebb2bfb17519cefdc805d0c0c",
+    "isDraft": true,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/110"
+  }
+}

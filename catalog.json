@@ -701,6 +701,11 @@
       "id": "family076-balanced-fourier-recursion",
       "metadata": "records/family076-balanced-fourier-recursion/record.json",
       "readme": "records/family076-balanced-fourier-recursion/README.md"
+    },
+    {
+      "id": "family197-design-word-decay",
+      "metadata": "records/family197-design-word-decay/record.json",
+      "readme": "records/family197-design-word-decay/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"
