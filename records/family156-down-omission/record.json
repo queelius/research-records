@@ -236,7 +236,7 @@
       ]
     }
   ],
-  "last_updated_at": "2026-10-21T10:44:18.948228+00:00",
+  "last_updated_at": "2026-12-11T08:14:25Z",
   "subsequent_lrat_followup": {
     "date": "2026-10-21",
     "public_source_observed_at": "2026-10-21T10:43:07.808149+00:00",
@@ -288,5 +288,37 @@
     "contributor": "Alexander Richard Towell",
     "ai_assistance": "Substantial OpenAI Codex assistance; one scoped AI review",
     "coordination_outcome": "https://github.com/piiiico/openai-math-counterexamples/issues/9#issuecomment-6314019793"
+  },
+  "subsequent_adjacent_tetrahedra_followup": {
+    "public_disclosure_at": "2026-12-11T08:14:25Z",
+    "submission": "https://github.com/piiiico/openai-math-counterexamples/pull/98",
+    "status": "submitted",
+    "source": "https://github.com/queelius/openai-math-counterexamples/tree/c42da48b456cef8de83485302cf45ff0a9726e52/rows/156/finite_obstruction/lean_bridge/adjacent_refutation",
+    "commit": "c42da48b456cef8de83485302cf45ff0a9726e52",
+    "contribution": "A relabeling argument for the same five-field nonempty model and a shorter finite refutation of the normalized formula.",
+    "formalized_scope": "Relabeling of a nonempty model to two fixed adjacent tetrahedra and classification of degree-two five-vertex graph masks.",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "checks": {
+      "retained_clauses": 1126,
+      "rup_additions": 130,
+      "replays": [
+        "sequential hints",
+        "watched-literal propagation without hints"
+      ],
+      "normalization_patterns": 12,
+      "negative_control": "Damaged final hints rejected under optimized Python.",
+      "exact_regeneration": true,
+      "certificate_sha256": "aaf10fc000e4a64f89589d709c228fadb81b4e87456dc08573b750d3f1851443"
+    },
+    "remaining_lean_scope": "Connect the masks to the normalized source literals, bind the selected clauses, and check the concrete refutation in the kernel.",
+    "archived_in_version_1_1_0": false,
+    "contributor": "Alexander Richard Towell",
+    "ai_assistance": "Substantial OpenAI Codex assistance."
   }
 }

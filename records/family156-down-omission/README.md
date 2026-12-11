@@ -90,3 +90,16 @@ not included in DOI version 1.1.0, and has no new PR or DOI. The earlier archive
 and its citation remain unchanged. Reproduce with `bash reproduce.sh` in that
 packet after obtaining its pinned dependencies; see its README for scope and
 expected rejection controls.
+
+## December 11 follow-up with a shorter certificate
+
+A relabeling argument fixes two adjacent tetrahedra and then a five-cycle
+in the complement of the first tetrahedron. For the same five-field
+nonempty model, this reduces the certificate from 18,302 additions to 130.
+Sequential hints and a separate watched-literal propagation replay verify
+all 130 steps from 1,126 retained clauses. Lean checks the adjacent
+tetrahedra relabeling and the degree-two graph masks with standard axioms.
+The link from those masks to the source clauses and the concrete
+refutation still need a kernel proof. This follow-up is under upstream
+review and came after the archived version 1.1.0.
+[Submitted packet and reproduction commands](https://github.com/piiiico/openai-math-counterexamples/pull/98)
