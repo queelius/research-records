@@ -691,6 +691,16 @@
       "id": "family209-explicit-orbit",
       "metadata": "records/family209-explicit-orbit/record.json",
       "readme": "records/family209-explicit-orbit/README.md"
+    },
+    {
+      "id": "family050-gluing-bidegrees",
+      "metadata": "records/family050-gluing-bidegrees/record.json",
+      "readme": "records/family050-gluing-bidegrees/README.md"
+    },
+    {
+      "id": "family076-balanced-fourier-recursion",
+      "metadata": "records/family076-balanced-fourier-recursion/record.json",
+      "readme": "records/family076-balanced-fourier-recursion/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"

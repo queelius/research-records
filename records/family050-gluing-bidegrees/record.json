@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "id": "family050-gluing-bidegrees",
+  "title": "Exact gluing exponent and bidegree range for Family 050",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "exact finite verification and Lean proof",
+  "keywords": [
+    "quadric surface",
+    "Griffiths positivity",
+    "matrix order",
+    "vector bundles",
+    "bidegrees",
+    "exact finite verification",
+    "Family 050",
+    "Lean 4"
+  ],
+  "claim": "The three printed relative matrices have orders 6, 6 and 8, so their common exponents are exactly multiples of 24. For even degree n, the alternating bidegree recursion gives the full n + 1 displayed factors. For m ≥ 1 and even n ≥ 2, all their coordinates are nonnegative exactly when n − 1 ≥ 3m.",
+  "mathematical_scope": {
+    "formal_proof": true,
+    "formal_scope": "The printed relative matrix orders, common exponent, full twisted bidegree list, its total, and sharp range.",
+    "matrix_orders": [
+      6,
+      6,
+      8
+    ],
+    "least_positive_common_exponent": 24,
+    "checked_ledger_items": 43,
+    "manuscript_items_within_ledger": 39
+  },
+  "limitations": [
+    "The arithmetic theorem gives the nonnegativity range for these line factors. The geometric construction, exact sequences and very-ampleness implication lie outside the new Lean proof."
+  ],
+  "license": "MIT for the contribution and Lean source. Included OpenAI manuscript material retains Apache-2.0.",
+  "ai_assistance": "Substantial Anthropic Claude assistance with both implementations and writing. OpenAI Codex assisted with scoped review and the Lean proof.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Manuscript, matrices and bundle construction",
+      "source_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Maintainer replay and separate exact matrix check",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/77"
+    }
+  ],
+  "public_disclosure": {
+    "date": "2026-11-30T03:01:36Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/77",
+    "source_commit": "85e68499f2a38a37d109223df83072afefa532f5"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "merged_at": "2026-11-30T04:29:48Z",
+    "merge_commit": "94f51722e1f9806062f0a3ae90498b5307263368",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/77",
+    "maintainer_reviewed_at": "2026-11-30T04:28:45Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/94f51722e1f9806062f0a3ae90498b5307263368/rows/050/algebra",
+    "related_formalization": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/docs/050.md"
+  },
+  "verification": {
+    "original_audit": "JOBS=4 bash reproduce.sh",
+    "fresh_exact_replay": "2026-12-11",
+    "independent_implementations": 2,
+    "tests_per_python_mode": 23,
+    "negative_control_runs": 20,
+    "frozen_original_source_files_verified": 40,
+    "frozen_lean_source_files_verified": 11,
+    "summary_sha256": "4f395268c4716c0ed2200832a6a272f896e02c211ca60ed4201deb833a58aaff"
+  },
+  "lean": {
+    "source": "https://github.com/queelius/openai-math-counterexamples/tree/705d16973daae5c1f32a62059e9b4b23e38ecba8/rows/050/algebra/lean",
+    "source_commit": "705d16973daae5c1f32a62059e9b4b23e38ecba8",
+    "theorem": "Family050.exact_gluing_and_bidegrees",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "controls": [
+      "24 is a common exponent and 12 is not.",
+      "For m = 2 and n = 6 the second entry of the second factor is −1."
+    ],
+    "first_public_disclosure_date": "2026-12-11",
+    "platform": {
+      "accepted_at": "2026-12-11T13:19:42.669254+00:00",
+      "submitted_at": "2026-12-11T13:18:54.841448+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "50341469073a8c8ef31dcb9740e8aaf45879e1ddbf7e86bf46710d84859fce9e",
+      "status": "ACCEPTED",
+      "submission_id": "80019607-77dd-49ae-8f5e-dbeb3ef62617",
+      "target_url": "https://prove2.me/theorems/0722a782-0114-5050-828c-072c031da94a",
+      "theorem_id": "0722a782-0114-5050-828c-072c031da94a",
+      "verified_readback_at": "2026-12-11T13:19:45.727427+00:00"
+    }
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25091676",
+    "concept_doi": "10.5281/zenodo.25091675",
+    "url": "https://zenodo.org/records/25091676",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T13:20:29.290779+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25091676",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 60,
+    "doi_verification": {
+      "checked_at": "2026-12-11T13:20:33.342127+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25091676",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T13:20:30.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family050-gluing-bidegrees-v1.0.0.zip",
+      "bytes": 221586,
+      "sha256": "a805db4486a1eb3f6ca73934588b3d907ce52dedcc80780f169521e628d7dc9e",
+      "md5": "e868b89d42c2a166b0e8a48898bf477e",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2727,
+      "sha256": "e1581fb09185287a9655bf8caf30831277ffa393eefdcf639dc408a2580ead7c",
+      "md5": "3a2b8d01c8c6aac1ffe5fd0a38fd3c00",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 486,
+      "sha256": "9bb36c59a7699c138bf32a461d6ed3f53da01e09a9e7c0971f6fe6579a248faa",
+      "md5": "fc7f3af30d4ec1573fd374e9a3abb123",
+      "public_download_verified": true
+    }
+  ],
+  "paper_notes_submission": {
+    "createdAt": "2026-12-11T13:21:16Z",
+    "headRefOid": "e70e70cfb5d4642b612525e60f57d42868efec35",
+    "isDraft": true,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/108"
+  }
+}

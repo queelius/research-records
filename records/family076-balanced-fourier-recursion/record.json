@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "family076-balanced-fourier-recursion",
+  "title": "Exact Fourier support and energy through five balanced recursion stages",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "exact finite verification",
+  "keywords": [
+    "Littlewood polynomials",
+    "Fourier support",
+    "Parseval",
+    "cosine moments",
+    "Family 076"
+  ],
+  "claim": "Through depth five, two exact calculations of the balanced recursion's squared norms agree. Every frequency has last nonzero coordinate ±1 and the depth-five expansion contains 18,362 nonzero frequencies.",
+  "mathematical_scope": {
+    "formal_proof": false,
+    "max_depth": 5,
+    "nonzero_frequencies_by_depth": [
+      2,
+      8,
+      54,
+      700,
+      18362
+    ],
+    "finite_evidence": [
+      "integer Fourier convolution and Parseval",
+      "direct integration by exact cosine moments"
+    ]
+  },
+  "limitations": [
+    "This verifies the finite auxiliary construction at the stated depths. The all-length ultraflatness theorem and the rounding and completion arguments are outside the replay."
+  ],
+  "ai_assistance": "OpenAI Codex wrote both exact methods on Alexander Richard Towell’s behalf.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Initial construction and norm recursion",
+      "source_commit": "231fff3d84657fd4e36282e32c099d048bbe6b68"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Maintainer replay and a separately implemented floating-point quadrature and FFT comparison",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/96"
+    }
+  ],
+  "public_disclosure": {
+    "date": "2026-12-10T22:23:17Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/96",
+    "source_commit": "0adb035e45973ea5c6925f0b7d8dbcd2bbf90f98"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "merged_at": "2026-12-11T00:26:19Z",
+    "merge_commit": "343dfa8c974f48e7d3fb437375edf6467206f20d",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/96",
+    "maintainer_reviewed_at": "2026-12-11T00:25:16Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/343dfa8c974f48e7d3fb437375edf6467206f20d/rows/076",
+    "manuscript_commit": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+    "manuscript_file_hashes": {
+      "balanced.tex": "d6418b14130cfa49ea9582af4a326e956a212fe3dfddf12f143d2878caf156a1",
+      "introduction.tex": "3e9037b7f36d58c208cf41833027a004d8fb49b946a1148e7190e89fd4d06208",
+      "rounding.tex": "a499024a293a881263155542d2a169a3ba22763b33dc3af6e10fec7476fdd0e8",
+      "completion.tex": "93624aaab3bd11fc4d8c674e1a107366bc377add5b1416e42a9b4086935f63f4"
+    },
+    "code_license_status": "unspecified in the pinned source packet"
+  },
+  "verification": {
+    "fresh_replay": "2026-12-11",
+    "python_version": "3.13.15",
+    "tests_passed": 3,
+    "output_sha256": "ff6fba49cc1c86136fa6b5458d1a476983a4a3583dd090d32774e58fc2eb2d5a",
+    "negative_control": "The quarter-step mutation under optimized Python exits 1 at depth one.",
+    "reproduction": [
+      "python3 rows/076/check.py",
+      "python3 -m unittest discover -s rows/076",
+      "python3 -O rows/076/check.py --quarter-step"
+    ]
+  },
+  "related_destination": {
+    "platform": "Left to Solve",
+    "target": "https://lefttosolve.com/p/Green84.green_84.variants.littlewood",
+    "observed_date": "2026-12-11",
+    "public_status": "Proof accepted, statement being verified",
+    "scope": "The separate all-length Littlewood target."
+  },
+  "publication": {
+    "state": "public",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/tree/343dfa8c974f48e7d3fb437375edf6467206f20d/rows/076",
+    "publication_date": "2026-12-10"
+  }
+}
