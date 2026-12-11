@@ -358,7 +358,7 @@
     "ai_assistance": "Substantial OpenAI Codex assistance.",
     "kernel_followup": {
       "public_disclosure_at": "2026-12-11T08:48:53Z",
-      "status": "submitted",
+      "status": "accepted",
       "head_commit": "9f51c7bfa26fee3e8d1a4155d41ad533e449d1c6",
       "source": "https://github.com/queelius/openai-math-counterexamples/tree/9f51c7bfa26fee3e8d1a4155d41ad533e449d1c6/rows/156/finite_obstruction/lean_bridge/adjacent_refutation",
       "theorem": "Family156Certificate.no_five_field_ten_label_model",
@@ -377,10 +377,12 @@
         "missing conflict hint rejected",
         "empty families satisfy the five fields"
       ],
-      "accepted_upstream": false,
+      "accepted_upstream": true,
       "included_in_version_1_1_0": false,
       "archived_in_version_1_2_0": true,
-      "version_doi": "10.5281/zenodo.25083749"
+      "version_doi": "10.5281/zenodo.25083749",
+      "merge_commit": "6bf7c29e0c6c8cc561d1e7d3cb6b3bcc98e18c3a",
+      "merged_at": "2026-12-11T12:36:07Z"
     },
     "merged_at": "2026-12-11T12:36:07Z",
     "merge_commit": "6bf7c29e0c6c8cc561d1e7d3cb6b3bcc98e18c3a",

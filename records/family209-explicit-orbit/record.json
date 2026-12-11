@@ -30,14 +30,14 @@
     ],
     "exact_count_over_degree_four": 640,
     "exact_count_over_degree_eight": 391680,
-    "wei_point_order": 40,
     "weights": [
       1,
       4,
       9,
       16
     ],
-    "local_residue_modulus": 15625
+    "local_residue_modulus": 15625,
+    "weierstrass_point_order": 40
   },
   "limitations": [
     "The finite audit and written argument supply the field presentations, counts and comparison of curve models. The formal theorem takes the group annihilator as a hypothesis.",
