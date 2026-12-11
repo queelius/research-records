@@ -28,7 +28,7 @@
     },
     {
       "id": "phase-transition-and-narrator-drift",
-      "statement": "Compact-witness self-improvement exhibits a sharp 2B-to-4B capacity phase transition (2B stays below positive OOD transfer at 52.1% vs 62.7% Base) and Round-2 narrator-role drift where reusing solver-tuned M1 drops narration yield by 12.8 pts relative to frozen M0 (48.6% vs 61.4%; -19.2 pts on Tier 4).",
+      "statement": "Across five open-weight models in three architectural families (Meta-Llama-3.1-8B-Instruct, OpenMath2-Llama3.1-8B, Phi-4-mini-instruct, Qwen3.5-2B, Qwen3.5-4B), outcome-verified self-narration exhibits a sharp narrator-competence threshold: on all four models with Base OOD <= 62.7% and unaided forward yield <= 35.3%, unaided Forward beats both hint arms on OOD despite up to 4x fewer verified traces because sub-threshold narrators teleport to SymPy's hidden LaTeX answer (exact boxed match jumps from 2.2-6.4% on Forward to 33.0-53.9% on STaR), though compact RPSDG still beats STaR on OOD across all 5/5 models. In Round 2, reusing solver-tuned M1 drops narration yield by 12.8 pts relative to frozen M0 (48.6% vs 61.4%; -19.2 pts on Tier 4).",
       "status": "reproducible_benchmark"
     },
     {
@@ -40,8 +40,8 @@
   "sources": {
     "owning_project": "pareto/rev-proc-dgp",
     "owning_path": "paper/rpsdg_preprint.tex",
-    "source_git_commit": "8ba3a27a8559bf7a11495b3c4602ef44198a3b97",
-    "source_access": "Owning workspace is local/private. The Zenodo deposit provides the complete 9-page CC BY 4.0 preprint, LaTeX source, Apache-2.0 codebase, 16-test verification suite, aggregate JSON summaries, and public 150-task AbductCircuit dev split. Two public datasets are hosted on Hugging Face (queelius/rpsdg-calculus and queelius/abduct-circuit); the 450-task AbductCircuit evaluation split remains private to prevent contamination.",
+    "source_git_commit": "a1de080be5258136d264dcce6491bb4533c53afb",
+    "source_access": "Owning workspace is local/private. The Zenodo v1.1.0 deposit provides the complete 11-page CC BY 4.0 preprint, LaTeX source, Apache-2.0 codebase (including multi-EOS stop resolution), 17-test verification suite, aggregate JSON summaries and 5-model cross-family analysis, and public 150-task AbductCircuit dev split. Two public datasets are hosted on Hugging Face (queelius/rpsdg-calculus and queelius/abduct-circuit); the 450-task AbductCircuit evaluation split remains private to prevent contamination.",
     "related_datasets": [
       {
         "name": "queelius/rpsdg-calculus",
@@ -57,56 +57,56 @@
     "archived_files": [
       {
         "filename": "CITATION.cff",
-        "url": "https://zenodo.org/api/records/24990070/files/CITATION.cff/content",
-        "sha256": "28eb44a903f2fb29f33bdf5669f51f0c01361e704d04e23d5cb4357f0af55a3c",
-        "bytes": 1143
+        "url": "https://zenodo.org/api/records/25075718/files/CITATION.cff/content",
+        "sha256": "e2ef728ce279009480c5e012aaea33c9de4ee698276b6938fe4005caa6312c81",
+        "bytes": 1199
       },
       {
         "filename": "README.md",
-        "url": "https://zenodo.org/api/records/24990070/files/README.md/content",
-        "sha256": "4da12da74b7458a193e02c24b40ca449e2e1e2ca00c0e1100cf9c022d0e7efc7",
-        "bytes": 3095
+        "url": "https://zenodo.org/api/records/25075718/files/README.md/content",
+        "sha256": "0439cea75b5ff0d32e13629da9149361f2d250d5053fead80767a79effa82096",
+        "bytes": 4130
       },
       {
         "filename": "SHA256SUMS",
-        "url": "https://zenodo.org/api/records/24990070/files/SHA256SUMS/content",
-        "sha256": "fa86c170c4a2cc49f1cfe735d47d0b925356ed4b86cb7905b01993f57417e3f2",
+        "url": "https://zenodo.org/api/records/25075718/files/SHA256SUMS/content",
+        "sha256": "d5391ee5b14c75dba26690ed6a46e7d67b5b5527a40f4e49bf5f51c292f7c0e3",
         "bytes": 350
       },
       {
         "filename": "rpsdg-compact-witnesses-source.zip",
-        "url": "https://zenodo.org/api/records/24990070/files/rpsdg-compact-witnesses-source.zip/content",
-        "sha256": "b440f6092e841c45d6ab5e9c5329c762b575dcefa2a46237e6776ff5158b1318",
-        "bytes": 257406
+        "url": "https://zenodo.org/api/records/25075718/files/rpsdg-compact-witnesses-source.zip/content",
+        "sha256": "905e3050060607c8abc8347e0bb358e2998a0976e1c27896afca930b0ca213d7",
+        "bytes": 289492
       },
       {
         "filename": "rpsdg-compact-witnesses.pdf",
-        "url": "https://zenodo.org/api/records/24990070/files/rpsdg-compact-witnesses.pdf/content",
-        "sha256": "df89315d91052da2d46f4c18c439339d9b92b99eb3844c29cd200bc07e481657",
-        "bytes": 659235
+        "url": "https://zenodo.org/api/records/25075718/files/rpsdg-compact-witnesses.pdf/content",
+        "sha256": "c69e3b438c1c4f0e0ec8fc8d53f98205dc491f355699ebb3c2bba7ba8d74a507",
+        "bytes": 683735
       }
     ]
   },
   "verification": {
-    "source_rebuild": "Extracted LaTeX source compiled to 9 pages and matched staged PDF 100% by pdftotext.",
+    "source_rebuild": "Extracted LaTeX source compiled to 11 pages and matched staged PDF 100% by pdftotext.",
     "script": "python3 data/abduct_circuit_public/verify.py data/abduct_circuit_public/data/dev.jsonl && pytest -q tests",
-    "staged_replay": "passed (150/150 AbductCircuit strict certificates = 1.0; 16/16 unit & integration tests passed; exact PDF pdftotext match)",
+    "staged_replay": "passed (150/150 AbductCircuit strict certificates = 1.0; 17/17 unit & integration tests passed; exact PDF pdftotext match)",
     "public_downloads_sha256_verified": 5,
     "receipt": "publication.json"
   },
   "limitations": [
-    "All fine-tuning experiments evaluate the Qwen3.5 model family (0.8B, 2B, 4B); cross-family replication remains future work.",
+    "Study 2D spans five models across three families (Qwen3.5, Llama-3.1, Phi-4), establishing the competence-threshold boundary and the 5/5 OOD advantage of compact witnesses over STaR; however, all three non-Qwen checkpoints tested here sat at or below the outcome-verified competence threshold (<= 62.7% Base OOD), leaving above-threshold non-Qwen calculus and cross-family AbductCircuit replication as follow-up work.",
     "Compared against 1x and 3x forward rejection sampling and STaR rationalization rather than online GRPO/PPO.",
     "The 450-task AbductCircuit evaluation split remains private to prevent benchmark contamination; the 150-task dev split and standalone verifier are public.",
     "Empirical GPU benchmark study with programmatic verifiers; unrefereed working preprint not externally peer-reviewed."
   ],
   "publication": {
     "state": "public_preprint_downloads_verified",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "concept_doi": "10.5281/zenodo.24990069",
-    "version_doi": "10.5281/zenodo.24990070",
-    "publication_date": "2026-12-08",
-    "url": "https://zenodo.org/records/24990070"
+    "version_doi": "10.5281/zenodo.25075718",
+    "publication_date": "2026-12-10",
+    "url": "https://zenodo.org/records/25075718"
   },
   "public_disclosures": [
     {
@@ -134,6 +134,12 @@
       "observed_at": "2026-12-09T00:56:10+00:00",
       "url": "https://zenodo.org/records/24990070",
       "scope": "First public Zenodo archival release of the 9-page working preprint and self-contained verification archive (v1.0.0)."
+    },
+    {
+      "date": "2026-12-10",
+      "observed_at": "2026-12-11T01:31:05+00:00",
+      "url": "https://zenodo.org/records/25075718",
+      "scope": "Second public Zenodo archival release (v1.1.0, 11-page preprint) under the same concept DOI adding the 5-model, 3-family cross-family replication (Llama-3.1, OpenMath2, Phi-4-mini, Qwen3.5) and verbatim-boxed-copy answer-teleportation audit."
     }
   ],
   "review": {
@@ -154,6 +160,7 @@
     "Boolean circuit fault diagnosis",
     "counterfactual evaluation",
     "verifiable reasoning traces",
+    "answer teleportation",
     "small language models"
   ]
 }

@@ -1,52 +1,53 @@
 {
-  "observed_at": "2026-12-09T00:56:11.267577+00:00",
-  "record_id": 24990070,
+  "observed_at": "2026-12-11T01:31:05.831866+00:00",
+  "record_id": 25075718,
   "concept_recid": "24990069",
-  "version_doi": "10.5281/zenodo.24990070",
+  "version_doi": "10.5281/zenodo.25075718",
   "concept_doi": "10.5281/zenodo.24990069",
-  "record_url": "https://zenodo.org/records/24990070",
-  "version": "1.0.0",
-  "publication_date": "2026-12-08",
+  "record_url": "https://zenodo.org/records/25075718",
+  "version": "1.1.0",
+  "parent_record_id": 24990070,
+  "publication_date": "2026-12-10",
   "title": "Compact Reverse-Process Witnesses Enable Zero-Teacher Self-Improvement Across Symbolic Integration and Abductive Circuit Diagnosis",
-  "accepted_description": "<p>Many reasoning tasks exhibit sharp computational asymmetry: the forward generative process (F -&gt; f) is cheap and exact, whereas the inverse problem (f -&gt; F) requires difficult search. Reverse-Process Synthetic Data Generation (RPSDG) exploits this asymmetry to synthesize verifiable training traces for inverse reasoning.</p>\n<p>Across three controlled empirical studies on Qwen3.5 models (0.8B, 2B, 4B) spanning symbolic integration and abductive Boolean circuit fault diagnosis (AbductCircuit), this working preprint isolates the mechanism behind zero-teacher, zero-RL self-improvement: (1) mechanically reversed symbolic steps (Raw-Sym, 4.2-6.3% OOD) and direct answers (Direct, 8.5-12.7% OOD) degrade OOD generalization, while forward-register translation (RPSDG-NL) recovers 6.5x OOD accuracy; (2) compressing the symbolic differentiation tree into a ~100-token structural witness enables Qwen3.5-4B to bootstrap itself from 41.0% to 62.3% on locked scale-invariant calculus (+19.0 pts vs forward k=1, p = 1.33e-10; +17.3 pts vs 3x forward RFT at 3.73x fewer tokens/verified trace, p = 5.26e-9; +13.3 pts vs answer-only STaR rationalization, p = 7.24e-7) and from 78.2% to 85.9% on 142 hand-curated Real OOD integrals; (3) an exact 700-problem matched-support control (matched700_rpsdg vs matched700_star) preserves a +15.3-pt locked gain (63.7% vs 48.3%, p = 1.28e-8) and +7.0-pt OOD gain (87.3% vs 80.3%, p = 0.0525) in 18.3% fewer tokens; (4) scaling and Round-2 controls document a 2B-to-4B self-narration phase transition and a narrator-role drift effect (-12.8 pts yield when reusing solver-tuned M1 vs frozen M0); and (5) on AbductCircuit, where forward search hits a 0.0% exploration wall and single-cause simulation gets 0.25% valid-step traces, RPSDG elimination witnesses yield 39.3% zero-hallucination traces and triple unseen counterfactual triplet accuracy to 14.7% (p = 4.60e-4 vs STaR; p = 7.33e-5 vs true-fault simulation) with 8.0% masked-sensor ambiguity accuracy.</p>\n<p>Archive contents: 9-page PDF preprint, LaTeX source, Python verification/training package, 16-test verification suite, complete aggregate JSON summaries, and the public 150-task AbductCircuit development split with standalone stdlib verifier (the 450-task evaluation split remains private to prevent contamination). Licenses: CC BY 4.0 (manuscript/documentation) and Apache-2.0 (code/data).</p>\n<p>Review scope and AI-assistance disclosure: Unrefereed working preprint backed by programmatic verification and finite GPU computation on Qwen3.5 models. Substantial AI assistance (Google Antigravity / Gemini, Anthropic Claude Sonnet 5.5 for Study 1 narration, and OpenAI Codex for independent experimental-design critique) was used under the direction and audit of Alexander Richard Towell. AI review is not human peer review.</p>",
+  "accepted_description": "<p>Many reasoning tasks exhibit sharp computational asymmetry: the forward generative process (F -&gt; f) is cheap and exact, whereas the inverse problem (f -&gt; F) requires difficult search. Reverse-Process Synthetic Data Generation (RPSDG) exploits this asymmetry to synthesize verifiable training traces for inverse reasoning.</p>\n<p>Across three controlled empirical studies spanning five models across three architectural families (Qwen3.5-{0.8B, 2B, 4B}, Meta-Llama-3.1-8B-Instruct, OpenMath2-Llama3.1-8B, and Phi-4-mini-instruct) on symbolic integration and abductive Boolean circuit fault diagnosis (AbductCircuit), this v1.1.0 working preprint isolates both the mechanism and the boundary conditions of zero-teacher, zero-RL self-improvement: (1) mechanically reversed symbolic steps (Raw-Sym, 4.2-6.3% OOD) and direct answers (Direct, 8.5-12.7% OOD) degrade OOD generalization, while forward-register translation (RPSDG-NL) recovers 6.5x OOD accuracy; (2) compressing the symbolic differentiation tree into a ~100-token structural witness enables Qwen3.5-4B to bootstrap itself from 41.0% to 62.3% on locked scale-invariant calculus (+19.0 pts vs forward k=1, p = 1.33e-10; +17.3 pts vs 3x forward RFT at 3.73x fewer tokens/verified trace, p = 5.26e-9; +13.3 pts vs answer-only STaR rationalization, p = 7.24e-7) and from 78.2% to 85.9% on 142 hand-curated Real OOD integrals; (3) an exact 700-problem matched-support control (matched700_rpsdg vs matched700_star) preserves a +15.3-pt locked gain (63.7% vs 48.3%, p = 1.28e-8) and +7.0-pt OOD gain (87.3% vs 80.3%, p = 0.0525) in 18.3% fewer tokens; (4) a five-model, three-family replication and Round-2 control uncover two structural boundaries under outcome-only verification: a sharp narrator-competence threshold (across all four models with Base OOD &lt;= 62.7% and unaided forward yield &lt;= 35.3%, unaided forward traces outperform both hint-conditioned arms on OOD despite up to 4x fewer verified examples because sub-threshold narrators teleport to SymPy&#x27;s hidden LaTeX answer, with exact boxed matching jumping from 2.2-6.4% on Forward to 33.0-53.9% on STaR, even though compact RPSDG still beats STaR on OOD across all 5/5 models) and narrator-role drift (-12.8 pts yield when reusing solver-tuned M1 vs frozen M0); and (5) on AbductCircuit, where step-level verification structurally blocks answer teleportation even from a 0.0% base model, RPSDG elimination witnesses yield 39.3% zero-hallucination traces (vs 0.08-0.25% for outcome-only baselines) and triple unseen counterfactual triplet accuracy to 14.7% (p = 4.60e-4 vs STaR; p = 7.33e-5 vs true-fault simulation) with 8.0% masked-sensor ambiguity accuracy.</p>\n<p>Archive contents (v1.1.0): 11-page PDF preprint, LaTeX source, Python verification/training package (including multi-EOS stop resolution), 17-test verification suite, complete aggregate JSON summaries and 5-model cross-family analysis, and the public 150-task AbductCircuit development split with standalone stdlib verifier (the 450-task evaluation split remains private to prevent contamination). Licenses: CC BY 4.0 (manuscript/documentation) and Apache-2.0 (code/data).</p>\n<p>Review scope and AI-assistance disclosure: Unrefereed working preprint backed by programmatic verification and finite GPU computation across Qwen3.5, Llama-3.1, and Phi-4 models. Substantial AI assistance (Google Antigravity / Gemini, Anthropic Claude Sonnet 5.5 for Study 1 narration, and OpenAI Codex for independent experimental-design critique) was used under the direction and audit of Alexander Richard Towell. AI review is not human peer review.</p>",
   "staged_replay": {
-    "zip_file_count": 127,
+    "zip_file_count": 162,
     "abduct_verify_dev_150": 1.0,
     "pdf_rebuild_pdftotext_exact_match": true,
-    "pytest_result": "................                                                         [100%]"
+    "pytest_result": ".................                                                        [100%]"
   },
   "archived_files": [
     {
       "filename": "CITATION.cff",
-      "url": "https://zenodo.org/api/records/24990070/files/CITATION.cff/content",
-      "sha256": "28eb44a903f2fb29f33bdf5669f51f0c01361e704d04e23d5cb4357f0af55a3c",
-      "bytes": 1143
+      "url": "https://zenodo.org/api/records/25075718/files/CITATION.cff/content",
+      "sha256": "e2ef728ce279009480c5e012aaea33c9de4ee698276b6938fe4005caa6312c81",
+      "bytes": 1199
     },
     {
       "filename": "README.md",
-      "url": "https://zenodo.org/api/records/24990070/files/README.md/content",
-      "sha256": "4da12da74b7458a193e02c24b40ca449e2e1e2ca00c0e1100cf9c022d0e7efc7",
-      "bytes": 3095
+      "url": "https://zenodo.org/api/records/25075718/files/README.md/content",
+      "sha256": "0439cea75b5ff0d32e13629da9149361f2d250d5053fead80767a79effa82096",
+      "bytes": 4130
     },
     {
       "filename": "SHA256SUMS",
-      "url": "https://zenodo.org/api/records/24990070/files/SHA256SUMS/content",
-      "sha256": "fa86c170c4a2cc49f1cfe735d47d0b925356ed4b86cb7905b01993f57417e3f2",
+      "url": "https://zenodo.org/api/records/25075718/files/SHA256SUMS/content",
+      "sha256": "d5391ee5b14c75dba26690ed6a46e7d67b5b5527a40f4e49bf5f51c292f7c0e3",
       "bytes": 350
     },
     {
       "filename": "rpsdg-compact-witnesses-source.zip",
-      "url": "https://zenodo.org/api/records/24990070/files/rpsdg-compact-witnesses-source.zip/content",
-      "sha256": "b440f6092e841c45d6ab5e9c5329c762b575dcefa2a46237e6776ff5158b1318",
-      "bytes": 257406
+      "url": "https://zenodo.org/api/records/25075718/files/rpsdg-compact-witnesses-source.zip/content",
+      "sha256": "905e3050060607c8abc8347e0bb358e2998a0976e1c27896afca930b0ca213d7",
+      "bytes": 289492
     },
     {
       "filename": "rpsdg-compact-witnesses.pdf",
-      "url": "https://zenodo.org/api/records/24990070/files/rpsdg-compact-witnesses.pdf/content",
-      "sha256": "df89315d91052da2d46f4c18c439339d9b92b99eb3844c29cd200bc07e481657",
-      "bytes": 659235
+      "url": "https://zenodo.org/api/records/25075718/files/rpsdg-compact-witnesses.pdf/content",
+      "sha256": "c69e3b438c1c4f0e0ec8fc8d53f98205dc491f355699ebb3c2bba7ba8d74a507",
+      "bytes": 683735
     }
   ],
-  "source_git_commit": "8ba3a2736d3225db78070722f3ab5bd0c84c7cce",
+  "source_git_commit": "a1de080be5258136d264dcce6491bb4533c53afb",
   "zenodo_duplicate_search": "Paginated across 8 pages (179 depositions); 0 existing RPSDG/AbductCircuit records found."
 }
