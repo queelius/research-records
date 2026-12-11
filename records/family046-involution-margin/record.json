@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "id": "family046-involution-margin",
+  "title": "Exact Frattini involution and Golod-Shafarevich margin for Family 046",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "Exact finite verification and kernel-checked algebra and arithmetic",
+  "keywords": [
+    "Frattini quotient",
+    "Golod-Shafarevich",
+    "involution",
+    "exact finite verification",
+    "holomorphic convexity",
+    "Lean 4",
+    "Family 046"
+  ],
+  "claim": "The explicit Frattini model satisfies the involution, translation and weight-one identities for all twelve admissible shifts. Its split differential has equal kernel and image, and the relator bases have checked inverses. At t = 49/200 the exact margin is −526513251003/64000000000000. The geometric-series majorant is below 1/100 exactly for cutoffs J ≥ 579. Five threshold roots lie in the stated rational cells.",
+  "mathematical_scope": {
+    "formal_proof": true,
+    "odd_shift_classes": 12,
+    "allowed_coordinate_choices_per_class": 2,
+    "basis_inverse_certificates": 48,
+    "paper_t": "49/200",
+    "paper_margin": "-526513251003/64000000000000",
+    "least_cutoff_for_majorant": 579,
+    "threshold_cell_denominator": 1000000000000
+  },
+  "limitations": [
+    "The Magnus valuations, abstract infinitude criterion and geometric construction belong to the manuscript.",
+    "Cutoff 579 applies to the stated arithmetic majorant. The geometric argument may require a larger cutoff."
+  ],
+  "ai_assistance": "Substantial Anthropic Claude assistance on the original implementations and prose. OpenAI Codex assisted with review, the Lean formalization and archival verification.",
+  "license": "MIT for the contribution. Included OpenAI manuscript material retains Apache-2.0.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Source manuscript and construction",
+      "source_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Census, replay of the exact packet and separate numerical cross-check",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/60#pullrequestreview-6105156602"
+    }
+  ],
+  "public_disclosure": {
+    "date": "2026-11-29T20:33:09Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/60",
+    "source_commit": "82808258be300a9544e1928c5112915f7e2d94e4"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "merged_at": "2026-11-29T22:35:39Z",
+    "merge_commit": "d16a8c72a3b3b2f46beb2237ab683187358b3853",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/60",
+    "maintainer_reviewed_at": "2026-11-29T22:34:38Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/d16a8c72a3b3b2f46beb2237ab683187358b3853/rows/046/involution_margin",
+    "lean_source": "https://github.com/queelius/openai-math-counterexamples/tree/8e77c3dc7974e6d47658badabc5a91967d3aed50/rows/046/involution_margin/lean",
+    "lean_commit": "8e77c3dc7974e6d47658badabc5a91967d3aed50"
+  },
+  "verification": {
+    "command": "bash reproduce.sh",
+    "fresh_replay": "2026-12-11",
+    "python_version": "3.13.15",
+    "independent_implementations": 2,
+    "tests_per_python_mode": {
+      "primary": 22,
+      "independent": 21
+    },
+    "negative_controls_per_implementation_per_python_mode": 6,
+    "source_files_verified": 35,
+    "summary_sha256": "226d8bc94755ec72b199652f30dc9d6fc3d49faa5ce858f0961b0b52e43b9013",
+    "lean": {
+      "reproduce": "bash lean/reproduce.sh",
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "theorem": "Family046.exact_margin_and_frattini",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "rejection_controls": [
+        "Cutoff 578",
+        "Zero inverse certificate"
+      ],
+      "standalone_audit": {
+        "compiler_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+        "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "checks": {
+          "audit": {
+            "exit_code": 0,
+            "seconds": 44.42819215962663
+          },
+          "candidate": {
+            "exit_code": 0,
+            "seconds": 44.19564008899033
+          },
+          "version": {
+            "exit_code": 0,
+            "seconds": 0.06133141554892063
+          }
+        },
+        "proof_sha256": "4d2c8054a14aaaa4dd982167347574c9bcdb6319df2a3946d365b43579d61988",
+        "audit_sha256": "6e93026ab4a18ec3421577ad665c602628ef660d963ed1ff16e09cb6d60ead18",
+        "audit_log_sha256": "d0ad010cc788623c7764da80c9db827bf8d24e55a2c297101518097e55421c46",
+        "target_sha256": "1d31be18fb1248f9d3dffa459df3e3e9c417f40d8fa5ffbdd058acddc60e4552"
+      }
+    }
+  },
+  "platform": {
+    "prove2me": {
+      "id": "e61f4fee-7e7a-44fd-be97-3656ee3f604a",
+      "theorem_id": "000d7a0b-d4ad-576b-9048-5dd754f01eb2",
+      "status": "WA",
+      "error_message": "Your proof does not match the target type:\nexpected token\nUnknown identifier `family046_exact_margin_and_frattini`\n\nNote: It is not possible to treat `family046_exact_margin_and_frattini` as an implicitly bound variable here because the `autoImplicit` option is set to `Bool.false`.\nUnknown constant `_check`",
+      "created_at": "2026-12-11T14:04:22.857646+00:00",
+      "updated_at": "2026-12-11T14:05:42.057353+00:00",
+      "target_url": "https://prove2.me/theorems/000d7a0b-d4ad-576b-9048-5dd754f01eb2",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "4d2c8054a14aaaa4dd982167347574c9bcdb6319df2a3946d365b43579d61988",
+      "feedback_url": "https://github.com/prove2me/prove2me_feedback/issues/3"
+    }
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25092164",
+    "concept_doi": "10.5281/zenodo.25092163",
+    "url": "https://zenodo.org/records/25092164",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T14:07:42.286481+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25092164",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 63,
+    "doi_verification": {
+      "checked_at": "2026-12-11T14:07:46.013870+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25092164",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T14:07:43.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family046-involution-margin-v1.0.0.zip",
+      "bytes": 158320,
+      "sha256": "f9ad78cde294cd545414df270dd2d2c311ca52cd5db66560d377950ee14ea251",
+      "md5": "78547b0470459910b5326204035d3310",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 3114,
+      "sha256": "dfe1a5e73592465fde98438e7069348bd4a0a6f3a5a55276db4a2adccfb02e54",
+      "md5": "a9d4606090fe25b982b5cb36f0d713be",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 500,
+      "sha256": "4e828abb7ebd9bf578ef7271b860914a21d82899e555062d57c7498ed35d1138",
+      "md5": "20cb38d81c28470f3600c23462ec7b8d",
+      "public_download_verified": true
+    }
+  ],
+  "paper_notes": {
+    "draft": true,
+    "head": "d4e6f7ad1ca15752b5e6807a5f21d4e1c519f368",
+    "number": 111,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/111"
+  }
+}

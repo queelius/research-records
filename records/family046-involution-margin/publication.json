@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25092164",
+  "concept_doi": "10.5281/zenodo.25092163",
+  "url": "https://zenodo.org/records/25092164",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T14:07:42.286481+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25092164",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 63,
+  "doi_verification": {
+    "checked_at": "2026-12-11T14:07:46.013870+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25092164",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T14:07:43.000Z"
+  },
+  "files": [
+    {
+      "filename": "family046-involution-margin-v1.0.0.zip",
+      "bytes": 158320,
+      "sha256": "f9ad78cde294cd545414df270dd2d2c311ca52cd5db66560d377950ee14ea251",
+      "md5": "78547b0470459910b5326204035d3310",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 3114,
+      "sha256": "dfe1a5e73592465fde98438e7069348bd4a0a6f3a5a55276db4a2adccfb02e54",
+      "md5": "a9d4606090fe25b982b5cb36f0d713be",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 500,
+      "sha256": "4e828abb7ebd9bf578ef7271b860914a21d82899e555062d57c7498ed35d1138",
+      "md5": "20cb38d81c28470f3600c23462ec7b8d",
+      "public_download_verified": true
+    }
+  ]
+}
