@@ -142,5 +142,20 @@
     "isDraft": true,
     "state": "OPEN",
     "url": "https://github.com/mathcommunity/oai-math-revised/pull/105"
+  },
+  "lean_followup": {
+    "source": "https://github.com/queelius/openai-math-counterexamples/tree/99036bca36891f030a5dc9707f320e0488900eee/rows/361/spectral/lean",
+    "source_commit": "99036bca36891f030a5dc9707f320e0488900eee",
+    "theorem": "Family361.family361_partial_group_spectral_selection",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "checked_on_pinned_toolchain": true,
+    "scope": "All 249 rows, cutoff and low-degree mean, exact selected sum and surplus, weighted mean bridge and positive controls.",
+    "first_public_formalization_date": "2026-12-11"
   }
 }

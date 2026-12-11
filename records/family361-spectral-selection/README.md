@@ -15,3 +15,10 @@ packet. OpenAI’s related Lean proof uses complete charge groups. The
 metric, curvature, transmission and growth arguments are outside this
 certificate.
 [Maintainer replay](https://github.com/piiiico/openai-math-counterexamples/pull/3#issuecomment-6189971130) · [Draft manuscript reference](https://github.com/mathcommunity/oai-math-revised/pull/105)
+
+## Lean follow-up
+
+The separately published Lean files check the exact partial-group selection,
+the low-degree bound and the surplus. The attached DOI describes the original
+exact arithmetic packet. The Lean proof comes from the pinned follow-up source.
+[Pinned Lean source](https://github.com/queelius/openai-math-counterexamples/tree/99036bca36891f030a5dc9707f320e0488900eee/rows/361/spectral/lean)
