@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite this dataset using the version DOI.
+title: A 392-word binary constant-weight code for A(28,10,12)
+authors:
+- family-names: Towell
+  given-names: Alexander Richard
+  orcid: https://orcid.org/0000-0001-6443-9897
+  affiliation: Southern Illinois University Edwardsville
+version: 1.0.0
+doi: 10.5281/zenodo.25106892
+url: https://doi.org/10.5281/zenodo.25106892
+date-released: '2026-12-11'
+license:
+- CC-BY-4.0
+- Apache-2.0
+keywords:
+- coding theory
+- constant-weight codes
+- binary codes
+- Hamming distance
+- prescribed automorphisms
+- orbit codes
+- A(28,10,12)
+- lower bounds

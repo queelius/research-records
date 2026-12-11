@@ -1,30 +1,79 @@
 {
-  "verified_date": "2026-12-08",
-  "source_commit": "007e5c5a8ff8afa0f93bd51eb50e86af6c5c1d94",
-  "commands": [
-    "python3 -O verify.py --self-test",
-    "python3 -O verify.py submissions/queelius_2026_rabung_improvements.json",
-    "python3 scripts/validate.py --lean --verifiers",
-    "pytest -v -rs"
-  ],
-  "results": {
-    "extracted_zip_self_test": "OK: self-test passed (19 baseline + 9 improved certificates verified across 436,488 translates, 4 rejection controls rejected).",
-    "improved_certificates_verified": 9,
-    "baseline_certificates_verified": 19,
-    "new_certificate_translates_checked": 207627,
-    "total_translates_checked": 436488,
-    "rejection_controls_passed_under_python_O": [
-      "composite modulus p=15 rejected",
-      "non-primitive root g=3 mod 13 rejected",
-      "all-even weight set S rejected",
-      "Condition (R) failure S={0,1,2,3} mod 13 rejected"
-    ],
-    "computational_frontier_ci": "passed (48 pytest tests, 0 skipped)"
+  "date": "2026-12-11",
+  "environment": "CPython 3.13.15",
+  "level": "Exhaustive finite checks and separate replay",
+  "source_commit": "f4528c35a6f610bab9a7540fbcee1e6255e7f8ab",
+  "checker_sha256": "6daa2e08bd1db3d52f94b21ee91cd02d35d755b71940ccc6e65dd212472a2abd",
+  "source_validation": {
+    "python3 scripts/validate.py --verifiers": "48 benchmarks passed validation",
+    "python3 scripts/build_site.py --no-readme --site-dir <temporary-directory>": "48 pages built",
+    "pytest -q -p no:cacheprovider": "188 passed"
   },
-  "search_provenance": {
-    "clab_job_id": "j-b304eecb",
-    "threads": 60,
-    "duration_seconds": 290,
-    "independent_checker": "pure Python 3.12 stdlib (verify.py), completely separate from C++20 search engine"
+  "offline_command": "python3 -I -O replay.py",
+  "results": {
+    "certificates": 18,
+    "rejected_controls": 7,
+    "table_and_successive_certificates": {
+      "(10, 2)": [
+        15662,
+        19584,
+        29312
+      ],
+      "(11, 2)": [
+        32174,
+        40232,
+        63612
+      ],
+      "(5, 6)": [
+        34034,
+        44972
+      ],
+      "(6, 3)": [
+        6200,
+        6692
+      ],
+      "(6, 4)": [
+        31470,
+        31478,
+        36278
+      ],
+      "(7, 2)": [
+        1362,
+        1368
+      ],
+      "(7, 3)": [
+        19844,
+        22370,
+        31334
+      ],
+      "(8, 2)": [
+        3360,
+        3362
+      ],
+      "(8, 3)": [
+        62402,
+        73328,
+        118298,
+        138494,
+        144074
+      ],
+      "(9, 2)": [
+        7284,
+        9222,
+        11822
+      ]
+    },
+    "translates": 825814
+  },
+  "public_zip_sha256": "53a5e1e7b939b62c3399427d5fae66560886d4255c32fa445d099c3eccac5edb",
+  "independent_replay": "The stand-alone checker reproduced the expected summary after public download and clean extraction. The pinned BeatArXiv verifier also accepted the public JSON.",
+  "controls": "The replay command requires all deliberately invalid controls to fail.",
+  "scope": "The comparisons are with the cited table. In particular, the (6,4) construction gives 36,278. The earlier IRSI colouring for W(4,6) already implies HJ(6,4) ≥ 51,122 by the sum-of-letters argument, so this row carries no claim to a new unrestricted Hales-Jewett record. These are finite computational checks. No claim of optimality, exhaustive literature coverage, global priority, Lean formalization or human peer review is made.",
+  "earlier_bound_comparison": {
+    "source": "https://irsi.ai/tables.html",
+    "transcription": "https://github.com/daniel-munro/leaps-in-bounds/blob/c933f2a8d8eeacc8bd5b7a03ffaa865ef402f826/certificates/van-der-waerden/van-der-waerden-4-6-lower-255607.yml",
+    "method": "Intersect colour bitsets shifted by multiples of d for every positive progression step d up to 51,121. No monochromatic 6-term progression occurs. Apply equation (1) to the length 255,606 colouring.",
+    "uncompressed_colouring_sha256": "94c18984c0dabb5753fd4433b7c74cf09c1175fc43ec284a99b21c5fc5b6e053",
+    "derived_unrestricted_lower_bound": 51122
   }
 }

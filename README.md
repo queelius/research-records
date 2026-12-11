@@ -46,6 +46,18 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
+- [Hales-Jewett colourings](records/hales-jewett-rabung-lower-bounds/README.md)
+  now give HJ(8,3) ≥ 144,074. [Version 2](https://doi.org/10.5281/zenodo.25106890)
+  includes 18 certificates and identifies a stronger prior consequence for (6,4).
+
+- [A 392-word constant-weight code](records/constant-weight-code-28-10-12/README.md)
+  improves the 390-word construction for A(28,10,12). The
+  [archive](https://doi.org/10.5281/zenodo.25106892) reconstructs the code from six orbits.
+
+- [A 133-bit cyclic covering sequence](records/binary-cyclic-covering-sequence-10-1/README.md)
+  covers all ten-bit targets within distance one. The
+  [archive](https://doi.org/10.5281/zenodo.25106894) checks every window and every single deletion.
+
 - [Linear Sources for Prefix Decoders: Leaf Laws and Grouped Outputs](records/canonical-prefix/README.md):  [Version 1.0.0](https://doi.org/10.5281/zenodo.24885434).
 - [Hybrid open access after the NIH ended its publication embargo](records/nih-open-access-hybrid-licensing/README.md): In 75 held-out subscription journals, the hybrid access gap for US-affiliated NIH-tagged articles widened by 13.92 percentage points in July–December 2025 relative to the 2023–2024 baseline. The corresponding adjusted... [Version 1.1.0](https://doi.org/10.5281/zenodo.24890134).
 - [BAYESTAR and Bilby Sky Areas with and without Virgo in Observing Run O4](records/bayestar-virgo-o4-sky-inflation/README.md): Across 236 public, non-retracted compact binary merger candidates with paired BAYESTAR and Bilby sky maps in LVK Observing Run O4 (O4a, O4b, and prespecified holdout O4c), BAYESTAR closely matches Bilby when only LIGO... [Version 1.2.0](https://doi.org/10.5281/zenodo.24882997).

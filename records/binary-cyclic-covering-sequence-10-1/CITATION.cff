@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite this dataset using the version DOI.
+title: A 133-bit cyclic binary covering sequence for span 10 and radius one
+authors:
+- family-names: Towell
+  given-names: Alexander Richard
+  orcid: https://orcid.org/0000-0001-6443-9897
+  affiliation: Southern Illinois University Edwardsville
+version: 1.0.0
+doi: 10.5281/zenodo.25106894
+url: https://doi.org/10.5281/zenodo.25106894
+date-released: '2026-12-11'
+license:
+- CC-BY-4.0
+- Apache-2.0
+keywords:
+- covering sequences
+- de Bruijn covering codes
+- combinatorial designs
+- cyclic sequences
+- Hamming distance
+- covering radius
+- binary words
+- upper bounds

@@ -1,46 +1,137 @@
 {
   "schema_version": 1,
   "id": "hales-jewett-rabung-lower-bounds",
-  "title": "Nine Verified Lower-Bound Improvements for Hales-Jewett Numbers via Generalized Rabung Colourings",
+  "title": "Generalized Rabung colourings for Hales-Jewett numbers, including HJ(8,3) ≥ 144,074",
+  "category": "Combinatorics and coding theory",
+  "contribution_type": "Explicit construction and finite certificate",
   "keywords": [
     "Hales-Jewett numbers",
     "Ramsey theory",
-    "Rabung colourings",
-    "power-residue colourings",
+    "generalized Rabung colourings",
+    "power residues",
+    "combinatorial lines",
+    "one-weight colourings",
     "lower bounds",
-    "verified certificates"
+    "finite certificates",
+    "BeatArXiv",
+    "MSC2020 05D10"
   ],
   "author": {
     "name": "Alexander Richard Towell",
-    "orcid": "0000-0001-6443-9897"
+    "orcid": "0000-0001-6443-9897",
+    "affiliation": "Southern Illinois University Edwardsville"
   },
   "contribution": {
-    "claim": "Nine explicit generalized Rabung certificates (t, r, p, g, S) strictly improving nine rows of Table 1 in Mouhib (arXiv:2611.22205v1, 17 Nov 2026): HJ(6,3)>=6692 (+492), HJ(6,4)>=31478 (+8), HJ(7,2)>=1368 (+6), HJ(7,3)>=22370 (+2526), HJ(8,2)>=3362 (+2), HJ(8,3)>=73328 (+10926), HJ(9,2)>=9222 (+1938), HJ(10,2)>=19584 (+3922), and HJ(11,2)>=40232 (+8058), with corresponding one-weight bracket ceilings kappa_ow(t, r) >= p - 1.",
-    "scope": "Independently verified finite certificates over F_p (436,488 translates checked across 19 baseline + 9 improved rows, plus 4 negative rejection controls active under python3 -O). Implication to HJ(t, r) >= p + 1 and kappa_ow(t, r) >= p - 1 follows from Theorem 2 and Proposition 3 of Mouhib (arXiv:2611.22205v1).",
-    "certificates_sha256": "9fa3c1ca890d22b1964616eae254878c27c53491879ef0511075fddf0a33670e"
+    "claim": "An explicit three-colouring of the words of length 144,073 on eight letters avoids every monochromatic combinatorial line. It proves HJ(8,3) ≥ 144,074, compared with 62,402 in Table 1 of Younes Mouhib (arXiv:2611.22205v1) and 73,328 in the first archive version. The same certificate gives a one-weight bracket ceiling of at least 144,072.",
+    "scope": "Version 2 adds nine certificates on seven parameter pairs to the original nine certificates. A subgroup search produced seven of the additions. Two later searches used four pairs of opposite residues for (8,3). Across both versions the archive contains 18 certificates for ten distinct pairs.",
+    "verification": "A separate power-residue check tests 825,814 translates. The deduction uses Theorem 2 and Proposition 3 of Mouhib. The checker also rejects seven invalid controls."
   },
   "source": {
-    "owning_project": "computational-frontier",
-    "development_repository": "https://github.com/queelius/computational-frontier",
-    "development_access": "public",
-    "commit": "007e5c5a8ff8afa0f93bd51eb50e86af6c5c1d94",
-    "canonical_public_source": "https://github.com/queelius/computational-frontier/tree/007e5c5a8ff8afa0f93bd51eb50e86af6c5c1d94/problems/hales-jewett-rabung",
-    "archive_bundle": "https://zenodo.org/records/24981035/files/hales-jewett-rabung-v1.zip"
+    "owning_project": "BeatArXiv",
+    "development_repository": "https://github.com/beatarxiv/beatarxiv",
+    "commit": "f4528c35a6f610bab9a7540fbcee1e6255e7f8ab",
+    "canonical_public_source": "https://github.com/beatarxiv/beatarxiv/tree/f4528c35a6f610bab9a7540fbcee1e6255e7f8ab/papers/hales-jewett-t8-r3",
+    "archive_bundle": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.zip",
+    "disclosures_and_merges": [
+      {
+        "number": 14,
+        "created_at": "2026-12-10T06:15:07Z",
+        "merged_at": "2026-12-10T06:52:57Z",
+        "pr": "https://github.com/beatarxiv/beatarxiv/pull/14",
+        "commit": "94544e61076feeec0bd95c6509292024ba8257c3",
+        "commit_url": "https://github.com/beatarxiv/beatarxiv/commit/94544e61076feeec0bd95c6509292024ba8257c3"
+      },
+      {
+        "number": 62,
+        "created_at": "2026-12-10T12:21:48Z",
+        "merged_at": "2026-12-10T12:22:56Z",
+        "pr": "https://github.com/beatarxiv/beatarxiv/pull/62",
+        "commit": "eff8557e4f9df9e787b00339fa804eb47e55a133",
+        "commit_url": "https://github.com/beatarxiv/beatarxiv/commit/eff8557e4f9df9e787b00339fa804eb47e55a133"
+      },
+      {
+        "number": 81,
+        "created_at": "2026-12-10T17:43:01Z",
+        "merged_at": "2026-12-10T17:44:43Z",
+        "pr": "https://github.com/beatarxiv/beatarxiv/pull/81",
+        "commit": "0c4e1ec40708fa4f4f1142a80cf41bed00365548",
+        "commit_url": "https://github.com/beatarxiv/beatarxiv/commit/0c4e1ec40708fa4f4f1142a80cf41bed00365548"
+      }
+    ],
+    "witness_files": [
+      {
+        "filename": "data/queelius_2026_hj_8_3_138494.json",
+        "url": "https://github.com/beatarxiv/beatarxiv/blob/f4528c35a6f610bab9a7540fbcee1e6255e7f8ab/papers/hales-jewett-t8-r3/submissions/queelius_2026_hj_8_3_138494.json",
+        "sha256": "950b4ece22b3af1aff0e10d909f86981c291b6a794a96b5bf551af383191bdc9"
+      },
+      {
+        "filename": "data/queelius_2026_hj_8_3_144074.json",
+        "url": "https://github.com/beatarxiv/beatarxiv/blob/f4528c35a6f610bab9a7540fbcee1e6255e7f8ab/papers/hales-jewett-t8-r3/submissions/queelius_2026_hj_8_3_144074.json",
+        "sha256": "b492efe131def244ebabcfccdc46188ca52e9145bd721bc8c3f2de43cfdf3a9b"
+      },
+      {
+        "filename": "data/queelius_2026_rabung_improvements.json",
+        "url": "https://github.com/beatarxiv/beatarxiv/blob/f4528c35a6f610bab9a7540fbcee1e6255e7f8ab/papers/hales-jewett-t8-r3/submissions/queelius_2026_rabung_improvements.json",
+        "sha256": "9fa3c1ca890d22b1964616eae254878c27c53491879ef0511075fddf0a33670e"
+      },
+      {
+        "filename": "data/queelius_2026_rabung_sym_improvements.json",
+        "url": "https://github.com/beatarxiv/beatarxiv/blob/f4528c35a6f610bab9a7540fbcee1e6255e7f8ab/papers/hales-jewett-t8-r3/submissions/queelius_2026_rabung_sym_improvements.json",
+        "sha256": "14bcf8b35b041dddfc148703f56c15cd367fb2ca64dcb9eb276fc3713072eb1a"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "url": "https://arxiv.org/pdf/2611.22205v1",
+        "sha256": "bdd7b9a6b19b8759fc62e5caea58042f7cc6243a9023f97125a6056eb68b11f3",
+        "checked": "2026-12-11"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/daniel-munro/leaps-in-bounds/c933f2a8d8eeacc8bd5b7a03ffaa865ef402f826/certificates/van-der-waerden/van-der-waerden-4-6-lower-255607.txt.xz",
+        "sha256": "4d11002cb285fff57aa52a0cef4e5b96795d4c6aeb7e80fdbb2b58c0e121723d",
+        "checked": "2026-12-11"
+      }
+    ]
   },
   "evidence": {
-    "improved_rows_count": 9,
-    "baseline_rows_verified": 19,
-    "total_translates_checked": 436488,
-    "new_certificate_translates_checked": 207627,
-    "negative_controls_verified": 4,
-    "python_O_checked": true,
-    "verification_receipt": "verification.json"
+    "note": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.pdf",
+    "data": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.json",
+    "replay": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.zip"
+  },
+  "verification": {
+    "date": "2026-12-11",
+    "level": "Exhaustive finite checks and separate replay",
+    "formal_kernel_proof": false,
+    "human_peer_review": false,
+    "details": "verification.json",
+    "earlier_bound_comparison": "IRSI supplied a four-colouring of 255,606 integers. A separate progression check and equation (1) of Mouhib give HJ(6,4) ≥ 51,122. This changes the comparison for (6,4) while preserving the finite certificates."
   },
   "attribution": {
-    "Mouhib_2026": "Younes Mouhib, 'More lower bounds for Hales-Jewett and van der Waerden numbers', arXiv:2611.22205v1 (17 Nov 2026) — Theorem 2, Proposition 3, bitset-prefix elimination method, and Table 1 baseline.",
-    "Rabung_1979": "J. R. Rabung (1979), 'Some uses of the Euclidean algorithm in computing van der Waerden numbers', Math. Comp. 33(145):289-299.",
-    "ai_assistance": "Substantial assistance from Google Antigravity in literature triage, C++20 doubled-bitset search implementation, independent Python verification scripting, and archival packaging."
+    "predecessors": "Mouhib provides the mathematical construction and proof, building on J. R. Rabung. IRSI supplies the earlier arithmetic-progression colouring, which tomo3141592653 transcribed for Leaps in Bounds. The initial nine certificates remain available in version 1.0.0.",
+    "ai_assistance": "Google Antigravity substantially assisted the search design and C++ implementation. OpenAI Codex assisted with the prior-art review, separate Python checks, technical note and archive."
   },
+  "references": [
+    {
+      "label": "Younes Mouhib, More lower bounds for Hales-Jewett and van der Waerden numbers, Table 1, equation (1), Theorem 2 and Proposition 3",
+      "url": "https://arxiv.org/abs/2611.22205v1"
+    },
+    {
+      "label": "IRSI, van der Waerden tables, W(4,6) > 255,606",
+      "url": "https://irsi.ai/tables.html"
+    },
+    {
+      "label": "IRSI witness transcribed by tomo3141592653 for Leaps in Bounds",
+      "url": "https://github.com/daniel-munro/leaps-in-bounds/blob/c933f2a8d8eeacc8bd5b7a03ffaa865ef402f826/certificates/van-der-waerden/van-der-waerden-4-6-lower-255607.yml"
+    },
+    {
+      "label": "Alexander Richard Towell, original nine certificates on Computational Frontier",
+      "url": "https://github.com/queelius/computational-frontier/tree/007e5c5a8ff8afa0f93bd51eb50e86af6c5c1d94/problems/hales-jewett-rabung"
+    },
+    {
+      "label": "Version 1.0.0 on Zenodo",
+      "url": "https://doi.org/10.5281/zenodo.24981035"
+    }
+  ],
   "public_disclosures": [
     {
       "date": "2026-12-08",
@@ -53,41 +144,100 @@
       "version": "1.0.0",
       "url": "https://doi.org/10.5281/zenodo.24981035",
       "scope": "Frozen Zenodo v1.0.0 archival packet with verified public downloads."
+    },
+    {
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T06:15:07Z",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/14",
+      "scope": "Seven subgroup certificates including HJ(8,3) ≥ 118,298."
+    },
+    {
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T12:21:48Z",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/62",
+      "scope": "HJ(8,3) ≥ 138,494."
+    },
+    {
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T17:43:01Z",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/81",
+      "scope": "HJ(8,3) ≥ 144,074."
+    },
+    {
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T22:05:43.759946+00:00",
+      "version": "2.0.0",
+      "url": "https://doi.org/10.5281/zenodo.25106890",
+      "scope": "Zenodo archive with data, a technical note and an offline replay. All public files verified."
     }
   ],
   "publication": {
     "state": "published",
-    "version": "1.0.0",
-    "version_doi": "10.5281/zenodo.24981035",
+    "venue": "Zenodo",
+    "version": "2.0.0",
+    "version_doi": "10.5281/zenodo.25106890",
     "concept_doi": "10.5281/zenodo.24981034",
-    "archive_publication_date": "2026-12-08",
+    "archive_publication_date": "2026-12-11",
+    "zenodo_record": "https://zenodo.org/records/25106890",
     "public_downloads_verified": true,
     "receipt": "publication.json"
   },
   "license": "CC-BY-4.0",
+  "code_license": "Apache-2.0",
   "limitations": [
-    "No human peer review or Lean 4 formalization of Theorem 2 / Proposition 3 is claimed in this packet.",
-    "The deduction from Condition (R) to HJ(t, r) >= p + 1 and kappa_ow(t, r) >= p - 1 relies on the written proofs of Theorem 2 and Proposition 3 in Mouhib (arXiv:2611.22205v1).",
-    "Improvements are strictly verified relative to Table 1 of arXiv:2611.22205v1 (17 Nov 2026) and do not assert an exhaustive global literature audit beyond that baseline."
+    "The comparisons are with the cited table. In particular, the (6,4) construction gives 36,278. The earlier IRSI colouring for W(4,6) already implies HJ(6,4) ≥ 51,122 by the sum-of-letters argument, so this row carries no claim to a new unrestricted Hales-Jewett record.",
+    "These are finite computational checks. No claim of optimality, exhaustive literature coverage, global priority, Lean formalization or human peer review is made."
   ],
   "artifacts": [
     {
-      "filename": "hales-jewett-rabung-v1.zip",
-      "url": "https://zenodo.org/records/24981035/files/hales-jewett-rabung-v1.zip",
-      "bytes": 17570,
-      "sha256": "8198407b58cf97c9d5bae75cc778eab34386c10ade6ad3526b78aab6093c8af6"
+      "filename": "hales-jewett-rabung-v2.json",
+      "bytes": 5884,
+      "sha256": "afbd1a2c50fb55871f8881cda003305b321234ac05e4b12232496282b31cc8d5",
+      "url": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.json"
     },
     {
-      "filename": "README.md",
-      "url": "https://zenodo.org/records/24981035/files/README.md",
-      "bytes": 4232,
-      "sha256": "dedb141a707225105f4a0bab022843dcdc8e9a6efa24497d8e7601298a2b0a7c"
+      "filename": "hales-jewett-rabung-v2.pdf",
+      "bytes": 104180,
+      "sha256": "3da2ff0c7e9f7264d3d811ced7ccffc7988186f475fb0eba37a601f68bcf92da",
+      "url": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.pdf"
     },
     {
-      "filename": "queelius_2026_rabung_improvements.json",
-      "url": "https://zenodo.org/records/24981035/files/queelius_2026_rabung_improvements.json",
-      "bytes": 3187,
-      "sha256": "9fa3c1ca890d22b1964616eae254878c27c53491879ef0511075fddf0a33670e"
+      "filename": "hales-jewett-rabung-v2.zip",
+      "bytes": 107572,
+      "sha256": "53a5e1e7b939b62c3399427d5fae66560886d4255c32fa445d099c3eccac5edb",
+      "url": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.zip"
+    }
+  ],
+  "previous_versions": [
+    {
+      "version": "1.0.0",
+      "version_doi": "10.5281/zenodo.24981035",
+      "title": "Nine Verified Lower-Bound Improvements for Hales-Jewett Numbers via Generalized Rabung Colourings",
+      "date": "2026-12-08",
+      "archive": "https://zenodo.org/records/24981035",
+      "index_snapshot": "https://github.com/queelius/research-records/tree/af9df084edc4727bf6c2e393f3dd49447ec36171/records/hales-jewett-rabung-lower-bounds",
+      "source": "https://github.com/queelius/computational-frontier/tree/007e5c5a8ff8afa0f93bd51eb50e86af6c5c1d94/problems/hales-jewett-rabung",
+      "artifacts": [
+        {
+          "filename": "hales-jewett-rabung-v1.zip",
+          "url": "https://zenodo.org/records/24981035/files/hales-jewett-rabung-v1.zip",
+          "bytes": 17570,
+          "sha256": "8198407b58cf97c9d5bae75cc778eab34386c10ade6ad3526b78aab6093c8af6"
+        },
+        {
+          "filename": "README.md",
+          "url": "https://zenodo.org/records/24981035/files/README.md",
+          "bytes": 4232,
+          "sha256": "dedb141a707225105f4a0bab022843dcdc8e9a6efa24497d8e7601298a2b0a7c"
+        },
+        {
+          "filename": "queelius_2026_rabung_improvements.json",
+          "url": "https://zenodo.org/records/24981035/files/queelius_2026_rabung_improvements.json",
+          "bytes": 3187,
+          "sha256": "9fa3c1ca890d22b1964616eae254878c27c53491879ef0511075fddf0a33670e"
+        }
+      ],
+      "scope": "Original nine certificates. Version 2 keeps these and adds the stronger prior comparison for (6,4)."
     }
   ]
 }

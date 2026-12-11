@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "environment": "CPython 3.13.15",
+  "level": "Exhaustive finite checks and separate replay",
+  "source_commit": "f4528c35a6f610bab9a7540fbcee1e6255e7f8ab",
+  "checker_sha256": "d7a5b0fb46936c1c372bce73575eece962ebf22ea8bbbfaa6d94043aa621d311",
+  "source_validation": {
+    "python3 scripts/validate.py --verifiers": "48 benchmarks passed validation",
+    "python3 scripts/build_site.py --no-readme --site-dir <temporary-directory>": "48 pages built",
+    "pytest -q -p no:cacheprovider": "188 passed"
+  },
+  "offline_command": "python3 -I -O replay.py",
+  "results": {
+    "coverage_pairs": 1463,
+    "length": 133,
+    "multiplicities": {
+      "1": 604,
+      "2": 401,
+      "3": 19
+    },
+    "one_bit_deletions": 133,
+    "one_miss_at_zero_based_index": {
+      "59": "0000000000",
+      "60": "0000000000",
+      "61": "0000000000",
+      "62": "0000000000",
+      "63": "0000000000"
+    },
+    "rejected_controls": 4,
+    "words": 1024
+  },
+  "public_zip_sha256": "63ead14d60c0536059474aad0e81f55a331f55c72970196299b0f89cc946ecaa",
+  "independent_replay": "The stand-alone checker reproduced the expected summary after public download and clean extraction. The pinned BeatArXiv verifier also accepted the public JSON.",
+  "controls": "The replay command requires all deliberately invalid controls to fail.",
+  "scope": "The deletion test only concerns this word. Other cyclic words of length 132 or less may exist. The comparison with Rosin is for span ten. The span-nine length of 71 was already reported by Rosin. These are finite computational checks. No claim of optimality, exhaustive literature coverage, global priority, Lean formalization or human peer review is made."
+}

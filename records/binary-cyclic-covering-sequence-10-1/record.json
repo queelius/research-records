@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "binary-cyclic-covering-sequence-10-1",
+  "title": "A 133-bit cyclic binary covering sequence for span 10 and radius one",
+  "category": "Combinatorics and coding theory",
+  "contribution_type": "Explicit construction and finite certificate",
+  "keywords": [
+    "covering sequences",
+    "de Bruijn covering codes",
+    "combinatorial designs",
+    "cyclic sequences",
+    "Hamming distance",
+    "covering radius",
+    "binary words",
+    "upper bounds",
+    "BeatArXiv",
+    "MSC2020 94B75"
+  ],
+  "author": {
+    "name": "Alexander Richard Towell",
+    "orcid": "0000-0001-6443-9897",
+    "affiliation": "Southern Illinois University Edwardsville"
+  },
+  "contribution": {
+    "claim": "An explicit cyclic binary word of length 133 has a ten-bit window within Hamming distance one of each of the 1,024 binary words of length ten. This gives an upper bound of 133, five bits shorter than the 138-bit construction in Christopher D. Rosin’s Table 1 and 42 bits shorter than the 175-bit bound of Chee, Etzion, Ta and Vu.",
+    "scope": "A simulated annealing search from a random start produced a valid 137-bit sequence. Four deletions preserved coverage and reduced the length to 133. The archive supplies the final word and deterministic verification.",
+    "verification": "A direct comparison with all 133 cyclic windows shows that 604 targets are covered once, 401 twice and 19 three times. A second calculation constructs each radius-one ball. No deletion of one bit preserves coverage. Four invalid controls are rejected."
+  },
+  "source": {
+    "owning_project": "BeatArXiv",
+    "development_repository": "https://github.com/beatarxiv/beatarxiv",
+    "commit": "f4528c35a6f610bab9a7540fbcee1e6255e7f8ab",
+    "canonical_public_source": "https://github.com/beatarxiv/beatarxiv/tree/f4528c35a6f610bab9a7540fbcee1e6255e7f8ab/papers/binary-cyclic-covering-sequence-n10-r1",
+    "archive_bundle": "https://zenodo.org/records/25106894/files/cyclic-covering-sequence-10-1-v1.zip",
+    "disclosures_and_merges": [
+      {
+        "number": 78,
+        "created_at": "2026-12-10T16:24:15Z",
+        "merged_at": "2026-12-11T07:29:58Z",
+        "pr": "https://github.com/beatarxiv/beatarxiv/pull/78",
+        "commit": "66a1d01f598337592be406ad64a0c2a7e27ccbb2",
+        "commit_url": "https://github.com/beatarxiv/beatarxiv/commit/66a1d01f598337592be406ad64a0c2a7e27ccbb2"
+      }
+    ],
+    "witness_files": [
+      {
+        "filename": "data/queelius_2026_cover10_r1_133.json",
+        "url": "https://github.com/beatarxiv/beatarxiv/blob/f4528c35a6f610bab9a7540fbcee1e6255e7f8ab/papers/binary-cyclic-covering-sequence-n10-r1/submissions/queelius_2026_cover10_r1_133.json",
+        "sha256": "1d503e771f646da15b8d606ad60d36a7416e77dba6608fea855b89a444ef5e62"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "url": "https://arxiv.org/pdf/2505.23881",
+        "sha256": "e4b388ab407f5d65b229e8a128eef073438d788f25ffbf58eebdbe5ddb340520",
+        "checked": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2502.08424v2",
+        "sha256": "c17e95922f19b55e02e276f21732a917ba5bf8c8d933e87cef8872210f915747",
+        "checked": "2026-12-11"
+      }
+    ]
+  },
+  "evidence": {
+    "note": "https://zenodo.org/records/25106894/files/cyclic-covering-sequence-10-1-v1.pdf",
+    "data": "https://zenodo.org/records/25106894/files/cyclic-covering-sequence-10-1-v1.json",
+    "replay": "https://zenodo.org/records/25106894/files/cyclic-covering-sequence-10-1-v1.zip"
+  },
+  "verification": {
+    "date": "2026-12-11",
+    "level": "Exhaustive finite checks and separate replay",
+    "formal_kernel_proof": false,
+    "human_peer_review": false,
+    "details": "verification.json"
+  },
+  "attribution": {
+    "predecessors": "Chee, Etzion, Ta and Vu give the span-ten definition and the 175-bit comparison. Christopher D. Rosin gives the earlier 138-bit construction.",
+    "ai_assistance": "Google Antigravity substantially assisted the search design and C++ implementation. OpenAI Codex assisted with the prior-art review, separate Python checks, technical note and archive."
+  },
+  "references": [
+    {
+      "label": "Christopher D. Rosin, Using Reasoning Models to Generate Search Heuristics that Solve Open Instances of Combinatorial Design Problems, Table 1",
+      "url": "https://arxiv.org/abs/2505.23881v1"
+    },
+    {
+      "label": "Yeow Meng Chee, Tuvi Etzion, Hoang Ta and Van Khu Vu, Constructions of Covering Sequences and 2D-sequences, Table I and Appendix B",
+      "url": "https://arxiv.org/abs/2502.08424v2"
+    }
+  ],
+  "public_disclosures": [
+    {
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T16:24:15Z",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/78",
+      "scope": "The 133-bit cyclic word."
+    },
+    {
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T22:05:47.192212+00:00",
+      "version": "1.0.0",
+      "url": "https://doi.org/10.5281/zenodo.25106894",
+      "scope": "Zenodo archive with data, a technical note and an offline replay. All public files verified."
+    }
+  ],
+  "publication": {
+    "state": "published",
+    "venue": "Zenodo",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25106894",
+    "concept_doi": "10.5281/zenodo.25106893",
+    "archive_publication_date": "2026-12-11",
+    "zenodo_record": "https://zenodo.org/records/25106894",
+    "public_downloads_verified": true,
+    "receipt": "publication.json"
+  },
+  "license": "CC-BY-4.0",
+  "code_license": "Apache-2.0",
+  "limitations": [
+    "The deletion test only concerns this word. Other cyclic words of length 132 or less may exist. The comparison with Rosin is for span ten. The span-nine length of 71 was already reported by Rosin.",
+    "These are finite computational checks. No claim of optimality, exhaustive literature coverage, global priority, Lean formalization or human peer review is made."
+  ],
+  "artifacts": [
+    {
+      "filename": "cyclic-covering-sequence-10-1-v1.json",
+      "bytes": 149,
+      "sha256": "1d503e771f646da15b8d606ad60d36a7416e77dba6608fea855b89a444ef5e62",
+      "url": "https://zenodo.org/records/25106894/files/cyclic-covering-sequence-10-1-v1.json"
+    },
+    {
+      "filename": "cyclic-covering-sequence-10-1-v1.pdf",
+      "bytes": 97031,
+      "sha256": "9850fad93250f74c51925826f06a5962693a9b93c17fc292e082c37172c5211e",
+      "url": "https://zenodo.org/records/25106894/files/cyclic-covering-sequence-10-1-v1.pdf"
+    },
+    {
+      "filename": "cyclic-covering-sequence-10-1-v1.zip",
+      "bytes": 100033,
+      "sha256": "63ead14d60c0536059474aad0e81f55a331f55c72970196299b0f89cc946ecaa",
+      "url": "https://zenodo.org/records/25106894/files/cyclic-covering-sequence-10-1-v1.zip"
+    }
+  ]
+}

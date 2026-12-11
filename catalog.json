@@ -771,7 +771,17 @@
       "id": "family162-ryser-construction-order-bound",
       "metadata": "records/family162-ryser-construction-order-bound/record.json",
       "readme": "records/family162-ryser-construction-order-bound/README.md"
+    },
+    {
+      "id": "constant-weight-code-28-10-12",
+      "metadata": "records/constant-weight-code-28-10-12/record.json",
+      "readme": "records/constant-weight-code-28-10-12/README.md"
+    },
+    {
+      "id": "binary-cyclic-covering-sequence-10-1",
+      "metadata": "records/binary-cyclic-covering-sequence-10-1/record.json",
+      "readme": "records/binary-cyclic-covering-sequence-10-1/README.md"
     }
   ],
-  "updated_at": "2026-12-09T00:57:04.519631+00:00"
+  "updated_at": "2026-12-11T22:07:04+00:00"
 }

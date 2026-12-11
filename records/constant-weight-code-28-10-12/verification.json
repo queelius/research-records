@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-11",
+  "environment": "CPython 3.13.15",
+  "level": "Exhaustive finite checks and separate replay",
+  "source_commit": "f4528c35a6f610bab9a7540fbcee1e6255e7f8ab",
+  "checker_sha256": "3f8da4930eb6837118ad9677c346e781c7d55e13456564089538a1a78980cae8",
+  "source_validation": {
+    "python3 scripts/validate.py --verifiers": "48 benchmarks passed validation",
+    "python3 scripts/build_site.py --no-readme --site-dir <temporary-directory>": "48 pages built",
+    "pytest -q -p no:cacheprovider": "188 passed"
+  },
+  "offline_command": "python3 -I -O replay.py",
+  "results": {
+    "distances": {
+      "10": 13188,
+      "12": 17178,
+      "14": 22120,
+      "16": 15960,
+      "18": 6664,
+      "20": 1442,
+      "22": 84
+    },
+    "min_distance": 10,
+    "orbit_sizes": [
+      28,
+      28,
+      84,
+      84,
+      84,
+      84
+    ],
+    "pairs": 76636,
+    "rejected_controls": 4,
+    "words": 392
+  },
+  "public_zip_sha256": "4f43ad8ad1c2fa4519fd81b486d980bf98feb693cd4b3ffcde44d7c9fdb21ba9",
+  "independent_replay": "The stand-alone checker reproduced the expected summary after public download and clean extraction. The pinned BeatArXiv verifier also accepted the public JSON.",
+  "controls": "The replay command requires all deliberately invalid controls to fail.",
+  "scope": "The comparison uses the d = 10 table entry checked on 11 December 2026. Christopher Dzoba’s arXiv:2610.24025 supplies methodological context for d = 6. Its reported values do not supply this baseline. These are finite computational checks. No claim of optimality, exhaustive literature coverage, global priority, Lean formalization or human peer review is made."
+}

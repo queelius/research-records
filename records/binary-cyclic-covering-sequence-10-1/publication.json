@@ -1,0 +1,44 @@
+{
+  "record_id": 25106894,
+  "concept_record_id": "25106893",
+  "version_doi": "10.5281/zenodo.25106894",
+  "concept_doi": "10.5281/zenodo.25106893",
+  "record_url": "https://zenodo.org/records/25106894",
+  "publication_date": "2026-12-11",
+  "zenodo_created_utc": "2026-12-11T22:05:47.192212+00:00",
+  "title": "A 133-bit cyclic binary covering sequence for span 10 and radius one",
+  "version": "1.0.0",
+  "duplicate_check": {
+    "deposit_pages_before_drafts": [
+      100,
+      100,
+      100,
+      100,
+      14
+    ],
+    "unique_depositions": 414,
+    "prior_same_series": []
+  },
+  "public_downloads_verified": true,
+  "public_archive_replayed": true,
+  "artifacts": [
+    {
+      "filename": "cyclic-covering-sequence-10-1-v1.json",
+      "bytes": 149,
+      "sha256": "1d503e771f646da15b8d606ad60d36a7416e77dba6608fea855b89a444ef5e62",
+      "url": "https://zenodo.org/records/25106894/files/cyclic-covering-sequence-10-1-v1.json"
+    },
+    {
+      "filename": "cyclic-covering-sequence-10-1-v1.pdf",
+      "bytes": 97031,
+      "sha256": "9850fad93250f74c51925826f06a5962693a9b93c17fc292e082c37172c5211e",
+      "url": "https://zenodo.org/records/25106894/files/cyclic-covering-sequence-10-1-v1.pdf"
+    },
+    {
+      "filename": "cyclic-covering-sequence-10-1-v1.zip",
+      "bytes": 100033,
+      "sha256": "63ead14d60c0536059474aad0e81f55a331f55c72970196299b0f89cc946ecaa",
+      "url": "https://zenodo.org/records/25106894/files/cyclic-covering-sequence-10-1-v1.zip"
+    }
+  ]
+}

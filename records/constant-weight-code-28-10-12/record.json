@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "id": "constant-weight-code-28-10-12",
+  "title": "A 392-word binary constant-weight code for A(28,10,12)",
+  "category": "Combinatorics and coding theory",
+  "contribution_type": "Explicit construction and finite certificate",
+  "keywords": [
+    "coding theory",
+    "constant-weight codes",
+    "binary codes",
+    "Hamming distance",
+    "prescribed automorphisms",
+    "orbit codes",
+    "A(28,10,12)",
+    "lower bounds",
+    "BeatArXiv",
+    "MSC2020 94B25"
+  ],
+  "author": {
+    "name": "Alexander Richard Towell",
+    "orcid": "0000-0001-6443-9897",
+    "affiliation": "Southern Illinois University Edwardsville"
+  },
+  "contribution": {
+    "claim": "A set of 392 distinct binary words of length 28 and weight 12 has minimum Hamming distance 10. This proves A(28,10,12) ≥ 392 and improves the 390-word construction listed in A. E. Brouwer’s table at the time of comparison by two words.",
+    "scope": "A maximum-weight clique search with prescribed automorphisms and short-orbit seeding produced the code. Six representatives and a group of order 84 reconstruct the full code. Two orbits have size 28 and four have size 84.",
+    "verification": "The separate replay checks all 76,636 unordered pairs by intersecting their supports and verifies the full distance distribution. Exactly 13,188 pairs attain distance 10. Four deliberately invalid inputs are rejected."
+  },
+  "source": {
+    "owning_project": "BeatArXiv",
+    "development_repository": "https://github.com/beatarxiv/beatarxiv",
+    "commit": "f4528c35a6f610bab9a7540fbcee1e6255e7f8ab",
+    "canonical_public_source": "https://github.com/beatarxiv/beatarxiv/tree/f4528c35a6f610bab9a7540fbcee1e6255e7f8ab/papers/constant-weight-code-n28-d10-w12",
+    "archive_bundle": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.zip",
+    "disclosures_and_merges": [
+      {
+        "number": 15,
+        "created_at": "2026-12-10T06:15:09Z",
+        "merged_at": "2026-12-10T06:53:53Z",
+        "pr": "https://github.com/beatarxiv/beatarxiv/pull/15",
+        "commit": "82134813c0ab380be99d67a33197f61dff3fae7b",
+        "commit_url": "https://github.com/beatarxiv/beatarxiv/commit/82134813c0ab380be99d67a33197f61dff3fae7b"
+      }
+    ],
+    "witness_files": [
+      {
+        "filename": "data/queelius_2026_a28_10_12_392.json",
+        "url": "https://github.com/beatarxiv/beatarxiv/blob/f4528c35a6f610bab9a7540fbcee1e6255e7f8ab/papers/constant-weight-code-n28-d10-w12/submissions/queelius_2026_a28_10_12_392.json",
+        "sha256": "58604dbb79566075e5a288fe8ff51a65de4991bcf9f88ecd4408e25e40d92238"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "url": "https://aeb.win.tue.nl/codes/Andw.html",
+        "sha256": "17f9c7963cb0e72980c3357e61589d09456f2d328555558adfadce1c7f18a8fb",
+        "checked": "2026-12-11"
+      },
+      {
+        "url": "https://aeb.win.tue.nl/codes/cwc/d10/i28.12",
+        "sha256": "7af7cdaec63fa4ee5cf5a77e463f09adaf9f2426df91dbdb315a9017f41dec39",
+        "checked": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2610.24025",
+        "sha256": "664915a11626c3f63a2f78011349c6f9d8cc72045df8037b7a076f8440e429a5",
+        "checked": "2026-12-11"
+      }
+    ]
+  },
+  "evidence": {
+    "note": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.pdf",
+    "data": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.json",
+    "replay": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.zip"
+  },
+  "verification": {
+    "date": "2026-12-11",
+    "level": "Exhaustive finite checks and separate replay",
+    "formal_kernel_proof": false,
+    "human_peer_review": false,
+    "details": "verification.json"
+  },
+  "attribution": {
+    "predecessors": "A. E. Brouwer maintains the comparison table and hosts the earlier 390-word construction. Christopher Dzoba’s work provides context for the search method.",
+    "ai_assistance": "Google Antigravity substantially assisted the search design and C++ implementation. OpenAI Codex assisted with the prior-art review, separate Python checks, technical note and archive."
+  },
+  "references": [
+    {
+      "label": "A. E. Brouwer, Bounds for constant weight codes, table for d = 10",
+      "url": "https://aeb.win.tue.nl/codes/Andw.html"
+    },
+    {
+      "label": "Brouwer table, the 390-word orbit construction for n = 28 and w = 12",
+      "url": "https://aeb.win.tue.nl/codes/cwc/d10/i28.12"
+    },
+    {
+      "label": "Christopher Dzoba, New lower bounds for binary constant-weight codes from prescribed-automorphism search, and two quantum codes meeting their upper bounds",
+      "url": "https://arxiv.org/abs/2610.24025"
+    }
+  ],
+  "public_disclosures": [
+    {
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T06:15:09Z",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/15",
+      "scope": "The 392-word code."
+    },
+    {
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T22:05:45.432732+00:00",
+      "version": "1.0.0",
+      "url": "https://doi.org/10.5281/zenodo.25106892",
+      "scope": "Zenodo archive with data, a technical note and an offline replay. All public files verified."
+    }
+  ],
+  "publication": {
+    "state": "published",
+    "venue": "Zenodo",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25106892",
+    "concept_doi": "10.5281/zenodo.25106891",
+    "archive_publication_date": "2026-12-11",
+    "zenodo_record": "https://zenodo.org/records/25106892",
+    "public_downloads_verified": true,
+    "receipt": "publication.json"
+  },
+  "license": "CC-BY-4.0",
+  "code_license": "Apache-2.0",
+  "limitations": [
+    "The comparison uses the d = 10 table entry checked on 11 December 2026. Christopher Dzoba’s arXiv:2610.24025 supplies methodological context for d = 6. Its reported values do not supply this baseline.",
+    "These are finite computational checks. No claim of optimality, exhaustive literature coverage, global priority, Lean formalization or human peer review is made."
+  ],
+  "artifacts": [
+    {
+      "filename": "constant-weight-code-28-10-12-v1.json",
+      "bytes": 6112,
+      "sha256": "58604dbb79566075e5a288fe8ff51a65de4991bcf9f88ecd4408e25e40d92238",
+      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.json"
+    },
+    {
+      "filename": "constant-weight-code-28-10-12-v1.pdf",
+      "bytes": 99124,
+      "sha256": "b04022fb9524cadc3769dc2a35193052efad01b74ec3ff6d92ec4521e49ccb75",
+      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.pdf"
+    },
+    {
+      "filename": "constant-weight-code-28-10-12-v1.zip",
+      "bytes": 103901,
+      "sha256": "4f43ad8ad1c2fa4519fd81b486d980bf98feb693cd4b3ffcde44d7c9fdb21ba9",
+      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.zip"
+    }
+  ]
+}

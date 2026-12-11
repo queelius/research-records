@@ -1,36 +1,46 @@
 {
-  "record_id": 24981035,
+  "record_id": 25106890,
   "concept_record_id": "24981034",
-  "version_doi": "10.5281/zenodo.24981035",
+  "version_doi": "10.5281/zenodo.25106890",
   "concept_doi": "10.5281/zenodo.24981034",
-  "record_url": "https://zenodo.org/records/24981035",
-  "publication_date": "2026-12-08",
-  "title": "Nine Verified Lower-Bound Improvements for Hales-Jewett Numbers via Generalized Rabung Colourings",
-  "version": "1.0.0",
+  "record_url": "https://zenodo.org/records/25106890",
+  "publication_date": "2026-12-11",
+  "zenodo_created_utc": "2026-12-11T22:05:43.759946+00:00",
+  "title": "Generalized Rabung colourings for Hales-Jewett numbers, including HJ(8,3) ≥ 144,074",
+  "version": "2.0.0",
   "duplicate_check": {
-    "zen_pages_scanned": 2,
-    "zen_depositions_scanned": 178,
-    "prior_matches": 0
+    "deposit_pages_before_drafts": [
+      100,
+      100,
+      100,
+      100,
+      14
+    ],
+    "unique_depositions": 414,
+    "prior_same_series": [
+      24981035
+    ]
   },
   "public_downloads_verified": true,
+  "public_archive_replayed": true,
   "artifacts": [
     {
-      "filename": "hales-jewett-rabung-v1.zip",
-      "url": "https://zenodo.org/records/24981035/files/hales-jewett-rabung-v1.zip",
-      "bytes": 17570,
-      "sha256": "8198407b58cf97c9d5bae75cc778eab34386c10ade6ad3526b78aab6093c8af6"
+      "filename": "hales-jewett-rabung-v2.json",
+      "bytes": 5884,
+      "sha256": "afbd1a2c50fb55871f8881cda003305b321234ac05e4b12232496282b31cc8d5",
+      "url": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.json"
     },
     {
-      "filename": "README.md",
-      "url": "https://zenodo.org/records/24981035/files/README.md",
-      "bytes": 4232,
-      "sha256": "dedb141a707225105f4a0bab022843dcdc8e9a6efa24497d8e7601298a2b0a7c"
+      "filename": "hales-jewett-rabung-v2.pdf",
+      "bytes": 104180,
+      "sha256": "3da2ff0c7e9f7264d3d811ced7ccffc7988186f475fb0eba37a601f68bcf92da",
+      "url": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.pdf"
     },
     {
-      "filename": "queelius_2026_rabung_improvements.json",
-      "url": "https://zenodo.org/records/24981035/files/queelius_2026_rabung_improvements.json",
-      "bytes": 3187,
-      "sha256": "9fa3c1ca890d22b1964616eae254878c27c53491879ef0511075fddf0a33670e"
+      "filename": "hales-jewett-rabung-v2.zip",
+      "bytes": 107572,
+      "sha256": "53a5e1e7b939b62c3399427d5fae66560886d4255c32fa445d099c3eccac5edb",
+      "url": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.zip"
     }
   ]
 }

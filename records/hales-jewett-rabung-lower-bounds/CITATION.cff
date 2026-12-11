@@ -1,16 +1,26 @@
 cff-version: 1.2.0
-message: "If you use these verified Hales-Jewett lower-bound certificates, please cite this dataset alongside Mouhib (arXiv:2611.22205)."
 type: dataset
-title: "Nine Verified Lower-Bound Improvements for Hales-Jewett Numbers via Generalized Rabung Colourings"
-version: "1.0.0"
-date-released: "2026-12-08"
-doi: "10.5281/zenodo.24981035"
-url: "https://doi.org/10.5281/zenodo.24981035"
-repository-code: "https://github.com/queelius/computational-frontier"
-license: CC-BY-4.0
+message: Please cite this dataset using the version DOI.
+title: Generalized Rabung colourings for Hales-Jewett numbers, including HJ(8,3) ≥
+  144,074
 authors:
-  - family-names: Towell
-    given-names: Alexander Richard
-    orcid: "https://orcid.org/0000-0001-6443-9897"
-    affiliation: "Southern Illinois University Edwardsville"
-    email: "lex@metafunctor.com"
+- family-names: Towell
+  given-names: Alexander Richard
+  orcid: https://orcid.org/0000-0001-6443-9897
+  affiliation: Southern Illinois University Edwardsville
+version: 2.0.0
+doi: 10.5281/zenodo.25106890
+url: https://doi.org/10.5281/zenodo.25106890
+date-released: '2026-12-11'
+license:
+- CC-BY-4.0
+- Apache-2.0
+keywords:
+- Hales-Jewett numbers
+- Ramsey theory
+- generalized Rabung colourings
+- power residues
+- combinatorial lines
+- one-weight colourings
+- lower bounds
+- finite certificates

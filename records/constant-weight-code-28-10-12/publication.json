@@ -1,0 +1,44 @@
+{
+  "record_id": 25106892,
+  "concept_record_id": "25106891",
+  "version_doi": "10.5281/zenodo.25106892",
+  "concept_doi": "10.5281/zenodo.25106891",
+  "record_url": "https://zenodo.org/records/25106892",
+  "publication_date": "2026-12-11",
+  "zenodo_created_utc": "2026-12-11T22:05:45.432732+00:00",
+  "title": "A 392-word binary constant-weight code for A(28,10,12)",
+  "version": "1.0.0",
+  "duplicate_check": {
+    "deposit_pages_before_drafts": [
+      100,
+      100,
+      100,
+      100,
+      14
+    ],
+    "unique_depositions": 414,
+    "prior_same_series": []
+  },
+  "public_downloads_verified": true,
+  "public_archive_replayed": true,
+  "artifacts": [
+    {
+      "filename": "constant-weight-code-28-10-12-v1.json",
+      "bytes": 6112,
+      "sha256": "58604dbb79566075e5a288fe8ff51a65de4991bcf9f88ecd4408e25e40d92238",
+      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.json"
+    },
+    {
+      "filename": "constant-weight-code-28-10-12-v1.pdf",
+      "bytes": 99124,
+      "sha256": "b04022fb9524cadc3769dc2a35193052efad01b74ec3ff6d92ec4521e49ccb75",
+      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.pdf"
+    },
+    {
+      "filename": "constant-weight-code-28-10-12-v1.zip",
+      "bytes": 103901,
+      "sha256": "4f43ad8ad1c2fa4519fd81b486d980bf98feb693cd4b3ffcde44d7c9fdb21ba9",
+      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.zip"
+    }
+  ]
+}
