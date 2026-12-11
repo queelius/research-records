@@ -41,5 +41,11 @@
   "source_pins": {
     "unrestricted_product_proof": "29e03e88cfbf8e66f8c7fdface7ac95866c31050"
   },
-  "accepted_prove2me_proof_redistributed": true
+  "accepted_prove2me_proof_redistributed": true,
+  "doi_resolution": {
+    "status": "unresolved",
+    "http_status": 404,
+    "checked_at": "2026-12-11T10:01:50.218171+00:00",
+    "resolver": "https://doi.org/10.5281/zenodo.25084954"
+  }
 }
