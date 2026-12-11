@@ -73,6 +73,14 @@ AI reviewer compiled the modules and found no blocker; this is not human review.
 [Exact formal source](https://github.com/queelius/openai-math-counterexamples/tree/3029dd1622c9765653dbd0dbef79c82f976efa14/rows/088/window_lean).
 Accepted on October 25 after Pico’s fresh kernel replay and additional table-mutation control. Archived in [version 1.3.0](https://doi.org/10.5281/zenodo.23647750).
 
+## Generic recurrence lemma on Prove2Me
+
+Prove2Me accepted the reusable finite-window lemma on November 30, 2026.
+It proves that a multiplicative period observed on a full recurrence window
+continues at every later index for the stated rational maximum recurrence.
+The concrete simplex-product recurrence and its cutoff remain documented in
+the earlier Lean packet. [Accepted Lean theorem and source attribution](https://prove2.me/theorems/e106dc74-ace3-5600-a2ec-4a76a2bc8dab)
+
 ## Written optimizer archive, version 1.2.0
 
 [Exact version DOI](https://doi.org/10.5281/zenodo.23639110) adds the accepted exact-optimizer packet and preserves all 50 earlier source files byte-for-byte. All 77 pinned source files, three public downloads and 90 manifest entries were verified. Nine staged commands passed, including normal/optimized tests and 24 rejecting replay controls. [Publication receipt](publication-v1.2.0.json). The separately pinned Lean supplement remains outside this archive; earlier archive versions remain available.

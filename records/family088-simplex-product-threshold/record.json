@@ -274,7 +274,21 @@
         "url": "https://zenodo.org/records/23647750",
         "scope": "Combined source archive includes formal proofs for the defined capped recurrence; analytic cap and witness classification remain written."
       },
-      "attribution": "Alexander Richard Towell with substantial OpenAI Codex assistance; OpenAI mechanism/constants, prior packets, Pico/Hakon Amdal checks and classical methods credited."
+      "attribution": "Alexander Richard Towell with substantial OpenAI Codex assistance; OpenAI mechanism/constants, prior packets, Pico/Hakon Amdal checks and classical methods credited.",
+      "platform_transfer": {
+        "platform": "Prove2Me",
+        "status": "accepted",
+        "accepted_at": "2026-11-30T08:11:04.691952+00:00",
+        "url": "https://prove2.me/theorems/e106dc74-ace3-5600-a2ec-4a76a2bc8dab",
+        "theorem_name": "Family088.window_periodicity",
+        "theorem_id": "e106dc74-ace3-5600-a2ec-4a76a2bc8dab",
+        "submission_id": "c1de263c-815e-415e-bf7f-e0686c64fc05",
+        "proof_sha256": "4947aa538c33b14e63026a3981124d52ffb2346f1261c6978e9ce0a54fbcd2d0",
+        "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+        "source": "https://github.com/piiiico/openai-math-counterexamples/blob/b3db2646fd7d84180d2e8ab93dc295436c061496/rows/088/window_lean/lean/WindowPeriodicity.lean#L20-L47",
+        "scope": "Generic propagation of a multiplicative period from a finite window for rational bounded maximum recurrences. The concrete capped sequence, its exact cutoff, the analytic cap and the geometry are outside this transfer.",
+        "attribution": "Alexander Richard Towell with substantial OpenAI Codex assistance. Original MIT notice retained."
+      }
     }
   ],
   "archive_history": [
