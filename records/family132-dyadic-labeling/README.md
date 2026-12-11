@@ -36,3 +36,6 @@ includes the earlier tournament proof archive byte for byte.
 [Original audit](https://github.com/piiiico/openai-math-counterexamples/pull/58) · [Accepted Lean cutoffs](https://prove2.me/theorems/32abbf0c-4d0c-5b72-89df-c35bfcd7491a)
 · [Archive 1.1.0](https://doi.org/10.5281/zenodo.25095302)
 · [Draft manuscript reference](https://github.com/mathcommunity/oai-math-revised/pull/119)
+
+The preserved 1.0.0 packet includes both source corrections to the worked
+example. [Follow-up PR](https://github.com/piiiico/openai-math-counterexamples/pull/48)

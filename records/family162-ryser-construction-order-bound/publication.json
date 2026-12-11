@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25095951",
+  "concept_doi": "10.5281/zenodo.25095950",
+  "url": "https://zenodo.org/records/25095951",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T15:55:14.763922+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25095951",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 27,
+  "doi_verification": {
+    "checked_at": "2026-12-11T15:55:19.283711+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25095951",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T15:55:15.000Z"
+  },
+  "files": [
+    {
+      "filename": "family162-ryser-construction-order-bound-v1.0.0.zip",
+      "bytes": 48069,
+      "sha256": "373c622debf3606119396ebaa3be61488d62f5be413901b2922cb2785f69e27a",
+      "md5": "1ac80361bd7dbc164dbc711d0d49bd31",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 3782,
+      "sha256": "664e85f8c5627b0b4e150eaf6363ee1ed10315a312ac9ab6b14c8cf9203e38e5",
+      "md5": "b0a634fe4ecb0a2456a58c35c316864f",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 424,
+      "sha256": "2358d023e7b0e3e682b7a2264c03f676b157721b33ef6a99701c72e3d0f239ec",
+      "md5": "f1bda1b9e2ba9123427bbdabb305793e",
+      "public_download_verified": true
+    }
+  ]
+}

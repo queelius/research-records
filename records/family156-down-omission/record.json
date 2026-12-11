@@ -55,7 +55,13 @@
     "source_hash_manifest": "https://zenodo.org/records/25083749/files/family156-down-omission-v1.2.0.zip?download=1",
     "certificate_predecessor_commit": "c714c0a27e1cb668d63c6aa7a8c373aab0f2f9d9",
     "formal_bridge": "https://github.com/queelius/openai-math-counterexamples/tree/d3461179d6d7161ba3ae6241f09f1b160179b70a/rows/156/finite_obstruction/lean_bridge",
-    "kernel_proof": "https://github.com/queelius/openai-math-counterexamples/tree/9f51c7bfa26fee3e8d1a4155d41ad533e449d1c6/rows/156/finite_obstruction/lean_bridge/adjacent_refutation"
+    "kernel_proof": "https://github.com/queelius/openai-math-counterexamples/tree/9f51c7bfa26fee3e8d1a4155d41ad533e449d1c6/rows/156/finite_obstruction/lean_bridge/adjacent_refutation",
+    "historical_cold_mathlib_replay_workaround": {
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/19",
+      "merged_at": "2026-10-22T20:15:26Z",
+      "merge_commit": "7b783cfa7d6331f25f9ebced95b7a44baf7e1463",
+      "scope": "Historical timeout workaround for loading Mathlib in the original Lean bridge."
+    }
   },
   "public_disclosure": {
     "date": "2026-10-20",

@@ -265,5 +265,15 @@
       "sha256": "2ad1f19a42be6452f14a634855d8556bc4ff29bab99f089efa3a9af9f52e32b2"
     },
     "attribution": "Alexander Richard Towell with Anthropic Claude assistance on the original exact audit and OpenAI Codex assistance on the Lean proof and archival replay. Pico replayed the original audit and reviewed its submission."
-  }
+  },
+  "source_corrections": [
+    {
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/48",
+      "opened_at": "2026-11-04T06:56:47Z",
+      "merged_at": "2026-11-04T10:29:19Z",
+      "merge_commit": "a7124da01152def296f77addbbb95d65a3d0f92d",
+      "description": "Corrected h to 18 at M = 289 and traced the reuse of t S'_0 to both manuscript lines.",
+      "archive_presence": "Both edits are present in the preserved 1.0.0 evidence packet."
+    }
+  ]
 }

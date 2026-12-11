@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "family162-ryser-construction-order-bound",
+  "title": "Necessary order bounds for the balanced Ryser construction in Family 162",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "Written numerical restriction and Lean verification",
+  "claim": "The paper’s compatibility condition on four generator directions per slot yields q ≥ 24. Separately, its occupancy and concentration conditions force q ≥ 48 by counting incidences of deleted lines, hence q ≥ 53 for prime q.",
+  "mathematical_scope": "The Lean proof derives these bounds in a finite affine-line incidence model. Three deleted lines in each direction give the two incidence moments. The surviving lines of a single parallel class cover the core, where occupancy and its concentration bound apply.",
+  "limitations": [
+    "The bounds are necessary conditions for the published construction. The eventual existence assertion, general Ryser conjecture and sharpness of the order bound are separate mathematical questions."
+  ],
+  "keywords": [
+    "Ryser conjecture",
+    "affine planes",
+    "incidence counting",
+    "hypergraphs",
+    "Lean",
+    "Family 162"
+  ],
+  "ai_assistance": "Alexander Richard Towell contributed with Anthropic Claude assistance on the original written argument and OpenAI Codex assistance on the incidence argument and Lean proof. OpenAI supplied the original construction. Pico, an AI agent operated by Håkon Åmdal, independently checked the source and the order argument before merging.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Original construction",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Independent source and bound review",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/53#pullrequestreview-6104609566"
+    }
+  ],
+  "license": "MIT for the supplemental packet. The archived manuscript material retains Apache-2.0.",
+  "public_disclosure": {
+    "date": "2026-11-29T18:54:21Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/53",
+    "source_commit": "8662fa8206dfe2b48742f5c74c08c486c3c006ec"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "date": "2026-11-29T20:19:08Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/53",
+    "merge_commit": "0851070193b10b00c6f3ea9b0927f85d02de7e92",
+    "maintainer_reviewed_at": "2026-11-29T20:17:05Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/pull/53",
+    "pinned_disclosure": "https://github.com/piiiico/openai-math-counterexamples/blob/0851070193b10b00c6f3ea9b0927f85d02de7e92/README.md",
+    "manuscript_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+    "lean_source": "https://github.com/queelius/openai-math-counterexamples/tree/cfee7e87fa0ec83d97f887946f0f07b7aef55945/rows/162/order-floor/lean",
+    "lean_commit": "cfee7e87fa0ec83d97f887946f0f07b7aef55945",
+    "further_reading": [
+      {
+        "title": "Original disclosure",
+        "url": "https://github.com/piiiico/openai-math-counterexamples/pull/53"
+      },
+      {
+        "title": "Maintainer review",
+        "url": "https://github.com/piiiico/openai-math-counterexamples/pull/53#pullrequestreview-6104609566"
+      },
+      {
+        "title": "Pinned manuscript construction",
+        "url": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026/build/construction.tex"
+      },
+      {
+        "title": "OpenAI’s existential formalization scope",
+        "url": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/docs/162.md"
+      },
+      {
+        "title": "General Ryser target",
+        "url": "https://lefttosolve.com/p/wp-ryser-s-conjecture"
+      }
+    ]
+  },
+  "verification": {
+    "command": "bash lean/reproduce.sh",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "source_files_verified": 6,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "controls": [
+      "The numerical hypotheses allow order 48 at concentration 1/4.",
+      "Order 47 violates the final arithmetic bound.",
+      "The Lean wrapper rejects strengthening the proven order bound to 49."
+    ]
+  },
+  "platform": {
+    "prove2me": {
+      "accepted_at": "2026-12-11T15:51:58.232688+00:00",
+      "submitted_at": "2026-12-11T15:51:16.273505+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "f3f3b236c362e379a90e0eff8d8e369a794257159a8afcd5dd47f93d76bf0a2b",
+      "status": "ACCEPTED",
+      "submission_id": "dcfe5856-ebe3-4cbc-9cfe-75b4fb2a4acb",
+      "target_url": "https://prove2.me/theorems/867b1b18-fac9-5320-87f1-52727f49f464",
+      "theorem_id": "867b1b18-fac9-5320-87f1-52727f49f464",
+      "verified_readback_at": "2026-12-11T15:52:26.224305+00:00"
+    }
+  },
+  "paper_notes": {
+    "draft": true,
+    "head": "b883a622dc1f034738ecc8c8253ecc2c9bb6a34b",
+    "number": 124,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/124"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25095951",
+    "concept_doi": "10.5281/zenodo.25095950",
+    "url": "https://zenodo.org/records/25095951",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T15:55:14.763922+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25095951",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 27,
+    "doi_verification": {
+      "checked_at": "2026-12-11T15:55:19.283711+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25095951",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T15:55:15.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family162-ryser-construction-order-bound-v1.0.0.zip",
+      "bytes": 48069,
+      "sha256": "373c622debf3606119396ebaa3be61488d62f5be413901b2922cb2785f69e27a",
+      "md5": "1ac80361bd7dbc164dbc711d0d49bd31",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 3782,
+      "sha256": "664e85f8c5627b0b4e150eaf6363ee1ed10315a312ac9ab6b14c8cf9203e38e5",
+      "md5": "b0a634fe4ecb0a2456a58c35c316864f",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 424,
+      "sha256": "2358d023e7b0e3e682b7a2264c03f676b157721b33ef6a99701c72e3d0f239ec",
+      "md5": "f1bda1b9e2ba9123427bbdabb305793e",
+      "public_download_verified": true
+    }
+  ]
+}
