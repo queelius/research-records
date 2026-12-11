@@ -42,7 +42,7 @@
       "Exact exported CNF binding",
       "UNSAT certificate replay and checker soundness"
     ],
-    "formal_proof_note": "The full impossibility conclusion is not kernel checked; only its forward reduction is."
+    "formal_proof_note": "Version 1.1.0 kernel-checks the forward reduction. The December 11 follow-up below proves the full finite statement."
   },
   "sources": {
     "canonical_repository": "https://github.com/queelius/openai-math-counterexamples",
@@ -236,7 +236,7 @@
       ]
     }
   ],
-  "last_updated_at": "2026-12-11T08:14:25Z",
+  "last_updated_at": "2026-12-11T08:48:53Z",
   "subsequent_lrat_followup": {
     "date": "2026-10-21",
     "public_source_observed_at": "2026-10-21T10:43:07.808149+00:00",
@@ -316,9 +316,33 @@
       "exact_regeneration": true,
       "certificate_sha256": "aaf10fc000e4a64f89589d709c228fadb81b4e87456dc08573b750d3f1851443"
     },
-    "remaining_lean_scope": "Connect the masks to the normalized source literals, bind the selected clauses, and check the concrete refutation in the kernel.",
+    "remaining_lean_scope": "The obligations identified in the initial submission were discharged in the kernel follow-up.",
     "archived_in_version_1_1_0": false,
     "contributor": "Alexander Richard Towell",
-    "ai_assistance": "Substantial OpenAI Codex assistance."
+    "ai_assistance": "Substantial OpenAI Codex assistance.",
+    "kernel_followup": {
+      "public_disclosure_at": "2026-12-11T08:48:53Z",
+      "status": "submitted",
+      "head_commit": "9f51c7bfa26fee3e8d1a4155d41ad533e449d1c6",
+      "source": "https://github.com/queelius/openai-math-counterexamples/tree/9f51c7bfa26fee3e8d1a4155d41ad533e449d1c6/rows/156/finite_obstruction/lean_bridge/adjacent_refutation",
+      "theorem": "Family156Certificate.no_five_field_ten_label_model",
+      "formal_proof": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "Exact five fields on ten labels with nonempty Q. This is the finite obstruction.",
+      "source_clauses": 1104,
+      "normalization_units": 22,
+      "rup_additions": 130,
+      "controls": [
+        "wrong root literal rejected",
+        "missing conflict hint rejected",
+        "empty families satisfy the five fields"
+      ],
+      "accepted_upstream": false,
+      "included_in_version_1_1_0": false
+    }
   }
 }

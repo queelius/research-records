@@ -39,7 +39,7 @@ The Lean command requires the pinned toolchain and dependencies; setup and the
 
 ## Scope and version history
 
-Only the forward reduction is kernel checked. UNSAT certificate replay and the
+Version 1.1.0 kernel-checks the forward reduction. UNSAT certificate replay and the
 serialized-input binding remain external; the conditional corollary explicitly
 assumes UNSAT. This does not rebuild the full source project or verify topology,
 geometry, or the full Borsuk theorem. It is not human peer review and does not
@@ -103,3 +103,13 @@ The link from those masks to the source clauses and the concrete
 refutation still need a kernel proof. This follow-up is under upstream
 review and came after the archived version 1.1.0.
 [Submitted packet and reproduction commands](https://github.com/piiiico/openai-math-counterexamples/pull/98)
+
+## December 11 kernel proof
+
+The follow-up now proves the full finite five-field obstruction in Lean.
+The kernel verifies 1,104 source clauses, 22 normalization units,
+and all 130 steps. The final theorem uses `propext`, `Classical.choice`,
+and `Quot.sound`. The controls reject an incorrect root binding and a
+missing final conflict hint. The proof was submitted for upstream review
+after version 1.1.0 was archived.
+[Proof and reproduction commands](https://github.com/queelius/openai-math-counterexamples/tree/9f51c7bfa26fee3e8d1a4155d41ad533e449d1c6/rows/156/finite_obstruction/lean_bridge/adjacent_refutation)

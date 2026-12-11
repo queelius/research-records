@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "family191-heilbronn-bounds",
+  "title": "Heilbronn triangle bounds: exact arithmetic audit and Lean reduction",
+  "contribution_type": "Arithmetic verification and conditional Lean reduction",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claim": "Any eventual power-law improvement over n⁻² with a positive exponent implies the logarithmic lower bound in the Left to Solve statement. Combining it with the published upper bound gives the destination target.",
+  "ai_assistance": "OpenAI Codex assisted with the Lean reduction. The predecessor audit records assistance from Anthropic Claude and OpenAI Codex.",
+  "sources": {
+    "ledger": "https://github.com/piiiico/openai-math-counterexamples/pull/78",
+    "ledger_merge_commit": "9f815b78e69866d69b2e7dd41412d67b22488920",
+    "ledger_public_disclosure_at": "2026-11-30T03:01:40Z",
+    "ledger_accepted_at": "2026-11-30T04:31:49Z",
+    "left_to_solve_target": "https://lefttosolve.com/p/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem",
+    "statement_git_blob": "34d47e3b422744d5744ea7414c8c79e395a5432b",
+    "proof": "https://github.com/queelius/open-math-agents/blob/525069c0944e3d70bf7d24f94af8d67332b0070c/reductions/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem.R1.lean",
+    "upper_bound_reference": "https://arxiv.org/abs/2409.07658"
+  },
+  "verification": {
+    "formal_proof_scope": "Implication from the two bound hypotheses to the exact stated target.",
+    "open_obligations": [
+      "power-law lower bound for the geometric delta",
+      "quantitative upper bound for the geometric delta"
+    ],
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_sha256": "d5bc076e91b664114d85ce9a116f59cdf4753c69fdbc63bb2fd407c8dedfbf7e",
+    "local_checks": [
+      "destination syntax and metadata linter",
+      "Lean compile against the pinned statement",
+      "root-qualified type guard",
+      "axiom audit"
+    ]
+  },
+  "public_disclosure": {
+    "date": "2026-12-11",
+    "created_at": "2026-12-11T08:47:12Z",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/254685"
+  },
+  "upstream_submission": {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/254685",
+    "head_commit": "525069c0944e3d70bf7d24f94af8d67332b0070c",
+    "status": "submitted"
+  },
+  "license": "Apache-2.0"
+}
