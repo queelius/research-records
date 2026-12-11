@@ -1,13 +1,14 @@
 cff-version: 1.2.0
-message: "Please cite this version of the research packet."
-title: "Exact rotational moments and a triangular-base tensor obstruction (Family 172)"
+message: "Please cite this exact archive version."
+title: "A Lean proof of the centered isotropic rotation obstruction"
 type: dataset
 authors:
   - family-names: Towell
     given-names: Alexander Richard
     orcid: "https://orcid.org/0000-0001-6443-9897"
-version: 1.0.0
-date-released: 2026-10-24
-doi: 10.5281/zenodo.23613220
-url: "https://github.com/piiiico/openai-math-counterexamples/pull/28"
+    affiliation: Southern Illinois University Edwardsville
+version: 1.1.0
+date-released: 2026-12-11
+doi: 10.5281/zenodo.25087228
+url: "https://github.com/queelius/openai-math-counterexamples/tree/0a623baf352c4d38c46e6380d0ffbf5f1daf2ac7/rows/172/rotation_moments/lean"
 license: MIT
