@@ -99,3 +99,9 @@ to those maxima from index 100. Lean also checks failure at index 99.
 The proof concerns the product-class values. Its upstream submission
 postdates the version 1.3.0 archive.
 [Submitted proof](https://github.com/piiiico/openai-math-counterexamples/pull/100)
+
+Prove2Me accepted the theorem on December 11, 2026. Its statement
+includes existence of the greatest values, the period from 100 and
+minimality of the uniform cutoff. The accepted proof download matched
+the checked source byte for byte.
+[Accepted Prove2Me theorem](https://prove2.me/theorems/47f595d2-93b7-5f5e-8569-999f925f0926)
