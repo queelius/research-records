@@ -1,53 +1,53 @@
 {
-  "observed_at": "2026-12-11T01:31:05.831866+00:00",
-  "record_id": 25075718,
+  "observed_at": "2026-12-11T17:54:57.458384+00:00",
+  "record_id": 25099821,
   "concept_recid": "24990069",
-  "version_doi": "10.5281/zenodo.25075718",
+  "version_doi": "10.5281/zenodo.25099821",
   "concept_doi": "10.5281/zenodo.24990069",
-  "record_url": "https://zenodo.org/records/25075718",
-  "version": "1.1.0",
-  "parent_record_id": 24990070,
-  "publication_date": "2026-12-10",
+  "record_url": "https://zenodo.org/records/25099821",
+  "version": "1.2.0",
+  "parent_record_id": 25075718,
+  "publication_date": "2026-12-11",
   "title": "Compact Reverse-Process Witnesses Enable Zero-Teacher Self-Improvement Across Symbolic Integration and Abductive Circuit Diagnosis",
-  "accepted_description": "<p>Many reasoning tasks exhibit sharp computational asymmetry: the forward generative process (F -&gt; f) is cheap and exact, whereas the inverse problem (f -&gt; F) requires difficult search. Reverse-Process Synthetic Data Generation (RPSDG) exploits this asymmetry to synthesize verifiable training traces for inverse reasoning.</p>\n<p>Across three controlled empirical studies spanning five models across three architectural families (Qwen3.5-{0.8B, 2B, 4B}, Meta-Llama-3.1-8B-Instruct, OpenMath2-Llama3.1-8B, and Phi-4-mini-instruct) on symbolic integration and abductive Boolean circuit fault diagnosis (AbductCircuit), this v1.1.0 working preprint isolates both the mechanism and the boundary conditions of zero-teacher, zero-RL self-improvement: (1) mechanically reversed symbolic steps (Raw-Sym, 4.2-6.3% OOD) and direct answers (Direct, 8.5-12.7% OOD) degrade OOD generalization, while forward-register translation (RPSDG-NL) recovers 6.5x OOD accuracy; (2) compressing the symbolic differentiation tree into a ~100-token structural witness enables Qwen3.5-4B to bootstrap itself from 41.0% to 62.3% on locked scale-invariant calculus (+19.0 pts vs forward k=1, p = 1.33e-10; +17.3 pts vs 3x forward RFT at 3.73x fewer tokens/verified trace, p = 5.26e-9; +13.3 pts vs answer-only STaR rationalization, p = 7.24e-7) and from 78.2% to 85.9% on 142 hand-curated Real OOD integrals; (3) an exact 700-problem matched-support control (matched700_rpsdg vs matched700_star) preserves a +15.3-pt locked gain (63.7% vs 48.3%, p = 1.28e-8) and +7.0-pt OOD gain (87.3% vs 80.3%, p = 0.0525) in 18.3% fewer tokens; (4) a five-model, three-family replication and Round-2 control uncover two structural boundaries under outcome-only verification: a sharp narrator-competence threshold (across all four models with Base OOD &lt;= 62.7% and unaided forward yield &lt;= 35.3%, unaided forward traces outperform both hint-conditioned arms on OOD despite up to 4x fewer verified examples because sub-threshold narrators teleport to SymPy&#x27;s hidden LaTeX answer, with exact boxed matching jumping from 2.2-6.4% on Forward to 33.0-53.9% on STaR, even though compact RPSDG still beats STaR on OOD across all 5/5 models) and narrator-role drift (-12.8 pts yield when reusing solver-tuned M1 vs frozen M0); and (5) on AbductCircuit, where step-level verification structurally blocks answer teleportation even from a 0.0% base model, RPSDG elimination witnesses yield 39.3% zero-hallucination traces (vs 0.08-0.25% for outcome-only baselines) and triple unseen counterfactual triplet accuracy to 14.7% (p = 4.60e-4 vs STaR; p = 7.33e-5 vs true-fault simulation) with 8.0% masked-sensor ambiguity accuracy.</p>\n<p>Archive contents (v1.1.0): 11-page PDF preprint, LaTeX source, Python verification/training package (including multi-EOS stop resolution), 17-test verification suite, complete aggregate JSON summaries and 5-model cross-family analysis, and the public 150-task AbductCircuit development split with standalone stdlib verifier (the 450-task evaluation split remains private to prevent contamination). Licenses: CC BY 4.0 (manuscript/documentation) and Apache-2.0 (code/data).</p>\n<p>Review scope and AI-assistance disclosure: Unrefereed working preprint backed by programmatic verification and finite GPU computation across Qwen3.5, Llama-3.1, and Phi-4 models. Substantial AI assistance (Google Antigravity / Gemini, Anthropic Claude Sonnet 5.5 for Study 1 narration, and OpenAI Codex for independent experimental-design critique) was used under the direction and audit of Alexander Richard Towell. AI review is not human peer review.</p>",
+  "accepted_description": "<p>Many reasoning tasks exhibit sharp computational asymmetry: the forward generative process (F -&gt; f) is cheap and exact, whereas the inverse problem (f -&gt; F) requires difficult search. Reverse-Process Synthetic Data Generation (RPSDG) exploits this asymmetry to synthesize verifiable training traces for inverse reasoning.</p>\n<p>Across three controlled empirical studies spanning six models across three architectural families (Qwen3.5-{0.8B, 2B, 4B}, Meta-Llama-3.1-8B-Instruct, OpenMath2-Llama3.1-8B, Phi-4-mini-instruct, and microsoft/Phi-4 14B) on symbolic integration and abductive Boolean circuit fault diagnosis (AbductCircuit), this v1.2.0 working preprint isolates both the mechanism and the boundary conditions of zero-teacher, zero-RL self-improvement: (1) mechanically reversed symbolic steps (Raw-Sym, 4.2-6.3% OOD) and direct answers (Direct, 8.5-12.7% OOD) degrade OOD generalization, while forward-register translation (RPSDG-NL) recovers 6.5x OOD accuracy; (2) compressing the symbolic differentiation tree into a ~100-token structural witness enables Qwen3.5-4B to bootstrap itself from 41.0% to 62.3% on locked scale-invariant calculus (+19.0 pts vs forward k=1, p = 1.33e-10; +17.3 pts vs 3x forward RFT at 3.73x fewer tokens/verified trace, p = 5.26e-9; +13.3 pts vs answer-only STaR rationalization, p = 7.24e-7) and from 78.2% to 85.9% on 142 Real OOD integrals; (3) an exact 700-problem matched-support control (matched700_rpsdg vs matched700_star) preserves a +15.3-pt locked gain (63.7% vs 48.3%, p = 1.28e-8) and +7.0-pt OOD gain (87.3% vs 80.3%, p = 0.0525) in 18.3% fewer tokens; (4) a six-model cross-family replication and four-model strictly answer-free witness ablation (self_rpsdg_plan_only_k1, stripping both F(x) and ProductRule factors of F(x)) prove that outcome-verified answer teleportation persists even at 14B (Phi-4 14B, 81.7% Base OOD, silently drops an erroneous e^3 factor on its final line to match F(x), losing 7.0-7.7 OOD pts while Forward holds 81.0%), whereas stripping F(x) collapses Tier 4-5 verbatim copying to 0.0-0.8% on 4/4 models, beats STaR on OOD on 4/4 models, and boosts MIT Integration Bee competition accuracy by +13.5 to +21.6 pts over with-F witnesses (lifting Phi-4 14B to 75.7% Competition, +10.8 pts above Base), while Round 2 exposes -12.8 pts narrator-role drift; and (5) on AbductCircuit, where step-level verification structurally blocks teleportation even from a 0.0% base model, RPSDG elimination witnesses yield 39.3% zero-hallucination traces (vs 0.08-0.25% for outcome-only baselines) and triple unseen counterfactual triplet accuracy to 14.7% (p = 4.60e-4 vs STaR; p = 7.33e-5 vs causal trace) with 8.0% masked-sensor ambiguity accuracy.</p>\n<p>Archive contents (v1.2.0): PDF preprint, LaTeX source, Python verification/training package (including multi-EOS stop resolution and strictly answer-free plan-only witness generation), 18-test verification suite, complete aggregate JSON summaries and 6-model cross-family analysis, and the public 150-task AbductCircuit development split with standalone stdlib verifier (the 450-task evaluation split remains private). Companion public Hugging Face datasets and champion LoRA adapters are linked in Related Identifiers. Licenses: CC BY 4.0 (manuscript/documentation) and Apache-2.0 (code/data).</p>\n<p>Review scope and AI-assistance disclosure: Unrefereed working preprint backed by programmatic verification and finite GPU computation across Qwen3.5, Llama-3.1, and Phi-4 (3.8B &amp; 14B) models. Substantial AI assistance (Google Antigravity / Gemini, Anthropic Claude Sonnet 5.5 for Study 1 narration, and OpenAI Codex for independent experimental-design critique) was used under the direction and audit of Alexander Richard Towell. AI review is not human peer review.</p>",
   "staged_replay": {
-    "zip_file_count": 162,
+    "zip_file_count": 186,
     "abduct_verify_dev_150": 1.0,
     "pdf_rebuild_pdftotext_exact_match": true,
-    "pytest_result": ".................                                                        [100%]"
+    "pytest_result": "..................                                                       [100%]"
   },
   "archived_files": [
     {
       "filename": "CITATION.cff",
-      "url": "https://zenodo.org/api/records/25075718/files/CITATION.cff/content",
-      "sha256": "e2ef728ce279009480c5e012aaea33c9de4ee698276b6938fe4005caa6312c81",
-      "bytes": 1199
+      "url": "https://zenodo.org/api/records/25099821/files/CITATION.cff/content",
+      "sha256": "ec7c0d7cd8c358de97b7e5c2ee4ef7c2aacce813cd8ed99a199a1da718409e99",
+      "bytes": 1429
     },
     {
       "filename": "README.md",
-      "url": "https://zenodo.org/api/records/25075718/files/README.md/content",
-      "sha256": "0439cea75b5ff0d32e13629da9149361f2d250d5053fead80767a79effa82096",
-      "bytes": 4130
+      "url": "https://zenodo.org/api/records/25099821/files/README.md/content",
+      "sha256": "71de05b71fbe6dbe743d09b21d605adc0438e26bf5e26180e1e57b50fab3da56",
+      "bytes": 4705
     },
     {
       "filename": "SHA256SUMS",
-      "url": "https://zenodo.org/api/records/25075718/files/SHA256SUMS/content",
-      "sha256": "d5391ee5b14c75dba26690ed6a46e7d67b5b5527a40f4e49bf5f51c292f7c0e3",
+      "url": "https://zenodo.org/api/records/25099821/files/SHA256SUMS/content",
+      "sha256": "2a0d634b85132616100f990bd9248ea45beefa46e4ffd37235e66184c80d0e62",
       "bytes": 350
     },
     {
       "filename": "rpsdg-compact-witnesses-source.zip",
-      "url": "https://zenodo.org/api/records/25075718/files/rpsdg-compact-witnesses-source.zip/content",
-      "sha256": "905e3050060607c8abc8347e0bb358e2998a0976e1c27896afca930b0ca213d7",
-      "bytes": 289492
+      "url": "https://zenodo.org/api/records/25099821/files/rpsdg-compact-witnesses-source.zip/content",
+      "sha256": "38c3fbc05a5ae3bf719d0314ae8115a2ea050d645a2a11124948b872618a0fea",
+      "bytes": 314880
     },
     {
       "filename": "rpsdg-compact-witnesses.pdf",
-      "url": "https://zenodo.org/api/records/25075718/files/rpsdg-compact-witnesses.pdf/content",
-      "sha256": "c69e3b438c1c4f0e0ec8fc8d53f98205dc491f355699ebb3c2bba7ba8d74a507",
-      "bytes": 683735
+      "url": "https://zenodo.org/api/records/25099821/files/rpsdg-compact-witnesses.pdf/content",
+      "sha256": "711e10c4b36c2ba6760b3fec1eaf0e4767b42c03a6b58982003f07fe601b4fd5",
+      "bytes": 699697
     }
   ],
-  "source_git_commit": "a1de080be5258136d264dcce6491bb4533c53afb",
+  "source_git_commit": "8f1c5eb38807dcc32dfbc9a164c0ab591e921ecb",
   "zenodo_duplicate_search": "Paginated across 8 pages (179 depositions); 0 existing RPSDG/AbductCircuit records found."
 }

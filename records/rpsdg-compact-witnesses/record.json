@@ -28,7 +28,7 @@
     },
     {
       "id": "phase-transition-and-narrator-drift",
-      "statement": "Across five open-weight models in three architectural families (Meta-Llama-3.1-8B-Instruct, OpenMath2-Llama3.1-8B, Phi-4-mini-instruct, Qwen3.5-2B, Qwen3.5-4B), outcome-verified self-narration exhibits a sharp narrator-competence threshold: on all four models with Base OOD <= 62.7% and unaided forward yield <= 35.3%, unaided Forward beats both hint arms on OOD despite up to 4x fewer verified traces because sub-threshold narrators teleport to SymPy's hidden LaTeX answer (exact boxed match jumps from 2.2-6.4% on Forward to 33.0-53.9% on STaR), though compact RPSDG still beats STaR on OOD across all 5/5 models. In Round 2, reusing solver-tuned M1 drops narration yield by 12.8 pts relative to frozen M0 (48.6% vs 61.4%; -19.2 pts on Tier 4).",
+      "statement": "Across six open-weight models in three architectural families (Meta-Llama-3.1-8B-Instruct, OpenMath2-Llama3.1-8B, Phi-4-mini-instruct, Qwen3.5-2B, Qwen3.5-4B, and microsoft/Phi-4 14B), answer-only STaR degrades Real OOD on 6/6 models while compact witnesses beat STaR on OOD on 6/6 models. Crucially, testing 14B Phi-4 (81.7% Base OOD) proves silent final-line answer patching persists even at 14B (74.6% OOD with-F vs 81.0% Forward at half the training loss). Stripping F(x) and ProductRule factors into a strictly answer-free witness (Plan-Only, 0/1,200 leaks) eliminates T4-5 verbatim copying (0.0-0.8% on 4/4 models), beats STaR on OOD on 4/4 models, lifts Phi-4 (14B) MIT Integration Bee competition accuracy by +10.8 pts above Base (64.9% -> 75.7%, +18.9 pts above with-F) while recovering OOD to 80.3%, and reveals a double dissociation with Qwen3.5-4B. Round 2 further isolates -12.8 pts narrator-role drift when reusing solver-tuned M1 vs frozen M0.",
       "status": "reproducible_benchmark"
     },
     {
@@ -40,12 +40,17 @@
   "sources": {
     "owning_project": "pareto/rev-proc-dgp",
     "owning_path": "paper/rpsdg_preprint.tex",
-    "source_git_commit": "a1de080be5258136d264dcce6491bb4533c53afb",
-    "source_access": "Owning workspace is local/private. The Zenodo v1.1.0 deposit provides the complete 11-page CC BY 4.0 preprint, LaTeX source, Apache-2.0 codebase (including multi-EOS stop resolution), 17-test verification suite, aggregate JSON summaries and 5-model cross-family analysis, and public 150-task AbductCircuit dev split. Two public datasets are hosted on Hugging Face (queelius/rpsdg-calculus and queelius/abduct-circuit); the 450-task AbductCircuit evaluation split remains private to prevent contamination.",
+    "source_git_commit": "8f1c5eb38807dcc32dfbc9a164c0ab591e921ecb",
+    "source_access": "Owning workspace is local/private. The Zenodo v1.2.0 deposit provides the complete 11-page CC BY 4.0 preprint, LaTeX source, Apache-2.0 codebase (including multi-EOS stop resolution and strictly answer-free Plan-Only witnesses), 18-test verification suite, aggregate JSON summaries and 6-model cross-family analysis, and public 150-task AbductCircuit dev split. Three public datasets (queelius/rpsdg-calculus, queelius/rpsdg-self-calculus, queelius/abduct-circuit) and three champion LoRA adapters (queelius/rpsdg-qwen35-4b-calculus, queelius/rpsdg-qwen35-4b-abduct-circuit, queelius/rpsdg-phi4-14b-calculus) are hosted on Hugging Face under Apache-2.0; the 450-task AbductCircuit evaluation split remains private to prevent contamination.",
     "related_datasets": [
       {
         "name": "queelius/rpsdg-calculus",
         "url": "https://huggingface.co/datasets/queelius/rpsdg-calculus",
+        "license": "Apache-2.0"
+      },
+      {
+        "name": "queelius/rpsdg-self-calculus",
+        "url": "https://huggingface.co/datasets/queelius/rpsdg-self-calculus",
         "license": "Apache-2.0"
       },
       {
@@ -57,56 +62,56 @@
     "archived_files": [
       {
         "filename": "CITATION.cff",
-        "url": "https://zenodo.org/api/records/25075718/files/CITATION.cff/content",
-        "sha256": "e2ef728ce279009480c5e012aaea33c9de4ee698276b6938fe4005caa6312c81",
-        "bytes": 1199
+        "url": "https://zenodo.org/api/records/25099821/files/CITATION.cff/content",
+        "sha256": "ec7c0d7cd8c358de97b7e5c2ee4ef7c2aacce813cd8ed99a199a1da718409e99",
+        "bytes": 1429
       },
       {
         "filename": "README.md",
-        "url": "https://zenodo.org/api/records/25075718/files/README.md/content",
-        "sha256": "0439cea75b5ff0d32e13629da9149361f2d250d5053fead80767a79effa82096",
-        "bytes": 4130
+        "url": "https://zenodo.org/api/records/25099821/files/README.md/content",
+        "sha256": "71de05b71fbe6dbe743d09b21d605adc0438e26bf5e26180e1e57b50fab3da56",
+        "bytes": 4705
       },
       {
         "filename": "SHA256SUMS",
-        "url": "https://zenodo.org/api/records/25075718/files/SHA256SUMS/content",
-        "sha256": "d5391ee5b14c75dba26690ed6a46e7d67b5b5527a40f4e49bf5f51c292f7c0e3",
+        "url": "https://zenodo.org/api/records/25099821/files/SHA256SUMS/content",
+        "sha256": "2a0d634b85132616100f990bd9248ea45beefa46e4ffd37235e66184c80d0e62",
         "bytes": 350
       },
       {
         "filename": "rpsdg-compact-witnesses-source.zip",
-        "url": "https://zenodo.org/api/records/25075718/files/rpsdg-compact-witnesses-source.zip/content",
-        "sha256": "905e3050060607c8abc8347e0bb358e2998a0976e1c27896afca930b0ca213d7",
-        "bytes": 289492
+        "url": "https://zenodo.org/api/records/25099821/files/rpsdg-compact-witnesses-source.zip/content",
+        "sha256": "38c3fbc05a5ae3bf719d0314ae8115a2ea050d645a2a11124948b872618a0fea",
+        "bytes": 314880
       },
       {
         "filename": "rpsdg-compact-witnesses.pdf",
-        "url": "https://zenodo.org/api/records/25075718/files/rpsdg-compact-witnesses.pdf/content",
-        "sha256": "c69e3b438c1c4f0e0ec8fc8d53f98205dc491f355699ebb3c2bba7ba8d74a507",
-        "bytes": 683735
+        "url": "https://zenodo.org/api/records/25099821/files/rpsdg-compact-witnesses.pdf/content",
+        "sha256": "711e10c4b36c2ba6760b3fec1eaf0e4767b42c03a6b58982003f07fe601b4fd5",
+        "bytes": 699697
       }
     ]
   },
   "verification": {
     "source_rebuild": "Extracted LaTeX source compiled to 11 pages and matched staged PDF 100% by pdftotext.",
     "script": "python3 data/abduct_circuit_public/verify.py data/abduct_circuit_public/data/dev.jsonl && pytest -q tests",
-    "staged_replay": "passed (150/150 AbductCircuit strict certificates = 1.0; 17/17 unit & integration tests passed; exact PDF pdftotext match)",
+    "staged_replay": "passed (150/150 AbductCircuit strict certificates = 1.0; 18/18 unit & integration tests passed; exact PDF pdftotext match)",
     "public_downloads_sha256_verified": 5,
     "receipt": "publication.json"
   },
   "limitations": [
-    "Study 2D spans five models across three families (Qwen3.5, Llama-3.1, Phi-4), establishing the competence-threshold boundary and the 5/5 OOD advantage of compact witnesses over STaR; however, all three non-Qwen checkpoints tested here sat at or below the outcome-verified competence threshold (<= 62.7% Base OOD), leaving above-threshold non-Qwen calculus and cross-family AbductCircuit replication as follow-up work.",
+    "Study 2D spans six models across three families (Qwen3.5, Llama-3.1, Phi-4) up to 14B and tests answer-free Plan-Only witnesses across four models; automated step-level equivalence verification inside symbolic integration and cross-family AbductCircuit replication remain follow-up work.",
     "Compared against 1x and 3x forward rejection sampling and STaR rationalization rather than online GRPO/PPO.",
     "The 450-task AbductCircuit evaluation split remains private to prevent benchmark contamination; the 150-task dev split and standalone verifier are public.",
     "Empirical GPU benchmark study with programmatic verifiers; unrefereed working preprint not externally peer-reviewed."
   ],
   "publication": {
     "state": "public_preprint_downloads_verified",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "concept_doi": "10.5281/zenodo.24990069",
-    "version_doi": "10.5281/zenodo.25075718",
-    "publication_date": "2026-12-10",
-    "url": "https://zenodo.org/records/25075718"
+    "version_doi": "10.5281/zenodo.25099821",
+    "publication_date": "2026-12-11",
+    "url": "https://zenodo.org/records/25099821"
   },
   "public_disclosures": [
     {
@@ -140,6 +145,12 @@
       "observed_at": "2026-12-11T01:31:05+00:00",
       "url": "https://zenodo.org/records/25075718",
       "scope": "Second public Zenodo archival release (v1.1.0, 11-page preprint) under the same concept DOI adding the 5-model, 3-family cross-family replication (Llama-3.1, OpenMath2, Phi-4-mini, Qwen3.5) and verbatim-boxed-copy answer-teleportation audit."
+    },
+    {
+      "date": "2026-12-11",
+      "observed_at": "2026-12-11T17:54:57+00:00",
+      "url": "https://zenodo.org/records/25099821",
+      "scope": "Third public Zenodo archival release (v1.2.0, 11-page preprint) under the same concept DOI adding microsoft/Phi-4 (14B) five-arm replication, verbatim 14B silent answer-patching evidence, four-model strictly answer-free Plan-Only witness ablation, Hugging Face dataset queelius/rpsdg-self-calculus, and three champion LoRA adapters."
     }
   ],
   "review": {
