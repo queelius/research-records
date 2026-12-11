@@ -95,5 +95,12 @@
     "state": "public",
     "url": "https://github.com/piiiico/openai-math-counterexamples/tree/343dfa8c974f48e7d3fb437375edf6467206f20d/rows/076",
     "publication_date": "2026-12-10"
+  },
+  "paper_notes_submission": {
+    "createdAt": "2026-12-11T13:23:48Z",
+    "headRefOid": "730463036de005dd49ba03457fee72a29e3df576",
+    "isDraft": true,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/109"
   }
 }
