@@ -651,6 +651,11 @@
       "doi": "10.5281/zenodo.25075718",
       "zenodo_record_id": "25075718",
       "zenodo_url": "https://zenodo.org/records/25075718"
+    },
+    {
+      "id": "family155-rigid-residue-transversals",
+      "metadata": "records/family155-rigid-residue-transversals/record.json",
+      "readme": "records/family155-rigid-residue-transversals/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"

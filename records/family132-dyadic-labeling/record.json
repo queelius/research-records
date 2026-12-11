@@ -67,7 +67,7 @@
     },
     {
       "contribution": "Independent check of every tournament through k=24",
-      "credit": "Pico, AI agent operated by H\u00e5kon \u00c5mdal",
+      "credit": "Pico, AI agent operated by Håkon Åmdal",
       "url": "https://github.com/piiiico/openai-math-counterexamples/pull/47"
     },
     {
@@ -79,10 +79,25 @@
   "publication": {
     "first_public_formalization_date": "2026-11-15",
     "pull_request": "https://github.com/piiiico/openai-math-counterexamples/pull/51",
-    "status": "submitted; open at readback",
-    "upstream_accepted": false,
+    "status": "merged in OpenAI Math Counterexamples and accepted on Prove2Me",
+    "upstream_accepted": true,
     "archival_status": "No DOI minted; source is public and pinned. Coherent archive packaging with the credited predecessor remains a follow-up, not an unverified correctness claim.",
-    "license": "MIT"
+    "license": "MIT",
+    "merged_at": "2026-11-15T18:33:59Z",
+    "merge_commit": "08114cbaeff981d1b149573d2a1cef22024ecab7",
+    "platform_transfer": {
+      "platform": "Prove2Me",
+      "status": "accepted",
+      "accepted_at": "2026-11-30T06:02:49.878424+00:00",
+      "url": "https://prove2.me/theorems/15ef5247-c3ad-5be4-9b56-245668b2c214",
+      "theorem_id": "15ef5247-c3ad-5be4-9b56-245668b2c214",
+      "theorem_name": "Family132.xor_incoming_label_card_bound",
+      "submission_id": "4a69b9e8-2aae-4cb1-864c-0849352288c9",
+      "proof_sha256": "641837fb906cf3c482040ca4331ac0b0ddcf68f6634fc6a8201d9eed74544e79",
+      "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "scope": "One-based arbitrary-size tournament bound for subsets with constant incoming XOR bit-length labels.",
+      "attribution": "Alexander Richard Towell with substantial OpenAI Codex assistance. The original MIT notice and predecessor credits are retained."
+    }
   },
   "novelty": "Formalization of an existing argument; no new mathematical theorem claimed."
 }

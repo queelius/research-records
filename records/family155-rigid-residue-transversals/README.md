@@ -1,0 +1,20 @@
+# Explicit rigid residue transversals for the Family 155 tiling gadget
+
+Alexander Richard Towell, with Anthropic Claude Code assistance.
+
+The public supplement gives a rigid residue transversal for each modulus
+from four through 27 and for modulus 64. At modulus four, 63 integer lifts
+cover all 702 required differences. The counting obstruction at modulus
+two gives a lower bound of three. Whether a modulus-three transversal
+exists is open in this record. The result concerns one finite gadget in
+OpenAI's dimension-three tiling construction. [Pinned public supplement](https://github.com/piiiico/openai-math-counterexamples/tree/9ed7824d15ab52ea4da17001130acd720861240e/rows/155/transversal)
+
+Pico approved the supplement, which merged on November 29, 2026. The
+original packet supplies the exact computations and written arguments.
+The modulus-four witness was independently replayed for a BeatArXiv
+benchmark proposed on December 11, 2026. The proposal sets modulus
+three as the target and awaits maintainer review. [Original PR](https://github.com/piiiico/openai-math-counterexamples/pull/63) · [BeatArXiv benchmark proposal](https://github.com/beatarxiv/beatarxiv/pull/93)
+
+The finite checker and the published witness are available from the pinned
+source. The full tiling theorem is outside the scope of these computations.
+[Structured record](record.json)

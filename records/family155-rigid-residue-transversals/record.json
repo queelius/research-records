@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "family155-rigid-residue-transversals",
+  "title": "Explicit rigid residue transversals for the Family 155 tiling gadget",
+  "authors": [{"name": "Alexander Richard Towell", "orcid": "0000-0001-6443-9897"}],
+  "ai_assistance": "Anthropic Claude Code assisted with the construction and original computation. OpenAI Codex assisted with review, independent baseline replay and the BeatArXiv adaptation. Pico reviewed the original supplement.",
+  "canonical_source": {
+    "url": "https://github.com/piiiico/openai-math-counterexamples/tree/9ed7824d15ab52ea4da17001130acd720861240e/rows/155/transversal",
+    "commit": "9ed7824d15ab52ea4da17001130acd720861240e",
+    "owning_workspace": "math-research/research/family155_transversal"
+  },
+  "claim": "Explicit rigid residue transversals exist for each modulus from 4 through 27 and for modulus 64. The modulus-four witness covers all 702 required differences with 63 nonzero-residue lifts. Counting rules out modulus two.",
+  "scope": {
+    "dimension": 3,
+    "baseline_modulus": 4,
+    "lower_bound": 3,
+    "open_case": 3
+  },
+  "verification": {
+    "kind": "Exact finite computation and written counting argument",
+    "formal_proof": false,
+    "human_peer_review": false,
+    "reproduce": "Run bash reproduce.sh from the pinned upstream supplement. The BeatArXiv verifier separately replays the modulus-four witness under python3 -I -O.",
+    "baseline_source_sha256": "28d38bf9dce7404d796124d6c310afbc19d1bc0b015cbe74f8624a9f2a107063",
+    "baseline_beat_arxiv_sha256": "14c31faafb66517e78f6b30cbba219d3bbf3debe317465c8808b71091005a3b9"
+  },
+  "source_dependencies": {
+    "repository": "https://github.com/openai/math",
+    "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+    "claim_location": "A translational tile with no fully periodic tiling in dimension three, Section 7, rigid representatives lemma",
+    "version_note": "The benchmark follows the paper's unrestricted integer lifts. The original Lean construction used a fixed alphabet."
+  },
+  "predecessors": ["OpenAI supplied the finite gadget and the large-modulus existence argument. Pico maintained the original classification and reviewed the supplement."],
+  "limitations": ["Modulus three remains open in the source record.", "The full tiling construction and periodicity theorem are outside the verified scope."],
+  "first_public_disclosure": {
+    "date": "2026-11-29T21:04:57Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/63"
+  },
+  "upstream_review": {
+    "state": "merged",
+    "accepted": true,
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/63",
+    "merged_at": "2026-11-29T22:37:40Z",
+    "merge_commit": "9ed7824d15ab52ea4da17001130acd720861240e"
+  },
+  "platform_transfer": {
+    "platform": "BeatArXiv",
+    "status": "submitted",
+    "date": "2026-12-11",
+    "url": "https://github.com/beatarxiv/beatarxiv/pull/93",
+    "head_commit": "f31d06eebf3314491e4a3f0acf2301169e3d30ed",
+    "scope": "Benchmark proposal for improving the modulus-four witness. A smaller modulus has yet to be witnessed."
+  },
+  "archival_status": {"state": "public source", "notes": "The pinned, accepted upstream supplement is the public source of the result."},
+  "license": "MIT for the original supplement and adapted witness. OpenAI excerpts retain Apache-2.0. The new BeatArXiv verifier is Apache-2.0."
+}
