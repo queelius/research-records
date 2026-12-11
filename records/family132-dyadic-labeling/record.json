@@ -47,7 +47,7 @@
     "working_directory": "rows/132/lean",
     "expected_result": "RESULT: holds; arbitrary-size lemma checked, three controls rejected, full theorem unchecked",
     "replays": "Normal, optimized, and staged-upstream outputs identical; pinned dependency caches reused, authored modules rebuilt freshly.",
-    "review": "Separate AI statement review found no blocker; reviewer did not independently run Lean. Upstream independent rerun pending.",
+    "review": "Separate AI statement review found no blocker. Pico then reproduced the complete Lean harness on a clean checkout, including all three controls, and independently rejected removal of the final +1. The review was AI-assisted.",
     "files_sha256": {
       "Proof.lean": "d8b1abde69bb489f934433c29c3979cc398a84be8b6e5579aa77993feaf16df0",
       "Controls.lean": "939c3471c87f8e2ff92a92a03271e293602cfcf5a79aafa13cd3bab9c256b12f",
@@ -57,7 +57,14 @@
       "controls.json": "c5fae34586ebc9db96165f575b917a567a7694b16b5470143e11c4c08d381558",
       "lake-manifest.json": "efad69cf4ac7753f07a451f1b1e42dba94e1745b57c75614df6ea36de35e2bed",
       "output.txt": "357dfeb85d480879c4e09511c6e364deb9575ef61399c05e9ef79a048f02b4cc"
-    }
+    },
+    "upstream_review_url": "https://github.com/piiiico/openai-math-counterexamples/pull/51#pullrequestreview-5912194356",
+    "archive_checks": [
+      "Written packet replay and four rejecting controls per Python mode",
+      "Four Lean-wrapper Python tests per mode",
+      "Pinned Lean compilation and standard-axiom audit of upstream source_bad_card_le",
+      "Pinned Lean proof of the exact accepted Prove2Me statement using the accepted proof bytes"
+    ]
   },
   "predecessors": [
     {
@@ -81,7 +88,7 @@
     "pull_request": "https://github.com/piiiico/openai-math-counterexamples/pull/51",
     "status": "merged in OpenAI Math Counterexamples and accepted on Prove2Me",
     "upstream_accepted": true,
-    "archival_status": "No DOI minted; source is public and pinned. Coherent archive packaging with the credited predecessor remains a follow-up, not an unverified correctness claim.",
+    "archival_status": "published",
     "license": "MIT",
     "merged_at": "2026-11-15T18:33:59Z",
     "merge_commit": "08114cbaeff981d1b149573d2a1cef22024ecab7",
@@ -97,7 +104,37 @@
       "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
       "scope": "One-based arbitrary-size tournament bound for subsets with constant incoming XOR bit-length labels.",
       "attribution": "Alexander Richard Towell with substantial OpenAI Codex assistance. The original MIT notice and predecessor credits are retained."
-    }
+    },
+    "archive_publication_date": "2026-12-11",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25082634",
+    "concept_doi": "10.5281/zenodo.25082633",
+    "url": "https://zenodo.org/records/25082634",
+    "publication_receipt": "publication-v1.0.0.json",
+    "verified_downloads": 3,
+    "verified_manifest_entries": 47
   },
-  "novelty": "Formalization of an existing argument; no new mathematical theorem claimed."
+  "novelty": "Formalization of an existing argument; no new mathematical theorem claimed.",
+  "public_disclosures": [
+    {
+      "event": "written_proof_submitted",
+      "date": "2026-11-03T16:58:03Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/46"
+    },
+    {
+      "event": "formal_proof_submitted",
+      "date": "2026-11-15T17:11:47Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/51"
+    },
+    {
+      "event": "formal_proof_merged",
+      "date": "2026-11-15T18:33:59Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/51"
+    },
+    {
+      "event": "prove2me_proof_accepted",
+      "date": "2026-11-30T06:02:49.878424+00:00",
+      "url": "https://prove2.me/theorems/15ef5247-c3ad-5be4-9b56-245668b2c214"
+    }
+  ]
 }

@@ -19,5 +19,10 @@ XOR theorem on November 30. Formalization of the parameter substitution
 and the full sensitivity-separation theorem remains open in this record.
 [Accepted Prove2Me theorem](https://prove2.me/theorems/15ef5247-c3ad-5be4-9b56-245668b2c214)
 
-Cite source commit `c40c3407cd1d151546469d1060d94326251a7d94`. No DOI has been minted; a coherent archive with
-predecessor credits remains a separate publication step.
+## Archive
+
+Version 1.0.0 contains the written labeling proof, the upstream Lean
+packet, the exact accepted Prove2Me proof, and verification evidence.
+Published on December 11, 2026. All three public files and all 47 manifest
+entries were verified after publication. Use the version DOI for the
+exact packet and the concept DOI for the series. [Version 1.0.0](https://doi.org/10.5281/zenodo.25082634) · [Concept DOI](https://doi.org/10.5281/zenodo.25082633) · [Publication receipt](publication-v1.0.0.json)
