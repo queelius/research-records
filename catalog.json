@@ -661,6 +661,11 @@
       "id": "family191-heilbronn-bounds",
       "metadata": "records/family191-heilbronn-bounds/record.json",
       "readme": "records/family191-heilbronn-bounds/README.md"
+    },
+    {
+      "id": "family047-affine-stabilization",
+      "metadata": "records/family047-affine-stabilization/record.json",
+      "readme": "records/family047-affine-stabilization/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"

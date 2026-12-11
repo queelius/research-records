@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "family047-affine-stabilization",
+  "title": "Exact polynomial identities for the Family 047 affine-space stabilization",
+  "claim": "For a commutative ring R, write x = s² + u³ + p²F and H = x²F − (1 + 2sx)J − p²J² − pu. The verified coefficient identities give explicit inverse maps between (R[p,s,u,F,J]/(H))[w] and R[p,s,u,M,E]. The polynomial checks take place over the integers and the written argument maps their coefficients into R.",
+  "contribution_type": "Written algebraic proof with exact integer polynomial verification",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "ai_assistance": "Substantial Anthropic Claude assistance in the original work and the independent SymPy implementation. Pico supplied maintainer verification. OpenAI Codex assisted with a fresh replay and archival packaging.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "contribution": "Defining polynomial and affine-space cancellation construction",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico / Håkon Åmdal",
+      "contribution": "Maintainer replay and independent coefficient cross-check",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/18#issuecomment-6355980034"
+    }
+  ],
+  "mathematical_scope": {
+    "coefficient_ring": "Arbitrary commutative ring",
+    "proposition": "Explicit cylinder isomorphism",
+    "formal_proof": false,
+    "written_proof": true
+  },
+  "limitations": [
+    "The archived result covers the stabilization half of the source construction.",
+    "It establishes the coefficient identities by exact computation and the isomorphism by a written argument.",
+    "The related Prove2Me mission concerns the source's complex-algebra result."
+  ],
+  "sources": {
+    "canonical_repository": "https://github.com/piiiico/openai-math-counterexamples",
+    "canonical_path": "rows/047/exact",
+    "commit": "61f5de2970ed729370e42db5d364c0432cbc4fac",
+    "source": "https://github.com/piiiico/openai-math-counterexamples/tree/02a746a1381d89ccfbc67dfeeb065c66ddf9ae46/rows/047/exact",
+    "source_manuscript_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+  },
+  "public_disclosure": {
+    "date": "2026-10-22",
+    "created_at": "2026-10-22T01:16:00Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/18"
+  },
+  "upstream_acceptance": {
+    "state": "merged",
+    "accepted": true,
+    "merged_at": "2026-10-23T02:29:37Z",
+    "merge_commit": "02a746a1381d89ccfbc67dfeeb065c66ddf9ae46",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/18",
+    "maintainer_replay": "https://github.com/piiiico/openai-math-counterexamples/pull/18#issuecomment-6355980034"
+  },
+  "verification": {
+    "methods": [
+      "Sparse integer polynomial expansion",
+      "Independent SymPy polynomial expansion"
+    ],
+    "quotient_terms": 6641,
+    "quotient_sha256": "a74adf01ee2e0f13c37830a184051da1d706c85b6714704a15157443b4bc97f6",
+    "exact_identities": 18,
+    "tests_per_python_mode": 20,
+    "failure_controls": {
+      "standard_library": 5,
+      "sympy": 5
+    },
+    "staged_replay": "INDEPENDENT=1 bash reproduce.sh",
+    "source_files": 22
+  },
+  "license": "Original contribution MIT. Included OpenAI manuscript files Apache-2.0 with notices retained.",
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25085453",
+    "concept_doi": "10.5281/zenodo.25085452",
+    "url": "https://zenodo.org/records/25085453",
+    "archive_publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T10:00:34.909977+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25085453",
+    "datacite_registered_at": "2026-12-11T10:00:35.000Z",
+    "receipt": "publication.json",
+    "public_downloads_verified": 3
+  },
+  "artifacts": [
+    {
+      "filename": "family047-affine-stabilization-v1.0.0.zip",
+      "bytes": 61720,
+      "sha256": "fc93e5518248ab2235f2a2c92f8cec82bcb5e80a45b9b60fce2948cb0dbd6aeb",
+      "md5": "9e4b956e874ae8cc1cce37b16bb69b60",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 3100,
+      "sha256": "0bcab18c79a2603150bb4b76c516c4ff651f92b81fb0c361be77de3b71884be3",
+      "md5": "60ee91871b72d14d32b7d1f94a588cf5",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 491,
+      "sha256": "d294aef3ed510a0992d1cd5441133de1ef050896e3e970b7388f42d37d4ba10e",
+      "md5": "d3c183fc317995297564505f659a31ba",
+      "public_download_verified": true
+    }
+  ],
+  "publication_history": [],
+  "related_formalization": "https://prove2.me/missions/An_explicit_failure_of_complex_affine-space_cancellation",
+  "last_updated_at": "2026-12-11T10:01:17.810127+00:00"
+}
