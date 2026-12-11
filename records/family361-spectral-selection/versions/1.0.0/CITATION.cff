@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this archive version for the exact finite selection."
+title: "A partial-group spectral selection for Family 361 by exact integer arithmetic"
+type: software
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+    affiliation: Southern Illinois University Edwardsville
+version: 1.0.0
+date-released: "2026-12-11"
+doi: "10.5281/zenodo.25089825"
+url: "https://github.com/piiiico/openai-math-counterexamples/tree/210528e3b40c6fb03b212089d8df7c545e9e3f3f/rows/361"
+license: Apache-2.0

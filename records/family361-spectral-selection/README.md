@@ -18,7 +18,15 @@ certificate.
 
 ## Lean follow-up
 
-The separately published Lean files check the exact partial-group selection,
-the low-degree bound and the surplus. The attached DOI describes the original
-exact arithmetic packet. The Lean proof comes from the pinned follow-up source.
-[Pinned Lean source](https://github.com/queelius/openai-math-counterexamples/tree/99036bca36891f030a5dc9707f320e0488900eee/rows/361/spectral/lean)
+The Lean proof checks the 249 explicit degrees, the earlier full-degree
+bound, the next-vector boundary, the weighted mean implication and the
+exact strict surplus. Prove2Me accepted the statement and the downloaded
+proof matches the audited source. Archive version 1.1.0 includes the
+modular source, acceptance receipt, rejection control, and version
+1.0.0's exact arithmetic packet.
+
+- [Archive version 1.1.0](https://doi.org/10.5281/zenodo.25090992)
+- [Archive series](https://doi.org/10.5281/zenodo.25089824)
+- [Prove2Me theorem](https://prove2.me/theorems/a86f2735-08b5-51ae-ae35-167090beb077)
+- [Pinned Lean source](https://github.com/queelius/openai-math-counterexamples/tree/99036bca36891f030a5dc9707f320e0488900eee/rows/361/spectral/lean)
+- [Earlier index version](versions/1.0.0/record.json)

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "family361-spectral-selection",
-  "title": "A partial-group spectral selection for Family 361 by exact integer arithmetic",
+  "title": "A Lean proof of the Family 361 partial-group spectral selection",
   "authors": [
     {
       "name": "Alexander Richard Towell",
@@ -9,18 +9,20 @@
       "affiliation": "Southern Illinois University Edwardsville"
     }
   ],
-  "contribution_type": "exact finite verification",
+  "contribution_type": "exact finite verification and Lean proof",
   "keywords": [
     "harmonic dimension comparison",
     "Hopf spectrum",
     "exact finite arithmetic",
     "spectral selection",
-    "Family 361"
+    "Family 361",
+    "Lean 4",
+    "formal verification"
   ],
   "claim": "An explicit partial-group selection for the September 25 harmonic dimension comparison example exceeds the Euclidean comparator. In each selected degree the exact mean eigenvalue lies strictly below k(k+14), which implies the strict mean radial-exponent bound by the written variance argument.",
   "mathematical_scope": {
-    "formal_proof": false,
-    "proved_by": "exact integer arithmetic and a written proof of the mean implication",
+    "formal_proof": true,
+    "proved_by": "exact integer arithmetic, written mean implication, and a pinned Lean proof of the partial-group selection and weighted mean bridge",
     "parameters": {
       "alpha_den": 100000,
       "alpha_num": 99853,
@@ -39,7 +41,7 @@
   },
   "limitations": [
     "The packet covers finite spectral selection. The metric, curvature, transmission and growth arguments are outside scope.",
-    "The original written implication and exact arithmetic replay provide the evidence for this partial-group witness. OpenAI’s related Lean proof checks a different selection of complete charge groups."
+    "OpenAI’s related Lean proof checks a different selection of complete charge groups."
   ],
   "license": "Apache-2.0",
   "ai_assistance": "Substantial OpenAI Codex assistance in derivation, code, verification, writing and a separate AI review.",
@@ -95,44 +97,45 @@
   },
   "publication": {
     "state": "published",
-    "version": "1.0.0",
-    "version_doi": "10.5281/zenodo.25089825",
+    "version": "1.1.0",
+    "version_doi": "10.5281/zenodo.25090992",
+    "previous_version_doi": "10.5281/zenodo.25089825",
     "concept_doi": "10.5281/zenodo.25089824",
-    "url": "https://zenodo.org/records/25089825",
+    "url": "https://zenodo.org/records/25090992",
     "publication_date": "2026-12-11",
-    "zenodo_created_at": "2026-12-11T12:09:21.122798+00:00",
-    "public_metadata_source": "https://zenodo.org/api/records/25089825",
+    "zenodo_created_at": "2026-12-11T12:49:26.320918+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25090992",
     "public_downloads_verified": 3,
-    "manifest_files_verified": 15,
+    "manifest_files_verified": 34,
     "doi_verification": {
-      "checked_at": "2026-12-11T12:09:25.050990+00:00",
+      "checked_at": "2026-12-11T12:49:30.598995+00:00",
       "resolver_http_status": 200,
-      "resolved_url": "https://zenodo.org/records/25089825",
+      "resolved_url": "https://zenodo.org/records/25090992",
       "datacite_http_status": 200,
-      "registered_at": "2026-12-11T12:09:22.000Z"
+      "registered_at": "2026-12-11T12:49:27.000Z"
     },
     "receipt": "publication.json"
   },
   "artifacts": [
     {
-      "filename": "family361-spectral-selection-v1.0.0.zip",
-      "bytes": 54584,
-      "sha256": "bb5aca16ab89a9439adcfaff015939847b6316e368a4168f543c8d9a3010b396",
-      "md5": "4210525e104b22d7a820cb6ce3d08c78",
+      "filename": "family361-spectral-selection-v1.1.0.zip",
+      "bytes": 187736,
+      "sha256": "03188c9aa190c9a1f0d4ba7947da604a38e0256a2fd4a2ad1c4543f440100f36",
+      "md5": "7a039c403fdefadbc3dc84322dedc4a2",
       "public_download_verified": true
     },
     {
       "filename": "ARCHIVE-NOTE.md",
-      "bytes": 2661,
-      "sha256": "d95a3adc8d2d77b806607e7c6a0da6ee9bdde4e062d1ff104fdc88ad60f985ec",
-      "md5": "7dff9d94f6e9c17931be7b96beb5126f",
+      "bytes": 1896,
+      "sha256": "cf84ac3f7095853551fb09ffb3ffe1e8c4c03448a60d917f5025824b08fa8ede",
+      "md5": "fef5aca00ca0fc07029938fc941be6f7",
       "public_download_verified": true
     },
     {
       "filename": "CITATION.cff",
-      "bytes": 580,
-      "sha256": "b2ca4986cd92d4efe4a4816aaa554368f5b2f3469699d19225c5402f827d1ded",
-      "md5": "7ff7ba9a085573881ab5b212229087ac",
+      "bytes": 472,
+      "sha256": "b4295108b5b7ecc46fdca23d03c24c2873daf3ada969ec8be984268f2d243db7",
+      "md5": "cbd354b0abeae273b8e6f9096e22749f",
       "public_download_verified": true
     }
   ],
@@ -156,6 +159,34 @@
     ],
     "checked_on_pinned_toolchain": true,
     "scope": "All 249 rows, cutoff and low-degree mean, exact selected sum and surplus, weighted mean bridge and positive controls.",
-    "first_public_formalization_date": "2026-12-11"
-  }
+    "first_public_formalization_date": "2026-12-11",
+    "platform": {
+      "accepted_at": "2026-12-11T12:47:38.055496+00:00",
+      "submitted_at": "2026-12-11T12:46:13.685087+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "8a71badfb814497d8df0b3d48597808b31b5f7df690bfa16c8e710f9b5d44840",
+      "status": "ACCEPTED",
+      "submission_id": "05808060-f2ea-41e4-81d9-c0274f8807fd",
+      "target_url": "https://prove2.me/theorems/a86f2735-08b5-51ae-ae35-167090beb077",
+      "theorem_id": "a86f2735-08b5-51ae-ae35-167090beb077",
+      "verified_readback_at": "2026-12-11T12:47:42.469252+00:00"
+    },
+    "archive_version_doi": "10.5281/zenodo.25090992",
+    "fresh_full_replay": "2026-12-11",
+    "negative_control": "An extra vector at a strict boundary causes Lean to reject the claim."
+  },
+  "publication_history": [
+    {
+      "date": "2026-12-11",
+      "version": "1.0.0",
+      "doi": "10.5281/zenodo.25089825",
+      "record": "versions/1.0.0/record.json"
+    },
+    {
+      "date": "2026-12-11",
+      "version": "1.1.0",
+      "doi": "10.5281/zenodo.25090992"
+    }
+  ]
 }

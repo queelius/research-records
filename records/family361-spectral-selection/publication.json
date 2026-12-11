@@ -1,41 +1,42 @@
 {
   "state": "published",
-  "version": "1.0.0",
-  "version_doi": "10.5281/zenodo.25089825",
+  "version": "1.1.0",
+  "version_doi": "10.5281/zenodo.25090992",
+  "previous_version_doi": "10.5281/zenodo.25089825",
   "concept_doi": "10.5281/zenodo.25089824",
-  "url": "https://zenodo.org/records/25089825",
+  "url": "https://zenodo.org/records/25090992",
   "publication_date": "2026-12-11",
-  "zenodo_created_at": "2026-12-11T12:09:21.122798+00:00",
-  "public_metadata_source": "https://zenodo.org/api/records/25089825",
+  "zenodo_created_at": "2026-12-11T12:49:26.320918+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25090992",
   "public_downloads_verified": 3,
-  "manifest_files_verified": 15,
+  "manifest_files_verified": 34,
   "doi_verification": {
-    "checked_at": "2026-12-11T12:09:25.050990+00:00",
+    "checked_at": "2026-12-11T12:49:30.598995+00:00",
     "resolver_http_status": 200,
-    "resolved_url": "https://zenodo.org/records/25089825",
+    "resolved_url": "https://zenodo.org/records/25090992",
     "datacite_http_status": 200,
-    "registered_at": "2026-12-11T12:09:22.000Z"
+    "registered_at": "2026-12-11T12:49:27.000Z"
   },
   "files": [
     {
-      "filename": "family361-spectral-selection-v1.0.0.zip",
-      "bytes": 54584,
-      "sha256": "bb5aca16ab89a9439adcfaff015939847b6316e368a4168f543c8d9a3010b396",
-      "md5": "4210525e104b22d7a820cb6ce3d08c78",
+      "filename": "family361-spectral-selection-v1.1.0.zip",
+      "bytes": 187736,
+      "sha256": "03188c9aa190c9a1f0d4ba7947da604a38e0256a2fd4a2ad1c4543f440100f36",
+      "md5": "7a039c403fdefadbc3dc84322dedc4a2",
       "public_download_verified": true
     },
     {
       "filename": "ARCHIVE-NOTE.md",
-      "bytes": 2661,
-      "sha256": "d95a3adc8d2d77b806607e7c6a0da6ee9bdde4e062d1ff104fdc88ad60f985ec",
-      "md5": "7dff9d94f6e9c17931be7b96beb5126f",
+      "bytes": 1896,
+      "sha256": "cf84ac3f7095853551fb09ffb3ffe1e8c4c03448a60d917f5025824b08fa8ede",
+      "md5": "fef5aca00ca0fc07029938fc941be6f7",
       "public_download_verified": true
     },
     {
       "filename": "CITATION.cff",
-      "bytes": 580,
-      "sha256": "b2ca4986cd92d4efe4a4816aaa554368f5b2f3469699d19225c5402f827d1ded",
-      "md5": "7ff7ba9a085573881ab5b212229087ac",
+      "bytes": 472,
+      "sha256": "b4295108b5b7ecc46fdca23d03c24c2873daf3ada969ec8be984268f2d243db7",
+      "md5": "cbd354b0abeae273b8e6f9096e22749f",
       "public_download_verified": true
     }
   ]

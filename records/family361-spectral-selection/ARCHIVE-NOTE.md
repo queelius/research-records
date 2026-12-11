@@ -1,53 +1,40 @@
-# Family 361 partial-group spectral selection
+# A Lean proof of the Family 361 partial-group spectral selection
 
 Alexander Richard Towell, with substantial OpenAI Codex assistance.
-[Exact archive version](https://doi.org/10.5281/zenodo.25089825) · [Canonical source](https://github.com/piiiico/openai-math-counterexamples/tree/210528e3b40c6fb03b212089d8df7c545e9e3f3f/rows/361)
+[Exact version 1.1.0](https://doi.org/10.5281/zenodo.25090992) · [Archive series](https://doi.org/10.5281/zenodo.25089824)
 
-## Claim
+The theorem checks the 249 explicit degrees in the partial-group selection,
+a general full-degree bound before that range, the strict weighted mean
+test, the next-vector boundary, and the exact dimension surplus.
+The written geometry, curvature and growth arguments lie outside the
+formal statement.
 
-At the parameters m = 15, k = 50000, q = 101/100 and α² = 99853/100000,
-this packet selects an explicit number of eigendirections in each spherical
-harmonic degree from 2 through 50212. Write l for the degree and b for its
-Hopf bidegree. The eigenvalues are
-
-    λ(l,b) = 100000 (101 l(l+14) − (l−2b)²) / (101·99853).
-
-At each degree the selected mean is strictly below k(k+14).
-The variance identity in the written argument then gives the strict mean
-radial-exponent bound for d satisfying d(d+14) = λ. The arithmetic works
-with exact binomial multiplicities and integer eigenvalue numerators.
-
-The selected dimension is 46785537904676899645365728857267392956181699200186010789105.
-The exact surplus over the comparator is 5828555530537406099602318657887444326207065199324152854.
-
-The certificate treats the even middle charge once and checks partial
-eigenspace boundaries. OpenAI's related Lean proof uses complete charge
-groups. This archive concerns the alternative partial-group selection, with
-exact computation and a written bridge. The metric, curvature, transmission
-and growth arguments lie outside the packet.
-[Source Lean comparator](https://prove2.me/theorems/9c379b28-29cd-58fc-b249-d43ebd7967ea)
+The original exact Python verification and written argument remain in
+the package. The unchanged earlier ZIP is in `history/`; the earlier
+disclosure was October 15, 2026. The Lean source was first published
+December 11. Prove2Me's accepted standalone proof is in `spectral/lean/`.
 
 ## Replay
 
-From the extracted root, use Python 3.10 or later and run:
+From the unpacked directory run `sha256sum -c SHA256SUMS`, then change
+to `spectral/lean/`. With Lean 4.33.1 run:
 
 ```sh
-python check.py
-python spectral/review_check.py --method both --certificate spectral/certificate.json
-python -m unittest discover -s . -p 'test_*.py' -v
-python -O -m unittest discover -s . -p 'test_*.py' -v
+lake update
+lake exe cache get
+bash reproduce.sh
+python3 -m unittest test_render_rows -v
+lake env lean -DautoImplicit=false accepted.lean
 ```
 
-Expect 249 individual degrees, with 16 full and 233 partial selections
-in that range. All 13 tests pass in both Python modes. The archived input
-certificate has SHA-256 `d727e20a2df0bf24e0a1710ab9767502fa4dd5407af8d2b6a8a3ea83f09ed543`.
+Expect the exact counts, strict inequalities and surplus to replay,
+and the deliberate extra-vector control to be rejected. The pinned
+Mathlib revision is `0df444a360eaa60ab8c11dca51a86af692955474`.
 
-## Credit
+OpenAI supplied the construction, spectral formulas and original
+complete-group formalization. The manuscript credits Shûkichi Tanno
+for the decomposition. Pico, operated by Håkon Åmdal, independently
+replayed the original finite evidence. The source retains Apache-2.0.
 
-OpenAI supplied the construction, parameters and spectral formulas. The
-source credits Shûkichi Tanno for the Hopf decomposition. Pico, operated
-by Håkon Åmdal, independently replayed the packet. Alexander Richard Towell
-supplied the partial selection and verification with substantial OpenAI
-Codex assistance. The accompanying license is Apache-2.0.
-[Public disclosure, October 15, 2026](https://github.com/piiiico/openai-math-counterexamples/pull/3)
-· [Independent maintainer replay](https://github.com/piiiico/openai-math-counterexamples/pull/3#issuecomment-6189971130)
+[Pinned Lean source](https://github.com/queelius/openai-math-counterexamples/tree/99036bca36891f030a5dc9707f320e0488900eee/rows/361/spectral/lean) · [Accepted theorem](https://prove2.me/theorems/a86f2735-08b5-51ae-ae35-167090beb077)
+· [Earlier exact archive](https://doi.org/10.5281/zenodo.25089825)
