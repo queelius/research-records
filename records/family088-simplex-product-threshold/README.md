@@ -88,3 +88,14 @@ the earlier Lean packet. [Accepted Lean theorem and source attribution](https://
 ## Current archive, version 1.3.0
 
 [Exact version DOI](https://doi.org/10.5281/zenodo.23647750) retains all 77 earlier source files and adds the 31-file accepted Lean packet. All 108 pinned files, three public downloads and 124 manifest entries were verified. Twelve staged commands passed. The formal theorem concerns the defined capped recurrence; the factor bound, unrestricted optimizer identification and witness classification retain their written scope. [Publication receipt](publication-v1.3.0.json). Earlier versions remain available.
+
+## December 11 proof of the unrestricted product maxima
+
+The new Lean proof shows that every factor of dimension at least 20
+can be replaced by two smaller factors with a strictly larger product.
+It proves that the cap-19 recurrence attains the maximum among all
+admissible simplex products. The existing period 13 therefore applies
+to those maxima from index 100. Lean also checks failure at index 99.
+The proof concerns the product-class values. Its upstream submission
+postdates the version 1.3.0 archive.
+[Submitted proof](https://github.com/piiiico/openai-math-counterexamples/pull/100)
