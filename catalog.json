@@ -741,6 +741,11 @@
       "id": "family195-kummer-chern-ledger",
       "metadata": "records/family195-kummer-chern-ledger/record.json",
       "readme": "records/family195-kummer-chern-ledger/README.md"
+    },
+    {
+      "id": "family351-ricci-barrier-thresholds",
+      "metadata": "records/family351-ricci-barrier-thresholds/record.json",
+      "readme": "records/family351-ricci-barrier-thresholds/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"
