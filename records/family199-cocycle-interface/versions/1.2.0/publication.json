@@ -1,0 +1,48 @@
+{
+  "id": 23605758,
+  "version": "1.2.0",
+  "doi": "10.5281/zenodo.23605758",
+  "conceptdoi": "10.5281/zenodo.23592159",
+  "conceptrecid": "23592159",
+  "state": "done",
+  "submitted": true,
+  "published_at_observed": "2026-10-23T22:36:10.326587+00:00",
+  "publication_date": "2026-10-23",
+  "url": "https://zenodo.org/records/23605758",
+  "title": "Exact verification, explicit homotopy, and parameter restrictions for Family 199",
+  "public_source_commit": "7f2ea4f3062466ebe3014f374d1a18c58faf54f4",
+  "original_public_disclosure": "2026-10-23T09:45:10Z",
+  "new_public_disclosure": "2026-10-23T22:30:23Z",
+  "new_disclosure_url": "https://github.com/piiiico/openai-math-counterexamples/pull/25",
+  "predecessor_version_doi": "10.5281/zenodo.23597123",
+  "upstream_acceptance": "PR23 accepted; PR25 pending",
+  "formal_proof": false,
+  "human_peer_review": false,
+  "public_download_verification": "complete",
+  "public_downloads_verified": true,
+  "downloaded_files": [
+    {
+      "filename": "family199-cocycle-interface-v1.2.0.zip",
+      "url": "https://zenodo.org/api/records/23605758/files/family199-cocycle-interface-v1.2.0.zip/content",
+      "bytes": 150561,
+      "sha256": "77b9b4bc7bd71f03ed438edad5152a7d71373514a1bc9c62251be387c3a4e123",
+      "verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "url": "https://zenodo.org/api/records/23605758/files/ARCHIVE-NOTE.md/content",
+      "bytes": 6541,
+      "sha256": "df01d56cbe170b41637659aea344b1f613c88b448afbfba1e8f296449e55700f",
+      "verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "url": "https://zenodo.org/api/records/23605758/files/CITATION.cff/content",
+      "bytes": 1172,
+      "sha256": "80fe1b517bb980b70e100466f2e182d4b113334b4f021954a1da94e3f807bff2",
+      "verified": true
+    }
+  ],
+  "archive_manifest_entries": 81,
+  "all_archive_manifest_hashes_match": true
+}

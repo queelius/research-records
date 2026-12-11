@@ -1,0 +1,29 @@
+{
+  "verified_at": "2026-10-23T22:36:43.645693+00:00",
+  "record_id": 23605758,
+  "files": [
+    {
+      "filename": "family199-cocycle-interface-v1.2.0.zip",
+      "url": "https://zenodo.org/api/records/23605758/files/family199-cocycle-interface-v1.2.0.zip/content",
+      "bytes": 150561,
+      "sha256": "77b9b4bc7bd71f03ed438edad5152a7d71373514a1bc9c62251be387c3a4e123",
+      "verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "url": "https://zenodo.org/api/records/23605758/files/ARCHIVE-NOTE.md/content",
+      "bytes": 6541,
+      "sha256": "df01d56cbe170b41637659aea344b1f613c88b448afbfba1e8f296449e55700f",
+      "verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "url": "https://zenodo.org/api/records/23605758/files/CITATION.cff/content",
+      "bytes": 1172,
+      "sha256": "80fe1b517bb980b70e100466f2e182d4b113334b4f021954a1da94e3f807bff2",
+      "verified": true
+    }
+  ],
+  "manifest_entries": 81,
+  "all_manifest_hashes_match": true
+}

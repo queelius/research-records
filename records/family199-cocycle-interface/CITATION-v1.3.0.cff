@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this exact archive version."
+title: "Parameter strata of the Family 199 seed complex in Lean"
+type: dataset
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+    affiliation: Southern Illinois University Edwardsville
+version: 1.3.0
+date-released: 2026-12-11
+doi: 10.5281/zenodo.25088281
+url: "https://github.com/queelius/openai-math-counterexamples/tree/a18dea67d15ee8726dd7d0f97a421066a9c09d49/rows/199/parameters/lean"
+license: MIT

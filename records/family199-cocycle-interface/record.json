@@ -11,8 +11,8 @@
     }
   ],
   "predecessor_credit": "OpenAI supplied the construction, cochain, finite recurrences and recursive projective homotopy. Pico, operated by Håkon Åmdal, supplied the earlier starting-algebra check. The explicit G makes one existing existence result computable; no new full counterexample or proof-gap repair claimed. OpenAI also supplied the displayed seed resolution and generic sufficient exactness conditions, already formalized in its Lean source. The exceptional specialization classification and separate matrix replay extend the audit, without alleging a source defect.",
-  "ai_assistance": "Substantial OpenAI Codex assistance in derivation, implementation, exposition, testing, packaging and one separately tasked AI review per component. The three reviews occurred in distinct bounded cycles; none is human peer review.",
-  "claim": "The explicit179-entry cochain satisfies the cocycle and twisted-boundary identities and evaluates nontrivially on the displayed closed bar cycle. A uniform suffix formula for G satisfies pB=dG+Gd in all degrees, by a written proof from the finite boundary identity; direct tensor replay corroborates degrees0..4. The specified augmented seed complex over a characteristic-two field is exact iff q=0 or q has infinite multiplicative order; a nontrivial root of order d first fails in degree d-1, q=1 fails at the augmentation, and q=0 has two-dimensional Ext(s,C) in every degree at least two. This classification has a written coordinate proof and exact finite corroboration.",
+  "ai_assistance": "Substantial OpenAI Codex assistance in derivation, implementation, exposition, testing, packaging and one separately tasked AI review per component. The three reviews occurred in distinct bounded cycles; none is human peer review. OpenAI Codex also assisted with the Lean follow-up and its publication.",
+  "claim": "The explicit179-entry cochain satisfies the cocycle and twisted-boundary identities and evaluates nontrivially on the displayed closed bar cycle. A uniform suffix formula for G satisfies pB=dG+Gd in all degrees, by a written proof from the finite boundary identity; direct tensor replay corroborates degrees0..4. The specified augmented seed complex over a characteristic-two field is exact iff q=0 or q has infinite multiplicative order; a nontrivial root of order d first fails in degree d-1, q=1 fails at the augmentation, and q=0 has two-dimensional Ext(s,C) in every degree at least two. Lean verifies this classification for the displayed coordinate maps and the dimension of their dual cohomology at zero. The written audit identifies these maps with the source modules and supplies the Ext interpretation.",
   "mathematical_scope": {
     "evidence": "Complete finite polynomial identity verification, written relative-bar interpretation and written all-degree explicit-homotopy cancellation; supporting finite tensor replay.",
     "coefficient_ring": "F_2[q,H,H^-1]",
@@ -33,11 +33,12 @@
       "field": "any field of characteristic two",
       "q": "arbitrary; q^0=1 including q=0",
       "object": "specified polynomial ten-dimensional table and displayed augmented seed complex only",
-      "proof_kind": "written coordinate proof; finite corroboration; no new Lean proof",
+      "proof_kind": "Lean proof of the coordinate complex; written identification with the seed modules; exact finite corroboration",
       "exceptional_cases": "q=1 augmentation defect; nontrivial order d first failure d-1; q=0 exact with dual Ext dimension2 in every degree>=2",
       "root_of_unity_dual_groups": "Hom-complex cohomology, not Ext",
       "generic_sufficiency_already_in_source_Lean": true,
-      "alternative_finite_field_constructions_ruled_out": false
+      "alternative_finite_field_constructions_ruled_out": false,
+      "formal_proof": true
     }
   },
   "sources": {
@@ -55,7 +56,8 @@
     "parameter_source": "https://github.com/queelius/openai-math-counterexamples/tree/7f2ea4f3062466ebe3014f374d1a18c58faf54f4/rows/199/parameters",
     "parameter_source_manifest": "https://github.com/queelius/openai-math-counterexamples/blob/7f2ea4f3062466ebe3014f374d1a18c58faf54f4/rows/199/parameters/sources.json",
     "parameter_public_files_verified": 32,
-    "archive_new_source_files": 32
+    "archive_new_source_files": 32,
+    "parameter_lean_source": "https://github.com/queelius/openai-math-counterexamples/tree/a18dea67d15ee8726dd7d0f97a421066a9c09d49/rows/199/parameters/lean"
   },
   "public_disclosure": {
     "date": "2026-10-23T09:45:10Z",
@@ -241,17 +243,25 @@
     }
   },
   "publication": {
-    "state": "published_and_verified",
-    "version": "1.2.0",
-    "version_doi": "10.5281/zenodo.23605758",
+    "state": "published",
+    "version": "1.3.0",
+    "version_doi": "10.5281/zenodo.25088281",
     "concept_doi": "10.5281/zenodo.23592159",
-    "archive_publication_date": "2026-10-23",
-    "published_at_observed": "2026-10-23T22:36:10.326587+00:00",
-    "url": "https://zenodo.org/records/23605758",
-    "canonical_source": "https://github.com/queelius/openai-math-counterexamples/tree/7f2ea4f3062466ebe3014f374d1a18c58faf54f4/rows/199",
-    "receipt": "publication.json",
-    "public_downloads_verified": true,
-    "archive_manifest_files_verified": 81
+    "url": "https://zenodo.org/records/25088281",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T11:32:56.284909+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25088281",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 19,
+    "doi_verification": {
+      "checked_at": "2026-12-11T11:33:00.871186+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25088281",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T11:32:57.000Z"
+    },
+    "receipt": "publication-v1.3.0.json",
+    "datacite_registered_at": "2026-12-11T11:32:57.000Z"
   },
   "license": "Archival compilation and archive note Apache-2.0; original contribution code/prose MIT; OpenAI source snapshots and transcribed data Apache-2.0, with component notices.",
   "limitations": [
@@ -260,29 +270,29 @@
     "Exact finite verification is not kernel verification, human peer review or a global novelty assessment.",
     "At q=0 the nonzero evaluation conclusion fails; H must be invertible.",
     "The new tensor implementation reuses the pinned predecessor algebra and polynomial arithmetic; it is not an independent algebra implementation. Finite degrees0..4 support, but do not replace, the written all-degree proof.",
-    "The parameter theorem is a written proof with exact finite-field corroboration, not a new Lean proof; generic sufficient exactness conditions already appear in source Lean.",
+    "Lean checks the displayed coordinate maps. The identification with source modules and the resulting interpretation as Ext are in the written audit.",
     "At roots of unity the displayed complex is not a resolution: its Hom-complex cohomology must not be called Ext. No exclusion of alternative finite-field constructions."
   ],
   "artifacts": [
     {
-      "path": "artifacts/family199-cocycle-interface-v1.2.0.zip",
-      "filename": "family199-cocycle-interface-v1.2.0.zip",
-      "bytes": 150561,
-      "sha256": "77b9b4bc7bd71f03ed438edad5152a7d71373514a1bc9c62251be387c3a4e123",
+      "filename": "family199-seed-parameters-v1.3.0.zip",
+      "bytes": 165251,
+      "sha256": "54738f69d7ceb4d46540c3cbabb65f8210d8357eefb30e2bf0ee8b6a457a80e5",
+      "md5": "34c90a3c21ce4059be153332cc51344a",
       "public_download_verified": true
     },
     {
-      "path": "records/family199-cocycle-interface/ARCHIVE-NOTE.md",
       "filename": "ARCHIVE-NOTE.md",
-      "bytes": 6541,
-      "sha256": "df01d56cbe170b41637659aea344b1f613c88b448afbfba1e8f296449e55700f",
+      "bytes": 2610,
+      "sha256": "657811742507d2df627bd114417bed6dabe6f7e83f326b386504e8fdf2896ae6",
+      "md5": "32fb086177da74ad60b77e7ced950312",
       "public_download_verified": true
     },
     {
-      "path": "records/family199-cocycle-interface/CITATION.cff",
       "filename": "CITATION.cff",
-      "bytes": 1172,
-      "sha256": "80fe1b517bb980b70e100466f2e182d4b113334b4f021954a1da94e3f807bff2",
+      "bytes": 545,
+      "sha256": "246ce95adf75337596a70f44b47fca51ca33ac369f8c062099c07ef1683653ee",
+      "md5": "a263bec6d8ee6967a065f3c80e16d6d0",
       "public_download_verified": true
     }
   ],
@@ -307,6 +317,14 @@
       "record": "versions/1.1.0/record.json",
       "archive_unchanged": true,
       "scope": "Finite cocycle and explicit homotopy; does not include parameter audit."
+    },
+    {
+      "version": "1.2.0",
+      "version_doi": "10.5281/zenodo.23605758",
+      "source_commit": "7f2ea4f3062466ebe3014f374d1a18c58faf54f4",
+      "record": "versions/1.2.0/record.json",
+      "archive_unchanged": true,
+      "scope": "Finite cocycle certificate, written homotopy, and written parameter audit with exact finite checks."
     }
   ],
   "parameter_public_disclosure": {
@@ -324,5 +342,43 @@
     "merge_commit": "9d16ddd1c9bdad1075a480a1698898dca893fcaa",
     "review_comment": "https://github.com/piiiico/openai-math-counterexamples/pull/25#issuecomment-6377390794",
     "independent_checker_commit": "f8f224effd7a738b5a2a5d5917423ea2b954fa23"
+  },
+  "lean_followup": {
+    "source": "https://github.com/queelius/openai-math-counterexamples/tree/a18dea67d15ee8726dd7d0f97a421066a9c09d49/rows/199/parameters/lean",
+    "source_commit": "a18dea67d15ee8726dd7d0f97a421066a9c09d49",
+    "first_public_disclosure_date": "2026-12-11",
+    "theorems": [
+      "Family199.parameter_classification",
+      "Family199.higher_residual",
+      "Family199.higher_dual_residual",
+      "Family199.zero_dual_dimension"
+    ],
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "negative_control": "Exactness at the augmentation for q=1 is rejected.",
+    "reproduce": "bash reproduce.sh from the extracted archive's lean directory",
+    "archive_version_doi": "10.5281/zenodo.25088281",
+    "platform": {
+      "accepted_at": "2026-12-11T11:24:59.067008+00:00",
+      "submitted_at": "2026-12-11T11:24:11.502691+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "ec00b02408473473b56a42778485530b89a9454392ddf65bbc829030753cdb9a",
+      "status": "ACCEPTED",
+      "submission_id": "f580a1ef-99d2-4ec6-94ea-e8995f8f4bb4",
+      "target_url": "https://prove2.me/theorems/27f30dbf-af64-54b5-b1d7-2b951ca975e5",
+      "theorem_id": "27f30dbf-af64-54b5-b1d7-2b951ca975e5",
+      "verified_readback_at": "2026-12-11T11:26:01.647469+00:00"
+    }
+  },
+  "paper_notes_submission": {
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/103",
+    "state": "open",
+    "submitted_at": "2026-12-11T11:33:27Z"
   }
 }

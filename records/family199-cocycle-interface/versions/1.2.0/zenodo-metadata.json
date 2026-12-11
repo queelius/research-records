@@ -1,0 +1,72 @@
+{
+  "title": "Exact verification, explicit homotopy, and parameter restrictions for Family 199",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "publication_date": "2026-10-23",
+  "version": "1.2.0",
+  "access_right": "open",
+  "license": "apache2.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Towell, Alexander Richard",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "description": "<p>Three source-pinned component contributions concerning OpenAI mathematics Family199, not a verification of the full Auslander–Reiten or Tachikawa counterexamples. The unchanged predecessors comprise an exact179-entry cocycle certificate (104,976 quadruples and324 boundary pairs, two polynomial implementations) and an explicit twisted bar homotopy with a written all-degree identity and17,050-generator finite replay.</p><p>Version1.2.0 adds a parameter audit of the displayed seed resolution. Over any characteristic-two field, the specified augmented complex is exact precisely for q=0 or q of infinite multiplicative order. A nontrivial root of order d first fails in degree d-1; q=1 fails at the augmentation. At q=0 exactness survives but Ext in every degree n≥2 has dimension two. A uniform coordinate proof is supported by exact kernel/image and quotient-witness checks for all30 q in F2,F4,F8,F16 (710 degrees in each complex), an independent XOR-only binary-matrix oracle (526 degree cases),12 tests and three rejecting controls in ordinary and optimized Python.</p><p>The source assumes transcendental q and is not contradicted. Generic sufficient conditions already occur in the source Lean development. The new result limits this unchanged specialization mechanism; it does not rule out other resolutions or finite-field constructions. At roots of unity the dual computation is Hom-complex cohomology, not Ext. Written proofs, finite computation and scoped AI reviews are explicitly separated from kernel verification and human review.</p><p>OpenAI source1581d4cbdd69a0faf34b2089614fe2a814316a6a; parameter contribution7f2ea4f3062466ebe3014f374d1a18c58faf54f4, with44 predecessor source files unchanged and32 new source files. Original public PR23 disclosure:2026-10-23T09:45:10Z; merged after Pico computational review at14:25:38Z. New parameter PR25 disclosure:2026-10-23T22:30:23Z, external review pending at archive preparation. No maintainer refereeing of these written proofs is implied.</p><p>Alexander Richard Towell, with substantial OpenAI Codex assistance. OpenAI supplied the construction and generic arguments; Pico, operated by Håkon Åmdal, supplied predecessor algebra checks and computational review. Characteristic two, H invertible for twisted identities, and nonzero q for prior nonvanishing are retained with the q=0 audit separately scoped. Full source theorems, human peer review and global novelty are outside scope. A DOI is a persistent archive and citation, not a correctness or priority certificate.</p>",
+  "keywords": [
+    "Hochschild cohomology",
+    "Auslander-Reiten conjecture",
+    "trivial extension algebra",
+    "exact polynomial identities",
+    "independent verification",
+    "AI-assisted mathematics",
+    "reproducible research",
+    "bar resolution",
+    "explicit homotopy",
+    "twisted bimodule",
+    "finite fields",
+    "parameter specialization",
+    "projective resolution",
+    "homology"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/queelius/openai-math-counterexamples/tree/cbc0195c69c1d70a6c2161920c00285fb2b22b89/rows/199/homotopy",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/queelius/openai-math-counterexamples/tree/9ce7229089c23e26630850b3c7165a77e9297b85/rows/199/cocycle",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/piiiico/openai-math-counterexamples/pull/23",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/queelius/research-records/tree/main/records/family199-cocycle-interface",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/openai/math/tree/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/An-explicit-counterexample-to-the-Auslander-Reiten-conjecture-September-23-2026",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/queelius/openai-math-counterexamples/tree/7f2ea4f3062466ebe3014f374d1a18c58faf54f4/rows/199/parameters",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/piiiico/openai-math-counterexamples/pull/25",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Archival compilation/note Apache-2.0; original component code/prose MIT; OpenAI sources Apache-2.0. Previous v1.0.0/v1.1.0 remain unchanged in the same DOI concept family. Parameter classification has a written proof and independent finite corroboration; no new kernel proof, human review or full counterexample verification."
+}
