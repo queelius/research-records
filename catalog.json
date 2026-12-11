@@ -751,6 +751,16 @@
       "id": "family072-inverse-first-power-identity-ledger",
       "metadata": "records/family072-inverse-first-power-identity-ledger/record.json",
       "readme": "records/family072-inverse-first-power-identity-ledger/README.md"
+    },
+    {
+      "id": "family353-affine-maximal-stationary-threshold",
+      "metadata": "records/family353-affine-maximal-stationary-threshold/record.json",
+      "readme": "records/family353-affine-maximal-stationary-threshold/README.md"
+    },
+    {
+      "id": "family359-kahler-pinching-algebra",
+      "metadata": "records/family359-kahler-pinching-algebra/record.json",
+      "readme": "records/family359-kahler-pinching-algebra/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"

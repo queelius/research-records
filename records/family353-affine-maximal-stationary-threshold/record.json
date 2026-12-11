@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "id": "family353-affine-maximal-stationary-threshold",
+  "title": "Exact construction algebra and the positive stationary-point threshold for Family 353",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "Exact symbolic verification and a kernel-checked Lean follow-up",
+  "claim": "For the general-parameter autonomous vector field in the affine maximal graph construction, with k = m + 2 and γ = (m + 3)/(m + 2), a stationary point with A, B, D positive exists exactly when real m ≥ 9 for m ≥ 1. At m = 9, the only stationary point with A, B positive is (9/2, 7/2, 33/7).",
+  "mathematical_scope": "The two ledgers check 35 identities in the Hessian, radial reduction, polynomial system and invariant-box calculation. The Lean proof formalizes the least-parameter stationary-point observation and supplies the converse for all real m ≥ 9.",
+  "limitations": [
+    "Stationarity is a property of this vector field. The continuation argument for the actual solution, geometric construction and rigidity theorem have separate hypotheses in the source papers."
+  ],
+  "keywords": [
+    "affine Bernstein theorem",
+    "affine maximal graphs",
+    "autonomous ODE",
+    "stationary points",
+    "Lean",
+    "Family 353"
+  ],
+  "ai_assistance": "Alexander Richard Towell contributed with Anthropic Claude assistance on the original ledgers and their two implementations. Pico, operated by Håkon Åmdal, independently replayed the checkers and cross-checked the algebra. OpenAI supplied the original manuscript and construction. OpenAI Codex assisted with the Lean formalization and archival replay.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Original manuscript and construction",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Independent checker replay, algebraic spot checks and maintainer review",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/71#pullrequestreview-6106297086"
+    }
+  ],
+  "license": "MIT for the supplemental code and prose. Archived manuscript material retains Apache-2.0.",
+  "public_disclosure": {
+    "date": "2026-11-30T00:55:14Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/71",
+    "source_commit": "0ec127522ff3a149a78585e3f63c43ba76530cc5"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "date": "2026-11-30T02:44:43Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/71",
+    "merge_commit": "ff370c282a08cee29b04f201820587f415fbeb1b",
+    "maintainer_reviewed_at": "2026-11-30T02:43:34Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/ff370c282a08cee29b04f201820587f415fbeb1b/rows/353/construction",
+    "further_reading": [
+      {
+        "title": "OpenAI formalization of the companion rigidity theorem",
+        "url": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/docs/353.md"
+      }
+    ],
+    "lean_source": "https://github.com/queelius/openai-math-counterexamples/tree/ec6a7153689958e538d8ca1b7ade62a4af7a3059/rows/353/construction/lean",
+    "lean_commit": "ec6a7153689958e538d8ca1b7ade62a4af7a3059"
+  },
+  "verification": {
+    "command": "JOBS=2 bash reproduce.sh",
+    "replay_date": "2026-12-11",
+    "python_version": "3.13.17",
+    "independent_implementations": 2,
+    "tests_per_python_mode": 13,
+    "negative_controls_per_implementation_per_mode": 5,
+    "source_files_verified": 35,
+    "summary_sha256": "e6df546b822216d3c81aa803f30c888f2e3d39ffa9a24a06b3dde68a6ed248ee",
+    "lean": {
+      "command": "bash lean/reproduce.sh",
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "theorems": [
+        "Existence of a positive stationary point exactly for real m ≥ 9",
+        "Unique stationary point with A and B positive at m = 9"
+      ],
+      "rejection_control": "The type checker rejects reusing the m = 9 witness to claim a positive stationary point at m = 8.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "paper_notes": {
+    "draft": true,
+    "head": "df41762542933f14bba3b6f4689967abfdf10ce2",
+    "number": 121,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/121"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25094945",
+    "concept_doi": "10.5281/zenodo.25094944",
+    "url": "https://zenodo.org/records/25094945",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T15:32:03.253839+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25094945",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 55,
+    "doi_verification": {
+      "checked_at": "2026-12-11T15:32:09.457114+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25094945",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T15:32:04.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family353-affine-maximal-stationary-threshold-v1.0.0.zip",
+      "bytes": 227985,
+      "sha256": "b18c3ae57fd0d6be7376a0fe36cc7988c0d41259060c5d24123d69d1f19de8d0",
+      "md5": "5be41ae3830a7ffb04b4a0a82643504d",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2997,
+      "sha256": "80aeb6bb3c6724f9100b94fa9d628736cc05c8bcd6d7e2bf454fbe15524588ac",
+      "md5": "f0d4c5604c2377630d8f2071d4922c59",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 503,
+      "sha256": "42ca859676adf0571d233bd6486fe6b1bac22401ddaca945d06d0d9bcbc345bd",
+      "md5": "0b89dbe676cc1657279684a640080df2",
+      "public_download_verified": true
+    }
+  ],
+  "platform": {
+    "prove2me": {
+      "accepted_at": "2026-12-11T15:14:13.308365+00:00",
+      "submitted_at": "2026-12-11T15:13:30.545531+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "6c7c45f6dd671d7aeeed44fc6119c10dd27c2128d0f8a815a7c3dfef869de97a",
+      "status": "ACCEPTED",
+      "submission_id": "6c3e235b-952a-4059-9d12-9cc1a85c09af",
+      "target_url": "https://prove2.me/theorems/69d59ae4-12b1-56a4-984e-937fa93e9963",
+      "theorem_id": "69d59ae4-12b1-56a4-984e-937fa93e9963",
+      "verified_readback_at": "2026-12-11T15:14:17.511315+00:00"
+    }
+  }
+}

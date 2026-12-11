@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25095434",
+  "concept_doi": "10.5281/zenodo.25095432",
+  "url": "https://zenodo.org/records/25095434",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T15:30:54.998078+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25095434",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 56,
+  "doi_verification": {
+    "checked_at": "2026-12-11T15:31:01.300424+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25095434",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T15:30:55.000Z"
+  },
+  "files": [
+    {
+      "filename": "family359-kahler-pinching-algebra-v1.0.0.zip",
+      "bytes": 298552,
+      "sha256": "69483195824c9e3668474fae3f233e2dbb3e699ed5a85f9b216792bad3a2e97d",
+      "md5": "9cad92f7bac253db11a3a8009abecbfb",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2630,
+      "sha256": "7f47a4e4e93a9dd9b1e03677b7ffcf2baa1647f3955037dcafbcc85beb173bd7",
+      "md5": "f1e63ef4ea69787ed5a356de19582d46",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 491,
+      "sha256": "60e872c472c7baaede556bfe0fc5564df47e71061e5ac7a46a3cfcac3b7dfe38",
+      "md5": "b4a3b7b2ca11003a23dc7489317e1f31",
+      "public_download_verified": true
+    }
+  ]
+}

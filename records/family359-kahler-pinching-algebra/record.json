@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "family359-kahler-pinching-algebra",
+  "title": "Exact curvature and pinching algebra for the Family 359 Kähler threefold",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "Exact symbolic verification",
+  "claim": "Two exact implementations agree on 44 algebraic checks for the Hartogs Kähler metric, including its 81 curvature tensor components, real-plane Gram identities and the pinching calculations. The limiting sectional-curvature model has range [−2, −1/2] with both endpoints attained.",
+  "mathematical_scope": "The ledger gives explicit constants for two scalar estimates and isolates the pure quadratic gauge condition for derivative tables. The curvature tensor identity survives the coordinate change even though those tables change.",
+  "limitations": [
+    "The base construction, regularity, completeness and uniform positivity arguments use the analytic hypotheses of the source. OpenAI’s existing PinchedKahler comparator covers the selected geometric theorem. The ledger concerns the printed calculations."
+  ],
+  "keywords": [
+    "Kähler geometry",
+    "Hartogs domains",
+    "negative sectional curvature",
+    "pinching",
+    "symbolic verification",
+    "Family 359"
+  ],
+  "ai_assistance": "Alexander Richard Towell contributed with Anthropic Claude assistance on the original ledgers and their two implementations. Pico, operated by Håkon Åmdal, independently replayed the checkers and cross-checked the algebra. OpenAI supplied the original manuscript and construction. OpenAI Codex assisted with the archival replay.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Original manuscript and construction",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Independent checker replay, algebraic spot checks and maintainer review",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/83#pullrequestreview-6107816540"
+    }
+  ],
+  "license": "MIT for the supplemental code and prose. Archived manuscript material retains Apache-2.0.",
+  "public_disclosure": {
+    "date": "2026-11-30T04:30:03Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/83",
+    "source_commit": "2fec04cf957766058f00d93ad6192992b2fa91bd"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "date": "2026-11-30T06:36:14Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/83",
+    "merge_commit": "3af5ebee2dd0d0d615ce659e12636e0d1d223b6d",
+    "maintainer_reviewed_at": "2026-11-30T06:35:12Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/3af5ebee2dd0d0d615ce659e12636e0d1d223b6d/rows/359/algebra",
+    "further_reading": [
+      {
+        "title": "Existing PinchedKahler comparator",
+        "url": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/PinchedKahler.lean"
+      },
+      {
+        "title": "Community comparator replay",
+        "url": "https://github.com/mathcommunity/oai-math-revised/blob/main/checks/comparator-2026-10-26/results.tsv"
+      }
+    ]
+  },
+  "verification": {
+    "command": "JOBS=2 bash reproduce.sh",
+    "replay_date": "2026-12-11",
+    "python_version": "3.13.17",
+    "independent_implementations": 2,
+    "tests_per_python_mode": 12,
+    "negative_controls_per_implementation_per_mode": 6,
+    "source_files_verified": 50,
+    "summary_sha256": "1d1f07cd1ad0b218b58e338254ecb324aa0060243437f3be1df5ce0fe92e3061"
+  },
+  "paper_notes": {
+    "draft": true,
+    "head": "d8e67a8170936e92d88337b5e3c7c3bec979f489",
+    "number": 120,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/120"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25095434",
+    "concept_doi": "10.5281/zenodo.25095432",
+    "url": "https://zenodo.org/records/25095434",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T15:30:54.998078+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25095434",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 56,
+    "doi_verification": {
+      "checked_at": "2026-12-11T15:31:01.300424+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25095434",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T15:30:55.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family359-kahler-pinching-algebra-v1.0.0.zip",
+      "bytes": 298552,
+      "sha256": "69483195824c9e3668474fae3f233e2dbb3e699ed5a85f9b216792bad3a2e97d",
+      "md5": "9cad92f7bac253db11a3a8009abecbfb",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2630,
+      "sha256": "7f47a4e4e93a9dd9b1e03677b7ffcf2baa1647f3955037dcafbcc85beb173bd7",
+      "md5": "f1e63ef4ea69787ed5a356de19582d46",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 491,
+      "sha256": "60e872c472c7baaede556bfe0fc5564df47e71061e5ac7a46a3cfcac3b7dfe38",
+      "md5": "b4a3b7b2ca11003a23dc7489317e1f31",
+      "public_download_verified": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this version when using the verification packet."
+title: "Exact construction algebra and the positive stationary-point threshold for Family 353"
+type: software
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: https://orcid.org/0000-0001-6443-9897
+    affiliation: Southern Illinois University Edwardsville
+doi: "10.5281/zenodo.25094945"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+url: "https://doi.org/10.5281/zenodo.25094945"
