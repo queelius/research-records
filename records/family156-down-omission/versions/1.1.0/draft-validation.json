@@ -1,0 +1,31 @@
+{
+  "id": 23530387,
+  "conceptrecid": "23498222",
+  "submitted": false,
+  "checked_at": "2026-10-21T09:31:02.196101+00:00",
+  "reserved_doi": "10.5281/zenodo.23530387",
+  "metadata_matches": true,
+  "license_normalization": "Apache-2.0 catalog id apache-2.0 is serialized as apache2.0 by the legacy deposition API",
+  "files": [
+    {
+      "filename": "family156-down-omission-v1.1.0.zip",
+      "bytes": 523639,
+      "md5": "91b33eda782c98874678354a416488e9",
+      "sha256_local": "1a5ec2c76a349c81399dbb76a4c99b400df43c3f9422d8b53edee0607594a458"
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 7365,
+      "md5": "e48f43cdd689c9b67c20f216b9c460d5",
+      "sha256_local": "1bacb14900f0f1431bd7b169b414e3b9e6e5c411fcc164dbac126616579c10a3"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 1181,
+      "md5": "c33a8cc99c08bac8f1b395933a4b5a0f",
+      "sha256_local": "a7e65dc88bc06a1e2e8448b03e5883dc8a28f09be7d2b2359b599af5950988ef"
+    }
+  ],
+  "exact_three_file_inventory": true,
+  "publication_authorization": "User approved proceeding with the archival version; standing publication instructions apply."
+}

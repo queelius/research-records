@@ -1,18 +1,9 @@
 {
-  "checked_at": "2026-10-21T09:18:36.537587+00:00",
-  "method": "Authenticated account depositions API, all pages through final short page, size=100",
-  "pages": 2,
-  "depositions_examined": 125,
-  "matches": [
-    {
-      "id": 23498223,
-      "conceptrecid": "23498222",
-      "title": "A replayable certificate for the ten-label obstruction without downward closure",
-      "version": "1.0.0",
-      "submitted": true,
-      "doi": "10.5281/zenodo.23498223"
-    }
+  "concept_doi": "10.5281/zenodo.23498222",
+  "previous_versions": [
+    "10.5281/zenodo.23498223",
+    "10.5281/zenodo.23530387"
   ],
-  "scope": "Account records including drafts; not a global Zenodo novelty search",
-  "target_conceptrecid": "23498222"
+  "new_version": "10.5281/zenodo.25083749",
+  "used_existing_concept": true
 }

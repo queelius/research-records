@@ -1,20 +1,20 @@
 [
   {
-    "filename": "family156-down-omission-v1.1.0.zip",
-    "bytes": 523639,
-    "sha256": "1a5ec2c76a349c81399dbb76a4c99b400df43c3f9422d8b53edee0607594a458",
-    "md5": "91b33eda782c98874678354a416488e9"
+    "filename": "family156-down-omission-v1.2.0.zip",
+    "bytes": 698838,
+    "sha256": "d8bcb61546aea0b920bb389b0e5d3245d3826c308554210b9e8594f29436d52c",
+    "md5": "e2ae79140bcecc01a1e838264902e91e"
   },
   {
     "filename": "ARCHIVE-NOTE.md",
-    "bytes": 7365,
-    "sha256": "1bacb14900f0f1431bd7b169b414e3b9e6e5c411fcc164dbac126616579c10a3",
-    "md5": "e48f43cdd689c9b67c20f216b9c460d5"
+    "bytes": 4257,
+    "sha256": "b44da2ce17ce54b3b72d0aad46bb5d476476cac4340d85cc820fb03c8d6ba486",
+    "md5": "4db5d2bcd1b5c01d6bb3cad1cab2b36e"
   },
   {
     "filename": "CITATION.cff",
-    "bytes": 1181,
-    "sha256": "a7e65dc88bc06a1e2e8448b03e5883dc8a28f09be7d2b2359b599af5950988ef",
-    "md5": "c33a8cc99c08bac8f1b395933a4b5a0f"
+    "bytes": 1261,
+    "sha256": "e1906b03e5138ed1a535d2d30c32c5f80ca4a51c8a9b36f2fc8787ae0c40539c",
+    "md5": "84f6524fe52d5eeb813bc8c82bf51001"
   }
 ]
