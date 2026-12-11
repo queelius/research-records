@@ -1,0 +1,45 @@
+{
+  "central_id": "family088-simplex-product-threshold",
+  "id": 25084954,
+  "state": "published",
+  "version": "1.4.0",
+  "version_doi": "10.5281/zenodo.25084954",
+  "concept_doi": "10.5281/zenodo.23627946",
+  "url": "https://zenodo.org/records/25084954",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T09:53:31.712632+00:00",
+  "public_metadata_verified": true,
+  "public_metadata_source": "https://zenodo.org/api/records/25084954",
+  "prior_version_doi": "10.5281/zenodo.23647750",
+  "prior_archive_unchanged": true,
+  "prior_manifest_entries_verified": 124,
+  "manifest_entries_verified": 45,
+  "files": [
+    {
+      "filename": "family088-simplex-products-v1.4.0.zip",
+      "bytes": 218261,
+      "sha256": "253c440c2046b31e6214039faccdb0598738921a5f763856568e1de21b906278",
+      "md5": "b0ffa87bdca9745c5b8e5a50c508cb4c",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 3014,
+      "sha256": "cd79574003708da5e6ea6062f712d44756e6f71ea46b76dc3f52439c96d1839e",
+      "md5": "7768a04c09629c91d65de5ed2ce65a5f",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 484,
+      "sha256": "28558a4a21446e014261eb4a909224b66452b5f0ba0135b1acae57c74429f670",
+      "md5": "9e4eeeffa1c7ef84420fcf83cc0574d5",
+      "public_download_verified": true
+    }
+  ],
+  "verified_at": "2026-12-11T09:55:53.487265+00:00",
+  "source_pins": {
+    "unrestricted_product_proof": "29e03e88cfbf8e66f8c7fdface7ac95866c31050"
+  },
+  "accepted_prove2me_proof_redistributed": true
+}

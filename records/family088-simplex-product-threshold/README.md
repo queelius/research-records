@@ -35,7 +35,7 @@ eight rejecting controls and a separate AI review support the new packet;
 the analytic steps are written mathematics, not kernel verification.
 
 [Exact follow-up source](https://github.com/queelius/openai-math-counterexamples/tree/b4dc06c11764ec8f1063b75fef2865b469e51f08/rows/088/growth).
-**Version 1.0.0 covers only the finite predecessor.** The follow-up has its own source pin and disclosure record. The current CITATION.cff cites combined version 1.3.0 in the same DOI concept family.
+**Version 1.0.0 covers only the finite predecessor.** The follow-up has its own source pin and disclosure record. The archive versions share one concept DOI.
 
 Accepted on October 25, 2026 after [Pico’s AI review](https://github.com/piiiico/openai-math-counterexamples/pull/36#pullrequestreview-5640734848), including fresh reproduction, additional rejection controls and written-proof inspection. This is not human peer review. The new theorem is included in version 1.1.0.
 
@@ -56,7 +56,7 @@ checked by exact rational, balanced-partition and independent integer methods.
 31tests per mode and eight rejection controls pass; one scoped AI reviewer
 found no blocker. The analytic reduction and induction remain written proofs.
 [Exact source](https://github.com/queelius/openai-math-counterexamples/tree/653420103fb8856f81d7c6b1d7aeaf16a1ebd0b1/rows/088/optimizers).
-Accepted on October 25 after Pico’s independent AI replay and written-proof inspection. Archived in [version 1.2.0](https://doi.org/10.5281/zenodo.23639110). The current CITATION.cff cites this combined archive.
+Accepted on October 25 after Pico’s independent AI replay and written-proof inspection. Archived in [version 1.2.0](https://doi.org/10.5281/zenodo.23639110). That version remains available.
 
 ## Lean recurrence certificate — accepted
 
@@ -85,7 +85,7 @@ the earlier Lean packet. [Accepted Lean theorem and source attribution](https://
 
 [Exact version DOI](https://doi.org/10.5281/zenodo.23639110) adds the accepted exact-optimizer packet and preserves all 50 earlier source files byte-for-byte. All 77 pinned source files, three public downloads and 90 manifest entries were verified. Nine staged commands passed, including normal/optimized tests and 24 rejecting replay controls. [Publication receipt](publication-v1.2.0.json). The separately pinned Lean supplement remains outside this archive; earlier archive versions remain available.
 
-## Current archive, version 1.3.0
+## Capped-recurrence archive, version 1.3.0
 
 [Exact version DOI](https://doi.org/10.5281/zenodo.23647750) retains all 77 earlier source files and adds the 31-file accepted Lean packet. All 108 pinned files, three public downloads and 124 manifest entries were verified. Twelve staged commands passed. The formal theorem concerns the defined capped recurrence; the factor bound, unrestricted optimizer identification and witness classification retain their written scope. [Publication receipt](publication-v1.3.0.json). Earlier versions remain available.
 
@@ -96,8 +96,7 @@ can be replaced by two smaller factors with a strictly larger product.
 It proves that the cap-19 recurrence attains the maximum among all
 admissible simplex products. The existing period 13 therefore applies
 to those maxima from index 100. Lean also checks failure at index 99.
-The proof concerns the product-class values. Its upstream submission
-postdates the version 1.3.0 archive.
+The proof concerns the product-class values. Upstream maintainer review is tracked in the submission.
 [Submitted proof](https://github.com/piiiico/openai-math-counterexamples/pull/100)
 
 Prove2Me accepted the theorem on December 11, 2026. Its statement
@@ -105,3 +104,13 @@ includes existence of the greatest values, the period from 100 and
 minimality of the uniform cutoff. The accepted proof download matched
 the checked source byte for byte.
 [Accepted Prove2Me theorem](https://prove2.me/theorems/47f595d2-93b7-5f5e-8569-999f925f0926)
+
+## Unrestricted maxima archive, version 1.4.0
+
+Version 1.4.0 includes the pinned Lean supplement, the exact proof accepted
+by Prove2Me, and the unchanged version 1.3.0 ZIP. A replay from the extracted
+archive checked the split bound, unrestricted maximum, period and seven
+controls on Lean 4.33.1 with pinned Mathlib. All three public downloads
+matched the packaged files. The previously written classification of
+maximizing partitions remains available in the earlier packet.
+[Exact archive version](https://doi.org/10.5281/zenodo.25084954) · [Publication receipt](publication-v1.4.0.json)

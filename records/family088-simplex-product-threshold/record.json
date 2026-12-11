@@ -70,33 +70,39 @@
   },
   "archival_status": {
     "state": "published",
-    "version": "1.3.0",
-    "version_doi": "10.5281/zenodo.23647750",
+    "version": "1.4.0",
+    "version_doi": "10.5281/zenodo.25084954",
     "concept_doi": "10.5281/zenodo.23627946",
-    "url": "https://zenodo.org/records/23647750",
-    "publication_date": "2026-10-25",
+    "url": "https://zenodo.org/records/25084954",
+    "publication_date": "2026-12-11",
     "files": [
       {
-        "filename": "family088-simplex-products-v1.3.0.zip",
-        "bytes": 166687,
-        "sha256": "97500252683ee55c73b78b723b1664979be43d1d3d45ac90f42fd5b16c0f958b",
+        "filename": "family088-simplex-products-v1.4.0.zip",
+        "bytes": 218261,
+        "sha256": "253c440c2046b31e6214039faccdb0598738921a5f763856568e1de21b906278",
+        "md5": "b0ffa87bdca9745c5b8e5a50c508cb4c",
         "public_download_verified": true
       },
       {
         "filename": "ARCHIVE-NOTE.md",
-        "bytes": 5838,
-        "sha256": "7e28f2743c8299849d6204c1c6f67a0f256890380365662e836b3a0be1c5ed82",
+        "bytes": 3014,
+        "sha256": "cd79574003708da5e6ea6062f712d44756e6f71ea46b76dc3f52439c96d1839e",
+        "md5": "7768a04c09629c91d65de5ed2ce65a5f",
         "public_download_verified": true
       },
       {
         "filename": "CITATION.cff",
-        "bytes": 442,
-        "sha256": "c0272dd8747704305942e7c33f71290f59451fdb404b362e7f6ff6a8ec704b0e",
+        "bytes": 484,
+        "sha256": "28558a4a21446e014261eb4a909224b66452b5f0ba0135b1acae57c74429f670",
+        "md5": "9e4eeeffa1c7ef84420fcf83cc0574d5",
         "public_download_verified": true
       }
     ],
-    "manifest_entries_verified": 124,
-    "scope": "All four unchanged source packets: finite, growth, exact optimizers and accepted Lean capped-recurrence supplement. Analytic reduction and witness classification remain written."
+    "manifest_entries_verified": 45,
+    "public_metadata_source": "https://zenodo.org/api/records/25084954",
+    "zenodo_created_at": "2026-12-11T09:53:31.712632+00:00",
+    "scope": "The unrestricted rational simplex-product maxima, the accepted Prove2Me proof and an exact copy of version 1.3.0.",
+    "receipt": "publication-v1.4.0.json"
   },
   "license": {
     "new_work": "MIT",
@@ -312,7 +318,7 @@
       "license": "MIT",
       "author": "Alexander Richard Towell",
       "ai_assistance": "Substantial OpenAI Codex assistance.",
-      "archive_scope": "This work postdates version 1.3.0, which archives the capped recurrence proof.",
+      "archive_scope": "Version 1.4.0 archives the Lean supplement and exact accepted Prove2Me proof.",
       "prove2me": {
         "status": "accepted",
         "target_url": "https://prove2.me/theorems/47f595d2-93b7-5f5e-8569-999f925f0926",
@@ -324,7 +330,8 @@
         "proof_sha256": "96ae41237d41e6ebba1c576678312fb11d18b0860d74052d1745a3496f7fa5a4",
         "accepted_bytes_match_verified_source": true,
         "scope": "Existence and value of unrestricted simplex-product maxima, period 13 from 100, and minimal uniform cutoff."
-      }
+      },
+      "archive_version_doi": "10.5281/zenodo.25084954"
     }
   ],
   "archive_history": [
@@ -417,8 +424,38 @@
       ],
       "manifest_entries_verified": 90,
       "scope": "Unchanged finite/growth predecessors plus accepted written exact-optimizer extension;77 pinned source files. Lean supplement excluded."
+    },
+    {
+      "state": "published",
+      "version": "1.3.0",
+      "version_doi": "10.5281/zenodo.23647750",
+      "concept_doi": "10.5281/zenodo.23627946",
+      "url": "https://zenodo.org/records/23647750",
+      "publication_date": "2026-10-25",
+      "files": [
+        {
+          "filename": "family088-simplex-products-v1.3.0.zip",
+          "bytes": 166687,
+          "sha256": "97500252683ee55c73b78b723b1664979be43d1d3d45ac90f42fd5b16c0f958b",
+          "public_download_verified": true
+        },
+        {
+          "filename": "ARCHIVE-NOTE.md",
+          "bytes": 5838,
+          "sha256": "7e28f2743c8299849d6204c1c6f67a0f256890380365662e836b3a0be1c5ed82",
+          "public_download_verified": true
+        },
+        {
+          "filename": "CITATION.cff",
+          "bytes": 442,
+          "sha256": "c0272dd8747704305942e7c33f71290f59451fdb404b362e7f6ff6a8ec704b0e",
+          "public_download_verified": true
+        }
+      ],
+      "manifest_entries_verified": 124,
+      "scope": "All four unchanged source packets: finite, growth, exact optimizers and accepted Lean capped-recurrence supplement. Analytic reduction and witness classification remain written."
     }
   ],
   "claim_scope": "The base finite claim and its scope are recorded here; growth, exact-optimizer and formal extensions have their own follow-up entries below.",
-  "last_updated_at": "2026-12-11T09:16:12.118409+00:00"
+  "last_updated_at": "2026-12-11T09:55:53.487265+00:00"
 }
