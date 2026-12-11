@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25091288",
+  "concept_doi": "10.5281/zenodo.25091287",
+  "url": "https://zenodo.org/records/25091288",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T13:03:46.923760+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25091288",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 46,
+  "doi_verification": {
+    "checked_at": "2026-12-11T13:03:51.747936+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25091288",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T13:03:48.000Z"
+  },
+  "files": [
+    {
+      "filename": "family209-explicit-orbit-v1.0.0.zip",
+      "bytes": 205484,
+      "sha256": "1b339b8b8e7986f79c606c6d37bc3ae7b76b6971b88da93f1404b65c4dee8fae",
+      "md5": "d49a837cc13e2cc57592a466b11ecab8",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2655,
+      "sha256": "e5a4c50caabcb3b0a4ea420987fe6585eab1e02d5060617d777b4b029b28a568",
+      "md5": "567d00ed8a573ea7830fd66da20d369a",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 493,
+      "sha256": "71d1ad3ab38d34a75b10a16c0fb1f3186397459dd58ef7cf5dcd35f78ee78078",
+      "md5": "f58ed446f740c4c5ec4c66b5d7e9ea78",
+      "public_download_verified": true
+    }
+  ]
+}

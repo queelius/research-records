@@ -33,6 +33,5 @@ Alexander Richard Towell contributed with substantial OpenAI Codex
 assistance. Credit OpenAI for the source conditions, Pico and Håkon
 Åmdal for the omission observation and earlier verification, and the
 earlier checker and proof authors. The full Lean proof was publicly
-disclosed on December 11, 2026. Its maintainer review is tracked in
-the pull request.
+disclosed on December 11, 2026. Pico reviewed the contribution before it merged the same day.
 [License and credit details](LICENSES.md)

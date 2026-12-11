@@ -96,8 +96,8 @@ can be replaced by two smaller factors with a strictly larger product.
 It proves that the cap-19 recurrence attains the maximum among all
 admissible simplex products. The existing period 13 therefore applies
 to those maxima from index 100. Lean also checks failure at index 99.
-The proof concerns the product-class values. Upstream maintainer review is tracked in the submission.
-[Submitted proof](https://github.com/piiiico/openai-math-counterexamples/pull/100)
+The proof concerns the product-class values. Pico reviewed the proof before it merged on December 11, 2026.
+[Merged proof](https://github.com/piiiico/openai-math-counterexamples/pull/100)
 
 Prove2Me accepted the theorem on December 11, 2026. Its statement
 includes existence of the greatest values, the period from 100 and

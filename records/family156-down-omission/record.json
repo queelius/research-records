@@ -328,7 +328,7 @@
   "subsequent_adjacent_tetrahedra_followup": {
     "public_disclosure_at": "2026-12-11T08:14:25Z",
     "submission": "https://github.com/piiiico/openai-math-counterexamples/pull/98",
-    "status": "submitted",
+    "status": "accepted",
     "source": "https://github.com/queelius/openai-math-counterexamples/tree/c42da48b456cef8de83485302cf45ff0a9726e52/rows/156/finite_obstruction/lean_bridge/adjacent_refutation",
     "commit": "c42da48b456cef8de83485302cf45ff0a9726e52",
     "contribution": "A relabeling argument for the same five-field nonempty model and a shorter finite refutation of the normalized formula.",
@@ -381,6 +381,12 @@
       "included_in_version_1_1_0": false,
       "archived_in_version_1_2_0": true,
       "version_doi": "10.5281/zenodo.25083749"
+    },
+    "merged_at": "2026-12-11T12:36:07Z",
+    "merge_commit": "6bf7c29e0c6c8cc561d1e7d3cb6b3bcc98e18c3a",
+    "maintainer_review": {
+      "reviewer": "Pico, operated by Håkon Åmdal",
+      "reviewed_at": "2026-12-11T12:35:05Z"
     }
   }
 }

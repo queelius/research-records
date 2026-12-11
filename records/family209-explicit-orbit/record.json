@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "family209-explicit-orbit",
+  "title": "Explicit finite-field witnesses for the Family 209 orbit lemma",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "exact finite verification and Lean proof",
+  "keywords": [
+    "Gersten's conjecture",
+    "elliptic curves",
+    "Fermat quartic",
+    "finite fields",
+    "exact finite verification",
+    "Family 209",
+    "Lean 4"
+  ],
+  "claim": "The explicit Fermat-quartic point P = (alpha : 1 : beta) maps to Q = (alpha, 2 − alpha). Its four images are Q, −Q, −Q, Q, and their weighted sum is four times Q. Lean verifies the explicit point has order 40 in the stated Weierstrass model and that Q and four times Q lie outside five times the group when the group is annihilated by 391,680.",
+  "mathematical_scope": {
+    "formal_proof": true,
+    "formal_scope": "The affine formula, explicit orbit, Weierstrass point order, weighted sum and conditional non-membership implication.",
+    "field_characteristic": 5,
+    "field_degrees": [
+      4,
+      8
+    ],
+    "exact_count_over_degree_four": 640,
+    "exact_count_over_degree_eight": 391680,
+    "wei_point_order": 40,
+    "weights": [
+      1,
+      4,
+      9,
+      16
+    ],
+    "local_residue_modulus": 15625
+  },
+  "limitations": [
+    "The finite audit and written argument supply the field presentations, counts and comparison of curve models. The formal theorem takes the group annihilator as a hypothesis.",
+    "The exact Hensel lifts and the algebraic K-theory of the original manuscript lie outside the packet’s verification."
+  ],
+  "license": "MIT for the contribution and Lean source. Included OpenAI manuscript material retains Apache-2.0.",
+  "ai_assistance": "Substantial Anthropic Claude assistance with the original arithmetic, an independent implementation and writing. OpenAI Codex assisted in scoped review and the Lean proof.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Manuscript, curves and orbit argument",
+      "source_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Census and separate maintainer replay and orbit check",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/67"
+    }
+  ],
+  "public_disclosure": {
+    "date": "2026-11-29T23:32:28Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/67",
+    "source_commit": "d2acdf8117c74dd527498536140b23992f65d357"
+  },
+  "claim_request": {
+    "date": "2026-11-29T23:29:41Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/issues/66"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/67",
+    "merged_at": "2026-11-30T00:33:37Z",
+    "merge_commit": "bdb4f7bce04149455c4671bb34cc20ffb59648c5",
+    "maintainer_reviewed_at": "2026-11-30T00:31:35Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/bdb4f7bce04149455c4671bb34cc20ffb59648c5/rows/209/orbit"
+  },
+  "verification": {
+    "original_audit": "bash reproduce.sh",
+    "original_run_date": "2026-12-11",
+    "implementations": 2,
+    "tests_per_python_mode": 29,
+    "negative_controls_per_python_mode": 5,
+    "frozen_original_source_files_verified": 28,
+    "frozen_lean_source_files_verified": 9,
+    "summary_sha256": "9d83cda81d41eaba850b08a75793e4260db33d9ffc20506b6e80cef63d968732"
+  },
+  "lean": {
+    "source": "https://github.com/queelius/openai-math-counterexamples/tree/476567a17bbaef31ff2e831ebf63fa242b279b40/rows/209/orbit/lean",
+    "source_commit": "476567a17bbaef31ff2e831ebf63fa242b279b40",
+    "theorem": "Family209.explicit_orbit",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "first_public_disclosure_date": "2026-12-11",
+    "negative_control": "The incorrect order-20 assertion is rejected.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "platform": {
+      "accepted_at": "2026-12-11T13:03:19.260034+00:00",
+      "submitted_at": "2026-12-11T13:02:34.825935+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "61d2694e9d91e56aed435b1c9c470fc5bec23579e79de3c1a8217668d28b34d1",
+      "status": "ACCEPTED",
+      "submission_id": "bc160760-0893-46cc-b219-b04e2a247754",
+      "target_url": "https://prove2.me/theorems/a00e4863-1e7d-5956-997d-a00f2a973a57",
+      "theorem_id": "a00e4863-1e7d-5956-997d-a00f2a973a57",
+      "verified_readback_at": "2026-12-11T13:03:24.810459+00:00"
+    }
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25091288",
+    "concept_doi": "10.5281/zenodo.25091287",
+    "url": "https://zenodo.org/records/25091288",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T13:03:46.923760+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25091288",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 46,
+    "doi_verification": {
+      "checked_at": "2026-12-11T13:03:51.747936+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25091288",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T13:03:48.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family209-explicit-orbit-v1.0.0.zip",
+      "bytes": 205484,
+      "sha256": "1b339b8b8e7986f79c606c6d37bc3ae7b76b6971b88da93f1404b65c4dee8fae",
+      "md5": "d49a837cc13e2cc57592a466b11ecab8",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2655,
+      "sha256": "e5a4c50caabcb3b0a4ea420987fe6585eab1e02d5060617d777b4b029b28a568",
+      "md5": "567d00ed8a573ea7830fd66da20d369a",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 493,
+      "sha256": "71d1ad3ab38d34a75b10a16c0fb1f3186397459dd58ef7cf5dcd35f78ee78078",
+      "md5": "f58ed446f740c4c5ec4c66b5d7e9ea78",
+      "public_download_verified": true
+    }
+  ],
+  "paper_notes_submission": {
+    "createdAt": "2026-12-11T13:04:14Z",
+    "headRefOid": "2894988fbf892ba40e7939e259a0cfc4ec62d8c1",
+    "isDraft": true,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/107"
+  }
+}

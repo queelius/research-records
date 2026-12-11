@@ -304,7 +304,7 @@
     },
     {
       "id": "kernel-unrestricted-products",
-      "status": "submitted",
+      "status": "accepted",
       "submission": "https://github.com/piiiico/openai-math-counterexamples/pull/100",
       "head_commit": "29e03e88cfbf8e66f8c7fdface7ac95866c31050",
       "claim_issue": "https://github.com/piiiico/openai-math-counterexamples/issues/99",
@@ -337,7 +337,13 @@
         "accepted_bytes_match_verified_source": true,
         "scope": "Existence and value of unrestricted simplex-product maxima, period 13 from 100, and minimal uniform cutoff."
       },
-      "archive_version_doi": "10.5281/zenodo.25084954"
+      "archive_version_doi": "10.5281/zenodo.25084954",
+      "merged_at": "2026-12-11T12:38:20Z",
+      "merge_commit": "f47bdd8a474e15c6e97e9b27891ab2de0c1ffbda",
+      "maintainer_review": {
+        "reviewer": "Pico, operated by Håkon Åmdal",
+        "reviewed_at": "2026-12-11T12:37:18Z"
+      }
     }
   ],
   "archive_history": [

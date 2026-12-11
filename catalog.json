@@ -686,6 +686,11 @@
       "id": "family053-scalar-residue",
       "metadata": "records/family053-scalar-residue/record.json",
       "readme": "records/family053-scalar-residue/README.md"
+    },
+    {
+      "id": "family209-explicit-orbit",
+      "metadata": "records/family209-explicit-orbit/record.json",
+      "readme": "records/family209-explicit-orbit/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"
