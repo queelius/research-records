@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25094562",
+  "concept_doi": "10.5281/zenodo.25094560",
+  "url": "https://zenodo.org/records/25094562",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T15:02:26.371582+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25094562",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 67,
+  "doi_verification": {
+    "checked_at": "2026-12-11T15:02:31.036764+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25094562",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T15:02:27.000Z"
+  },
+  "files": [
+    {
+      "filename": "family347-integral-homology-counts-v1.0.0.zip",
+      "bytes": 215424,
+      "sha256": "b128bf2499f0e94ba8a8efd6c4b9e5e16351eca9c7f475ec8fba0ac7e7cabc6a",
+      "md5": "7c71493f76b2cfe1e289a31ab319e1a2",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2606,
+      "sha256": "a6484f3a13466fa18969c719b67e2f31ed3e5340a6353b9da464a846da27071a",
+      "md5": "363222c4674117910b431392377908a1",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 501,
+      "sha256": "0de2e06ad1f165c51bc4dc74ee4530f04a2865b3b00631891a1dd9e93b2b79fb",
+      "md5": "542dc50ca0fd1dbeafb7b6fefd96c43d",
+      "public_download_verified": true
+    }
+  ]
+}

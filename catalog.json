@@ -731,6 +731,16 @@
       "id": "family118-bin-packing-encoding",
       "metadata": "records/family118-bin-packing-encoding/record.json",
       "readme": "records/family118-bin-packing-encoding/README.md"
+    },
+    {
+      "id": "family347-integral-homology-counts",
+      "metadata": "records/family347-integral-homology-counts/record.json",
+      "readme": "records/family347-integral-homology-counts/README.md"
+    },
+    {
+      "id": "family195-kummer-chern-ledger",
+      "metadata": "records/family195-kummer-chern-ledger/record.json",
+      "readme": "records/family195-kummer-chern-ledger/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"

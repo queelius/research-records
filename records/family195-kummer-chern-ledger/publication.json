@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25094563",
+  "concept_doi": "10.5281/zenodo.25094561",
+  "url": "https://zenodo.org/records/25094563",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T15:03:15.276649+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25094563",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 61,
+  "doi_verification": {
+    "checked_at": "2026-12-11T15:03:42.655945+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25094563",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T15:03:23.000Z"
+  },
+  "files": [
+    {
+      "filename": "family195-kummer-chern-ledger-v1.0.0.zip",
+      "bytes": 194340,
+      "sha256": "5804d227abaa1cb864c1a310252e18c4dfa24aa6e56830df86884631848b00b7",
+      "md5": "ad5771ed70cb83bc58e58c30b9e3677c",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2593,
+      "sha256": "b97d38e61851eebec9343259172218a6e9c4f50859cfe38121c3e088f242e25e",
+      "md5": "fa48a7081c1b078d3ac3ad03955e5a19",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 493,
+      "sha256": "f389591e10aa18ea777e464649ecb2c758e5f7ad7f14cc23df2c52356821f0d1",
+      "md5": "9fd4a955b6bc9412560005c6df053151",
+      "public_download_verified": true
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "id": "family195-kummer-chern-ledger",
+  "title": "Kummer branch independence and an exact Chern-number ledger for Family 195",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "Exact finite verification and a kernel-checked Lean follow-up",
+  "keywords": [
+    "algebraic geometry",
+    "Hirzebruch–Kummer cover",
+    "Chern numbers",
+    "Cohen–Macaulay modules",
+    "Lean",
+    "Family 195"
+  ],
+  "claim": "The two integral valuation vectors at each node of the complete quadrangle and exceptional branch curves have a 2 × 2 minor of determinant ±1, for every omitted line. The resulting coefficient equations imply independence over any commutative ring. Given the stated Chern formulas, the obstruction margin is n³(n² − 40), positive precisely for integers n ≥ 7, and 3c₂ − K² = n³(n − 5)².",
+  "mathematical_scope": "The Lean proof concerns the integral branch-valuation model and the scalar Chern identities. The original ledger checks 34 items, including the incidence calculation in 720 line numberings and the obstruction algebra.",
+  "limitations": [
+    "The cover construction, Chern-number formulas, and geometric hypotheses are inputs of the numerical arguments.",
+    "The ledger and Lean proof do not establish the nonexistence of small Cohen–Macaulay modules."
+  ],
+  "ai_assistance": "Substantial Anthropic Claude assistance on the original ledger, both implementations and exposition. OpenAI Codex assisted with review, Lean formalization and archival verification.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Original manuscript and construction",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Independently replayed both implementations and cross-checked the main formulas and a source mutation.",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/91#pullrequestreview-6203613740"
+    }
+  ],
+  "license": "MIT for the contribution. Included OpenAI manuscript files retain Apache-2.0.",
+  "public_disclosure": {
+    "date": "2026-12-05T11:05:50Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/91",
+    "source_commit": "8d0f90c3556a7a3315e18c4d0cf70d023ea138a9"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "date": "2026-12-05T14:32:23Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/91",
+    "merge_commit": "c8372785a380eb6c8824365e59d32946ee9604f1",
+    "maintainer_reviewed_at": "2026-12-05T14:28:22Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/c8372785a380eb6c8824365e59d32946ee9604f1/rows/195/chern",
+    "lean_source": "https://github.com/queelius/openai-math-counterexamples/tree/c91449a7a6e625134c3ef19a6e897ac7a6cb7e0a/rows/195/chern/lean",
+    "lean_commit": "c91449a7a6e625134c3ef19a6e897ac7a6cb7e0a"
+  },
+  "verification": {
+    "command": "JOBS=2 bash reproduce.sh",
+    "replay_date": "2026-12-11",
+    "python_version": "3.13.17",
+    "independent_implementations": 2,
+    "tests_per_python_mode": 16,
+    "negative_controls_per_implementation_per_mode": 7,
+    "source_files_verified": 41,
+    "summary_sha256": "cf3fb197b7e5f67275ae190210fbcd850710a4c662a87acd07b968fce3fc87bb",
+    "lean": {
+      "command": "bash lean/reproduce.sh",
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "theorems": [
+        "Unit minor and independence at each complete-quadrangle node",
+        "Chern-number identities and the threshold n ≥ 7"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "rejection_control": "Replacing an exceptional branch with a repeated line makes the unit minor claim false."
+    }
+  },
+  "platform": {
+    "prove2me": {
+      "accepted_at": "2026-12-11T15:02:44.594318+00:00",
+      "submitted_at": "2026-12-11T15:02:02.010268+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "67a2ebcff10cfbf635a93f3260dfd987f87e0766c3f81cdb9b243fb0ef1dadb3",
+      "status": "ACCEPTED",
+      "submission_id": "8bc2e0eb-c41b-438b-9b12-b3429fc50043",
+      "target_url": "https://prove2.me/theorems/9232679b-1976-55c5-adbb-e1b8c2c41f99",
+      "theorem_id": "9232679b-1976-55c5-adbb-e1b8c2c41f99",
+      "verified_readback_at": "2026-12-11T15:02:48.230953+00:00"
+    }
+  },
+  "paper_notes": {
+    "draft": true,
+    "head": "0d73e68313e6d55bcf3365f340d0824103b38702",
+    "number": 116,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/116"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25094563",
+    "concept_doi": "10.5281/zenodo.25094561",
+    "url": "https://zenodo.org/records/25094563",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T15:03:15.276649+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25094563",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 61,
+    "doi_verification": {
+      "checked_at": "2026-12-11T15:03:42.655945+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25094563",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T15:03:23.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family195-kummer-chern-ledger-v1.0.0.zip",
+      "bytes": 194340,
+      "sha256": "5804d227abaa1cb864c1a310252e18c4dfa24aa6e56830df86884631848b00b7",
+      "md5": "ad5771ed70cb83bc58e58c30b9e3677c",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2593,
+      "sha256": "b97d38e61851eebec9343259172218a6e9c4f50859cfe38121c3e088f242e25e",
+      "md5": "fa48a7081c1b078d3ac3ad03955e5a19",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 493,
+      "sha256": "f389591e10aa18ea777e464649ecb2c758e5f7ad7f14cc23df2c52356821f0d1",
+      "md5": "9fd4a955b6bc9412560005c6df053151",
+      "public_download_verified": true
+    }
+  ]
+}
