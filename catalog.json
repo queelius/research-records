@@ -746,6 +746,11 @@
       "id": "family351-ricci-barrier-thresholds",
       "metadata": "records/family351-ricci-barrier-thresholds/record.json",
       "readme": "records/family351-ricci-barrier-thresholds/README.md"
+    },
+    {
+      "id": "family072-inverse-first-power-identity-ledger",
+      "metadata": "records/family072-inverse-first-power-identity-ledger/record.json",
+      "readme": "records/family072-inverse-first-power-identity-ledger/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"

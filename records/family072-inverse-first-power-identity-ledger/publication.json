@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25095244",
+  "concept_doi": "10.5281/zenodo.25095243",
+  "url": "https://zenodo.org/records/25095244",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T15:23:21.424953+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25095244",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 55,
+  "doi_verification": {
+    "checked_at": "2026-12-11T15:23:26.274279+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25095244",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T15:23:22.000Z"
+  },
+  "files": [
+    {
+      "filename": "family072-inverse-first-power-identity-ledger-v1.0.0.zip",
+      "bytes": 228614,
+      "sha256": "14298fd4f2b10fea77882994c3c2db1ba74103cad84ef357c3ca7c1724cc4792",
+      "md5": "90dd0c6d0693c81bd6f7e86dd8df2e6c",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2579,
+      "sha256": "69ce077a7f7e0010cdaf92d5023f31f60a7836681c62f5b67a30067b0041f070",
+      "md5": "6b63710ff5318709be35dc67afd7e4d2",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 490,
+      "sha256": "a7bfdff480c1ca74ecdfac7b3ca3ed3e8ab5acfb747609c41136a1099f8f90b2",
+      "md5": "1aebf6ba621375e8d8941e5eafa585b9",
+      "public_download_verified": true
+    }
+  ]
+}
