@@ -1,40 +1,50 @@
 {
   "central_id": "family047-affine-stabilization",
   "state": "published",
-  "version": "1.0.0",
-  "version_doi": "10.5281/zenodo.25085453",
+  "version": "1.1.0",
+  "version_doi": "10.5281/zenodo.25086442",
   "concept_doi": "10.5281/zenodo.25085452",
-  "url": "https://zenodo.org/records/25085453",
+  "url": "https://zenodo.org/records/25086442",
+  "zenodo_created_at": "2026-12-11T10:27:40.428707+00:00",
   "archive_publication_date": "2026-12-11",
-  "zenodo_created_at": "2026-12-11T10:00:34.909977+00:00",
-  "public_metadata_source": "https://zenodo.org/api/records/25085453",
-  "datacite_registered_at": "2026-12-11T10:00:35.000Z",
-  "verified_at": "2026-12-11T10:01:17.810127+00:00",
-  "source_commit": "61f5de2970ed729370e42db5d364c0432cbc4fac",
-  "source_merge_commit": "02a746a1381d89ccfbc67dfeeb065c66ddf9ae46",
+  "previous_version_doi": "10.5281/zenodo.25085453",
+  "verified_at": "2026-12-11T10:28:13.718970+00:00",
+  "source_commit": "926d93227bf2fae471a8a0fc10e97076d7673b2b",
+  "public_metadata_source": "https://zenodo.org/api/records/25086442",
+  "archive_manifest_files_verified": 21,
   "artifacts": [
     {
-      "filename": "family047-affine-stabilization-v1.0.0.zip",
-      "bytes": 61720,
-      "sha256": "fc93e5518248ab2235f2a2c92f8cec82bcb5e80a45b9b60fce2948cb0dbd6aeb",
-      "md5": "9e4b956e874ae8cc1cce37b16bb69b60",
+      "filename": "family047-affine-stabilization-v1.1.0.zip",
+      "bytes": 82677,
+      "sha256": "0d848f0d215756956cc266cd861fdee0ddf31948ac8cbd6b261cd59693b72800",
+      "md5": "c7d6be61b008bbe4c84c80ef72fcaece",
       "public_download_verified": true
     },
     {
       "filename": "ARCHIVE-NOTE.md",
-      "bytes": 3100,
-      "sha256": "0bcab18c79a2603150bb4b76c516c4ff651f92b81fb0c361be77de3b71884be3",
-      "md5": "60ee91871b72d14d32b7d1f94a588cf5",
+      "bytes": 2622,
+      "sha256": "d4fefd15af3344ce8d5b8f5f2f96f1143ac9c15983d89dbb3fcea95f6a07884d",
+      "md5": "5bed6ac4dd7e2b811d1d6fa298821c9d",
       "public_download_verified": true
     },
     {
       "filename": "CITATION.cff",
-      "bytes": 491,
-      "sha256": "d294aef3ed510a0992d1cd5441133de1ef050896e3e970b7388f42d37d4ba10e",
-      "md5": "d3c183fc317995297564505f659a31ba",
+      "bytes": 567,
+      "sha256": "95c4c1984dbef1372669501f33ce2c08f3f881d848736b69986003ff3771169d",
+      "md5": "c3cb6af13e2d1e0c73cf16593ad3b2b4",
       "public_download_verified": true
     }
   ],
-  "archive_source_files_verified": 22,
-  "archive_manifest_files_verified": 26
+  "prove2me": {
+    "accepted_at": "2026-12-11T10:25:14.904914+00:00",
+    "accepted_download_matches_checked_bytes": true,
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "proof_sha256": "57ca0c6eaaa160039c6a685900b3335b285ac29d0ce42fba7a2376a0ef24e05b",
+    "status": "ACCEPTED",
+    "submission_id": "328f3016-4338-448e-aff0-80eb6ed72806",
+    "target_url": "https://prove2.me/theorems/583aa2b9-b822-5ae6-a631-37cc855c0733",
+    "theorem_id": "583aa2b9-b822-5ae6-a631-37cc855c0733",
+    "verified_readback_at": "2026-12-11T10:26:09.103538+00:00"
+  },
+  "datacite_registered_at": "2026-12-11T10:27:41.000Z"
 }

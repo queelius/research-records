@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this exact version."
+title: "Exact polynomial identities for the Family 047 affine-space stabilization"
+type: dataset
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+    affiliation: Southern Illinois University Edwardsville
+version: 1.0.0
+date-released: 2026-12-11
+doi: 10.5281/zenodo.25085453
+url: "https://github.com/piiiico/openai-math-counterexamples/pull/18"
+license: MIT

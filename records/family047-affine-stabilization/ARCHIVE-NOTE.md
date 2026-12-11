@@ -1,41 +1,35 @@
-# Exact polynomial identities for the Family 047 affine-space stabilization
+# A Lean proof of the Family 047 cylinder isomorphism over commutative rings
 
 Alexander Richard Towell, Southern Illinois University Edwardsville.
-ORCID 0000-0001-6443-9897. Version 1.0.0.
-[Exact version DOI](https://doi.org/10.5281/zenodo.25085453) · [Concept DOI](https://doi.org/10.5281/zenodo.25085452)
+ORCID 0000-0001-6443-9897. Version 1.1.0.
+[Exact version DOI](https://doi.org/10.5281/zenodo.25086442) · [Concept DOI](https://doi.org/10.5281/zenodo.25085452)
 
-Let R be a commutative ring and put x = s² + u³ + p²F and H = x²F − (1 + 2sx)J − p²J² − pu. For A_R = R[p,s,u,F,J]/(H), the packet verifies the polynomial identities used by the explicit cylinder isomorphism A_R[w] ≅ R[p,s,u,M,E]. The supporting written argument works by mapping coefficient identities from the integers into R.
+Let R be a commutative ring with identity. Put x = s² + u³ + p²F and H = x²F − (1 + 2sx)J − p²J² − pu. The Lean kernel checks an explicit R-algebra cylinder isomorphism between (R[p,s,u,F,J]/(H))[w] and a polynomial algebra in five variables over R.
 
-Two exact implementations expand the exponential automorphism and its inverse, verify that it takes H to H + p³w, and check both round trips for the cylinder coordinates. They agree on a 6,641-term quotient certifying W(e₀) − w = q(H(L) + p³w). Its SHA-256 is a74adf01ee2e0f13c37830a184051da1d706c85b6714704a15157443b4bc97f6.
+The proof gives two explicit maps using a reversible polynomial shift, a determinant-one linear change and an inverse in the normalized quotient. It composes the maps and checks equality on generators. It applies to rings with zero divisors and the zero ring. The source's separate complex non-polynomiality result is outside the stated cylinder theorem.
 
-The evidence concerns the stabilization component of the source's affine-space cancellation example. It consists of exact computation and a written proof. The source's non-polynomiality result, independent maintainer acceptance, and the separate formalization over the complex numbers have their own scopes.
-[Written derivation](rows/047/exact/PROOF.md) · [Merged source](https://github.com/piiiico/openai-math-counterexamples/tree/02a746a1381d89ccfbc67dfeeb065c66ddf9ae46/rows/047/exact) · [Complex Prove2Me mission](https://prove2.me/missions/An_explicit_failure_of_complex_affine-space_cancellation)
+Version 1.1.0 adds the pinned Lean proof and the exact solution accepted by Prove2Me. The supplied wrapper reproduces the proof and the sign-reversal control with Lean 4.33.1 and pinned Mathlib. The proof uses only propext, Classical.choice and Quot.sound. The included version 1.0.0 archive preserves the original written proof and two exact polynomial replays.
+[Pinned Lean proof](https://github.com/queelius/openai-math-counterexamples/tree/926d93227bf2fae471a8a0fc10e97076d7673b2b/rows/047/stabilization_lean) · [Accepted Prove2Me theorem](https://prove2.me/theorems/583aa2b9-b822-5ae6-a631-37cc855c0733) · [Earlier exact contribution](https://github.com/piiiico/openai-math-counterexamples/pull/18)
 
 ## Reproduction
 
-From the extracted archive root, run the hash check and then the
-standard-library replay. The independent implementation needs `uv`
-to obtain its pinned SymPy 1.14.0 dependency.
+From the unpacked archive root:
 
 ```sh
 sha256sum -c SHA256SUMS
-cd rows/047/exact
+cd rows/047/stabilization_lean
+lake exe cache get
 bash reproduce.sh
-INDEPENDENT=1 bash reproduce.sh
 ```
 
-Expect 18 exact identity checks, 20 unit and integration tests in each
-Python mode, and rejection of the deliberate mutations. Both checkers
-report the same quotient hash. The fresh replay used Python 3.13.15.
-The original submission opened on October 22, 2026 at 01:16 UTC. It
-merged on October 23 at 02:29 UTC. This archive was issued on 2026-12-11.
-[Original disclosure](https://github.com/piiiico/openai-math-counterexamples/pull/18) · [Maintainer replay](https://github.com/piiiico/openai-math-counterexamples/pull/18#issuecomment-6355980034)
+Expect both theorem axiom reports, rejection of the wrong sign and a
+successful result. The theorem in `Indexed.lean` states the result
+on five numbered variables. The Prove2Me solution in `prove2me/`
+uses the same statement.
+The original contribution was disclosed October 22, 2026 in PR #18.
+The Lean proof was disclosed December 11, 2026 at the linked source commit.
+[Historical exact archive](https://doi.org/10.5281/zenodo.25085453)
 
-## Credit and license
+## Credit
 
-Alexander Richard Towell contributed with substantial Anthropic Claude assistance, including the independent SymPy implementation. OpenAI supplied the defining polynomial and cylinder construction. Pico, operated by Håkon Åmdal, replayed the standard-library checker and independently cross-checked the quotient. OpenAI Codex assisted with a fresh replay and archival packaging in December 2026.
-
-The original code and prose use MIT. The source manuscript excerpts
-retain Apache-2.0 and their notice. The pinned source bundle includes
-the original contribution files. The maintainer's separate check is
-available at the merged source.
+Alexander Richard Towell contributed with Anthropic Claude assistance on the original certificate and substantial OpenAI Codex assistance on the Lean proof. OpenAI supplied the cylinder construction. Pico, operated by Håkon Åmdal, independently replayed the earlier exact check. The proof source and new archive materials are MIT. The historical ZIP retains its component licenses.
