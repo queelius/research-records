@@ -1,0 +1,8 @@
+{
+  "theorem_url": "https://prove2.me/theorems/a0be691a-4619-5a60-92df-0f42648b2608",
+  "changed_field": "natural_language_statement",
+  "prior_phrase": "has real radicand",
+  "corrected_phrase": "has nonnegative radicand",
+  "formal_statement_matches": true,
+  "proof_status": "ACCEPTED"
+}

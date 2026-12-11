@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25094946",
+  "concept_doi": "10.5281/zenodo.25094943",
+  "url": "https://zenodo.org/records/25094946",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T15:17:32.261455+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25094946",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 60,
+  "doi_verification": {
+    "checked_at": "2026-12-11T15:17:36.602266+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25094946",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T15:17:32.000Z"
+  },
+  "files": [
+    {
+      "filename": "family351-ricci-barrier-thresholds-v1.0.0.zip",
+      "bytes": 256576,
+      "sha256": "a75e3e1934aa8d3931e2d6b4ac5bfd4c05c0bd7e8d6d02704c4d6c964ca7f1f6",
+      "md5": "b0eff4b849a786d0713714d39e69ac4e",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2939,
+      "sha256": "fb584476fc6b8b242ba8cc31489302f063292c99cd21901588bb25cfcfeb4fcd",
+      "md5": "38aced7a0585f761864cb346353710e1",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 490,
+      "sha256": "4da0cc39bbf5e79d0456efc57c262e43133631c3c1acd44a1075a5cf9f8aa678",
+      "md5": "db6066b3b360eab242bc2dd7a5f76b40",
+      "public_download_verified": true
+    }
+  ]
+}

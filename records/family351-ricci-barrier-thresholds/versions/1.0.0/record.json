@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "id": "family351-ricci-barrier-thresholds",
+  "title": "Exact warped Ricci-flow identities and barrier thresholds for Family 351",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "Exact symbolic verification and a kernel-checked Lean follow-up",
+  "claim": "For the branch parameter p = 2, the exponent d(q) = (q + 1 − √((q + 1)(q − 7)))/2 has real radicand exactly when q ≥ 7. In this domain, d(q) > 2 and d(q) < 5/2 exactly when q ≥ 12. Uniform radius bounds on the specified closed moving cylinder hold exactly when q ≥ 16. For C ≥ 0, the margin (q − 28)/2 − C√q is positive exactly when √q > C + √(C² + 28), which requires q ≥ 29.",
+  "mathematical_scope": "Two exact implementations check 45 displayed identities for doubly warped curvature, the radius-coordinate flow and the barrier algebra. The Lean follow-up proves the sharp thresholds for the scalar expressions.",
+  "limitations": [
+    "The geometric formulas and analytic barrier hypotheses enter as inputs.",
+    "The parameter C remains unspecified in the source, so the dimension margin is an inequality in C. The Ricci-flow existence argument remains in the paper."
+  ],
+  "keywords": [
+    "Ricci flow",
+    "warped product",
+    "curvature",
+    "comparison barriers",
+    "Lean",
+    "Family 351"
+  ],
+  "ai_assistance": "Alexander Richard Towell contributed with Anthropic Claude assistance on the original ledgers and their two implementations. Pico, operated by Håkon Åmdal, independently replayed the checkers and cross-checked the algebra. OpenAI supplied the original manuscript and construction. OpenAI Codex assisted with the Lean formalization and archival replay.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Original manuscript and construction",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Independent checker replay, algebraic spot checks and maintainer review",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/65#pullrequestreview-6105661351"
+    }
+  ],
+  "license": "MIT for the supplemental code and prose. Archived manuscript material retains Apache-2.0.",
+  "public_disclosure": {
+    "date": "2026-11-29T23:29:26Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/65",
+    "source_commit": "32fbd94cd21ba5d79a77bfc93540c61bbcc60857"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "date": "2026-11-30T00:35:37Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/65",
+    "merge_commit": "e1686e6870ef54c82ed589845e7597593e7a5dcb",
+    "maintainer_reviewed_at": "2026-11-30T00:34:35Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/e1686e6870ef54c82ed589845e7597593e7a5dcb/rows/351/identities",
+    "further_reading": [],
+    "lean_source": "https://github.com/queelius/openai-math-counterexamples/tree/413e335840551bfc9310260748184138564b1e4b/rows/351/identities/lean",
+    "lean_commit": "413e335840551bfc9310260748184138564b1e4b"
+  },
+  "verification": {
+    "command": "JOBS=2 bash reproduce.sh",
+    "replay_date": "2026-12-11",
+    "python_version": "3.13.17",
+    "independent_implementations": 2,
+    "tests_per_python_mode": 10,
+    "negative_controls_per_implementation_per_mode": 6,
+    "source_files_verified": 40,
+    "summary_sha256": "f399d886b3f6e7a0d70a8c9260d16a8a5788bb99ecba895e7d27c5f2157b3682",
+    "lean": {
+      "command": "bash lean/reproduce.sh",
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "theorems": [
+        "Radicand domain and exact exponent window",
+        "Scalar dimension margin and sharp moving-cylinder inclusion"
+      ],
+      "rejection_control": "The type checker rejects lowering the exponent window cutoff from 12 to 11.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "paper_notes": {
+    "draft": true,
+    "head": "ea4c4e884f15b9f725cd60489dce544a40180fd7",
+    "number": 117,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/117"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25094946",
+    "concept_doi": "10.5281/zenodo.25094943",
+    "url": "https://zenodo.org/records/25094946",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T15:17:32.261455+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25094946",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 60,
+    "doi_verification": {
+      "checked_at": "2026-12-11T15:17:36.602266+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25094946",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T15:17:32.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family351-ricci-barrier-thresholds-v1.0.0.zip",
+      "bytes": 256576,
+      "sha256": "a75e3e1934aa8d3931e2d6b4ac5bfd4c05c0bd7e8d6d02704c4d6c964ca7f1f6",
+      "md5": "b0eff4b849a786d0713714d39e69ac4e",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2939,
+      "sha256": "fb584476fc6b8b242ba8cc31489302f063292c99cd21901588bb25cfcfeb4fcd",
+      "md5": "38aced7a0585f761864cb346353710e1",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 490,
+      "sha256": "4da0cc39bbf5e79d0456efc57c262e43133631c3c1acd44a1075a5cf9f8aa678",
+      "md5": "db6066b3b360eab242bc2dd7a5f76b40",
+      "public_download_verified": true
+    }
+  ],
+  "platform": {
+    "prove2me": {
+      "accepted_at": "2026-12-11T15:14:06.354416+00:00",
+      "submitted_at": "2026-12-11T15:13:30.252323+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "e904260805ede881ff3bf11b2500954524d76e113dbf7492457728435c0c0ec6",
+      "status": "ACCEPTED",
+      "submission_id": "3423e881-ff82-4a3b-b003-b7fb57df6334",
+      "target_url": "https://prove2.me/theorems/a0be691a-4619-5a60-92df-0f42648b2608",
+      "theorem_id": "a0be691a-4619-5a60-92df-0f42648b2608",
+      "verified_readback_at": "2026-12-11T15:14:11.777433+00:00"
+    }
+  }
+}
