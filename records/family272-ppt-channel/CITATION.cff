@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this exact archive version for the three finite certificates."
+title: "An exact geometry-to-channel certificate for the Family 272 PPT construction"
+type: software
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+    affiliation: Southern Illinois University Edwardsville
+version: 1.0.0
+date-released: "2026-12-11"
+doi: "10.5281/zenodo.25090708"
+url: "https://github.com/piiiico/openai-math-counterexamples/tree/32b8c0fb1c374925b80b4fa039ad05fba2b2ecc5/rows/272"
+license: Apache-2.0

@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "family272-ppt-channel",
+  "title": "An exact geometry-to-channel certificate for the Family 272 PPT construction",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "exact finite verification and written mathematical bridge",
+  "keywords": [
+    "PPT square conjecture",
+    "quantum channels",
+    "Choi matrix",
+    "exact finite verification",
+    "validated numerics",
+    "Family 272"
+  ],
+  "claim": "In the Family 272 integer-coordinate construction, an explicit 21-dimensional trace-preserving PPT channel has a square whose exact rank-80 Choi corner is nonseparable. The certificate checks the geometry, tensor identities, channel and square. The written compression argument gives the non-entanglement-breaking consequence.",
+  "mathematical_scope": {
+    "formal_proof": false,
+    "real_projective_points": 20,
+    "ten_point_subsets": 184756,
+    "exact_minor_identities": 15,
+    "tensor_local_dimension": 10,
+    "tensor_kernel_identities": 100,
+    "channel_dimension": 21,
+    "denominator": 4923191,
+    "channel_choi_rank": 51,
+    "square_choi_rank": 137,
+    "square_corner_rank": 80
+  },
+  "limitations": [
+    "The packet covers this integer-coordinate instantiation. The operational secret-key theorem and dimension optimality lie outside its scope."
+  ],
+  "license": "Apache-2.0",
+  "ai_assistance": "Substantial OpenAI Codex assistance in code, verification and the written evidence. Pico, operated by Håkon Åmdal, supplied predecessor checks and separate maintainer replays.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "The original manuscript and constructions",
+      "source_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Predecessor numerical audit and independent maintainer replays",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/4#issuecomment-6189987735"
+    }
+  ],
+  "public_disclosure": {
+    "date": "2026-10-13T10:05:15Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/1",
+    "source_commit": "dc996300c1771fbef417afb298f8eb6e3ce90bd8"
+  },
+  "source_disclosures": [
+    {
+      "stage": "geometry",
+      "date": "2026-10-13T10:05:15Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/1",
+      "source_commit": "dc996300c1771fbef417afb298f8eb6e3ce90bd8",
+      "merged_at": "2026-10-14T14:27:03Z",
+      "merge_commit": "cca2c597b8097460ed24bd9f39f3dfbf37069897",
+      "maintainer_replay": "https://github.com/piiiico/openai-math-counterexamples/pull/1#issuecomment-6170707922"
+    },
+    {
+      "stage": "tensor",
+      "date": "2026-10-15T06:15:01Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/2",
+      "source_commit": "0fce0c35f55bd4bc289d4b6cbb557aec88ea8241",
+      "merged_at": "2026-10-15T08:25:37Z",
+      "merge_commit": "c6bdaa76f80244c80b047f5b5bf7830244aaa1e0",
+      "maintainer_replay": "https://github.com/piiiico/openai-math-counterexamples/pull/2#issuecomment-6187824166"
+    },
+    {
+      "stage": "channel",
+      "date": "2026-10-15T08:46:18Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/4",
+      "source_commit": "9f2274ddf4ff5dd1efcc43b0010e96adcde9b0ec",
+      "merged_at": "2026-10-15T10:28:21Z",
+      "merge_commit": "32b8c0fb1c374925b80b4fa039ad05fba2b2ecc5",
+      "maintainer_replay": "https://github.com/piiiico/openai-math-counterexamples/pull/4#issuecomment-6189987735"
+    }
+  ],
+  "upstream_acceptance": {
+    "merged": true,
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/4",
+    "merged_at": "2026-10-15T10:28:21Z",
+    "merge_commit": "32b8c0fb1c374925b80b4fa039ad05fba2b2ecc5",
+    "maintainer_replay": "https://github.com/piiiico/openai-math-counterexamples/pull/4#issuecomment-6189987735"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/32b8c0fb1c374925b80b4fa039ad05fba2b2ecc5/rows/272",
+    "related_works": [
+      "https://doi.org/10.5281/zenodo.25030070",
+      "https://doi.org/10.5281/zenodo.24950741"
+    ]
+  },
+  "verification": {
+    "python_version": "3.13.15",
+    "tests_passed": 73,
+    "focused_branch_coverage_percent": 71,
+    "frozen_source_files_verified": 58,
+    "primary_replays": [
+      "geometry",
+      "tensor",
+      "channel"
+    ],
+    "independent_replays": [
+      "minor identities",
+      "tensor structure",
+      "channel structure"
+    ],
+    "optimized_primary_replays": 3
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25090708",
+    "concept_doi": "10.5281/zenodo.25090707",
+    "url": "https://zenodo.org/records/25090708",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T12:40:35.609812+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25090708",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 71,
+    "doi_verification": {
+      "checked_at": "2026-12-11T12:40:39.825411+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25090708",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T12:40:36.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family272-ppt-channel-v1.0.0.zip",
+      "bytes": 247965,
+      "sha256": "f6e875bfb7ce4dca0908d6ba009f712298cf8f99a2c3b3e13fe35829d1e69827",
+      "md5": "85ebc935da6306e7fa72e4cf32f77b18",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2730,
+      "sha256": "791431d5ddb40def0d216f204126367598ec34079189a470cc6ccd47498becd1",
+      "md5": "02fee43425d151e8a699cd77db653d94",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 588,
+      "sha256": "e603b8aaea9b544cbe188c2a094355c6c444d39fbf9dc670d13773857c1c20cc",
+      "md5": "e5a694040e261b9508324f553a869d0d",
+      "public_download_verified": true
+    }
+  ],
+  "paper_notes_submission": {
+    "createdAt": "2026-12-11T12:41:58Z",
+    "headRefOid": "b5d54dfa3da9c2e1b06def1fdd29a539d4a3758d",
+    "isDraft": true,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/106"
+  }
+}

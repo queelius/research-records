@@ -676,6 +676,11 @@
       "id": "family361-spectral-selection",
       "metadata": "records/family361-spectral-selection/record.json",
       "readme": "records/family361-spectral-selection/README.md"
+    },
+    {
+      "id": "family272-ppt-channel",
+      "metadata": "records/family272-ppt-channel/record.json",
+      "readme": "records/family272-ppt-channel/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"

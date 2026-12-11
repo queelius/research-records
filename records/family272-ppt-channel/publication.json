@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25090708",
+  "concept_doi": "10.5281/zenodo.25090707",
+  "url": "https://zenodo.org/records/25090708",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T12:40:35.609812+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25090708",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 71,
+  "doi_verification": {
+    "checked_at": "2026-12-11T12:40:39.825411+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25090708",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T12:40:36.000Z"
+  },
+  "files": [
+    {
+      "filename": "family272-ppt-channel-v1.0.0.zip",
+      "bytes": 247965,
+      "sha256": "f6e875bfb7ce4dca0908d6ba009f712298cf8f99a2c3b3e13fe35829d1e69827",
+      "md5": "85ebc935da6306e7fa72e4cf32f77b18",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2730,
+      "sha256": "791431d5ddb40def0d216f204126367598ec34079189a470cc6ccd47498becd1",
+      "md5": "02fee43425d151e8a699cd77db653d94",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 588,
+      "sha256": "e603b8aaea9b544cbe188c2a094355c6c444d39fbf9dc670d13773857c1c20cc",
+      "md5": "e5a694040e261b9508324f553a869d0d",
+      "public_download_verified": true
+    }
+  ]
+}
