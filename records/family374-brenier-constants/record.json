@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "id": "family374-brenier-constants",
+  "title": "Exact Brenier stability constants and sharp scalar absorption for Family 374",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "Exact finite verification and kernel-checked sharp scalar inequality",
+  "keywords": [
+    "Brenier maps",
+    "optimal transport",
+    "Wasserstein distance",
+    "sharp constant",
+    "formal verification",
+    "Lean 4",
+    "Family 374"
+  ],
+  "claim": "For nonnegative real A, B and R, the midpoint absorption inequality A/4 ≤ R²B/8 + (R/2)√(AB) holds exactly when A ≤ (5/2 + √6)R²B. The coefficient is optimal, with equality at B = R = 1. Its substitution in the manuscript’s coefficient chain gives 82 + 32√6 < 162.",
+  "mathematical_scope": {
+    "formal_proof": true,
+    "theorem_scope": "Exact equivalence, optimal scalar bound, and coefficient substitution",
+    "scalar_constant": "5/2 + sqrt(6)",
+    "substitution": "82 + 32 * sqrt(6)",
+    "ledger_items": 43,
+    "cube_calculations": 14,
+    "conditional_algebraic_steps": 21,
+    "consistency_checks": 8,
+    "cube_squared_distances": {
+      "map": "a*(1+a^2)/4",
+      "wasserstein": "a^3/4",
+      "potential": "5*a^3/64"
+    }
+  },
+  "limitations": [
+    "The original ledger checks the named items and takes the listed analytic premises from the source.",
+    "The formal proof covers the scalar step. The optimal transport and gradient estimates remain in the source."
+  ],
+  "ai_assistance": "Substantial Anthropic Claude assistance on the original specification, the two exact implementations and writing. OpenAI Codex assisted with review, the Lean proof, and archival verification.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Manuscript, cube construction and original bounds 5 and 162",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Census, maintainer replay, separate cube-distance calculation and source mutation",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/87#pullrequestreview-6179684890"
+    }
+  ],
+  "license": "MIT for the contribution. Included OpenAI manuscript files retain Apache-2.0.",
+  "public_disclosure": {
+    "date": "2026-12-03T21:34:02Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/87",
+    "source_commit": "17764257c70b7cea9d65f91ca92f90ea1b33fb9a"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "date": "2026-12-03T22:26:55Z",
+    "merge_commit": "d47e76096e0cd7c0c83c1d6578223790d5cde1a3",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/87",
+    "maintainer_reviewed_at": "2026-12-03T22:25:41Z"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/piiiico/openai-math-counterexamples/tree/d47e76096e0cd7c0c83c1d6578223790d5cde1a3/rows/374/constants",
+    "lean_source": "https://github.com/queelius/openai-math-counterexamples/tree/49b9951474cc494dd45d4c624ecae4ccdcd73c8f/rows/374/constants/lean",
+    "lean_commit": "49b9951474cc494dd45d4c624ecae4ccdcd73c8f",
+    "related_sharpness_theorem": "https://prove2.me/theorems/34779274-1ece-457f-993c-1317dcbb7f9c"
+  },
+  "verification": {
+    "command": "JOBS=4 bash reproduce.sh",
+    "python_version": "3.13.17",
+    "replay_date": "2026-12-11",
+    "independent_implementations": 2,
+    "tests_per_python_mode": 16,
+    "rejection_runs": 20,
+    "source_files_verified": 44,
+    "summary_sha256": "40ae32877c663c494fd9e18b7393ca881358648fe4f32e269f202523b0658090",
+    "lean": {
+      "command": "bash lean/reproduce.sh",
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "theorems": [
+        "Family374.absorption_iff",
+        "Family374.absorption_least",
+        "Family374.coefficient_chain"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "rejection_control": "Substitute 4.9 for the optimal factor"
+    }
+  },
+  "platform": {
+    "prove2me": {
+      "accepted_at": "2026-12-11T14:17:27.07565+00:00",
+      "submitted_at": "2026-12-11T14:16:42.957801+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "2a4f797c679b5f79721f8e032825c4b22bfadc6bf1032713bdbffb12a5c2875e",
+      "status": "ACCEPTED",
+      "submission_id": "ad9c1740-1622-42ce-879a-bb58952b224e",
+      "target_url": "https://prove2.me/theorems/60933946-d39b-5411-9bd0-ab39b41ac7d5",
+      "theorem_id": "60933946-d39b-5411-9bd0-ab39b41ac7d5",
+      "verified_readback_at": "2026-12-11T14:17:29.503564+00:00"
+    }
+  },
+  "paper_notes": {
+    "draft": true,
+    "head": "4179a7951858f61c2ed39c0abb5c17f85ce0afda",
+    "number": 112,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/112"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25093270",
+    "concept_doi": "10.5281/zenodo.25093269",
+    "url": "https://zenodo.org/records/25093270",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T14:17:58.392637+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25093270",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 63,
+    "doi_verification": {
+      "checked_at": "2026-12-11T14:18:03.660463+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25093270",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T14:17:59.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family374-brenier-constants-v1.0.0.zip",
+      "bytes": 156849,
+      "sha256": "c9013da80a61b1695acd104a5dffc2cc5764a335cd510d1a1747a61a7d10f9be",
+      "md5": "13fc987e13a2e0d207c199790be45f62",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2842,
+      "sha256": "6fc50c7b68ca84c1ce816a831cd020a5813052652f9aee8bb8b518038d63f0e0",
+      "md5": "2065fda1b5dfe87a0bd3b315bdc3c839",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 495,
+      "sha256": "583012b09cf775981054943163b62f8de343bf2ce5866d73660ab8050936b218",
+      "md5": "05db23631d25df7698a3ad122279d098",
+      "public_download_verified": true
+    }
+  ]
+}

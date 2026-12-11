@@ -711,6 +711,11 @@
       "id": "family046-involution-margin",
       "metadata": "records/family046-involution-margin/record.json",
       "readme": "records/family046-involution-margin/README.md"
+    },
+    {
+      "id": "family374-brenier-constants",
+      "metadata": "records/family374-brenier-constants/record.json",
+      "readme": "records/family374-brenier-constants/README.md"
     }
   ],
   "updated_at": "2026-12-09T00:57:04.519631+00:00"
