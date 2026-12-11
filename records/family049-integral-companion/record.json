@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "id": "family049-integral-companion",
+  "title": "The Family 049 companion over commutative rings: an integral critical point and Lean proof",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "mathematical formalization",
+  "keywords": [
+    "Abhyankar–Sathaye",
+    "polynomial coordinate",
+    "commutative algebra",
+    "critical point",
+    "Lean 4",
+    "Family 049"
+  ],
+  "claim": "The September 24 companion polynomial has value −1 and zero gradient at the integral point (2,1,−1,1). Its zero-fibre algebra is polynomial in three variables over any commutative coefficient ring. Over any nonzero such ring it is not a coordinate. Adjoining unused variables preserves the obstruction and gives a polynomial zero-fibre algebra in one fewer variable than the ambient space.",
+  "mathematical_scope": {
+    "formal_proof": true,
+    "coefficient_ring": "arbitrary commutative unital ring",
+    "noncoordinate_requires": "nonzero coefficient ring",
+    "ambient_dimensions": "four and every finite stabilization"
+  },
+  "limitations": [
+    "Concerns the September 24 companion. The October 5 stable-coordinate polynomial is a separate construction.",
+    "Maintainer acceptance and Prove2Me verification concern the scoped contribution."
+  ],
+  "license": {
+    "lean_adaptation": "Apache-2.0",
+    "original_audit": "MIT, with Apache-2.0 terms retained for copied source"
+  },
+  "ai_assistance": "Substantial OpenAI Codex assistance in the original audit, proofs and Lean adaptation, verification, and archive packaging.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "September 24 polynomial, lifting and elimination proofs, inverse maps and original complex formalization",
+      "source_commit": "1581d4cbdd69a0faf34b2089614fe2a814316a6a"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "maintainer replay and independent arithmetic cross-check",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/8#issuecomment-6248780680"
+    },
+    {
+      "name": "Carlos Toledo",
+      "role": "predecessor exact complex inverse-map verification",
+      "url": "https://github.com/carlostoledo1891/cert-machine/blob/3fabbb80f8a4e9df8c3e623d28259823b4c3a05a/instruments/openaimath/finite/f106_abhyankar_sathaye.py"
+    }
+  ],
+  "public_disclosure": {
+    "date": "2026-10-17T10:17:51Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/8",
+    "source_commit": "94ce744b6549fe276441c895bc975733bd0465ee"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "merged_at": "2026-10-18T10:28:54Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/8",
+    "source": "https://github.com/piiiico/openai-math-counterexamples/tree/211d2badba89b4bd1f8c2c5a96f6de3847cf3139/rows/049/integral",
+    "merge_commit": "211d2badba89b4bd1f8c2c5a96f6de3847cf3139",
+    "maintainer_replay": "https://github.com/piiiico/openai-math-counterexamples/pull/8#issuecomment-6248780680"
+  },
+  "lean_followup": {
+    "theorem": "family049_companion_over_commutative_rings",
+    "source": "https://github.com/queelius/openai-math-counterexamples/tree/3b42c5f56aeb4ab474d39d04e554267c8f76146f/rows/049/integral/lean",
+    "source_commit": "3b42c5f56aeb4ab474d39d04e554267c8f76146f",
+    "first_public_disclosure_date": "2026-12-11",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "platform": {
+      "accepted_at": "2026-12-11T11:57:01.68421+00:00",
+      "submitted_at": "2026-12-11T11:55:54.536561+00:00",
+      "accepted_download_matches_checked_bytes": true,
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "proof_sha256": "b14e0edcae84c60c0051b051488a4f2a870b4fee900f5f1af0c5c87f0082452d",
+      "status": "ACCEPTED",
+      "submission_id": "c5e37d55-131c-4d80-a5a0-f6bb37a14b2c",
+      "target_url": "https://prove2.me/theorems/5b0be340-85d5-51aa-b2f0-6604be07b50e",
+      "theorem_id": "5b0be340-85d5-51aa-b2f0-6604be07b50e",
+      "verified_readback_at": "2026-12-11T11:57:34.358469+00:00"
+    },
+    "predecessor_complex_target": "https://prove2.me/theorems/2d385ca8-5074-4681-8bf0-87f7c3c71495"
+  },
+  "verification": {
+    "lean_reproduce": "bash reproduce.sh in lean/ with the pinned environment",
+    "lean_checks": [
+      "characteristic two",
+      "zero ring",
+      "zero divisors",
+      "adjoining an unused variable"
+    ],
+    "lean_negative_control": "Wrong critical value at the integral point is rejected.",
+    "python_checks": "Two exact implementations and 11 tests plus seven rejecting controls in each of normal and optimized Python.",
+    "source_files_verified": 17
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25089152",
+    "concept_doi": "10.5281/zenodo.25089151",
+    "url": "https://zenodo.org/records/25089152",
+    "publication_date": "2026-12-11",
+    "zenodo_created_at": "2026-12-11T12:01:07.770089+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25089152",
+    "public_downloads_verified": 3,
+    "manifest_files_verified": 34,
+    "doi_verification": {
+      "checked_at": "2026-12-11T12:01:13.137683+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25089152",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-11T12:01:08.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "family049-integral-companion-v1.0.0.zip",
+      "bytes": 64576,
+      "sha256": "96484a74d6592ef8c11335e73c5cfaf46debbd0f1e06be1ab6148996b0f1dd4d",
+      "md5": "5574f5d45370c3018d69e630448bcb55",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2455,
+      "sha256": "08d65e729f0e6993821539f4364f5fad390892987bac9d9855a7843efff2c1d9",
+      "md5": "0996315ee6b3b4c9b6cd7249f2e7072a",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 616,
+      "sha256": "4d148f4147c9bc5e57970b3770915c77453a1c07327168c8461a42a753d01bb7",
+      "md5": "6dafc61338d2c4ada68876c91c11660a",
+      "public_download_verified": true
+    }
+  ],
+  "paper_notes_submission": {
+    "createdAt": "2026-12-11T12:01:37Z",
+    "headRefOid": "ebace459aad87d0bbf6c31abc7c2ff1b11bfbcda",
+    "isDraft": true,
+    "state": "OPEN",
+    "url": "https://github.com/mathcommunity/oai-math-revised/pull/104"
+  }
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the exact archive version for the Lean proof and its replay."
+title: "The Family 049 companion over commutative rings: an integral critical point and Lean proof"
+type: software
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+    affiliation: Southern Illinois University Edwardsville
+version: 1.0.0
+date-released: "2026-12-11"
+doi: "10.5281/zenodo.25089152"
+url: "https://github.com/queelius/openai-math-counterexamples/tree/3b42c5f56aeb4ab474d39d04e554267c8f76146f/rows/049/integral/lean"
+license: Apache-2.0

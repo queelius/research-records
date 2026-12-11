@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25089152",
+  "concept_doi": "10.5281/zenodo.25089151",
+  "url": "https://zenodo.org/records/25089152",
+  "publication_date": "2026-12-11",
+  "zenodo_created_at": "2026-12-11T12:01:07.770089+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25089152",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 34,
+  "doi_verification": {
+    "checked_at": "2026-12-11T12:01:13.137683+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25089152",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-11T12:01:08.000Z"
+  },
+  "files": [
+    {
+      "filename": "family049-integral-companion-v1.0.0.zip",
+      "bytes": 64576,
+      "sha256": "96484a74d6592ef8c11335e73c5cfaf46debbd0f1e06be1ab6148996b0f1dd4d",
+      "md5": "5574f5d45370c3018d69e630448bcb55",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 2455,
+      "sha256": "08d65e729f0e6993821539f4364f5fad390892987bac9d9855a7843efff2c1d9",
+      "md5": "0996315ee6b3b4c9b6cd7249f2e7072a",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 616,
+      "sha256": "4d148f4147c9bc5e57970b3770915c77453a1c07327168c8461a42a753d01bb7",
+      "md5": "6dafc61338d2c4ada68876c91c11660a",
+      "public_download_verified": true
+    }
+  ]
+}
