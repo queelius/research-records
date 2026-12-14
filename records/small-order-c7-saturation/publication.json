@@ -1,0 +1,37 @@
+{
+  "record_key": "small-order-c7-saturation",
+  "version": "1.0.0",
+  "record_id": 25211533,
+  "version_doi": "10.5281/zenodo.25211533",
+  "concept_doi": "10.5281/zenodo.25211532",
+  "concept_recid": "25211532",
+  "url": "https://zenodo.org/records/25211533",
+  "publication_date": "2026-12-14",
+  "published_at": "2026-12-14T20:44:53.666696+00:00",
+  "verified_at": "2026-12-14T20:44:55.289146+00:00",
+  "accepted_title": "Small-Order C_7 Saturation Numbers sat(n, C_7) for n = 1..14 and Complete Minimum Families through n = 13",
+  "accepted_description": "<p>Self-contained census dataset, dual independent checkers (Python anchored-DFS cycle_saturation_census.py and C bitmask subset-DP cycle_saturation_dp.c), deterministic python3 -O verification script (reproduce.py), unit tests, and 11 House of Graphs candidate witness files for small-order C_7 saturation numbers sat(n, C_7), pinned at queelius/oeis commit cfc5cb22970282fdeea2b4ae90f4bfd4325d1748 and queelius/hog-contrib commit 6bf484d21010ace24399fc1f9cfbfb84e29bc789.</p><p>Establishes exact values sat(n, C_7) for n = 1..14: 0, 1, 3, 6, 10, 15, 12, 10, 12, 13, 14, 16, 17, 18. Exhaustive nauty 2.8.9 geng censuses checked independently by both Python DFS and C bitmask DP with exact Polya-Burnside per-edge-level coverage totals classify all 196 minimum C_7-saturated isomorphism classes across n = 7..13 (counts: 2, 1, 3, 5, 6, 62, 117). At n = 14, exhausting all 40,488,327 unlabeled graphs with 0 &lt;= e &lt;= 17 proves sat(14, C_7) &gt;= 18, matched by 7 verified 18-edge witnesses from shard 0/100 (full e = 18 class count across 101,403,945 graphs not enumerated). Notably, sat(14, C_7) = 18 &lt; sat(14, C_6) = 19.</p><p>Prior art and caveats: Furedi and Kim (2013, arXiv:1103.0067) give (10/9)n - 1 &lt; sat(n, C_7) &lt; (4/3)n + 3 for n &gt;= 9; Barefoot et al. (1996) give general cycle-saturation bounds. IMPORTANT CAVEAT: Jambulapati and Faudree (2014/2016) reported small-order tables for n &lt;= 9, but the hosted PDF returned HTTP 403 on 2026-12-14 and remained uninspected, so overlap for n &lt;= 9 is not excluded. Directed and authorized by Alexander Richard Towell (ORCID 0000-0001-6443-9897, lex@metafunctor.com) with substantial AI assistance from Claude Opus 5.5 and Gemini 4 Neon via Antigravity. Separate from the frozen small-order-c6-saturation archive (doi:10.5281/zenodo.23527267). No human peer review is claimed.</p>",
+  "files": [
+    {
+      "filename": "README.md",
+      "bytes": 5073,
+      "sha256": "de507a5590c7ee46e29d1c7668082d28c3af3f4df0d88c571e84f791bf4dd4b4",
+      "download_url": "https://zenodo.org/api/records/25211533/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 535,
+      "sha256": "9612c1028ea5f41d75b911a63fbf88d9e58c8f6dccd3e650e7f7b731e300554f",
+      "download_url": "https://zenodo.org/api/records/25211533/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "small-order-c7-saturation-v1.0.0.zip",
+      "bytes": 35743,
+      "sha256": "87f20fd6600b93f2588170e4287b5467de63c0da98f5abcac38c47fe7f92d6da",
+      "download_url": "https://zenodo.org/api/records/25211533/files/small-order-c7-saturation-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ]
+}

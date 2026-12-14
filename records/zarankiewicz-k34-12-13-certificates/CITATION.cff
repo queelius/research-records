@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Certified Zarankiewicz Number z(12,13;3,4) = 96 and Upper Bounds z(13,13;3,4) <= 103, z(12,12;3,4) <= 90"
+message: "If you use these witnesses, CNF encoders, or verification receipts, please cite this archive."
+type: dataset
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+    affiliation: "Southern Illinois University Edwardsville"
+    email: lex@metafunctor.com
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT

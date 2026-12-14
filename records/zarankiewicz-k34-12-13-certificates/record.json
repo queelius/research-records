@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "id": "zarankiewicz-k34-12-13-certificates",
+  "title": "Certified Zarankiewicz Number z(12,13;3,4) = 96 and Upper Bounds z(13,13;3,4) <= 103, z(12,12;3,4) <= 90",
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "contribution_type": "SAT/LRAT/DRAT proof certificates, witnesses, and verification archive",
+  "keywords": [
+    "Zarankiewicz problem",
+    "extremal graph theory",
+    "bipartite graphs",
+    "K_{3,4}-free",
+    "SAT solving",
+    "LRAT",
+    "cake_lpr",
+    "drat-trim",
+    "OEIS A006622",
+    "OEIS A006615",
+    "AI-assisted research"
+  ],
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/zarankiewicz-k34-12-13-certificates",
+  "claim": "Certifies the exact Zarankiewicz number z(12,13;3,4) = 96 (candidate OEIS A006622 term a(12) = 97) via two independently verified weight-96 matrices (free in both (3,4) and (4,3) orientations) and direct unconditional UNSAT at weight 97 certified by both cake_lpr (LRAT) and drat-trim (DRAT) plus Kissat 4.0.4; certifies z(13,13;3,4) <= 103 (OEIS A006615(13) <= 104, bracketing [102, 103]) via cake_lpr + drat-trim refutations across two independent CNF encoders; independently re-certifies z(12,12;3,4) <= 90, z(11,13;3,4) <= 89, and z(11,12;3,4) <= 84; and records the open bracket 108 <= z(13,14;3,4) <= 110.",
+  "source": {
+    "owning_project": "oeis / hog-contrib",
+    "oeis_commit": "cfc5cb22970282fdeea2b4ae90f4bfd4325d1748",
+    "hog_contrib_repository": "https://github.com/queelius/hog-contrib",
+    "hog_contrib_commit": "6bf484d21010ace24399fc1f9cfbfb84e29bc789",
+    "canonical_public_source": "https://zenodo.org/records/25211521/files/zarankiewicz-k34-12-13-certificates-v1.0.0.zip"
+  },
+  "verification": {
+    "date": "2026-12-14",
+    "commands": [
+      "python3 -O sequences/A006622/a12-2026-12-14/verify_a12.py",
+      "python3 -O sequences/A006622/a13-probe-2026-12-14/verify_z13_bounds.py",
+      "python3 -O -m pytest -q tests/test_zarankiewicz_degree_cnf.py"
+    ],
+    "result": "PASS (both weight-96 witnesses verified in both orientations; exact byte-for-byte SHA-256 regeneration of all 6 A006622 CNFs and all 3 z(13,13;3,4)<=103 CNFs certified by cake_lpr + drat-trim; 29/29 PySAT unit tests passed)",
+    "formal_kernel_proof": false,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false,
+    "public_downloads_verified": true
+  },
+  "attribution": {
+    "predecessors": "Earlier values by A. R. Towell (v2, doi:10.5281/zenodo.20636180); Rosero (2026, v4, doi:10.5281/zenodo.22018548 and witness doi:10.5281/zenodo.21926348); Andrew Kay (2016, Appendix A.5); Fan Ye (2026, doi:10.5281/zenodo.24974938).",
+    "ai_assistance": "Directed and authorized by Alexander Richard Towell with substantial AI assistance from Claude Opus 5.5 and Gemini 4 Neon via Antigravity."
+  },
+  "license": "MIT",
+  "limitations": [
+    "Raw uncompressed LRAT/DRAT proof logs (116 MB to 1.83 GB each) are recorded by exact byte sizes, SHA-256 digests, and tool hashes rather than bundled directly; all 9 CNFs regenerate byte-exact from the archived encoders.",
+    "Candidate OEIS term A006622(12) = 97 and House of Graphs witness z12_13_34.g6 have not yet been submitted upstream.",
+    "Exact values for z(13,13;3,4) in [102, 103] and z(13,14;3,4) in [108, 110] remain open.",
+    "No independent human peer review is claimed; bounded prior-art checks as of 2026-12-14 do not establish global priority."
+  ],
+  "public_disclosures": [
+    {
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T09:39:35Z",
+      "url": "https://github.com/queelius/hog-contrib/commit/6bf484d21010ace24399fc1f9cfbfb84e29bc789",
+      "scope": "Candidate House of Graphs witness z12_13_34.g6 pushed to public queelius/hog-contrib."
+    },
+    {
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T20:44:47.334346+00:00",
+      "version": "1.0.0",
+      "url": "https://doi.org/10.5281/zenodo.25211521",
+      "scope": "Zenodo v1.0.0 self-contained certificate and verifier archive; all public files SHA-256 verified."
+    }
+  ],
+  "publication": {
+    "state": "published",
+    "venue": "Zenodo",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25211521",
+    "concept_doi": "10.5281/zenodo.25211520",
+    "record_id": 25211521,
+    "url": "https://zenodo.org/records/25211521",
+    "zenodo_record": "https://zenodo.org/records/25211521",
+    "publication_date": "2026-12-14",
+    "published_at": "2026-12-14T20:44:47.334346+00:00",
+    "verified_at": "2026-12-14T20:44:48.960505+00:00",
+    "public_downloads_verified": true,
+    "receipt_path": "publication.json",
+    "files": [
+      {
+        "filename": "README.md",
+        "bytes": 5439,
+        "sha256": "d37bcef457760fc95817bb12de687af928325da2332d824ecaf99e2b795e0fa7",
+        "download_url": "https://zenodo.org/api/records/25211521/files/README.md/content",
+        "availability": "public; downloaded and byte-verified"
+      },
+      {
+        "filename": "CITATION.cff",
+        "bytes": 522,
+        "sha256": "6bac3585d898c01618c2baa874880e93ed91fec6a4fab87c8a22a793192dc24e",
+        "download_url": "https://zenodo.org/api/records/25211521/files/CITATION.cff/content",
+        "availability": "public; downloaded and byte-verified"
+      },
+      {
+        "filename": "zarankiewicz-k34-12-13-certificates-v1.0.0.zip",
+        "bytes": 28305,
+        "sha256": "22c1e98be072a65d927f906d53ca22e90f5783556e4c193d63464ec2913980af",
+        "download_url": "https://zenodo.org/api/records/25211521/files/zarankiewicz-k34-12-13-certificates-v1.0.0.zip/content",
+        "availability": "public; downloaded and byte-verified"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "filename": "README.md",
+      "bytes": 5439,
+      "sha256": "d37bcef457760fc95817bb12de687af928325da2332d824ecaf99e2b795e0fa7",
+      "download_url": "https://zenodo.org/api/records/25211521/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 522,
+      "sha256": "6bac3585d898c01618c2baa874880e93ed91fec6a4fab87c8a22a793192dc24e",
+      "download_url": "https://zenodo.org/api/records/25211521/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "zarankiewicz-k34-12-13-certificates-v1.0.0.zip",
+      "bytes": 28305,
+      "sha256": "22c1e98be072a65d927f906d53ca22e90f5783556e4c193d63464ec2913980af",
+      "download_url": "https://zenodo.org/api/records/25211521/files/zarankiewicz-k34-12-13-certificates-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Certified Zarankiewicz Number z(12,13;3,4) = 96 and Upper Bounds z(13,13;3,4) <= 103, z(12,12;3,4) <= 90",
+    "year": 2026,
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.25211521",
+    "concept_doi": "10.5281/zenodo.25211520",
+    "url": "https://zenodo.org/records/25211521"
+  }
+}

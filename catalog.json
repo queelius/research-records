@@ -781,7 +781,22 @@
       "id": "binary-cyclic-covering-sequence-10-1",
       "metadata": "records/binary-cyclic-covering-sequence-10-1/record.json",
       "readme": "records/binary-cyclic-covering-sequence-10-1/README.md"
+    },
+    {
+      "id": "finite-plane-rectangle-covers",
+      "metadata": "records/finite-plane-rectangle-covers/record.json",
+      "readme": "records/finite-plane-rectangle-covers/README.md"
+    },
+    {
+      "id": "zarankiewicz-k34-12-13-certificates",
+      "metadata": "records/zarankiewicz-k34-12-13-certificates/record.json",
+      "readme": "records/zarankiewicz-k34-12-13-certificates/README.md"
+    },
+    {
+      "id": "small-order-c7-saturation",
+      "metadata": "records/small-order-c7-saturation/record.json",
+      "readme": "records/small-order-c7-saturation/README.md"
     }
   ],
-  "updated_at": "2026-12-11T22:07:04+00:00"
+  "updated_at": "2026-12-14T20:47:12+00:00"
 }

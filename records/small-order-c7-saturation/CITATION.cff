@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Small-Order C_7 Saturation Numbers sat(n, C_7) for n = 1..14 and Complete Minimum Families through n = 13"
+message: "If you use these exact values, minimum-graph families, or verification scripts, please cite this archive."
+type: dataset
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+    affiliation: "Southern Illinois University Edwardsville"
+    email: lex@metafunctor.com
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT

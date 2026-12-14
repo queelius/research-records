@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "id": "finite-plane-rectangle-covers",
+  "title": "Non-Incidence Rectangle Cover Numbers of Finite Projective and Affine Planes: Exact Values, Certified Lower Bounds, and Pure-Python Verifiers",
+  "category": "Combinatorics, finite geometry & discrete mathematics",
+  "contribution_type": "Exact finite certificates, lower-bound proofs, and pure-Python verifiers",
+  "keywords": [
+    "finite projective planes",
+    "finite affine planes",
+    "Boolean rank",
+    "Schein rank",
+    "biclique cover number",
+    "rectangle cover",
+    "fooling set",
+    "branch and bound",
+    "discharging method",
+    "AI-assisted research"
+  ],
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/finite-plane-rectangle-covers",
+  "claim": "Pure-Python exact rational verification (zero solver trust, active under python3 -O) establishes exact non-incidence rectangle cover numbers c_0(AG(2,2)) = 4, c_0(PG(2,2)) = 7, c_0(AG(2,3)) = 9, c_0(AG(2,4)) = 11 (26-leaf B&B certificate), and c_0(PG(2,3)) = 12 (1,987-leaf B&B certificate); certifies open brackets 13 <= c_0(PG(2,4)) <= 15 (66-leaf B&B lower bound + 15-cover; also closed-form 2-case discharging bound >= 11) and 13 <= c_0(AG(2,5)) <= 19 (2-orbit discharging bound >= 295/24 + 19-cover); and proves the universal C_4-free fooling-set cap <= 7 (equality iff PG(2,2) occurs as a submatrix; <= 6 for Fano-free matrices).",
+  "source": {
+    "owning_project": "math-research",
+    "development_repository": "https://github.com/queelius/math-research",
+    "development_access": "private; visibility unchanged",
+    "commit": "98cc8775984876ebc454e7bd7af3691452a92e2e",
+    "packet_path": "research/rect_cover_planes/",
+    "canonical_public_source": "https://zenodo.org/records/25211510/files/finite-plane-rectangle-covers-v1.0.0.zip"
+  },
+  "verification": {
+    "date": "2026-12-14",
+    "commands": [
+      "python3 -O verify.py",
+      "python3 -O -m pytest -q test_rect_cover.py"
+    ],
+    "result": "PASS (all 23 certificates verified under python3 -O with pure-Python int/Fraction; 15/15 pytest tests passed including deliberately corrupted certificate rejections)",
+    "formal_kernel_proof": false,
+    "human_peer_review": false,
+    "mathematical_novelty_claimed": false,
+    "public_downloads_verified": true
+  },
+  "attribution": {
+    "predecessors": "D. de Caen, D. A. Gregory, and N. J. Pullman (1981); D. de Caen and D. A. Gregory (1988); S. D. Monson, N. J. Pullman, and R. Rees (1995); E. Kushilevitz and N. Nisan (1997); S. Jukna (2012).",
+    "ai_assistance": "Directed and authorized by Alexander Richard Towell with substantial AI assistance from Claude Opus 5.5 and Gemini 4 Neon via Antigravity."
+  },
+  "license": "Apache-2.0",
+  "limitations": [
+    "Exact values for c_0(PG(2,4)) in [13, 15] and c_0(AG(2,5)) in [13, 19] remain open.",
+    "Verification checks finite certificates in pure Python (int/Fraction); no proof-assistant formalization and no independent human peer review are claimed.",
+    "A bounded literature and OEIS search as of 2026-12-14 does not establish global priority or novelty."
+  ],
+  "public_disclosures": [
+    {
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T20:44:19.710512+00:00",
+      "version": "1.0.0",
+      "url": "https://doi.org/10.5281/zenodo.25211510",
+      "scope": "Zenodo v1.0.0 self-contained archive with code, verifiers, tests, and all 23 certificates; all public files SHA-256 verified."
+    }
+  ],
+  "publication": {
+    "state": "published",
+    "venue": "Zenodo",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25211510",
+    "concept_doi": "10.5281/zenodo.25211509",
+    "record_id": 25211510,
+    "url": "https://zenodo.org/records/25211510",
+    "zenodo_record": "https://zenodo.org/records/25211510",
+    "publication_date": "2026-12-14",
+    "published_at": "2026-12-14T20:44:19.710512+00:00",
+    "verified_at": "2026-12-14T20:44:24.753970+00:00",
+    "public_downloads_verified": true,
+    "receipt_path": "publication.json",
+    "files": [
+      {
+        "filename": "README.md",
+        "bytes": 6413,
+        "sha256": "ea915842ca28850f19c3e8124cc87d93fec2b1abfae803afba79553a0b5acbf8",
+        "download_url": "https://zenodo.org/api/records/25211510/files/README.md/content",
+        "availability": "public; downloaded and byte-verified"
+      },
+      {
+        "filename": "CITATION.cff",
+        "bytes": 542,
+        "sha256": "0627c5dd9e5e8d8d5b52c310654f550b7d90831a88fc0943649c43359622c9bf",
+        "download_url": "https://zenodo.org/api/records/25211510/files/CITATION.cff/content",
+        "availability": "public; downloaded and byte-verified"
+      },
+      {
+        "filename": "finite-plane-rectangle-covers-v1.0.0.zip",
+        "bytes": 888605,
+        "sha256": "f5054f3c4201cd00ff790f4df4742c3815f833899fb5d37b0ce0151e60c07d6d",
+        "download_url": "https://zenodo.org/api/records/25211510/files/finite-plane-rectangle-covers-v1.0.0.zip/content",
+        "availability": "public; downloaded and byte-verified"
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "filename": "README.md",
+      "bytes": 6413,
+      "sha256": "ea915842ca28850f19c3e8124cc87d93fec2b1abfae803afba79553a0b5acbf8",
+      "download_url": "https://zenodo.org/api/records/25211510/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 542,
+      "sha256": "0627c5dd9e5e8d8d5b52c310654f550b7d90831a88fc0943649c43359622c9bf",
+      "download_url": "https://zenodo.org/api/records/25211510/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "finite-plane-rectangle-covers-v1.0.0.zip",
+      "bytes": 888605,
+      "sha256": "f5054f3c4201cd00ff790f4df4742c3815f833899fb5d37b0ce0151e60c07d6d",
+      "download_url": "https://zenodo.org/api/records/25211510/files/finite-plane-rectangle-covers-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ],
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Non-Incidence Rectangle Cover Numbers of Finite Projective and Affine Planes: Exact Values, Certified Lower Bounds, and Pure-Python Verifiers",
+    "year": 2026,
+    "version": "1.0.0",
+    "doi": "10.5281/zenodo.25211510",
+    "concept_doi": "10.5281/zenodo.25211509",
+    "url": "https://zenodo.org/records/25211510"
+  }
+}

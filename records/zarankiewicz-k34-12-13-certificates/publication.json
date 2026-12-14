@@ -1,0 +1,37 @@
+{
+  "record_key": "zarankiewicz-k34-12-13-certificates",
+  "version": "1.0.0",
+  "record_id": 25211521,
+  "version_doi": "10.5281/zenodo.25211521",
+  "concept_doi": "10.5281/zenodo.25211520",
+  "concept_recid": "25211520",
+  "url": "https://zenodo.org/records/25211521",
+  "publication_date": "2026-12-14",
+  "published_at": "2026-12-14T20:44:47.334346+00:00",
+  "verified_at": "2026-12-14T20:44:48.960505+00:00",
+  "accepted_title": "Certified Zarankiewicz Number z(12,13;3,4) = 96 and Upper Bounds z(13,13;3,4) <= 103, z(12,12;3,4) <= 90",
+  "accepted_description": "<p>Self-contained witness matrices, two independent DIMACS CNF encoders (zarankiewicz_degree_cnf.py and zarankiewicz_cnf_b.py), deterministic python3 -O verification scripts (verify_a12.py, verify_z13_bounds.py), House of Graphs candidate witness z12_13_34.g6, and full cake_lpr (LRAT) and drat-trim (DRAT) proof receipts pinned at queelius/oeis commit cfc5cb22970282fdeea2b4ae90f4bfd4325d1748 and queelius/hog-contrib commit 6bf484d21010ace24399fc1f9cfbfb84e29bc789.</p><p>Certifies: (1) exact value z(12,13;3,4) = 96 (candidate OEIS A006622 term a(12) = 97) via two independently verified weight-96 witnesses (admissible in both (3,4) and (4,3) orientations) and direct unconditional UNSAT at weight 97 (a12x13w97_nodeg) certified by both cake_lpr and drat-trim and corroborated by Kissat 4.0.4, plus an independent 2-step derivation across Encoder A and Encoder B; (2) certified upper bound z(13,13;3,4) &lt;= 103 (A006615(13) &lt;= 104, bracketing 102 &lt;= z(13,13;3,4) &lt;= 103) via cake_lpr + drat-trim refutations of 13x13 weight 104 under --row-exact 8,...,8 and --row-min 8 across both encoders; and (3) independent unconditional re-certifications of z(12,12;3,4) &lt;= 90, z(11,13;3,4) &lt;= 89, and z(11,12;3,4) &lt;= 84. Records open bracket 108 &lt;= z(13,14;3,4) &lt;= 110 without claiming an exact value.</p><p>Credits prior and concurrent work: Towell v2 (doi:10.5281/zenodo.20636180), Rosero v4 (doi:10.5281/zenodo.22018548 and witness doi:10.5281/zenodo.21926348), Andrew Kay (2016, Appendix A.5), and Fan Ye (2026, doi:10.5281/zenodo.24974938). Directed and authorized by Alexander Richard Towell (ORCID 0000-0001-6443-9897, lex@metafunctor.com) with substantial AI assistance from Claude Opus 5.5 and Gemini 4 Neon via Antigravity. Verification of SAT/LRAT/DRAT receipts is separate from novelty claims and human peer review; not yet submitted to OEIS or House of Graphs.</p>",
+  "files": [
+    {
+      "filename": "README.md",
+      "bytes": 5439,
+      "sha256": "d37bcef457760fc95817bb12de687af928325da2332d824ecaf99e2b795e0fa7",
+      "download_url": "https://zenodo.org/api/records/25211521/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 522,
+      "sha256": "6bac3585d898c01618c2baa874880e93ed91fec6a4fab87c8a22a793192dc24e",
+      "download_url": "https://zenodo.org/api/records/25211521/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "zarankiewicz-k34-12-13-certificates-v1.0.0.zip",
+      "bytes": 28305,
+      "sha256": "22c1e98be072a65d927f906d53ca22e90f5783556e4c193d63464ec2913980af",
+      "download_url": "https://zenodo.org/api/records/25211521/files/zarankiewicz-k34-12-13-certificates-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ]
+}

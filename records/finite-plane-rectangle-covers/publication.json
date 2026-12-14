@@ -1,0 +1,37 @@
+{
+  "record_key": "finite-plane-rectangle-covers",
+  "version": "1.0.0",
+  "record_id": 25211510,
+  "version_doi": "10.5281/zenodo.25211510",
+  "concept_doi": "10.5281/zenodo.25211509",
+  "concept_recid": "25211509",
+  "url": "https://zenodo.org/records/25211510",
+  "publication_date": "2026-12-14",
+  "published_at": "2026-12-14T20:44:19.710512+00:00",
+  "verified_at": "2026-12-14T20:44:24.753970+00:00",
+  "accepted_title": "Non-Incidence Rectangle Cover Numbers of Finite Projective and Affine Planes: Exact Values, Certified Lower Bounds, and Pure-Python Verifiers",
+  "accepted_description": "<p>Self-contained code, pure-Python exact rational verifiers (zero solver trust, active under python3 -O), test suite, and 23 JSON certificates for the non-incidence rectangle cover number c_0(P) (Boolean/Schein rank of J - M; biclique cover number of the non-incidence bipartite graph) of small finite Desarguesian planes PG(2,q) and AG(2,q), pinned at private workspace queelius/math-research commit 98cc8775984876ebc454e7bd7af3691452a92e2e.</p><p>Verified exact values: c_0(AG(2,2)) = 4, c_0(PG(2,2)) = 7, c_0(AG(2,3)) = 9, c_0(AG(2,4)) = 11 (26-leaf exact rational LP branch-and-bound certificate), and c_0(PG(2,3)) = 12 (1,987-leaf exact rational LP branch-and-bound certificate with duality, local cuts, and stabilizer-orbit branching). Certified open brackets: 13 &lt;= c_0(PG(2,4)) &lt;= 15 (66-leaf exact rational B&amp;B lower bound and verified 15-cover; also closed-form 2-case discharging bound &gt;= 11) and 13 &lt;= c_0(AG(2,5)) &lt;= 19 (2-orbit discharging bound &gt;= 295/24 &gt; 12 and verified 19-cover). Also proves the universal C_4-free fooling-set cap &lt;= 7 (equality iff PG(2,2) occurs as a submatrix; &lt;= 6 for all Fano-free matrices).</p><p>Prior art: de Caen, Gregory, and Pullman (1981); de Caen and Gregory (1988); Monson, Pullman, and Rees (1995); Kushilevitz and Nisan (1997); Jukna (2012). Directed and authorized by Alexander Richard Towell (ORCID 0000-0001-6443-9897, lex@metafunctor.com) with substantial AI assistance from Claude Opus 5.5 and Gemini 4 Neon via Antigravity. Machine verification of finite certificates is separate from novelty claims and human peer review; no human peer review or proof-assistant formalization is claimed.</p>",
+  "files": [
+    {
+      "filename": "README.md",
+      "bytes": 6413,
+      "sha256": "ea915842ca28850f19c3e8124cc87d93fec2b1abfae803afba79553a0b5acbf8",
+      "download_url": "https://zenodo.org/api/records/25211510/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 542,
+      "sha256": "0627c5dd9e5e8d8d5b52c310654f550b7d90831a88fc0943649c43359622c9bf",
+      "download_url": "https://zenodo.org/api/records/25211510/files/CITATION.cff/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "finite-plane-rectangle-covers-v1.0.0.zip",
+      "bytes": 888605,
+      "sha256": "f5054f3c4201cd00ff790f4df4742c3815f833899fb5d37b0ce0151e60c07d6d",
+      "download_url": "https://zenodo.org/api/records/25211510/files/finite-plane-rectangle-covers-v1.0.0.zip/content",
+      "availability": "public; downloaded and byte-verified"
+    }
+  ]
+}

@@ -1,40 +1,36 @@
 {
-  "version": "5.0.0",
+  "record_key": "pequalnp-contributions",
+  "version": "6.0.0",
+  "record_id": 25211537,
+  "version_doi": "10.5281/zenodo.25211537",
   "concept_doi": "10.5281/zenodo.24694734",
-  "version_doi": "10.5281/zenodo.24894742",
-  "record_id": 24894742,
-  "url": "https://zenodo.org/records/24894742",
-  "published_at": "2026-12-06T15:25:39.737808+00:00",
-  "verified_at": "2026-12-06T15:25:50.681626+00:00",
-  "ledger_commit": "4d03fa44f8d209f060ec57b07a6563b34f785d4d",
-  "upstream_commit": "fe06c84df7aaed02d18a7b010fbfd1a404404f5a",
-  "counts": {
-    "accepted_upstream_merged": 49,
-    "submitted_open_pr": 5,
-    "earmarked_zero_pr": 28,
-    "independent_verified": 45,
-    "total_lean_verified_proofs": 127
-  },
+  "concept_recid": "24694734",
+  "url": "https://zenodo.org/records/25211537",
+  "publication_date": "2026-12-14",
+  "published_at": "2026-12-14T20:46:00.798435+00:00",
+  "verified_at": "2026-12-14T20:46:06.114713+00:00",
+  "accepted_title": "pequalnp.com contributions by Alexander Richard Towell: Lean 4 proofs, certificate generators, and independent verification archive",
+  "accepted_description": "<p>Version 6.0.0 of Alexander Richard Towell&#x27;s (queelius) pequalnp.com and OpenGoat pnp contributions archive under existing concept DOI 10.5281/zenodo.24694734 (superseding v5.0.0, doi:10.5281/zenodo.24894742). Preserves all 127 v1-v5 Lean 4.36.0 proofs and 12 open-source certificate generators intact, and adds 22 new OpenGoat pnp v2 Lean 4.36.0 proofs (plus 1 archived draft and campaign log) pinned at queelius/pequalnp-ledger commit 8ccf3d5ab49753277aa4623026487b2009351697, for 149 Lean 4.36.0 kernel-verified proofs total (zero sorry, zero native_decide, standard axioms [propext, Classical.choice, Quot.sound]).</p><p>Strict status separation for newly added OpenGoat pnp v2 campaign (2026-12-14, Waves 1-4): (1) 16 judge-accepted settled tasks (15 proved, 1 refuted a75148f5cb29; 1,018p including 5 settled L3 proofs totaling 600p: 08e071ffe25d 150p matchgate tensor contraction, ea024cf55706 126p primitive gcd/Rat partial rank-1 rescaling, 131dc51889e4 108p AGL(2,5) pairwise 6-arc interference, 63a5e4e62d3c 108p nilpotent geometric-series inversion, and b2b3db3d31e9 108p functional-graph cycle-minimum bijection); (2) 3 submitted and queued proofs passing local og check (3c04195837cc L2 72p, fd238e393913 30p, 071becbdbb25 32p); and (3) 3 locally verified proofs rejected by the hub kernel due to large decide +kernel DFS calls (edebc3cb74c8, 2f12053c1d3c, 3b40d8a811de; zero trust penalty). Carried-forward v1-v5 counts at open-goat/pequalnp-proofs commit fe06c84df7 remain 49 upstream-accepted, 5 submitted open PRs, 28 earmarked, and 45 independently verified.</p><p>Scope, credit, and AI disclosure: formal proofs of individual sub-lemmas, counterexamples, and finite bounds within the pequalnp.com / OpenGoat pnp program; no claim toward resolving P vs NP. Directed and authorized by Alexander Richard Towell (ORCID 0000-0001-6443-9897, Southern Illinois University Edwardsville, lex@metafunctor.com) with substantial AI assistance from Claude Opus 5.5 (v1.0.0 and v6.0.0) and Gemini 4 Neon via Antigravity (v2.0.0-v6.0.0). No independent human peer review is claimed.</p>",
   "files": [
     {
       "filename": "CITATION.cff",
-      "bytes": 722,
-      "sha256": "1d9498ed457ea0c4fe83b4519e337dcfdca0ef2f0facc9d66553920f8117c874",
-      "download_url": "https://zenodo.org/api/records/24894742/files/CITATION.cff/content",
+      "bytes": 726,
+      "sha256": "431eff80e5e0422b80c1bfbdbb7d994d27c4427315ab99aa5a0a4f99f2082574",
+      "download_url": "https://zenodo.org/api/records/25211537/files/CITATION.cff/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 5263,
-      "sha256": "24eb414eea77cd72fbd38a04dbec68270596ac549e81d6f769e902b349b2b9ba",
-      "download_url": "https://zenodo.org/api/records/24894742/files/README.md/content",
+      "bytes": 5461,
+      "sha256": "12ddb71f0fca79ec7b9b3e69b42118150574f7241bc2f2013995430a3da9a1c3",
+      "download_url": "https://zenodo.org/api/records/25211537/files/README.md/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
-      "filename": "pequalnp-contributions-v5.0.0.zip",
-      "bytes": 2767532,
-      "sha256": "2a8af16e6dbce572e12122e3605535b22020850a666fa4d915d1ffa55f8a812d",
-      "download_url": "https://zenodo.org/api/records/24894742/files/pequalnp-contributions-v5.0.0.zip/content",
+      "filename": "pequalnp-contributions-v6.0.0.zip",
+      "bytes": 2872271,
+      "sha256": "743371dcdcc620a0767d40cebbb333fd1c8fa96ddb8283668cd43d92c9d6c2b7",
+      "download_url": "https://zenodo.org/api/records/25211537/files/pequalnp-contributions-v6.0.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     }
   ]

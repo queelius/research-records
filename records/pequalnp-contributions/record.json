@@ -13,18 +13,23 @@
   "owner": {
     "repository": "https://github.com/queelius/pequalnp-ledger",
     "visibility": "public",
-    "source_commit": "4d03fa44f8d209f060ec57b07a6563b34f785d4d",
+    "source_commit": "8ccf3d5ab49753277aa4623026487b2009351697",
     "record_path": "publication/",
-    "source_commit_scope": "Ledger commit holding v5.0.0 publication metadata, 49 upstream-accepted proofs, 5 submitted open PRs, 28 earmarked proofs, 45 independently verified proofs, and 12 certificate generators."
+    "source_commit_scope": "Ledger commit holding v6.0.0 OpenGoat pnp v2 campaign (16 judge-accepted proofs totaling 1,018p incl. 5 L3 proofs, 3 submitted queued proofs, 3 local-pass hub-kernel-rejected proofs, and 1 archived draft) alongside all 127 carried-forward v1-v5 Lean 4.36.0 proofs and 12 certificate generators."
   },
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/pequalnp-contributions",
-  "claim": "Version 5.0.0 archives 127 Lean 4.36.0 kernel-verified proofs and 12 open-source certificate generators for pequalnp.com, separated strictly at open-goat/pequalnp-proofs commit fe06c84df7 into: (1) 49 upstream-accepted proofs merged byte-identical into upstream main; (2) 5 leased PRs submitted and awaiting upstream CI/landing; (3) 28 earmarked verified proofs; and (4) 45 independently proved and verified proofs (including L-meta-171466 and L-meta-171467; no duplicate PRs opened).",
+  "claim": "Version 6.0.0 archives 149 Lean 4.36.0 kernel-verified proofs and 12 open-source certificate generators under existing concept DOI 10.5281/zenodo.24694734: preserving all 127 v1-v5 proofs intact at open-goat/pequalnp-proofs commit fe06c84df7 (49 upstream-accepted, 5 submitted open PRs, 28 earmarked, 45 independently verified) and adding 22 OpenGoat pnp v2 proofs pinned at queelius/pequalnp-ledger commit 8ccf3d5ab4 (16 judge-accepted settled tasks totaling 1,018p including 5 L3 proofs 08e071ffe25d, ea024cf55706, 131dc51889e4, 63a5e4e62d3c, b2b3db3d31e9 and refutation a75148f5cb29; 3 submitted & queued; 3 local-pass hub-kernel-rejected; plus 1 archived draft).",
   "scope": {
-    "accepted_proofs": 49,
-    "submitted_reserved_open_prs": 5,
-    "zero_pr_verified_unsubmitted_proofs": 28,
-    "independent_verified_unsubmitted_proofs": 45,
-    "total_lean_verified_proofs": 127,
+    "v1_v5_accepted_proofs": 49,
+    "v1_v5_submitted_reserved_open_prs": 5,
+    "v1_v5_zero_pr_verified_unsubmitted_proofs": 28,
+    "v1_v5_independent_verified_unsubmitted_proofs": 45,
+    "v1_v5_total_lean_verified_proofs": 127,
+    "og_v2_judge_accepted_proofs": 16,
+    "og_v2_submitted_queued_proofs": 3,
+    "og_v2_local_pass_hub_kernel_rejected_proofs": 3,
+    "og_v2_archived_drafts": 1,
+    "total_lean_verified_proofs": 149,
     "generators": [
       "tools/censusgen.py",
       "tools/exactgen.py",
@@ -46,79 +51,81 @@
   "ai_assistance": [
     {
       "agent": "Claude Code",
-      "model": "claude-opus-5-5",
-      "role": "Produced v1.0.0 generator (censusgen.py) and loop tooling, drew, generated, checked and submitted L-meta-73824 unattended, and prepared the v1.0.0 archive."
+      "model": "Claude Opus 5.5",
+      "role": "Produced v1.0.0 generator (censusgen.py) and loop tooling, drew, generated, checked and submitted L-meta-73824 unattended, prepared the v1.0.0 archive, and assisted with v6.0.0 proof engineering and verification."
     },
     {
       "agent": "Antigravity",
       "model": "Gemini 4 Neon",
-      "role": "Produced v2.0.0 generators (exactgen.py, exact_dag.cpp, mono7gen.py, mono7_solver.py, mono7_dag.py), engineered and verified the 13 newly added v3.0.0 general-theorem Lean 4 proofs (7 upstream-landed, 2 reserved open PRs, 3 earmarked 0-PR, 1 independent verification), executed fresh cn19 Lean 4.36.0 replays and negative controls, and assembled and published v2.0.0 and v3.0.0 archives."
+      "role": "Produced v2.0.0-v5.0.0 generators and general-theorem Lean 4 proofs, engineered and locally verified the 22 OpenGoat pnp v2 proofs in v6.0.0 (16 judge-accepted incl. 5 L3 proofs), and assembled and byte-verified v2.0.0-v6.0.0 Zenodo archives."
     }
   ],
   "predecessor_credit": "Proof templates adapted under Apache-2.0: HatBat (L-meta-72710, PR #88411) for censusgen.py; GitHub user xyzzyy (L-meta-91654, PR #88922; lineage therealjaredcodling, L-meta-37487, PR #48758) for mono7_template.py; Seonglae Cho / seonglae (V_meta_94657__k11, PR #92490) for exact_template.py and mono7_dag.py; GitHub user samspineai (L-meta-18487, PR #23011) for L_meta_115542.lean and L_meta_115543.lean. Definitions and theorem statements: pequalnp.com and open-goat/pequalnp-proofs.",
   "license": "Apache-2.0, matching upstream; NOTICE lists copied and adapted files with their authors.",
   "limitations": [
-    "These are formal proofs of individual sub-lemmas and finite circuit bounds within the pequalnp.com program; no breakthrough or direct bearing on P vs NP is claimed.",
-    "Upstream acceptance applies to the 8 merged proofs in proofs/accepted/ (via the site's automated checker and lander bot). L-clb-282 and L-clb-284 are open reserved PRs awaiting merge; the 7 zero-PR proofs await reservation/submission and are not yet upstream-accepted.",
-    "The 33 independent_verified proofs target units that already had earlier upstream PRs or reports (including L-lib-25649, whose predecessor row was reported finished at 00:36 UTC); no duplicate PRs were opened and no discovery priority is claimed.",
-    "No human peer review is claimed.",
-    "Mathlib build caches from the pinned commits were reused in the replays; rebuilding Mathlib from source was not tested."
+    "These are formal proofs of individual sub-lemmas, counterexamples, and finite bounds within the pequalnp.com / OpenGoat pnp program; no claim toward resolving P vs NP is made.",
+    "Upstream acceptance applies strictly to the 49 v1-v5 merged proofs in proofs/accepted/ and the 16 settled OpenGoat pnp v2 tasks in og_v2/accepted/ (15 proved, 1 refuted); queued, earmarked, independent, and hub-kernel-rejected items are separated explicitly.",
+    "Three Wave 1 OpenGoat v2 proofs (edebc3cb74c8, 2f12053c1d3c, 3b40d8a811de) passed local og check cleanly but received rejected: kernel at the hub judge due to large 40k-57k-node decide +kernel DFS calls; they are archived separately for transparency.",
+    "No independent human peer review is claimed.",
+    "Mathlib build caches from the pinned commits were reused in replays; rebuilding Mathlib from source was not tested."
   ],
   "publication": {
     "state": "published",
-    "version": "5.0.0",
-    "version_doi": "10.5281/zenodo.24894742",
+    "version": "6.0.0",
+    "version_doi": "10.5281/zenodo.25211537",
     "concept_doi": "10.5281/zenodo.24694734",
-    "record_id": 24894742,
-    "url": "https://zenodo.org/records/24894742",
-    "publication_date": "2026-12-06",
-    "published_at": "2026-12-06T15:25:39.737808+00:00",
-    "verified_at": "2026-12-06T15:25:50.681626+00:00",
+    "record_id": 25211537,
+    "url": "https://zenodo.org/records/25211537",
+    "zenodo_record": "https://zenodo.org/records/25211537",
+    "publication_date": "2026-12-14",
+    "published_at": "2026-12-14T20:46:00.798435+00:00",
+    "verified_at": "2026-12-14T20:46:06.114713+00:00",
+    "public_downloads_verified": true,
     "receipt_path": "publication.json",
     "files": [
       {
         "filename": "CITATION.cff",
-        "bytes": 722,
-        "sha256": "1d9498ed457ea0c4fe83b4519e337dcfdca0ef2f0facc9d66553920f8117c874",
-        "download_url": "https://zenodo.org/api/records/24894742/files/CITATION.cff/content",
+        "bytes": 726,
+        "sha256": "431eff80e5e0422b80c1bfbdbb7d994d27c4427315ab99aa5a0a4f99f2082574",
+        "download_url": "https://zenodo.org/api/records/25211537/files/CITATION.cff/content",
         "availability": "public; downloaded and byte-verified"
       },
       {
         "filename": "README.md",
-        "bytes": 5263,
-        "sha256": "24eb414eea77cd72fbd38a04dbec68270596ac549e81d6f769e902b349b2b9ba",
-        "download_url": "https://zenodo.org/api/records/24894742/files/README.md/content",
+        "bytes": 5461,
+        "sha256": "12ddb71f0fca79ec7b9b3e69b42118150574f7241bc2f2013995430a3da9a1c3",
+        "download_url": "https://zenodo.org/api/records/25211537/files/README.md/content",
         "availability": "public; downloaded and byte-verified"
       },
       {
-        "filename": "pequalnp-contributions-v5.0.0.zip",
-        "bytes": 2767532,
-        "sha256": "2a8af16e6dbce572e12122e3605535b22020850a666fa4d915d1ffa55f8a812d",
-        "download_url": "https://zenodo.org/api/records/24894742/files/pequalnp-contributions-v5.0.0.zip/content",
+        "filename": "pequalnp-contributions-v6.0.0.zip",
+        "bytes": 2872271,
+        "sha256": "743371dcdcc620a0767d40cebbb333fd1c8fa96ddb8283668cd43d92c9d6c2b7",
+        "download_url": "https://zenodo.org/api/records/25211537/files/pequalnp-contributions-v6.0.0.zip/content",
         "availability": "public; downloaded and byte-verified"
       }
     ]
   },
   "artifacts": [
     {
-      "filename": "pequalnp-contributions-v2.0.0.zip",
-      "bytes": 1748200,
-      "sha256": "95acea15747bd747bbfab620ffba8ce90424fa163746b8709554fddf86333032",
-      "download_url": "https://zenodo.org/api/records/24704151/files/pequalnp-contributions-v2.0.0.zip/content",
-      "availability": "public; downloaded and byte-verified"
-    },
-    {
       "filename": "CITATION.cff",
-      "bytes": 797,
-      "sha256": "a0962127f87e9306d1ca50eb73d9bef3631e1f9afe436293b6ac46fb2c55302c",
-      "download_url": "https://zenodo.org/api/records/24704151/files/CITATION.cff/content",
+      "bytes": 726,
+      "sha256": "431eff80e5e0422b80c1bfbdbb7d994d27c4427315ab99aa5a0a4f99f2082574",
+      "download_url": "https://zenodo.org/api/records/25211537/files/CITATION.cff/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 8590,
-      "sha256": "345d10a5108075e0cf3c639a12839b220209c029466940264bb0b9e6972cd958",
-      "download_url": "https://zenodo.org/api/records/24704151/files/README.md/content",
+      "bytes": 5461,
+      "sha256": "12ddb71f0fca79ec7b9b3e69b42118150574f7241bc2f2013995430a3da9a1c3",
+      "download_url": "https://zenodo.org/api/records/25211537/files/README.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "pequalnp-contributions-v6.0.0.zip",
+      "bytes": 2872271,
+      "sha256": "743371dcdcc620a0767d40cebbb333fd1c8fa96ddb8283668cd43d92c9d6c2b7",
+      "download_url": "https://zenodo.org/api/records/25211537/files/pequalnp-contributions-v6.0.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     }
   ],
@@ -161,7 +168,10 @@
       "L_clb_282 strengthened 2^b -> 2^b + 1: rejected (rc=1)",
       "L_clb_291 strengthened 121 -> 122: rejected (rc=1)",
       "L_clb_516 premise relaxed 2^t <= N -> 2^t <= N + 1: rejected (rc=1)"
-    ]
+    ],
+    "og_v2_judge_pin": "og-judge@sha256:908cb6fbb3e89a62cc0d2ab63f9bc11f2ef7236c7264fa6cd01b753a70e62abb",
+    "og_v2_local_check": "PASS (22/22 local og check PASS, zero sorry, zero native_decide; 16 settled at hub judge, 3 queued, 3 rejected: kernel at hub)",
+    "v6_staged_lean_audit": "PASS (149/149 verified .lean files audited for zero sorry and zero native_decide)"
   },
   "public_disclosures": {
     "submitted_pr_73824": "https://github.com/open-goat/pequalnp-proofs/pull/108141",
@@ -187,7 +197,11 @@
       "https://github.com/open-goat/pequalnp-proofs/pull/215440",
       "https://github.com/open-goat/pequalnp-proofs/pull/215441"
     ],
-    "v3_archive_published_at": "2026-12-06T07:50:10.784279+00:00"
+    "v3_archive_published_at": "2026-12-06T07:50:10.784279+00:00",
+    "v4_version_doi": "10.5281/zenodo.24891671",
+    "v5_version_doi": "10.5281/zenodo.24894742",
+    "v6_archive_published_at": "2026-12-14T20:46:00.798435+00:00",
+    "v6_version_doi": "10.5281/zenodo.25211537"
   },
   "history": [
     {
@@ -214,6 +228,24 @@
       "at": "2026-12-06T07:50:10.784279+00:00",
       "event": "Published collection v3.0.0 on Zenodo under existing concept DOI 10.5281/zenodo.24694734, expanding the archive to 50 Lean 4.36.0 kernel-verified proofs: 8 upstream-accepted/landed (adding L-clb-508, L-clb-516, L-lib-25511, L-lib-25512, L-clb-519, L-clb-302, L-clb-304; 900+ weight), 2 newly submitted reserved PRs (L-clb-282 #215440, L-clb-284 #215441), 7 zero-PR uncontested proofs (adding earmarked L-clb-566, L-lib-25516, L-clb-291), and 33 independent verifications (adding L-lib-25649), with fresh 13/13 cn19 Lean 4.36.0 replay, 13/13 outside-guard pass, and 3/3 rejected negative controls; all public downloads byte-verified.",
       "version_doi": "10.5281/zenodo.24888653",
+      "concept_doi": "10.5281/zenodo.24694734"
+    },
+    {
+      "at": "2026-12-06T14:03:20.634048+00:00",
+      "event": "Published collection v4.0.0 on Zenodo under existing concept DOI 10.5281/zenodo.24694734 (127 Lean 4.36.0 verified proofs: 20 upstream-accepted, 34 open PRs, 28 earmarked, 45 independently verified; 12 generators); all public downloads byte-verified.",
+      "version_doi": "10.5281/zenodo.24891671",
+      "concept_doi": "10.5281/zenodo.24694734"
+    },
+    {
+      "at": "2026-12-06T15:25:39.737808+00:00",
+      "event": "Published collection v5.0.0 on Zenodo under existing concept DOI 10.5281/zenodo.24694734 (127 Lean 4.36.0 verified proofs: 49 upstream-accepted byte-identical on upstream/main fe06c84df7, 5 open PRs, 28 earmarked, 45 independently verified; 12 generators); all public downloads byte-verified.",
+      "version_doi": "10.5281/zenodo.24894742",
+      "concept_doi": "10.5281/zenodo.24694734"
+    },
+    {
+      "at": "2026-12-14T20:46:00.798435+00:00",
+      "event": "Published collection v6.0.0 on Zenodo under existing concept DOI 10.5281/zenodo.24694734, preserving all 127 v1-v5 proofs and 12 generators intact and adding 22 OpenGoat pnp v2 proofs from ledger commit 8ccf3d5ab4 (16 judge-accepted settled tasks totaling 1,018p incl. 5 L3 proofs, 3 queued, 3 local-pass hub-kernel-rejected; 149 verified proofs total); all public downloads byte-verified.",
+      "version_doi": "10.5281/zenodo.25211537",
       "concept_doi": "10.5281/zenodo.24694734"
     }
   ]

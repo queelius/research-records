@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Non-Incidence Rectangle Cover Numbers of Finite Projective and Affine Planes: Exact Values, Certified Lower Bounds, and Pure-Python Verifiers"
+message: "If you use these certificates or verifiers, please cite this archive."
+type: dataset
+authors:
+  - family-names: Towell
+    given-names: Alexander Richard
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+    affiliation: "Southern Illinois University Edwardsville"
+    email: lex@metafunctor.com
+version: "1.0.0"
+date-released: "2026-12-14"
+license: Apache-2.0
