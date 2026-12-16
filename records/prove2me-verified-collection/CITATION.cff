@@ -1,14 +1,26 @@
 cff-version: 1.2.0
-message: "Cite this exact version DOI for the v1.2.0 snapshot; cite the concept DOI (10.5281/zenodo.23590810) for the evolving collection."
+message: "Cite the exact archived edition when available. The concept DOI identifies the evolving collection. Original documentation uses Apache-2.0. Fifteen Lean sources retain MIT terms. See component-licenses.json and NOTICE.md for the source-specific terms."
 title: "Prove2Me formalization contributions by Alexander Richard Towell: a versioned proof and evidence archive"
 type: dataset
-version: "1.2.0"
-date-released: "2026-12-06"
-doi: "10.5281/zenodo.24888173"
-url: "https://zenodo.org/records/24888173"
+version: "1.3.0"
+doi: "10.5281/zenodo.25263868"
+date-released: "2026-12-16"
 authors:
   - family-names: Towell
     given-names: Alexander Richard
-    orcid: "0000-0001-6443-9897"
+    orcid: "https://orcid.org/0000-0001-6443-9897"
     affiliation: "Southern Illinois University Edwardsville"
-license: Apache-2.0
+url: "https://github.com/queelius/research-records/tree/main/records/prove2me-verified-collection"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23590810"
+    description: "Concept DOI for all editions"
+keywords:
+  - "Lean 4"
+  - "formal mathematics"
+  - "formal verification"
+  - "Prove2Me"
+  - "AI-assisted research"
+  - "proof provenance"
+  - "Mathlib"
+  - "counterexamples"

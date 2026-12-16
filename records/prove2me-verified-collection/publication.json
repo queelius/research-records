@@ -1,60 +1,44 @@
 {
-  "schema_version": 1,
-  "record_id": 24888173,
-  "version": "1.2.0",
-  "version_doi": "10.5281/zenodo.24888173",
-  "concept_doi": "10.5281/zenodo.23590810",
-  "url": "https://zenodo.org/records/24888173",
   "state": "published",
-  "publication_date": "2026-12-06",
-  "published_at": "2026-12-06T07:20:37.001519+00:00",
-  "published_at_basis": "Timestamp from the first successful publish response; public metadata publication_date is separately retained.",
-  "verified_at": "2026-12-06T07:21:14.854467+00:00",
-  "public_metadata_http_status": 200,
-  "public_metadata_authenticated": false,
-  "all_public_downloads_match": true,
+  "version": "1.3.0",
+  "version_doi": "10.5281/zenodo.25263868",
+  "concept_doi": "10.5281/zenodo.23590810",
+  "url": "https://zenodo.org/records/25263868",
+  "publication_date": "2026-12-16",
+  "zenodo_created_at": "2026-12-16T02:06:23.128096+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25263868",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 7837,
+  "checksum_entries_verified": 7838,
+  "archive_files_verified": 7839,
   "files": [
     {
-      "filename": "README.md",
-      "bytes": 2280,
-      "sha256": "08061729692366a1a466827ab3120970161e470f6d4e0ecb286e6a2b764e6966",
-      "download_url": "https://zenodo.org/api/records/24888173/files/README.md/content",
-      "http_status": 200,
-      "matches_local": true,
-      "authenticated": false
-    },
-    {
-      "filename": "prove2me-verified-collection-v1.2.0.zip",
-      "bytes": 25150563,
-      "sha256": "84d948e69f72b8730bc3f049f11cc4a94cd2ce42a2e09ea76133ff0c0ba1aeb8",
-      "download_url": "https://zenodo.org/api/records/24888173/files/prove2me-verified-collection-v1.2.0.zip/content",
-      "http_status": 200,
-      "matches_local": true,
-      "authenticated": false
-    },
-    {
+      "bytes": 1053,
+      "sha256": "64405e55b7fddcd5edc0366495fa4059e063bc763deef51592d671371328eb35",
       "filename": "CITATION.cff",
-      "bytes": 589,
-      "sha256": "52b07455c9667776f65447f3a48a30c5ac28c1dc59e2e3077f599291bf533260",
-      "download_url": "https://zenodo.org/api/records/24888173/files/CITATION.cff/content",
-      "http_status": 200,
-      "matches_local": true,
-      "authenticated": false
+      "md5": "e901d9b2f3d88c1a913be164b26417c6",
+      "public_download_verified": true
+    },
+    {
+      "bytes": 3286,
+      "sha256": "41845a104d9c6b8c04c82982123f46fdc3fca3ee65de33c0ef209133280698b1",
+      "filename": "README.md",
+      "md5": "e0180368ab3d3db60163d7d5f2141a03",
+      "public_download_verified": true
+    },
+    {
+      "bytes": 40413251,
+      "sha256": "913676f1e234d99c4532331db14ca14fffc898615b1b9425461ddfd2b7849b19",
+      "filename": "prove2me-verified-collection-v1.3.0.zip",
+      "md5": "d5bcfe931249eafe17542a4fbbf84bd1",
+      "public_download_verified": true
     }
   ],
-  "packet_manifest_sha256": "c422b4f06c6172af5175d101716123413bb5b81dca81052848559629cc2d48d6",
-  "packet_file_count": 5592,
-  "all_packet_files_verified": true,
-  "extracted_archive_integrity": "passed",
-  "archive_rebuild_byte_identical": true,
-  "reproduction": {
-    "full_replay_status": "passed",
-    "targets": 654,
-    "platform_modules": 496,
-    "commands": 1162,
-    "exact_replayed_proof_audit_evidence_and_log_bytes_match_public_archive": true,
-    "negative_controls_rejected": 2,
-    "scope": "Full Lean 4.33.1 / Mathlib 0df444a360eaa60ab8c11dca51a86af692955474 replay finished 2026-11-15T20:47:01.294931+00:00 before DOI-only metadata finalization. Public extracted integrity and all replay source/log hashes checked. Pinned compiled Lean/Mathlib caches reused; no source-only dependency rebuild."
-  },
-  "note": "The packet records reserved DOI state at assembly. This public-download receipt establishes publication. Original platform acceptance dates (through 2026-11-15) and focused DOI versions retain separate dates."
+  "doi_verification": {
+    "checked_at": "2026-12-16T02:08:34.310867+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25263868",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-16T02:06:24.000Z"
+  }
 }

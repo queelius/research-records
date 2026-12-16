@@ -89,12 +89,10 @@ does not by itself establish a public technical disclosure, DOI or peer review.
   and accepted Prove2Me solution are preserved in the [version 1.1.0 archive](https://zenodo.org/records/25087228).
 
 - [Prove2Me formalization collection](records/prove2me-verified-collection/README.md).
-  [Version 1.1.0](https://doi.org/10.5281/zenodo.23606989) preserves 354 complete accepted
-  proof/evidence packets, 3 metadata-only targets and 267 freshly compiled platform
-  modules. All public downloads and 3,034 internal files verified. The collection
-  [concept DOI](https://doi.org/10.5281/zenodo.23590810) supports later snapshots; existing
-  focused DOI families retain their identities. The record also highlights the
-  later accepted Moreau consistency theorem, with DOI inclusion explicitly pending.
+  [Version 1.3.0](https://doi.org/10.5281/zenodo.25263868) covers 940 accepted targets.
+  It includes 912 Lean proofs, 13 disproofs and 796 platform modules.
+  Fifteen other targets have metadata only. The
+  [collection DOI](https://doi.org/10.5281/zenodo.23590810) links all editions.
 
 - [Substitution overbooking: transportation duality and expected-revenue structure](records/overbooking-expected-revenue/README.md).
   Four accepted Lean formalizations complete the transportation, service-value,
