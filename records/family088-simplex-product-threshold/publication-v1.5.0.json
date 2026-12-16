@@ -1,0 +1,42 @@
+{
+  "state": "published",
+  "version": "1.5.0",
+  "version_doi": "10.5281/zenodo.25263528",
+  "concept_doi": "10.5281/zenodo.23627946",
+  "url": "https://zenodo.org/records/25263528",
+  "publication_date": "2026-12-16",
+  "zenodo_created_at": "2026-12-16T01:31:08.749666+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25263528",
+  "public_downloads_verified": 3,
+  "manifest_files_verified": 13,
+  "files": [
+    {
+      "filename": "family088-simplex-products-v1.5.0.zip",
+      "bytes": 106570,
+      "sha256": "2a86aa039e4e2f2be99777a6a4f649a3b705b15ba5bb0634caa90927c33c094e",
+      "md5": "7dd0da63e260401c8d682b586e9d157f",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 909,
+      "sha256": "44ebf4475f51d4983052ad8fefb23d054aba4934324fa674656fff0572f273a1",
+      "md5": "a906255a3008e40adde02f171e84c0ae",
+      "public_download_verified": true
+    },
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 4230,
+      "sha256": "5ed0f973eca4120539fb7f2ae3f12eaf3ce0378285f8ad0bf96fc51ae9049849",
+      "md5": "4892a44f6a950799898dd5a219729c46",
+      "public_download_verified": true
+    }
+  ],
+  "doi_verification": {
+    "checked_at": "2026-12-16T01:31:19.904094+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25263528",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-16T01:31:09.000Z"
+  }
+}

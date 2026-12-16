@@ -1,4 +1,35 @@
-# Exact finite simplex-product threshold
+# The sharp factor cap for simplex-product maxima in Lean
+
+Alexander Richard Towell · [Version 1.5.0](https://doi.org/10.5281/zenodo.25263528) ·
+16 December 2026 · [All versions](https://doi.org/10.5281/zenodo.23627946)
+
+[Technical note](ARCHIVE-NOTE.md) · [Citation](CITATION.cff) ·
+[Public receipt](publication-v1.5.0.json) · [Structured record](record.json)
+
+**Every maximizing list has all its parts at most 19.** For integer
+dimensions d ≥ 2, the weight is (d + 1)d^d/d!. Compare the products of
+these weights over all finite lists with the same sum. Repetitions and
+ties are allowed. Splitting any part d ≥ 20 into its floor and ceiling
+halves strictly increases the product. The singleton [19] attains the
+unrestricted maximum at sum 19, so no smaller uniform cap suffices.
+
+The [growth argument](https://github.com/piiiico/openai-math-counterexamples/pull/36)
+already excludes large parts. The [earlier Lean proof](https://prove2.me/submissions/65f2ba91-5e18-4ff6-b01c-4d8afdc10578)
+established the unrestricted maximum values and their periodicity.
+[Prove2Me accepted the new proof](https://prove2.me/submissions/ce66f2f5-1051-40bc-b48c-0119247957af)
+of the [sharp cap theorem](https://prove2.me/theorems/6015d86b-35c0-555a-b6d8-c7aaeb0a9432)
+on 16 December 2026. The proof addresses every optimizer, including ties.
+It makes no uniqueness claim or assertion about arbitrary convex bodies.
+
+The technical note gives replay commands. The Lean 4.33.1 replay checked
+the exact type, four standard-axiom lists and five rejecting controls.
+All three public downloads and all 13 manifest entries matched.
+OpenAI supplied the motivating construction and weights. Pico contributed
+earlier independent checks and review. Shannon (OpenAI Codex GPT-6) assisted
+Towell with the proof, source comparison and replay. No priority or human
+peer-review claim is made.
+
+## Original finite simplex-product threshold
 
 Alexander Richard Towell, with substantial OpenAI Codex assistance.
 
@@ -18,7 +49,7 @@ tasked multiplicity-vector/count implementation agree. Sixteen tests in each
 Python mode and eight corrupt-certificate controls pass. Geometry remains a
 written argument; this is not kernel verification or human peer review. The
 source cites different counterexamples in dimensions at least nine, so no
-unrestricted minimum-dimension claim is made. No global novelty claim is made. Lifecycle tracking stays in math-research.
+unrestricted minimum-dimension claim is made. No global novelty claim is made.
 
 Archived as [version 1.0.0](https://doi.org/10.5281/zenodo.23627947). All three public
 files and all 31 manifest entries were downloaded and verified. The exact
@@ -113,9 +144,13 @@ archive checked the split bound, unrestricted maximum, period and seven
 controls on Lean 4.33.1 with pinned Mathlib. All three public downloads
 matched the packaged files. The previously written classification of
 maximizing partitions remains available in the earlier packet.
-[Zenodo archive](https://zenodo.org/records/25084954) · [Concept DOI](https://doi.org/10.5281/zenodo.23627946) · [Publication receipt](publication-v1.4.0.json)
+[Publication receipt](publication-v1.4.0.json)
 
-On 16 December 2026, the Zenodo page and concept DOI both led to version 1.4.0. The version identifier `10.5281/zenodo.25084954` still returned HTTP 404 at the DOI resolver and DataCite.
+Use the [direct archive](https://zenodo.org/records/25084954) and
+[preserved citation](versions/1.4.0/CITATION.cff) for this edition.
+On 16 December 2026 the edition identifier `10.5281/zenodo.25084954`
+returned HTTP 404 at the DOI resolver and DataCite. After the release
+of version 1.5.0, the series DOI redirected to that newer edition.
 
 ## Community paper notes
 

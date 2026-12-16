@@ -347,10 +347,10 @@ record format, not an exhaustive inventory of the author's previous work.
   explicit coverage and area budgets for coarser or nonuniform partitions;
   written proof with exact checks, submitted for upstream review.
 
-- [Simplex-product maxima](records/family088-simplex-product-threshold/README.md)
-  ([version 1.4.0](https://zenodo.org/records/25084954)).
-  Lean verifies the unrestricted product maxima, their multiplicative period
-  of 13 from index 100, and the failure at 99.
+- [Sharp factor cap for simplex-product maxima](records/family088-simplex-product-threshold/README.md)
+  ([version 1.5.0](https://doi.org/10.5281/zenodo.25263528)).
+  Lean proves that every maximizing list has all parts at most 19.
+  The singleton [19] attains the maximum at sum 19, so the cap is sharp.
 
 - [Family 132 dyadic tournament labeling in Lean](records/family132-dyadic-labeling/README.md)
   ([version 1.2.0](https://doi.org/10.5281/zenodo.25262898), 2026-12-16).

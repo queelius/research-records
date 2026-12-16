@@ -1,14 +1,27 @@
 cff-version: 1.2.0
-message: "Please cite this exact archival version."
-title: "Kernel-checked maxima over unrestricted simplex products"
-type: dataset
+message: "Cite the technical note for this Lean verification package."
+title: "The sharp factor cap for simplex-product maxima in Lean"
+type: software
 authors:
   - family-names: Towell
     given-names: Alexander Richard
-    orcid: "https://orcid.org/0000-0001-6443-9897"
     affiliation: Southern Illinois University Edwardsville
-version: 1.4.0
-date-released: 2026-12-11
-doi: 10.5281/zenodo.25084954
-url: "https://github.com/piiiico/openai-math-counterexamples/pull/100"
+    orcid: "https://orcid.org/0000-0001-6443-9897"
+version: "1.5.0"
 license: MIT
+url: "https://prove2.me/theorems/6015d86b-35c0-555a-b6d8-c7aaeb0a9432"
+doi: "10.5281/zenodo.25263528"
+date-released: 2026-12-16
+preferred-citation:
+  type: report
+  title: "The sharp factor cap for simplex-product maxima in Lean"
+  authors:
+    - family-names: Towell
+      given-names: Alexander Richard
+      affiliation: Southern Illinois University Edwardsville
+      orcid: "https://orcid.org/0000-0001-6443-9897"
+  publisher:
+    name: Zenodo
+  version: "1.5.0"
+  doi: "10.5281/zenodo.25263528"
+  date-published: 2026-12-16
