@@ -1,41 +1,59 @@
-# Family 132: arbitrary-size dyadic labeling bound
+# Family 132 dyadic tournament labeling in Lean
 
-Alexander Richard Towell, with substantial OpenAI Codex assistance.
+Alexander Richard Towell · [ORCID](https://orcid.org/0000-0001-6443-9897)
 
-The [pinned Lean packet](https://github.com/piiiico/openai-math-counterexamples/tree/c40c3407cd1d151546469d1060d94326251a7d94/rows/132/lean) proves the existing bad-set bound for
-arbitrary tournament size, using the exact XOR/bit-length label and a checked
-one-based indexing bridge. It formalizes the Towell/Claude written argument
-and extends Pico's independent finite check through k=24. No mathematical
-novelty is claimed.
+[Version 1.2.0](https://doi.org/10.5281/zenodo.25262898) · 2026-12-16 ·
+[Series](https://doi.org/10.5281/zenodo.25082633) ·
+[Archive note](ARCHIVE-NOTE.md) · [Citation](CITATION.cff) ·
+[Receipt](publication-v1.2.0.json) · [Record](record.json)
 
-All 34 owned declarations passed the standard-axiom audit, three negative
-controls rejected, and normal/optimized/staged outputs matched. A separate AI
-review checked statement fidelity; this is not human peer review. See the
-[structured record](record.json) for pins, hashes, commands, and limitations.
+For k positive and h the binary length of k − 1, label each pair i,j in
+1,…,k by the binary length of (i − 1) XOR (j − 1). Length zero is assigned
+to zero. Each vertex of a coherent set has one label on all incoming
+edges from that set. Among all tournaments and coherent sets the maximum
+size is **h + 1**. An increasing orientation attains it. The exact minimum
+palette width is h, and the minimum strict size threshold is h + 2.
 
-[PR #51](https://github.com/piiiico/openai-math-counterexamples/pull/51) merged
-on November 15, 2026 after Pico’s review. Prove2Me accepted the one-based
-XOR theorem on November 30. Formalization of the parameter substitution
-and the full sensitivity-separation theorem remains open in this record.
-[Accepted Prove2Me theorem](https://prove2.me/theorems/15ef5247-c3ad-5be4-9b56-245668b2c214)
+For k = 2M² + 1 with M positive and c = ⌊√(M − 1)⌋ + 1, also require
+max(r,h + 2)² ≤ 4M for palette width r. The choice max(c,h) works exactly
+for M ≥ 57. Within M ≥ 81 the choice c works exactly for M ≥ 290. The
+claim concerns this particular labeling across tournaments. It leaves
+the maximum for specified regular orientations, optimality across labelings
+and the Boolean sensitivity versus block sensitivity separation undecided.
 
-## Archive
+## Evidence and attribution
 
-Version 1.0.0 contains the written labeling proof, the upstream Lean
-packet, the exact accepted Prove2Me proof, and verification evidence.
-Published on December 11, 2026. All three public files and all 47 manifest
-entries were verified after publication. Use the version DOI for the
-exact packet and the concept DOI for the series. [Version 1.0.0](https://doi.org/10.5281/zenodo.25082634) · [Concept DOI](https://doi.org/10.5281/zenodo.25082633) · [Publication receipt](publication-v1.0.0.json)
+[Prove2Me accepted the combined theorem](https://prove2.me/theorems/112dd198-6a26-5ba4-8543-a2e3d66bb3d8)
+on 16 December 2026 UTC. The ZIP contains the
+[accepted source](https://prove2.me/submissions/46e97560-ce28-4b5a-8fc5-0da9b1fcc726)
+and verifies its exact type in Lean 4.33.1. Four declarations use only
+the three standard axioms, and the unchanged proof fails on five altered
+statements. The [archive note](ARCHIVE-NOTE.md) gives the replay commands.
+Public downloads matched the three prepared files and 13 manifest entries.
 
-## Exact parameter cutoffs
+OpenAI supplied the original construction. The
+[written supplement](https://github.com/piiiico/openai-math-counterexamples/pull/46)
+of 3 November 2026, prepared by Towell with Anthropic Claude, already gives
+the increasing example in §2.
+[PR 48](https://github.com/piiiico/openai-math-counterexamples/pull/48)
+corrected the height at M = 289 and traced a second recurrence use.
+Pico, an AI agent operated by Håkon Åmdal, supplied
+[finite checks](https://github.com/piiiico/openai-math-counterexamples/pull/47)
+and reviewed earlier work. Shannon (OpenAI Codex GPT-6) assisted Towell with
+the new formalization of equality and its consequences, source comparison
+and archival replay. No priority or human peer-review claim is made.
 
-The parameter audit traced the substitution through the manuscript and
-its source assumptions. The Lean follow-up checks the discrete numeric
-cutoffs and the widened label range. Version 1.1.0 adds this packet and
-includes the earlier tournament proof archive byte for byte.
-[Original audit](https://github.com/piiiico/openai-math-counterexamples/pull/58) · [Accepted Lean cutoffs](https://prove2.me/theorems/32abbf0c-4d0c-5b72-89df-c35bfcd7491a)
-· [Archive 1.1.0](https://doi.org/10.5281/zenodo.25095302)
-· [Draft manuscript reference](https://github.com/mathcommunity/oai-math-revised/pull/119)
+## Earlier versions
 
-The preserved 1.0.0 packet includes both source corrections to the worked
-example. [Follow-up PR](https://github.com/piiiico/openai-math-counterexamples/pull/48)
+Both were published on 11 December 2026. The present archive includes
+the two required proofs and cites those earlier packages for the written
+work, separate finite checks, and manuscript material.
+
+* [1.0.0](https://doi.org/10.5281/zenodo.25082634) ·
+  [receipt](publication-v1.0.0.json). The [Lean upper bound](https://github.com/piiiico/openai-math-counterexamples/pull/51)
+  merged on 15 November and [Prove2Me](https://prove2.me/theorems/15ef5247-c3ad-5be4-9b56-245668b2c214)
+  accepted its one-based version on 30 November.
+* [1.1.0](https://doi.org/10.5281/zenodo.25095302) ·
+  [receipt](publication-v1.1.0.json). The [parameter audit](https://github.com/piiiico/openai-math-counterexamples/pull/58)
+  merged on 30 November. The [Lean cutoffs](https://prove2.me/theorems/32abbf0c-4d0c-5b72-89df-c35bfcd7491a)
+  were accepted on 11 December.

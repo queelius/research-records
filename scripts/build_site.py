@@ -123,6 +123,15 @@ def extract_publication_info(record: dict[str, Any]) -> dict[str, Any]:
     concept_doi = pub.get("concept_doi") or arch.get("concept_doi") or cit.get("concept_doi")
     external_doi = pub.get("doi") or (cit.get("doi") if not version_doi else None)
     primary_doi = version_doi or external_doi
+    # An earlier edition's failure must not suppress the current DOI.
+    edition = pub if pub.get("version_doi") else arch
+    resolution = edition.get("doi_resolution")
+    unresolved = bool(
+        version_doi
+        and isinstance(resolution, dict)
+        and resolution.get("status") == "unresolved"
+        and resolution.get("resolver") == f"https://doi.org/{version_doi}"
+    )
 
     version = pub.get("version") or arch.get("version") or cit.get("version")
 
@@ -170,13 +179,10 @@ def extract_publication_info(record: dict[str, Any]) -> dict[str, Any]:
     )
     year = int(date[:4]) if date and date[:4].isdigit() else None
 
-    url = (
-        pub.get("zenodo_record")
-        or pub.get("url")
-        or arch.get("url")
-        or (f"https://doi.org/{primary_doi}" if primary_doi else None)
-        or cit.get("url")
-    )
+    doi_url = f"https://doi.org/{primary_doi}" if primary_doi else None
+    urls = (pub.get("zenodo_record"), pub.get("url"), arch.get("url"), doi_url, cit.get("url"))
+    # A missing archive URL must not recreate the unavailable DOI link.
+    url = next((link for link in urls if link and not (unresolved and link == doi_url)), None)
 
     venue = pub.get("venue") or pub.get("journal") or cit.get("venue")
     if not venue and isinstance(venue_events, list) and venue_events:
@@ -209,6 +215,7 @@ def extract_publication_info(record: dict[str, Any]) -> dict[str, Any]:
 
     return {
         "primary_doi": primary_doi,
+        "doi_unresolved": unresolved,
         "version_doi": version_doi,
         "concept_doi": concept_doi,
         "external_doi": external_doi if external_doi != version_doi else None,
@@ -406,6 +413,7 @@ def normalize_record(cat_entry: dict[str, Any], raw: dict[str, Any]) -> dict[str
         "date": pub_info["date"],
         "year": pub_info["year"],
         "primary_doi": pub_info["primary_doi"],
+        "doi_unresolved": pub_info["doi_unresolved"],
         "version_doi": pub_info["version_doi"],
         "concept_doi": pub_info["concept_doi"],
         "external_doi": pub_info["external_doi"],
@@ -986,7 +994,9 @@ def render_html(payload: dict[str, Any]) -> str:
         }}
 
         const links = [];
-        if (r.primary_doi) {{
+        if (r.doi_unresolved) {{
+          links.push(`<span>Edition ${{esc(r.primary_doi)}} (DOI unresolved)</span>`);
+        }} else if (r.primary_doi) {{
           links.push(`<a href="https://doi.org/${{encodeURIComponent(r.primary_doi)}}">DOI: ${{esc(r.primary_doi)}}</a>`);
         }}
         if (r.concept_doi && r.concept_doi !== r.primary_doi) {{
@@ -1175,7 +1185,10 @@ def render_detail_html(entry: dict[str, Any], raw: dict[str, Any], *, omit_githu
         meta_bits.append(f"<strong>Venue:</strong> {html.escape(entry['venue'])}")
     if entry.get("primary_doi"):
         doi_e = html.escape(entry["primary_doi"])
-        meta_bits.append(f'<strong>DOI:</strong> <a href="https://doi.org/{doi_e}">{doi_e}</a>')
+        if entry.get("doi_unresolved"):
+            meta_bits.append(f'<strong>Edition</strong> {doi_e} (DOI unresolved)')
+        else:
+            meta_bits.append(f'<strong>DOI:</strong> <a href="https://doi.org/{doi_e}">{doi_e}</a>')
     if entry.get("concept_doi") and entry.get("concept_doi") != entry.get("primary_doi"):
         cdoi_e = html.escape(entry["concept_doi"])
         meta_bits.append(f'<strong>Concept DOI:</strong> <a href="https://doi.org/{cdoi_e}">{cdoi_e}</a>')

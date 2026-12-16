@@ -64,7 +64,10 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 - [Lean 4 Formalization of OEIS A135064: Galois Group A_5 for x^5 - 10nx^2 - 24n and the Odd-Indexed Lucas Bisection](records/oeis-a135064-a5-quintic-lucas-formalization/README.md): Self-contained, purely algebraic Lean 4.33.1 formalization of the theorem recorded at OEIS A135064 (originally proved by Siman Wong, Proc. AMS 145 (2017), 3741-3754): for every positive integer n, the quintic x^5 -... [Version 1.0.0](https://doi.org/10.5281/zenodo.24884353).
 - [Lean 4 Formalization of OEIS A290653: Tutte's 1948 Conjecture on the Smallest Perfect Equilateral Triangle Dissection](records/oeis-a290653-tutte-triangle-dissection-formalization/README.md): Self-contained Lean 4.33.1 formalization of the theorem recorded at OEIS A290653 (conjectured by W. T. Tutte in 1948; proved computationally by A. Drápal and C. Hämäläinen in 2010, arXiv:0910.5199): IsLeast {n : ℕ | 2 ≤... [Version 1.0.0](https://doi.org/10.5281/zenodo.24885920).
 - [Lossless Heap Pruning, Result-Heap Elimination, and Stagnation-Modulated Stopping for HNSW Vector Search](records/hnsw-lossless-heap-pruning-autoslo/README.md): Monotonic heap-admission pruning (kb, Theorem 1) and lazy compacted result buffering (LazyR, Theorem 2) preserve exact HNSW Layer-0 trajectories under deterministic lexicographic tie-breaking while lifting... [Version 1.0.0](https://doi.org/10.5281/zenodo.24890616).
-- [Formally Verified Algebraic Obstructions for Hadamard Matrices of Order 2396](records/hadamard-2396-obstructions/README.md): Exact algebraic and group-theoretic nonexistence (obstruction) theorems across four structured construction families for Hadamard matrices of order 2396 = 4 * 599: (1) no cyclic Goethals-Seidel array over ZMod 599 is... [Version 1.0.0](https://doi.org/10.5281/zenodo.24890631).
+- [Hadamard matrices of order 2396](records/hadamard-2396-obstructions/README.md)
+  ([version 1.5.0](https://doi.org/10.5281/zenodo.24960588)).
+  The record covers multiplier obstructions and the classification of 22
+  quotient cases modulo 9. Unrestricted existence remains open.
 
 - [Closing the Computational Gap in Two-Sided Approximate Membership: Rate-Distortion Optimal Filters in Linear and Polynomial Time](records/rate-distortion-two-sided-amq/README.md): Closes the computational gap left by Guo and Li (arXiv:2602.00906, 2026) in sparse-regime two-sided approximate membership queries with the first linear-time (+eta*n bits, Stage-1 search independent of eps) and polynomial-time (O(n^(1+c)), +O(n(log log n)^2/log n) bits) rate-distortion optimal filters with O(1) worst-case queries, using a two-stage KL chain-rule decomposition, a flat argmax bucketed selector with exact Poisson Jensen curvature, zero-pointer chunked Siegel word-RAM derandomization, and real C W=64 Ribbon benchmarks. [Version 1.0.0](https://doi.org/10.5281/zenodo.24890010) ([concept DOI](https://doi.org/10.5281/zenodo.24890009)).
 - [Finite-Band Mixing, the alpha_c = ln 2 Local-Row-Space Phase Transition, and Query-Budget Thresholds in Banded F_2-Linear Retrieval](records/banded-f2-mixing-okvs/README.md): Analyzes local row-space geometry, multi-query non-member transcript leakage under the complete observer view (A, Z, T), and zero-fill back-substitution mixing in random w-banded F_2-linear retrieval (Ribbon/BuRR and RB-OKVS). Proves the exact two-sided alpha_c^loc = ln 2 local-row-space phase transition (unconditionally and conditioned on full-rank builds), O(w) targeted local-window parity extraction on RB-OKVS with tight two-sided dense-stash bounds, and the zero-fill causal light-cone Theta(1/h) dead-suffix bias theorem. [Version 1.0.0](https://doi.org/10.5281/zenodo.24890044) ([concept DOI](https://doi.org/10.5281/zenodo.24890043)).
@@ -344,13 +347,15 @@ record format, not an exhaustive inventory of the author's previous work.
   explicit coverage and area budgets for coarser or nonuniform partitions;
   written proof with exact checks, submitted for upstream review.
 
-- [Finite simplex-product threshold](records/family088-simplex-product-threshold/README.md):
-  complete partition comparison through dimension 40 and exact optimal factor
-  sets; submitted with three exact algorithms and a written geometric reduction.
+- [Simplex-product maxima](records/family088-simplex-product-threshold/README.md)
+  ([version 1.4.0](https://zenodo.org/records/25084954)).
+  Lean verifies the unrestricted product maxima, their multiplicative period
+  of 13 from index 100, and the failure at 99.
 
-- [Family 132 dyadic labeling bound in Lean](records/family132-dyadic-labeling/README.md):
-  arbitrary-size kernel-checked supplement with source indexing and rejecting
-  controls; submitted for upstream review, full separation theorem unchecked.
+- [Family 132 dyadic tournament labeling in Lean](records/family132-dyadic-labeling/README.md)
+  ([version 1.2.0](https://doi.org/10.5281/zenodo.25262898), 2026-12-16).
+  The increasing orientation attains the uniform bound for every positive
+  size. The proof gives the exact palette, strict threshold and numeric cutoffs.
 
 ## Collected Zenodo and `pubs` Publications (Backfill & Cross-Index)
 

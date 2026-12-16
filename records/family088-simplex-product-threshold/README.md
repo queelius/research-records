@@ -113,7 +113,9 @@ archive checked the split bound, unrestricted maximum, period and seven
 controls on Lean 4.33.1 with pinned Mathlib. All three public downloads
 matched the packaged files. The previously written classification of
 maximizing partitions remains available in the earlier packet.
-[Zenodo archive](https://zenodo.org/records/25084954) · [Exact version DOI](https://doi.org/10.5281/zenodo.25084954) · [Publication receipt](publication-v1.4.0.json)
+[Zenodo archive](https://zenodo.org/records/25084954) · [Concept DOI](https://doi.org/10.5281/zenodo.23627946) · [Publication receipt](publication-v1.4.0.json)
+
+On 16 December 2026, the Zenodo page and concept DOI both led to version 1.4.0. The version identifier `10.5281/zenodo.25084954` still returned HTTP 404 at the DOI resolver and DataCite.
 
 ## Community paper notes
 

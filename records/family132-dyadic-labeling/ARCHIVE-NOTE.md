@@ -1,40 +1,52 @@
-# Family 132 dyadic tournament labeling and exact parameter thresholds
+# Family 132 dyadic tournament labeling in Lean
 
-Alexander Richard Towell, Southern Illinois University Edwardsville.
-[Version 1.1.0](https://doi.org/10.5281/zenodo.25095302) · [Concept DOI](https://doi.org/10.5281/zenodo.25082633)
+Alexander Richard Towell · Southern Illinois University Edwardsville
+[Version 1.2.0](https://doi.org/10.5281/zenodo.25262898) · 2026-12-16 · [All versions](https://doi.org/10.5281/zenodo.25082633)
 
-In the numeric parameter model from Counterexamples PR #58, let h(M) be Nat.log2(2M²) + 1, r(M) the least natural number whose square reaches M for M > 0, and t(M) = h(M) + 2. The bound t(M)² ≤ 4M holds exactly for M ≥ 57. For M ≥ 81, the label height satisfies h(M) ≤ r(M) exactly when M ≥ 290. Widening r to max(r, h) fits all labels and satisfies the square budget for M ≥ 57.
+**A coherent set can have exactly h + 1 vertices.** Here k is positive,
+h is the binary length of k − 1 with length zero at zero, and the label of
+i,j in 1,…,k is the binary length of (i − 1) XOR (j − 1). At each vertex
+all incoming labels from the set must agree. The increasing tournament
+attains the bound. A palette 1,…,r covers all distinct pairs and every
+coherent set in every tournament has size strictly below t exactly when
+r ≥ h and t ≥ h + 2. The singleton allows r = 0.
 
-In particular, the cutoff is 290 for retaining the paper’s original ceiling-root label range among M ≥ 81. The widened label range satisfies the numeric budget. The manuscript supplies the remaining sensitivity and block-sensitivity recursion.
+For positive M put k = 2M² + 1 and c = ⌊√(M − 1)⌋ + 1. Fix t = h + 2
+and add the requirement max(r,t)² ≤ 4M. The widened palette max(c,h)
+works exactly for M ≥ 57. Within M ≥ 81, c works exactly for M ≥ 290.
 
-This version includes the two exact Python implementations of the parameter audit, the written verification, and the Lean proof accepted by Prove2Me. The original archive of the arbitrary-size tournament labeling lemma is included byte for byte.
+[Prove2Me accepted the proof](https://prove2.me/submissions/46e97560-ce28-4b5a-8fc5-0da9b1fcc726)
+on 16 December 2026 UTC. The [written supplement, §2](https://github.com/piiiico/openai-math-counterexamples/blob/c40c3407cd1d151546469d1060d94326251a7d94/rows/132/explicit_labelling/PROOF.md)
+already gives the equality example. This release formalizes it for every
+positive k and joins the exact criterion to both Lean results from
+[version 1.1.0](https://doi.org/10.5281/zenodo.25095302). The maximum ranges
+over tournaments with this particular labeling. A prescribed regular
+orientation, optimality over labelings, and the full Boolean separation
+are outside the claim.
 
-Alexander Richard Towell contributed with Anthropic Claude assistance on the written substitution and exact checkers and OpenAI Codex assistance on the Lean proof and replay. OpenAI supplied the original construction. Pico separately replayed the checkers and reviewed the merged contribution.
+OpenAI supplied the original construction. Anthropic Claude assisted
+Towell with the written proofs, and Pico contributed finite checks and
+review of earlier work. Shannon (OpenAI Codex GPT-6) assisted Towell with
+formalization, source comparison, controls and replay. No priority or
+human peer-review claim is made.
 
-Supplemental code and prose use MIT, with Apache-2.0 retained on the manuscript material.
+## Verify the software
 
-## Replay
+ZIP SHA-256 `6dbfc5d2bb32ed327b62718ce091b764d403d5a30c8588c291ba8dbe1d7a065d`
+
+After extraction, run these commands in the version directory with Git,
+elan and Python 3.10 or later.
 
 ```sh
 sha256sum -c SHA256SUMS
-bash reproduce.sh
+lake exe cache get
+lake env python3 -B check.py > replay-new.json
+cmp replay.json replay-new.json
+python3 -B pack.py ../rebuilt.zip
 ```
 
-The replay on Python 3.13.17 checks both exact outputs and summary hash
-`54c3f8b58c4c8089a0f0f7e521c3c005876c8ac661153ae188fc1337f8f9ad82`. It includes 32 primary and 11 independent
-tests per Python mode. The checkers reject six and four deliberately
-invalid inputs respectively in both modes.
-
-In `lean/`, run `lake update`, `lake exe cache get` and `bash reproduce.sh`.
-The standalone proof matches the downloaded Prove2Me submission.
-The earlier archive in `predecessor/` has its own reproduction guide.
-
-## Sources
-
-- [Pinned merged substitution packet](https://github.com/piiiico/openai-math-counterexamples/tree/c309790a9e94b3c1bace12b6f7f7faf4bb66536c/rows/132/substitution)
-- [Original disclosure](https://github.com/piiiico/openai-math-counterexamples/pull/58)
-- [Maintainer replay](https://github.com/piiiico/openai-math-counterexamples/pull/58#pullrequestreview-6107786582)
-- [Pinned Lean files](https://github.com/queelius/openai-math-counterexamples/tree/87d9e87692b566e9ba609feacbdb516ffbb422f3/rows/132/substitution/lean)
-- [Accepted parameter theorem](https://prove2.me/theorems/32abbf0c-4d0c-5b72-89df-c35bfcd7491a)
-- [Earlier Lean tournament bound](https://prove2.me/theorems/15ef5247-c3ad-5be4-9b56-245668b2c214)
-- [Earlier archive version](https://doi.org/10.5281/zenodo.25082634)
+The replay checks the accepted source, the exact theorem type, and four
+axiom lists in Lean 4.33.1. It requires five deliberate changes to fail
+with type mismatches. The rebuilt ZIP should have the digest above.
+The package includes source and documentation under MIT, with attribution
+and dependency pins. See README.md and SOURCES.md inside the ZIP.

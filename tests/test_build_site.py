@@ -73,6 +73,42 @@ class TestExtractionHelpers(unittest.TestCase):
         self.assertEqual(len(info2["consolidated_dois"]), 1)
         self.assertEqual(len(info2["companion_dois"]), 1)
 
+    def test_unresolved_version_keeps_archive_and_concept_links(self) -> None:
+        pub = {
+            "version_doi": "10.5281/zenodo.42",
+            "concept_doi": "10.5281/zenodo.40",
+            "url": "https://zenodo.org/records/42",
+            "doi_resolution": {"status": "unresolved", "resolver": "https://doi.org/10.5281/zenodo.42"},
+        }
+        for key in ("archival_status", "publication"):
+            with self.subTest(key=key):
+                raw = {"id": "x", "title": "X", key: pub}
+                entry = build_site.normalize_record({"id": "x", "readme": "records/x/README.md", "metadata": "records/x/record.json"}, raw)
+                page = build_site.render_detail_html(entry, raw)
+                self.assertTrue(entry["doi_unresolved"])
+                self.assertIn("10.5281/zenodo.42 (DOI unresolved)", page)
+                self.assertNotIn('href="https://doi.org/10.5281/zenodo.42"', page)
+                self.assertIn('href="https://doi.org/10.5281/zenodo.40"', page)
+                self.assertIn('href="https://zenodo.org/records/42"', page)
+                for event in (None, {}, {"status": "resolved"}, {"status": "unresolved", "resolver": "https://doi.org/10.5281/zenodo.41"}):
+                    updated = {**raw, key: {**pub, "doi_resolution": event}}
+                    self.assertFalse(build_site.extract_publication_info(updated)["doi_unresolved"])
+
+    def test_unresolved_doi_cannot_become_the_primary_archive_link(self) -> None:
+        doi = "10.5281/zenodo.42"
+        resolver = f"https://doi.org/{doi}"
+        edition = {"version_doi": doi, "doi_resolution": {"status": "unresolved", "resolver": resolver}}
+        for key in ("archival_status", "publication"):
+            for url in (None, resolver):
+                with self.subTest(key=key, url=url):
+                    raw = {key: {**edition, "url": url}}
+                    self.assertIsNone(build_site.extract_publication_info(raw)["url"])
+                    alternate = "https://zenodo.org/records/42"
+                    raw["citation"] = {"url": alternate}
+                    self.assertEqual(build_site.extract_publication_info(raw)["url"], alternate)
+                    raw[key]["doi_resolution"] = {"status": "resolved", "resolver": resolver}
+                    self.assertEqual(build_site.extract_publication_info(raw)["url"], resolver)
+
     def test_status_and_category_derivation(self) -> None:
         peer = {
             "id": "p1",

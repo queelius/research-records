@@ -1,6 +1,12 @@
-# Hadamard Matrix Order 2396 (Length-1197 Legendre Pairs): Subgroup Obstructions and Lean 4 Prime-Square Multiplier Theorem (v1.3.0)
+# Hadamard matrix order 2396
 
-## What is New in v1.3.0
+[Latest release, v1.5.0](https://doi.org/10.5281/zenodo.24960588) · [All editions](https://doi.org/10.5281/zenodo.24890630) · [Version history](record.json)
+
+Version 1.5.0 completes the classification of all 22 canonical quadruples modulo 9. The witnesses concern the quotient search. The unrestricted length-1197 Legendre-pair problem remains open.
+
+## Subgroup obstructions and the Lean 4 prime-square multiplier theorem
+
+The following account describes [v1.3.0](https://doi.org/10.5281/zenodo.24933312), published on 7 December 2026. The subsequent [v1.4.0](https://doi.org/10.5281/zenodo.24959209) and v1.5.0 releases extend the quotient-witness search.
 
 1. **General Prime-Square Multiplier Obstruction Theorem (Lean 4.33.1 Kernel-Verified, Zero `sorry`s):**
    - **Theorem (`Hadamard2396.PrimeSquareObstruction.no_legendre_pair_prime_sq_invariant`):** For every odd prime $p \ge 3$ and positive integer $m \ge 1$, let $n = p^2 m$ and $h = 1 + pm \in (\mathbb{Z}/n\mathbb{Z})^\times$ (order $p$). Every $\{\pm 1\}$-valued sequence $a$ on $\mathbb{Z}/n\mathbb{Z}$ invariant under multiplication by $h$ satisfies $a(x + pm) = a(x)$ for all $(p-1)pm$ indices $x \not\equiv 0 \pmod p$, forcing
