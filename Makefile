@@ -57,7 +57,7 @@ install: ## Install systemd user .service and .timer units into ~/.config/system
 		'Description=Auto-sync research-records to GitHub every $(SYNC_INTERVAL)' \
 		'' \
 		'[Timer]' \
-		'OnBootSec=2min' \
+		'OnStartupSec=2min' \
 		'OnUnitActiveSec=$(SYNC_INTERVAL)' \
 		'RandomizedDelaySec=60s' \
 		'Persistent=true' \
