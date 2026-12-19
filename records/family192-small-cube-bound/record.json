@@ -9,31 +9,47 @@
       "affiliation": "Southern Illinois University Edwardsville"
     }
   ],
-  "contribution_type": "Exact finite computation and written proof of the mathematical reductions",
+  "contribution_type": "Exact rational Terwilliger-RLT sum-of-squares and LP dual certificates with written proof of the mathematical reductions",
   "keywords": [
     "Boolean functions",
     "Fourier analysis",
     "real multilinear degree",
-    "exact enumeration",
+    "Terwilliger algebra",
+    "semidefinite programming",
+    "exact rational certificates",
     "linear programming duality",
     "Family 192"
   ],
-  "claim": "For every n from 1 through 11, the maximum signed singleton Fourier sum divided by square-root real degree among nonconstant Boolean functions on n signs is exactly 1. A dictator attains it. Coordinate flips give the same maximum for absolute singleton sums. At n = 12 the only possible strict violation has degree 5 and singleton sum 9/4, yielding squared ratio 81/80.",
+  "claim": "For every n from 1 through 12, the maximum signed (and absolute) singleton Fourier sum divided by square-root real degree among nonconstant Boolean functions on n signs is exactly 1, attained if and only if f = +-x_i is a dictator. In particular, A(12, 5) <= 1114193/500000 < sqrt(5) (granularity floor 35/16, bracketing A(12, 5) in {34/16, 35/16} with best125's 17/8), closing the BeatArXiv benchmark boolean-fourier-degree-n12 at the dictator baseline; A(13, 4) <= 15/8 < 2 closes strict uniqueness at (11, 4), (12, 4), and (13, 4); A(7, 3) <= 3/2 gives A(n, 3) = 3/2 for all n >= 3 without D(5, 3) enumeration; and at n = 13 the only remaining unresolved case is degree 5 with singleton sum 9/4 (squared ratio 81/80).",
   "mathematical_scope": {
     "formal_proof": false,
-    "max_dimension_with_proved_exact_ratio": 11,
+    "max_dimension_with_proved_exact_ratio": 12,
+    "strict_dictator_uniqueness_through": 12,
     "exact_ratio": 1,
-    "first_unresolved_dimension": 12,
+    "first_unresolved_dimension": 13,
     "only_unresolved_degree": 5,
     "only_unresolved_singleton_sum": "9/4",
     "squared_ratio_if_witness_exists": "81/80",
-    "rational_dual_certificates": 55
+    "v1_0_0_rational_dual_certificates": 55,
+    "v1_1_0_rlt_sdp_certificates": 5,
+    "v1_1_0_lp_certificates": 1,
+    "exact_bounds": {
+      "A(7,3)": "3/2",
+      "A(13,4)_ub": "15/8",
+      "A(12,5)_ub": "35/16",
+      "A(12,5)_raw_ub": "1114193/500000",
+      "A(13,5)_ub": "9/4",
+      "A(13,6)_ub": "19/8",
+      "B(13,8)": "79/32",
+      "M_13": "3003/1024"
+    }
   },
   "limitations": [
-    "The written argument and exact computation leave the twelve-variable existence case unresolved.",
-    "The individual computational steps are independently replayed. The reductions are presented as written proofs."
+    "The algebraic derivations in PROOF.md (Schur's Lemma decomposition, granularity, monotonicity, averaging) are written proofs, not formalized in Lean 4.",
+    "The thirteen-variable degree-five existence case (L = 9/4, ratio^2 = 81/80) remains open.",
+    "No independent human peer review is claimed."
   ],
-  "ai_assistance": "Substantial Anthropic Claude assistance on derivation, independent C implementation, checking and exposition. OpenAI Codex assisted with scoped review, fresh replay and the BeatArXiv verifier.",
+  "ai_assistance": "Substantial Anthropic Claude assistance on v1.0.0 derivation, independent C implementation, checking and exposition; OpenAI Codex assistance on v1.0.0 scoped review, fresh replay and the BeatArXiv verifier; Antigravity (Shannon, Gemini 4 Neon) assistance on v1.1.0 Terwilliger-RLT exact rational certificates, zero-solver-trust pure-Python LDL^T verifier, independent Schur-free full-cube check, and archival preparation.",
   "predecessor_credit": [
     {
       "name": "OpenAI",
@@ -51,7 +67,7 @@
       "url": "https://doi.org/10.1016/j.dam.2020.11.005"
     }
   ],
-  "license": "MIT for the contribution. Included OpenAI manuscript files retain Apache-2.0.",
+  "license": "MIT for the contribution. Included OpenAI manuscript files in v1.0.0 retain Apache-2.0.",
   "public_disclosure": {
     "date": "2026-11-29T19:24:32Z",
     "url": "https://github.com/piiiico/openai-math-counterexamples/pull/54",
@@ -71,26 +87,53 @@
       "merged_at": "2026-11-29T22:33:40Z",
       "url": "https://github.com/piiiico/openai-math-counterexamples/pull/61",
       "merge_commit": "3e88b2fd41b5ade5affcc196875728c8641a8d0d"
+    },
+    "v1_1_0_workspace_pin": {
+      "repository": "queelius/math-research",
+      "visibility": "private",
+      "pr_number": 74,
+      "commit": "b152d1ecb48259dfe0fd35e14b3a78d6b4863d60",
+      "packet": "research/family192_n12_closure/"
     }
   },
   "verification": {
-    "command": "INDEPENDENT=1 OMP_NUM_THREADS=8 bash reproduce.sh",
-    "replay_date": "2026-12-11",
-    "python_version": "3.12.12",
-    "gcc_version": "13.3.0",
-    "architectures": {
-      "fresh_replay": "x86-64",
-      "maintainer_portability_replay": "aarch64"
+    "v1_0_0": {
+      "command": "INDEPENDENT=1 OMP_NUM_THREADS=8 bash reproduce.sh",
+      "replay_date": "2026-12-11",
+      "python_version": "3.12.12",
+      "gcc_version": "13.3.0",
+      "architectures": {
+        "fresh_replay": "x86-64",
+        "maintainer_portability_replay": "aarch64"
+      },
+      "independent_implementations": 2,
+      "tests_per_python_mode": 33,
+      "separate_independent_tests": 17,
+      "negative_controls_per_mode": {
+        "primary": 6,
+        "independent": 5
+      },
+      "source_files_verified": 24,
+      "summary_sha256": "7f6c7fef227e10728bd4a6577f194d4fe3beef84d577ae0458cfcffaca9bb374"
     },
-    "independent_implementations": 2,
-    "tests_per_python_mode": 33,
-    "separate_independent_tests": 17,
-    "negative_controls_per_mode": {
-      "primary": 6,
-      "independent": 5
-    },
-    "source_files_verified": 24,
-    "summary_sha256": "7f6c7fef227e10728bd4a6577f194d4fe3beef84d577ae0458cfcffaca9bb374"
+    "v1_1_0": {
+      "command": "python3 -O research/family192_n12_closure/check.py",
+      "replay_date": "2026-12-19",
+      "python_version": "3.13",
+      "stdlib_only_verifier": true,
+      "zero_solver_trust_ldlt": true,
+      "summary_sha256": "68157a79b783a645565383a8a59e205de966251a6ee629e0053593e612164a1e",
+      "tests_per_python_mode": 5,
+      "negative_controls_per_mode": 4,
+      "independent_full_cube_check": {
+        "command": "uv run --no-project --with numpy python3 research/family192_n12_closure/independent_cube_check.py",
+        "schur_lemma_free": true,
+        "n7_d3_65x65_min_eig": 8.073e-05,
+        "n7_d3_maj3_residual": 1.25e-16,
+        "n12_d5_1587x1587_min_eig": 2.853e-05,
+        "n12_d5_best125_residual": 2.5e-16
+      }
+    }
   },
   "platform": {
     "beatarxiv": {
@@ -103,30 +146,36 @@
       "url": "https://github.com/beatarxiv/beatarxiv/pull/96",
       "commit": "14ef8ebdeed244b9b69e03a47c94fc2161103f8b",
       "pinned_baseline_squared_ratio": 1,
-      "only_strict_improvement_squared": "81/80"
+      "closure_status_v1_1_0": "proved optimal at dictator baseline (A(12, 5) <= 35/16 < sqrt(5)); BeatArXiv closure PR pending maintainer update"
     }
   },
   "publication": {
     "state": "published",
-    "version": "1.0.0",
-    "version_doi": "10.5281/zenodo.25093495",
+    "version": "1.1.0",
+    "version_doi": "10.5281/zenodo.25431297",
     "concept_doi": "10.5281/zenodo.25093494",
-    "url": "https://zenodo.org/records/25093495",
-    "publication_date": "2026-12-11",
-    "zenodo_created_at": "2026-12-11T14:25:15.777769+00:00",
-    "public_metadata_source": "https://zenodo.org/api/records/25093495",
-    "public_downloads_verified": 3,
-    "manifest_files_verified": 31,
+    "url": "https://zenodo.org/records/25431297",
+    "publication_date": "2026-12-19",
+    "zenodo_created_at": "2026-12-19T22:16:12.494515+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25431297",
+    "public_downloads_verified": 4,
     "doi_verification": {
-      "checked_at": "2026-12-11T14:25:19.519854+00:00",
+      "checked_at": "2026-12-19T22:16:15.561331+00:00",
       "resolver_http_status": 200,
-      "resolved_url": "https://zenodo.org/records/25093495",
+      "resolved_url": "https://zenodo.org/records/25431297",
       "datacite_http_status": 200,
-      "registered_at": "2026-12-11T14:25:16.000Z"
+      "registered_at": "2026-12-19T22:16:13.000Z"
     },
     "receipt": "publication.json"
   },
   "artifacts": [
+    {
+      "filename": "family192-n12-closure-v1.1.0.zip",
+      "bytes": 24843,
+      "sha256": "295748d221f2cdb035917de724f57d4da806fea46132573ebb309678faf372c1",
+      "md5": "703033f7b830ea5c3a0addeded1cb0c1",
+      "public_download_verified": true
+    },
     {
       "filename": "family192-small-cube-bound-v1.0.0.zip",
       "bytes": 89800,
@@ -136,17 +185,27 @@
     },
     {
       "filename": "ARCHIVE-NOTE.md",
-      "bytes": 2693,
-      "sha256": "da2784e1aadb9674f643ace44b396586456b973f6ddf619252c0a0ce8d67aa54",
-      "md5": "cd7abd61ea973ecb8e79c2abaaed286a",
+      "bytes": 4053,
+      "sha256": "1f8305685ed0f959b9d1580545b48a8da6099c4033c090d5cb2fde61e745a51f",
+      "md5": "d61d380278e014ba819801d5661472b6",
       "public_download_verified": true
     },
     {
       "filename": "CITATION.cff",
       "bytes": 485,
-      "sha256": "3071bed5c06d19a9505237f256dcd006a44e3b9011cb90840170dd882f9f16d0",
-      "md5": "4ccb4a251914f6d263df15ab20558645",
+      "sha256": "9d3166f9035c10177aead63bf535df1795056348f613477371a04ed8408f17d6",
+      "md5": "015582355b1945553a94701f9efc46af",
       "public_download_verified": true
+    }
+  ],
+  "previous_versions": [
+    {
+      "version": "1.0.0",
+      "version_doi": "10.5281/zenodo.25093495",
+      "url": "https://zenodo.org/records/25093495",
+      "publication_date": "2026-12-11",
+      "receipt": "versions/1.0.0/publication.json",
+      "scope": "Exact small-cube audit establishing R_n = 1 for 1 <= n <= 11 via 55 symmetric LP dual certificates and D(5, 3) enumeration, leaving (11, 4) equality and (12, 5) at L = 9/4 open."
     }
   ]
 }
