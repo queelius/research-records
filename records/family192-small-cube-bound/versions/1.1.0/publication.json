@@ -1,0 +1,48 @@
+{
+  "state": "published",
+  "version": "1.1.0",
+  "version_doi": "10.5281/zenodo.25431297",
+  "concept_doi": "10.5281/zenodo.25093494",
+  "url": "https://zenodo.org/records/25431297",
+  "publication_date": "2026-12-19",
+  "zenodo_created_at": "2026-12-19T22:16:12.494515+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25431297",
+  "public_downloads_verified": 4,
+  "doi_verification": {
+    "checked_at": "2026-12-19T22:16:15.561331+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25431297",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-19T22:16:13.000Z"
+  },
+  "files": [
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 4053,
+      "sha256": "1f8305685ed0f959b9d1580545b48a8da6099c4033c090d5cb2fde61e745a51f",
+      "md5": "d61d380278e014ba819801d5661472b6",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 485,
+      "sha256": "9d3166f9035c10177aead63bf535df1795056348f613477371a04ed8408f17d6",
+      "md5": "015582355b1945553a94701f9efc46af",
+      "public_download_verified": true
+    },
+    {
+      "filename": "family192-n12-closure-v1.1.0.zip",
+      "bytes": 24843,
+      "sha256": "295748d221f2cdb035917de724f57d4da806fea46132573ebb309678faf372c1",
+      "md5": "703033f7b830ea5c3a0addeded1cb0c1",
+      "public_download_verified": true
+    },
+    {
+      "filename": "family192-small-cube-bound-v1.0.0.zip",
+      "bytes": 89800,
+      "sha256": "f449167485126207dd408bae6893f6d58721efa8c134d28b682626304c0eff7b",
+      "md5": "d84e74a96858e964daea28ce15a3bb5d",
+      "public_download_verified": true
+    }
+  ]
+}

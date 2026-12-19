@@ -1,43 +1,54 @@
 # Exact small-cube bounds for the square-root Boolean degree problem
 
-Alexander Richard Towell, with substantial Anthropic Claude assistance
-on the v1.0.0 proof and checkers, OpenAI Codex assistance on v1.0.0
-review and BeatArXiv adaptation, and Antigravity (Shannon, Gemini 4 Neon)
-assistance on the v1.1.0 Terwilliger–RLT closure.
+Alexander Richard Towell · [Version 1.2.0](https://doi.org/10.5281/zenodo.25433070) ·
+[Public source](https://github.com/queelius/openai-math-counterexamples/tree/7c3996a9e491720d86be7f413f8903ebe43438f1/rows/192/fourier_bounds)
 
-For every $n$ from 1 through 12, the maximum signed (and absolute) singleton
-Fourier sum divided by square-root real degree among nonconstant Boolean
-functions on $n$ signs is **exactly 1**, attained **if and only if** $f = \pm x_i$
-is a dictator.
+**Only signed dictators attain the square-root bound through 15 variables.**
+For a Boolean function on independent uniform signs let $A(n,d)$ be the
+largest sum of absolute singleton Fourier coefficients at real multilinear
+degree at most $d$. The sharp bounds for degree caps four and five are
+$7/4$ and $17/8$. The first is attained from dimension seven on and the
+second from dimension ten on.
 
-Version 1.1.0 (`10.5281/zenodo.25431297`) preserves the v1.0.0 archive verbatim
-(`family192-small-cube-bound-v1.0.0.zip`) and adds exact rational
-$S_n$-isotypic Terwilliger sum-of-squares + pairwise Boolean RLT-cut dual
-certificates (`family192-n12-closure-v1.1.0.zip`, `queelius/math-research` PR #74,
-commit `b152d1e`), verified in pure Python via exact rational $LDL^T$
-factorization (zero solver trust, safe under `python3 -O`) and corroborated
-without Schur's Lemma by an independent full-cube $1587 \times 1587$ Fourier
-operator check:
+This determines $A(12,5)=17/8$ and eliminates the degree-five case on
+13 variables left open in version 1.1.0. A violation on 16 inputs would
+have degree seven and singleton sum $85/32$. Its existence remains open
+in this release. The argument does not verify the unrestricted OpenAI
+construction.
 
-- **$n = 12$ closed:** $A(12, 5) \le \frac{1114193}{500000} = 2.228386 < \sqrt{5} < \frac{9}{4}$
-  (granularity floor $\frac{35}{16}$, bracketing $A(12, 5) \in \{34/16, 35/16\}$
-  with `best125`'s $17/8$). This proves the BeatArXiv benchmark
-  `boolean-fourier-degree-n12` (merged PR #96, December 19, 2026) optimal at its
-  dictator baseline.
-- **Strict dictator uniqueness through $n = 12$:** $A(13, 4) \le \frac{77773}{40000} < 2$
-  (floor $\frac{15}{8}$), resolving the $(11, 4)$ equality tie left open in v1.0.0.
-- **Enumeration-free $d = 3$ bound:** $A(7, 3) \le \frac{1516701}{1000000} < \frac{7}{4}$
-  gives $A(n, 3) = \frac{3}{2}$ for all $n \ge 3$ without $D(5, 3)$ enumeration.
-- **$n = 13$ reduced to a single open case:** Combining $(13, 4)$, $(13, 6)$
-  (floor $\frac{19}{8} < \sqrt{6}$), the two-term LP dual $B(13, 8) = \frac{79}{32} < \sqrt{7}$,
-  and $M_{13} = \frac{3003}{1024} < 3$, every $d \ne 5$ satisfies $A(13, d)^2 < d$
-  strictly; only $(d = 5, L = \frac{9}{4}, L^2/d = \frac{81}{80})$ remains open.
+## Verification
 
-- [Archive version 1.1.0 (latest)](https://doi.org/10.5281/zenodo.25431297)
-- [Archive version 1.0.0 (preserved)](https://doi.org/10.5281/zenodo.25093495) · [v1.0.0 snapshot](versions/1.0.0/README.md)
-- [Archive series (concept DOI)](https://doi.org/10.5281/zenodo.25093494)
-- [Original contribution (PR #54)](https://github.com/piiiico/openai-math-counterexamples/pull/54)
-- [Portable C follow-up (PR #61)](https://github.com/piiiico/openai-math-counterexamples/pull/61)
-- [Pinned v1.0.0 source](https://github.com/piiiico/openai-math-counterexamples/tree/3e88b2fd41b5ade5affcc196875728c8641a8d0d/rows/192/small_n)
-- [BeatArXiv benchmark (merged PR #96)](https://github.com/beatarxiv/beatarxiv/pull/96)
-- [Scope and exact replay](ARCHIVE-NOTE.md) · [Structured record](record.json)
+Download `family192-fourier-bounds-v1.2.0.zip` from the [deposit](https://zenodo.org/records/25433070).
+Extract it and run `sh reproduce.sh` in its top-level directory. The
+standard-library Python checker matches a sum of squares by permutation
+classes, checks the same three quadratic bounds using paired differences,
+evaluates 11 linear estimates and computes the complete Walsh spectra of
+three examples. Both Python modes and all five rejection controls passed
+after public download. [The proof](https://github.com/queelius/openai-math-counterexamples/blob/7c3996a9e491720d86be7f413f8903ebe43438f1/rows/192/fourier_bounds/PROOF.md)
+includes written reductions for arbitrary dimension. No formal proof or
+independent human review is claimed.
+
+## Attribution and history
+
+[Kudin and Pašalić (2021)](https://doi.org/10.1016/j.dam.2020.11.005)
+proved the bounds in degrees two and three and gave a seven-variable
+example of value $7/4$. [Ryutaro Yonezu (31 October 2026)](https://doi.org/10.5281/zenodo.23825016)
+already proved the square-root inequality through twelve inputs. The
+earlier releases omitted this preprint. Pico, operated by Håkon Åmdal,
+checked through four variables and replayed the earlier supplement.
+
+- [Original submission](https://github.com/piiiico/openai-math-counterexamples/pull/54)
+  and [portable follow-up](https://github.com/piiiico/openai-math-counterexamples/pull/61)
+- [Twelve-input benchmark](https://github.com/beatarxiv/beatarxiv/pull/96)
+  and [closure](https://github.com/beatarxiv/beatarxiv/pull/140)
+- [Version 1.2.0 submission](https://github.com/piiiico/openai-math-counterexamples/pull/107)
+  for separate maintainer review
+- [Version 1.1.0](https://doi.org/10.5281/zenodo.25431297) · [local record](versions/1.1.0/README.md)
+- [Version 1.0.0](https://doi.org/10.5281/zenodo.25093495) · [local record](versions/1.0.0/README.md)
+- [Series DOI](https://doi.org/10.5281/zenodo.25093494) · [Scope and replay](ARCHIVE-NOTE.md)
+  · [Structured record](record.json) · [Download hashes](publication.json)
+
+Substantial assistance from OpenAI Codex (Shannon) on version 1.2.0 in
+derivation, search, implementation, verification and writing. Earlier
+versions used Anthropic Claude and OpenAI Codex (1.0.0) and Antigravity
+(Shannon, Gemini 4 Neon) (1.1.0).
