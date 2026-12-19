@@ -12,8 +12,8 @@ OpenAI's dimension-three tiling construction. [Pinned public supplement](https:/
 Pico approved the supplement, which merged on November 29, 2026. The
 original packet supplies the exact computations and written arguments.
 The modulus-four witness was independently replayed for a BeatArXiv
-benchmark proposed on December 11, 2026. The proposal sets modulus
-three as the target and awaits maintainer review. [Original PR](https://github.com/piiiico/openai-math-counterexamples/pull/63) · [BeatArXiv benchmark proposal](https://github.com/beatarxiv/beatarxiv/pull/93)
+benchmark proposed on December 11, 2026 and merged on December 19, 2026
+(`papers/rigid-residue-transversal`); modulus three remains the open target. [Original PR](https://github.com/piiiico/openai-math-counterexamples/pull/63) · [BeatArXiv benchmark PR #93](https://github.com/beatarxiv/beatarxiv/pull/93)
 
 The finite checker and the published witness are available from the pinned
 source. The full tiling theorem is outside the scope of these computations.

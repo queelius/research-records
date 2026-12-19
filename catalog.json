@@ -796,7 +796,22 @@
       "id": "small-order-c7-saturation",
       "metadata": "records/small-order-c7-saturation/record.json",
       "readme": "records/small-order-c7-saturation/README.md"
+    },
+    {
+      "id": "mo-66904-vector-valued-l2-infimum",
+      "metadata": "records/mo-66904-vector-valued-l2-infimum/record.json",
+      "readme": "records/mo-66904-vector-valued-l2-infimum/README.md"
+    },
+    {
+      "id": "mo-334008-hartogs-taylor-coefficients",
+      "metadata": "records/mo-334008-hartogs-taylor-coefficients/record.json",
+      "readme": "records/mo-334008-hartogs-taylor-coefficients/README.md"
+    },
+    {
+      "id": "mo-199031-trigonometric-multiple-integral-refutation",
+      "metadata": "records/mo-199031-trigonometric-multiple-integral-refutation/record.json",
+      "readme": "records/mo-199031-trigonometric-multiple-integral-refutation/README.md"
     }
   ],
-  "updated_at": "2026-12-14T20:47:12+00:00"
+  "updated_at": "2026-12-19T21:55:00+00:00"
 }

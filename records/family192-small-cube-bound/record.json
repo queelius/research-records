@@ -94,7 +94,11 @@
   },
   "platform": {
     "beatarxiv": {
-      "status": "benchmark_proposed",
+      "status": "merged",
+      "submitted_date": "2026-12-11",
+      "merged_at": "2026-12-19T13:01:21Z",
+      "merge_commit": "65cbae63319fd0187cc80e6879207db716d3fecf",
+      "benchmark_path": "papers/boolean-fourier-degree-n12",
       "pr": 96,
       "url": "https://github.com/beatarxiv/beatarxiv/pull/96",
       "commit": "14ef8ebdeed244b9b69e03a47c94fc2161103f8b",

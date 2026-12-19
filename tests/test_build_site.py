@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import pathlib
+import re
 import sys
 import tempfile
 import unittest
@@ -350,6 +351,24 @@ class TestBuildSiteIntegration(unittest.TestCase):
             for rec in payload["records"]:
                 self.assertTrue((out / "records" / rec["id"] / "index.html").is_file())
                 self.assertTrue((out / "records" / rec["id"] / "record.json").is_file())
+
+    def test_live_repository_catalog_and_readme_parity(self) -> None:
+        catalog = json.loads((REPO_ROOT / "catalog.json").read_text(encoding="utf-8"))
+        catalog_entries = catalog["records"]
+        catalog_id_list = [entry["id"] for entry in catalog_entries]
+        self.assertEqual(len(catalog_id_list), len(set(catalog_id_list)), "Duplicate IDs in catalog.json")
+
+        catalog_ids = set(catalog_id_list)
+        disk_ids = {p.name for p in (REPO_ROOT / "records").iterdir() if p.is_dir()}
+        self.assertEqual(disk_ids, catalog_ids, "Mismatch between records/ directories and catalog.json")
+
+        for entry in catalog_entries:
+            self.assertTrue((REPO_ROOT / entry["metadata"]).is_file(), f"Missing metadata for {entry['id']}")
+            self.assertTrue((REPO_ROOT / entry["readme"]).is_file(), f"Missing README for {entry['id']}")
+
+        readme_text = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
+        readme_ids = set(re.findall(r"\(records/([a-z0-9-]+)/README\.md\)", readme_text))
+        self.assertEqual(readme_ids, catalog_ids, "Mismatch between README.md record links and catalog.json")
 
 
 if __name__ == "__main__":

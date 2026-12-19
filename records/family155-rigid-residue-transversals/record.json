@@ -65,11 +65,14 @@
   },
   "platform_transfer": {
     "platform": "BeatArXiv",
-    "status": "submitted",
+    "status": "merged",
     "date": "2026-12-11",
+    "merged_at": "2026-12-19T13:02:00Z",
+    "merge_commit": "4fae5240a510d3c29737fda59560837b9752b3e1",
+    "benchmark_path": "papers/rigid-residue-transversal",
     "url": "https://github.com/beatarxiv/beatarxiv/pull/93",
     "head_commit": "f31d06eebf3314491e4a3f0acf2301169e3d30ed",
-    "scope": "Benchmark proposal for improving the modulus-four witness. A smaller modulus has yet to be witnessed."
+    "scope": "Merged BeatArXiv benchmark (papers/rigid-residue-transversal) for improving the modulus-four witness. A smaller modulus has yet to be witnessed."
   },
   "archival_status": {
     "state": "published",
