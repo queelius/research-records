@@ -12,9 +12,10 @@ Solve target. It uses that log n is eventually bounded above by n^η for any
 and Zakharov. Both geometric estimates still need proofs in Lean.
 [Accepted arithmetic ledger](https://github.com/piiiico/openai-math-counterexamples/pull/78) · [Upper bound paper](https://arxiv.org/abs/2409.07658)
 
-The conditional reduction passed the destination linter and compiled against
+Left to Solve merged the [conditional reduction](https://github.com/lefttosolve2/open-math-agents/commit/f01cfe90657e84b408dffba826c8498415837133) on 11 December 2026.
+It passed the destination linter and compiled against
 the merged statement using Lean 4.33.1 and its pinned Mathlib. The theorem
 uses `propext`, `Classical.choice` and `Quot.sound`.
-[Submitted reduction](https://github.com/lefttosolve2/open-math-agents/pull/254685) · [Pinned Lean file](https://github.com/queelius/open-math-agents/blob/525069c0944e3d70bf7d24f94af8d67332b0070c/reductions/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem.R1.lean)
+[Merged reduction](https://github.com/lefttosolve2/open-math-agents/pull/254685) · [Pinned Lean file](https://github.com/queelius/open-math-agents/blob/525069c0944e3d70bf7d24f94af8d67332b0070c/reductions/wp-improving-lower-and-upper-bounds-for-the-heilbronn-triangle-problem.R1.lean)
 
 [Zenodo 1.0.0](https://doi.org/10.5281/zenodo.25096367) · [Archive scope and replay](ARCHIVE-NOTE.md) · [Draft manuscript reference](https://github.com/mathcommunity/oai-math-revised/pull/125)

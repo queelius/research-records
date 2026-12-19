@@ -23,7 +23,7 @@
     "target_id": "oeis-a290653",
     "target_declaration": "OMA.S_oeis_a290653.main",
     "proof_lines": 6954,
-    "proof_bytes": 396187,
+    "proof_bytes": 405383,
     "proof_sha256": "ef3f5f7c6c7b0b309f037282736a848375777c7f5ff20898d581b74030431d0c",
     "statement_sha256": "d8e6d542be9fef4e8e4e08cbb102158729cee1393c52048b7604caa36a031415",
     "generator_sha256": "c4eb4c584b61401c34c49ac860b11d341695ed4afdf6153df59ab6fb88770852",

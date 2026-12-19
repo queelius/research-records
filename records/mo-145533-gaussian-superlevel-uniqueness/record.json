@@ -18,7 +18,7 @@
     "source_commit_scope": "Archived self-contained Lean 4.33.1 proof of mo-145533 (OMA.S_mo_145533.main), machine-checked d=1 sharpness counterexample (tools/mo-145533-d1-control.lean), and contributions.yaml entry matching PR #217679."
   },
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/mo-145533-gaussian-superlevel-uniqueness",
-  "claim": "Complete, self-contained, kernel-verified Lean 4.33.1 proof of OMA.S_mo_145533.main (MathOverflow 145533 / lefttosolve.com open problem mo-145533): in dimension d > 1, two finite linear combinations of isotropic Gaussians of common bandwidth sigma > 0 whose superlevel sets {f >= 1} = {g >= 1} coincide and have nonempty interior must be identically equal (f = g). Includes a from-scratch formalization of the differential Ax-Schanuel theorem (ax_schanuel_dim_le) over LaurentSeries K and a machine-checked d=1 sharpness counterexample. Formalizes the Ax-Schanuel proof strategy outlined by @lozeio; no independent human peer review or upstream PR merge is claimed.",
+  "claim": "Complete, self-contained, kernel-verified Lean 4.33.1 proof of OMA.S_mo_145533.main (MathOverflow 145533 / lefttosolve.com open problem mo-145533): in dimension d > 1, two finite linear combinations of isotropic Gaussians of common bandwidth sigma > 0 whose superlevel sets {f >= 1} = {g >= 1} coincide and have nonempty interior must be identically equal (f = g). Includes a from-scratch formalization of the differential Ax-Schanuel theorem (ax_schanuel_dim_le) over LaurentSeries K and a machine-checked d=1 sharpness counterexample. Formalizes the Ax-Schanuel proof strategy outlined by @lozeio; no independent human peer review is claimed.",
   "scope": {
     "target_id": "mo-145533",
     "target_declaration": "OMA.S_mo_145533.main",
@@ -31,7 +31,9 @@
     "upstream_commit": "5a71ab4f49dfb37c35f82ff59854f6734f11bc1e",
     "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/217679",
     "upstream_pr_state_at_publication": "open",
-    "upstream_pr_state": "merged"
+    "upstream_pr_state": "merged",
+    "upstream_merged_at": "2026-12-07T09:24:28Z",
+    "upstream_merge_commit": "0244a34c25a76bc5a50683042e9529b00ae7ac20"
   },
   "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
   "ai_assistance": [
@@ -45,7 +47,7 @@
   "license": "Apache-2.0",
   "limitations": [
     "Implements the Ax-Schanuel proof strategy outlined on lefttosolve.com by @lozeio; the contribution here is the complete self-contained Lean 4 formalization of differential Ax-Schanuel and the Gaussian superlevel proof.",
-    "Upstream PR #217679 was open at archive time; no upstream merge is claimed.",
+    "Upstream PR #217679 was open at archival time and merged the next day.",
     "Pinned Mathlib .olean caches (formal-conjectures@9097e2f90e66) were reused during replay.",
     "No independent human peer review is claimed."
   ],

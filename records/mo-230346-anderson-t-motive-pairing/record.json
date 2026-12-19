@@ -30,7 +30,10 @@
     "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
     "upstream_commit": "06a7a0b5025f1d159027b60d75f839b3cf5ac963",
     "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/223391",
-    "upstream_pr_state_at_publication": "open"
+    "upstream_pr_state_at_publication": "open",
+    "upstream_pr_state": "merged",
+    "upstream_merged_at": "2026-12-08T01:21:23Z",
+    "upstream_merge_commit": "415ef49ced145b1b12fa8237ce69c8581d84da5e"
   },
   "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
   "ai_assistance": [
@@ -119,6 +122,10 @@
     {
       "date": "2026-12-07",
       "event": "Verified OMA.solution via tools/check.sh (j-d9598418), submitted PR #223391, passed 3 controls (j-d9a0174f, j-9c47b6ff), and published Zenodo 10.5281/zenodo.24946182."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Left to Solve merged PR #223391."
     }
   ]
 }

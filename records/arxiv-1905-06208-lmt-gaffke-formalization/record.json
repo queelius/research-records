@@ -27,7 +27,9 @@
     "proof_sha256": "36c0b6eb6ece2b8f6746a988573bd3690058debe5af1a6f455d7f1157691753e",
     "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
     "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/205893",
-    "upstream_pr_state_at_publication": "open"
+    "upstream_pr_state_at_publication": "open",
+    "upstream_pr_state": "closed",
+    "upstream_closed_at": "2026-12-14T08:26:44Z"
   },
   "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
   "ai_assistance": [
@@ -117,6 +119,10 @@
     {
       "at": "2026-12-06T14:04:13.706449+00:00",
       "event": "Published v1.0.0 archive to Zenodo (10.5281/zenodo.24891279, concept 10.5281/zenodo.24891278) and byte-verified all 3 deposited files."
+    },
+    {
+      "at": "2026-12-14T08:26:44Z",
+      "event": "PR #205893 closed without a merge. The independent Lean proof remains available in the archive."
     }
   ]
 }

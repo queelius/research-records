@@ -24,13 +24,16 @@
     "target_declaration": "OMA.S_arxiv_2210_11184.main",
     "polarity": "disproof",
     "proof_lines": 3108,
-    "proof_bytes": 179092,
+    "proof_bytes": 187030,
     "proof_sha256": "d2a37e853f514e5817c22a32d381bf470dd6e1be53ce0e91b9e28bd4e002cfd8",
     "statement_sha256": "5bd019426fa76495dde3ff8bcbbf2dcf5a254f2d5bfb88e08a3a965982979450",
     "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
     "upstream_commit": "3aef98a6e448a3739e80f8eb93396246b91badea",
     "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/213210",
-    "upstream_pr_state_at_publication": "open"
+    "upstream_pr_state_at_publication": "open",
+    "upstream_pr_state": "merged",
+    "upstream_merged_at": "2026-12-07T01:35:57Z",
+    "upstream_merge_commit": "01a36ded76a1e159387a88ae1d8eedeb8b4595f4"
   },
   "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
   "ai_assistance": [
@@ -125,6 +128,10 @@
     {
       "at": "2026-12-06T16:40:32.844154+00:00",
       "event": "Published v1.0.0 archive to Zenodo (10.5281/zenodo.24898368, concept 10.5281/zenodo.24898367) and byte-verified all 3 deposited files."
+    },
+    {
+      "at": "2026-12-07T01:35:57Z",
+      "event": "Left to Solve merged PR #213210."
     }
   ]
 }

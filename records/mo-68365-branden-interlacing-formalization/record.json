@@ -32,7 +32,9 @@
     "upstream_repository": "https://github.com/lefttosolve2/open-math-agents",
     "upstream_commit": "4355e43c4cbccdcd3780dd33cbd7ba01b3aaa87e",
     "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/216636",
-    "upstream_pr_state_at_publication": "open"
+    "upstream_pr_state_at_publication": "open",
+    "upstream_pr_state": "closed",
+    "upstream_closed_at": "2026-12-11T17:52:25Z"
   },
   "human_role": "Alexander Richard Towell directs and stewards the work and authorized the publication; no independent human proof review is claimed.",
   "ai_assistance": [
@@ -128,6 +130,10 @@
     {
       "at": "2026-12-06T21:34:33.835159+00:00",
       "event": "Published v1.0.0 archive to Zenodo (10.5281/zenodo.24907430, concept 10.5281/zenodo.24907429) and byte-verified all 3 deposited files."
+    },
+    {
+      "at": "2026-12-11T17:52:25Z",
+      "event": "The statement correction in PR #216636 closed without a merge. That PR contained only the statement change."
     }
   ]
 }

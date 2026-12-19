@@ -69,11 +69,13 @@
   "upstream_submission": {
     "url": "https://github.com/lefttosolve2/open-math-agents/pull/254685",
     "head_commit": "525069c0944e3d70bf7d24f94af8d67332b0070c",
-    "status": "submitted",
-    "current_pr_state": "OPEN",
+    "status": "merged",
+    "current_pr_state": "MERGED",
     "destination_checks": {
       "check": "SUCCESS"
-    }
+    },
+    "merged_at": "2026-12-11T18:39:33Z",
+    "merge_commit": "f01cfe90657e84b408dffba826c8498415837133"
   },
   "license": "MIT for the original arithmetic audit and supplemental material. The manuscript and Left to Solve source retain Apache-2.0.",
   "mathematical_scope": "The arithmetic audit inventories eight excluded items, including estimates with implicit constants and the norm decomposition at degree 41. Its low-degree checks are finite evidence. The Lean reduction assumes both geometric bounds. It leaves their geometric proofs as two explicit premises.",
@@ -147,6 +149,12 @@
       "sha256": "1b3efe306116b5e21a17421b6383c306dc7e4ef97c89189e21df244411d18b74",
       "md5": "e3c4524cc08b6d67122e84b4007f3963",
       "public_download_verified": true
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "event": "Left to Solve merged PR #254685. Both geometric bounds remain hypotheses of the Lean reduction."
     }
   ]
 }
