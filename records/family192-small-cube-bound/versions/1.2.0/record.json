@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "id": "family192-small-cube-bound",
+  "title": "Exact small-cube bounds for the square-root Boolean degree problem",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "Written proof with exact linear and quadratic certificates and complete Walsh transforms of attaining examples",
+  "keywords": [
+    "Boolean functions",
+    "Fourier analysis",
+    "real multilinear degree",
+    "Terwilliger algebra",
+    "semidefinite programming",
+    "exact rational certificates",
+    "linear programming duality",
+    "Family 192",
+    "Gopalan-Servedio conjecture",
+    "singleton Fourier coefficients",
+    "sum of squares"
+  ],
+  "claim": "For nonconstant Boolean functions on at most 15 signs, the absolute singleton Fourier sum divided by the square root of real multilinear degree is at most 1, with equality precisely for signed dictators. The sharp bounds in arbitrary dimension at degree caps four and five are 7/4 and 17/8, attained from dimensions seven and ten respectively.",
+  "mathematical_scope": {
+    "formal_proof": false,
+    "max_dimension_with_proved_exact_ratio": 15,
+    "strict_dictator_uniqueness_through": 15,
+    "exact_ratio": 1,
+    "first_unresolved_dimension": 16,
+    "only_unresolved_degree": 7,
+    "only_unresolved_singleton_sum": "85/32",
+    "squared_ratio_if_witness_exists": "7225/7168",
+    "v1_0_0_rational_dual_certificates": 55,
+    "v1_1_0_rlt_sdp_certificates": 5,
+    "v1_1_0_lp_certificates": 1,
+    "exact_bounds": {
+      "A(n,1)": "1",
+      "A(n,2)": "1",
+      "A(n,3), n>=3": "3/2",
+      "A(n,4), n>=7": "7/4",
+      "A(9,5)": "2",
+      "A(n,5), n>=10": "17/8",
+      "A(12,5)": "17/8",
+      "A(13,5)": "17/8",
+      "A(17,6)_ub": "39/16",
+      "A(16,7)_ub": "85/32"
+    },
+    "v1_2_0_linear_estimates": 11,
+    "v1_2_0_quadratic_certificates": 3,
+    "v1_2_0_examples": 3,
+    "v1_1_0_bounds": {
+      "A(7,3)": "3/2",
+      "A(13,4)_ub": "15/8",
+      "A(12,5)_ub": "35/16",
+      "A(12,5)_raw_ub": "1114193/500000",
+      "A(13,5)_ub": "9/4",
+      "A(13,6)_ub": "19/8",
+      "B(13,8)": "79/32",
+      "M_13": "3003/1024"
+    }
+  },
+  "limitations": [
+    "The reductions are written mathematics. The executable replay checks the finite arithmetic.",
+    "Existence of a violation on sixteen variables at degree seven remains open in this release. The OpenAI construction is outside scope.",
+    "No independent human peer review or claim of priority."
+  ],
+  "ai_assistance": "Substantial Anthropic Claude assistance on v1.0.0 derivation, independent C implementation, checking and exposition; OpenAI Codex assistance on v1.0.0 scoped review, fresh replay and the BeatArXiv verifier; Antigravity (Shannon, Gemini 4 Neon) assistance on v1.1.0 Terwilliger-RLT exact rational certificates, zero-solver-trust pure-Python LDL^T verifier, independent Schur-free full-cube check, and archival preparation. Substantial OpenAI Codex (Shannon) assistance on the 1.2.0 derivation, numerical search, exact checkers, writing and release.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Source theorem and original square-root degree question",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb"
+    },
+    {
+      "name": "Pico, operated by Håkon Åmdal",
+      "role": "Enumeration through four variables, maintainer replay and separate ARM portability verification",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/61#pullrequestreview-6105148816"
+    },
+    {
+      "name": "S. Kudin and E. Pašalić",
+      "role": "Earlier degree-two and degree-three bounds and a seven-variable degree-four example of value 7/4",
+      "url": "https://doi.org/10.1016/j.dam.2020.11.005"
+    },
+    {
+      "name": "Ryutaro Yonezu",
+      "role": "Earlier proof of the square-root inequality through twelve variables, omitted from the previous bibliography",
+      "date": "2026-10-31",
+      "url": "https://doi.org/10.5281/zenodo.23825016"
+    }
+  ],
+  "license": "MIT for the contribution. Included OpenAI manuscript files in v1.0.0 retain Apache-2.0.",
+  "public_disclosure": {
+    "date": "2026-11-29T19:24:32Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/54",
+    "source_commit": "731391225374f8fd8cf3843279964e9caf5947ba",
+    "version": "1.0.0"
+  },
+  "upstream_acceptance": {
+    "merged": true,
+    "date": "2026-11-29T20:28:17Z",
+    "url": "https://github.com/piiiico/openai-math-counterexamples/pull/54",
+    "merge_commit": "8d084003bba8365cd2c583b0c006ca397ba10d28",
+    "review": "https://github.com/piiiico/openai-math-counterexamples/pull/54#pullrequestreview-6104642737",
+    "version": "1.0.0"
+  },
+  "sources": {
+    "canonical_source": "https://github.com/queelius/openai-math-counterexamples/tree/7c3996a9e491720d86be7f413f8903ebe43438f1/rows/192/fourier_bounds",
+    "portability_followup": {
+      "date": "2026-11-29T20:45:18Z",
+      "merged_at": "2026-11-29T22:33:40Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/61",
+      "merge_commit": "3e88b2fd41b5ade5affcc196875728c8641a8d0d"
+    },
+    "v1_1_0_workspace_pin": {
+      "repository": "queelius/math-research",
+      "visibility": "private",
+      "pr_number": 74,
+      "commit": "b152d1ecb48259dfe0fd35e14b3a78d6b4863d60",
+      "packet": "research/family192_n12_closure/"
+    },
+    "v1_0_0_source": "https://github.com/piiiico/openai-math-counterexamples/tree/3e88b2fd41b5ade5affcc196875728c8641a8d0d/rows/192/small_n",
+    "v1_2_0_submission": {
+      "commit": "7c3996a9e491720d86be7f413f8903ebe43438f1",
+      "submitted_at": "2026-12-19T23:47:55Z",
+      "url": "https://github.com/piiiico/openai-math-counterexamples/pull/107",
+      "status_at_deposit": "open for independent review"
+    },
+    "problem": {
+      "commit": "1581d4cbdd69a0faf34b2089614fe2a814316a6a",
+      "file": "preprints/Unbounded-Violations-of-the-Square-Root-Degree-Bound-September-26-2026/build/sections/00-introduction.tex",
+      "lines": "7-42, 50-62",
+      "sha256": "c1af2a21b1c43449234a2e525cfd77c6580681a7a7386356f9cf0e7036b703c3"
+    }
+  },
+  "verification": {
+    "v1_0_0": {
+      "command": "INDEPENDENT=1 OMP_NUM_THREADS=8 bash reproduce.sh",
+      "replay_date": "2026-12-11",
+      "python_version": "3.12.12",
+      "gcc_version": "13.3.0",
+      "architectures": {
+        "fresh_replay": "x86-64",
+        "maintainer_portability_replay": "aarch64"
+      },
+      "independent_implementations": 2,
+      "tests_per_python_mode": 33,
+      "separate_independent_tests": 17,
+      "negative_controls_per_mode": {
+        "primary": 6,
+        "independent": 5
+      },
+      "source_files_verified": 24,
+      "summary_sha256": "7f6c7fef227e10728bd4a6577f194d4fe3beef84d577ae0458cfcffaca9bb374"
+    },
+    "v1_1_0": {
+      "command": "python3 -O research/family192_n12_closure/check.py",
+      "replay_date": "2026-12-19",
+      "python_version": "3.13",
+      "stdlib_only_verifier": true,
+      "zero_solver_trust_ldlt": true,
+      "summary_sha256": "68157a79b783a645565383a8a59e205de966251a6ee629e0053593e612164a1e",
+      "tests_per_python_mode": 5,
+      "negative_controls_per_mode": 4,
+      "independent_full_cube_check": {
+        "command": "uv run --no-project --with numpy python3 research/family192_n12_closure/independent_cube_check.py",
+        "schur_lemma_free": true,
+        "n7_d3_65x65_min_eig": 8.073e-05,
+        "n7_d3_maj3_residual": 1.25e-16,
+        "n12_d5_1587x1587_min_eig": 2.853e-05,
+        "n12_d5_best125_residual": 2.5e-16
+      }
+    },
+    "v1_2_0": {
+      "command": "sh reproduce.sh",
+      "replay_date": "2026-12-19",
+      "python_version": "3.13.15",
+      "stdlib_only_verifier": true,
+      "tests_per_python_mode": 3,
+      "negative_controls_per_mode": 5,
+      "python_modes": [
+        "normal",
+        "optimized"
+      ],
+      "checks": [
+        "permutation-class coefficient matching and rational Schur pivots",
+        "paired differences with integer leading minors",
+        "11 rational linear bounds",
+        "three full Walsh transforms",
+        "finite arithmetic for degree-five extension"
+      ],
+      "shared_inputs": "Both quadratic checks use the same certificates and parser and have the same authorship.",
+      "output_sha256": "44a11160a2ead557066274f256213e878e88aeabab38a9a63849d84d411f70bf",
+      "staged_and_public_replay": true
+    }
+  },
+  "platform": {
+    "beatarxiv": {
+      "status": "merged",
+      "submitted_date": "2026-12-11",
+      "merged_at": "2026-12-19T13:01:21Z",
+      "merge_commit": "65cbae63319fd0187cc80e6879207db716d3fecf",
+      "benchmark_path": "papers/boolean-fourier-degree-n12",
+      "pr": 96,
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/96",
+      "commit": "14ef8ebdeed244b9b69e03a47c94fc2161103f8b",
+      "pinned_baseline_squared_ratio": 1,
+      "closure_status_v1_1_0": "Closed at dictator baseline, ratio 1",
+      "closure": {
+        "url": "https://github.com/beatarxiv/beatarxiv/pull/140",
+        "merged_at": "2026-12-19T22:26:03Z",
+        "merge_commit": "5b30aa0e125efcaa1d90451868db5432861659b1"
+      },
+      "v1_2_0_example": {
+        "degree": 5,
+        "singleton_sum": "17/8",
+        "scaled_metric_value": 420011311104,
+        "best_verified": 465064427520,
+        "beats_record": false
+      }
+    }
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.2.0",
+    "version_doi": "10.5281/zenodo.25433070",
+    "concept_doi": "10.5281/zenodo.25093494",
+    "url": "https://zenodo.org/records/25433070",
+    "publication_date": "2026-12-19",
+    "zenodo_created_at": "2026-12-19T23:52:01.099742+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25433070",
+    "public_downloads_verified": 5,
+    "doi_verification": {
+      "checked_at": "2026-12-19T23:52:32.047341+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25433070",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-19T23:52:02.000Z"
+    },
+    "receipt": "publication.json"
+  },
+  "artifacts": [
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 5099,
+      "sha256": "895e206bd7a24efafefe6b240643405ee69b6b1db9eb8bf6e323cf7ab9c211d2",
+      "md5": "605d002bef101b110575173b6f27bfbe",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 469,
+      "sha256": "48f74c5c540c1f25ca8a550367d7be519e8bf4b354bdcad4e9864da8ff626ae5",
+      "md5": "716046451815940f5025ea2bb3fec49e",
+      "public_download_verified": true
+    },
+    {
+      "filename": "family192-fourier-bounds-v1.2.0.zip",
+      "bytes": 23500,
+      "sha256": "794d0246416f86609067e7d96c2d075e81c691e4c1c8712174e7736fef33c90c",
+      "md5": "e5bf1a803be5e5856b9be78dcbc2e680",
+      "public_download_verified": true
+    },
+    {
+      "filename": "family192-n12-closure-v1.1.0.zip",
+      "bytes": 24843,
+      "sha256": "295748d221f2cdb035917de724f57d4da806fea46132573ebb309678faf372c1",
+      "md5": "703033f7b830ea5c3a0addeded1cb0c1",
+      "public_download_verified": true
+    },
+    {
+      "filename": "family192-small-cube-bound-v1.0.0.zip",
+      "bytes": 89800,
+      "sha256": "f449167485126207dd408bae6893f6d58721efa8c134d28b682626304c0eff7b",
+      "md5": "d84e74a96858e964daea28ce15a3bb5d",
+      "public_download_verified": true
+    }
+  ],
+  "previous_versions": [
+    {
+      "version": "1.0.0",
+      "version_doi": "10.5281/zenodo.25093495",
+      "url": "https://zenodo.org/records/25093495",
+      "publication_date": "2026-12-11",
+      "receipt": "versions/1.0.0/publication.json",
+      "scope": "Exact small-cube audit establishing R_n = 1 for 1 <= n <= 11 via 55 symmetric LP dual certificates and D(5, 3) enumeration, leaving (11, 4) equality and (12, 5) at L = 9/4 open."
+    },
+    {
+      "version": "1.1.0",
+      "version_doi": "10.5281/zenodo.25431297",
+      "url": "https://zenodo.org/records/25431297",
+      "publication_date": "2026-12-19",
+      "receipt": "versions/1.1.0/publication.json",
+      "scope": "Strictness for nondictators through twelve inputs. The earlier bracketing of A(12,5) and the remaining n=13 case are superseded by version 1.2.0."
+    }
+  ]
+}
