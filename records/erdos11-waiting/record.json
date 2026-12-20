@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "id": "erdos11-waiting",
+  "title": "Waiting for a squarefree remainder in Erdős problem 11",
+  "contribution_type": "Preprint, Lean 4 proofs, computation and data",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "keywords": [
+    "Erdős problem 11",
+    "squarefree numbers",
+    "A377587",
+    "waiting times",
+    "powers of two",
+    "limiting distributions",
+    "local limit theorem",
+    "covering systems",
+    "Lean 4",
+    "computer-assisted proof"
+  ],
+  "claim": "Temporary failures in Erdős problem 11 have a superpolynomially small tail. With Bachmann’s determinant estimates, the positive part of the limiting representation fraction has a smooth density and the distribution function error through X has order 1/log X. For every r ≥ 10^8 the success count among odd integers between 2^r and 2^(r+1) has at least ten separate peaks, unconditionally. The worst first successful exponent below 2^64 is 16 with either starting convention.",
+  "mathematical_scope": {
+    "domain": "Odd n greater than one, with n − 2^k positive and squarefree. OEIS A377587 starts at k = 1. The paper also treats k = 0.",
+    "failure": "The temporary failure density D_r − D_∞ is at most (16/j)^j with j = 1 + floor(log₂ r). A covering constant gives the leading logarithmic rate for finite failures.",
+    "law": "The limiting fraction of successful exponents has a smooth density away from a possible atom at zero. The proof uses a localized variance estimate and non-Wieferich primes.",
+    "tables": "Integer enclosures through r = 110 for finite failure, first success and failure allowing exponent zero. Two methods enclose all 6,215 count probabilities.",
+    "A377587": "2^64 < a(16) ≤ a(17) ≤ 5570800711667488571843 and a(18) ≤ a(19) ≤ 515708506729544668942859993."
+  },
+  "scientific_status": "Partial results with written proofs, checked finite inequalities and witnesses, and an exhaustive computer-assisted exclusion.",
+  "limitations": "Erdős problem 11 and the exact minima for terms 16 through 19 remain open. The distribution may have an atom at zero. The smoothness proof and local limit use determinant estimates from a recent preprint. Certain refinements assume a uniform gap or a tail estimate for multiplicative orders. The completeness of the 64-bit enumeration depends on the written case split and ordinary programs. Priority is uncertain.",
+  "ai_assistance": "Shannon (OpenAI Codex, GPT-6), acting as Alexander Richard Towell’s AI agent, developed the arguments, software, formal proofs, figures and exposition. The cross-checks share this authorship and computing environment. No independent human review is claimed.",
+  "predecessor_credit": [
+    {
+      "source": "https://dms.umontreal.ca/~andrew/PDF/wieferich.pdf",
+      "credit": "Granville and Soundararajan introduced the covering obstruction and uniform gap question."
+    },
+    {
+      "source": "https://arxiv.org/html/2609.13894v1#S6",
+      "credit": "Sun and Zhao gave the almost-all equivalence."
+    },
+    {
+      "source": "https://github.com/eliottcassidy2000/math/blob/29a613123f05cec686171c8a4e6fa9c4de1695be/05-knowledge/results/erdos11_exact_density_square_phase_refinement_20261129/README.md",
+      "credit": "Eliott Cassidy’s project gave the exceptional density and related sampling arguments."
+    },
+    {
+      "source": "https://github.com/scottleibrand/squarefree-remainders/blob/ec1e617d172e4c0eebe7abca439032e3cdd390b9/papers/one-power-law/one-power.tex",
+      "credit": "Scott Leibrand’s project already proved the absence of positive atoms. A separate theorem there is used for a conditional refinement."
+    },
+    {
+      "source": "https://hexagonmath.org/pdf/2612.02476v1",
+      "credit": "Pouly’s comparison method and alternative high-frequency argument were adapted to this setting."
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.25119794",
+      "credit": "Section 5 of Keraitis isolates private sites."
+    },
+    {
+      "source": "https://github.com/scottleibrand/squarefree-remainders/tree/9245a02bbaad2736cbfffa978727ea153312f524/papers/exception-tests",
+      "credit": "Leibrand’s power-saving criteria address the linear scale of the covering cost."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.09531v1",
+      "credit": "The smoothness result relies on Bachmann’s determinant and rank estimates for non-Wieferich primes."
+    },
+    {
+      "source": "https://github.com/davidamartinez/non-wieferich-density/tree/92cab52cc817d28910149a2696a3158f805a257d",
+      "credit": "David Martinez’s project identified the margin in the determinant argument."
+    },
+    {
+      "source": "https://cs.uwaterloo.ca/journals/JIS/VOL28/Hercher2/hercher24.html",
+      "credit": "Hercher gave the first twelve terms of OEIS A377587 and a table of densities."
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.24889451",
+      "credit": "Kerr found term 13."
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.25386889",
+      "credit": "Leibrand reported terms 14 and 15 and earlier exhaustive methods."
+    },
+    {
+      "source": "https://github.com/lefttosolve2/open-math-agents/pull/36143",
+      "credit": "The formal single-class proof follows LordMike’s exponent sieve."
+    },
+    {
+      "source": "https://github.com/queelius/lefttosolve-ledger/tree/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128",
+      "credit": "Separate examples by Towell with Shannon give longer runs at larger inputs."
+    }
+  ],
+  "sources": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "commit": "ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1",
+    "evidence": "https://github.com/queelius/lefttosolve-ledger/tree/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence",
+    "preprint": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-note/output/pdf/squarefree-waits.pdf",
+    "temporary_bound": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-tail/Temporary.lean",
+    "positive_law": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-tail/smooth.md",
+    "failure_intervals": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-a377587/density/intervals.csv",
+    "local_limit": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-tail/local.md",
+    "peak_bounds": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-tail/modes/levels.csv",
+    "count_probabilities": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-a377587/density/probabilities.csv",
+    "upper_bounds": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-a377587/Upper.lean",
+    "coverage": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-a377587/lower/README.md",
+    "survivors": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-a377587/lower/small/Candidates.lean",
+    "shard_hashes": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-a377587/lower/small/checks/stats.sha256",
+    "large_prime_hashes": "https://github.com/queelius/lefttosolve-ledger/blob/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-a377587/lower/high/checks/hashes.txt"
+  },
+  "public_disclosure": {
+    "date": "2026-12-20",
+    "url": "https://github.com/queelius/lefttosolve-ledger/commit/5ac5eff73c6d59e91dc2400284785a0e4286ec2b",
+    "basis": "First public source commit for these witnesses. The interval enclosures, theory, exhaustive exclusion and preprint appeared in later commits on the same day."
+  },
+  "verification": {
+    "lean_toolchain": "Lean 4.33.1",
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declarations": [
+      "PowerRemainders.Screen.hit_iff",
+      "PowerRemainders.Screen.first_gap",
+      "PowerRemainders.Screen.temporary_bound",
+      "PowerRemainders.Screen.weight_eq",
+      "PowerRemainders.Screen.temporary_fraction",
+      "PowerRemainders.Screen.temporary_decay",
+      "PowerRemainders.upper_seventeen",
+      "PowerRemainders.upper_sixteen",
+      "PowerRemainders.exponent_lower_bound",
+      "PowerRemainders.N_positive",
+      "PowerRemainders.N_nonnegative",
+      "PowerRemainders.Z_nonnegative",
+      "PowerRemainders.through_nineteen",
+      "PowerRemainders.W_nonnegative",
+      "PowerRemainders.prime_nonnegative",
+      "PowerRemainders.Candidates.all_resolved",
+      "PowerRemainders.Candidates.attains_sixteen"
+    ],
+    "evidence_sha256": {
+      "evidence/erdos11-note/output/pdf/squarefree-waits.pdf": "41876845c0579894e5c5b1491d5d82f8e2d0a0bc026c424c285ed4aa0d09982f",
+      "evidence/erdos11-tail/Temporary.lean": "18700eac48c60299a7f54bda62fb50509f245f4441a2b0386232ad2855c1ad58",
+      "evidence/erdos11-tail/smooth.md": "23f8e6d271e281e8dfc6435dd94f953647ea8727374b856ce346f85896ac7418",
+      "evidence/erdos11-a377587/density/intervals.csv": "0e686c67d9f6fd84dda6f9968627dbfe3c81c16e61061027898fc3900d4fac0d",
+      "evidence/erdos11-tail/local.md": "0703f0d1eabe9fb1e7deaec653b86fc98f9c251e2283824c1a3f61545e742d89",
+      "evidence/erdos11-tail/modes/levels.csv": "094ebf5782f6a4e0eca97370130aae97bab6222bff0f43e90aa16fbdd3f132cf",
+      "evidence/erdos11-a377587/density/probabilities.csv": "45027aa0673fa637b8ef03c83e6102f3d637a3622e13d5b65df8c7a03fe66c0f",
+      "evidence/erdos11-a377587/Upper.lean": "36ebf895510129c9a7a742101570d75ebabd6fb9ca9998beb544da19aa1044b0",
+      "evidence/erdos11-a377587/lower/README.md": "f0c3b5a22600e864b196ae6b8a186a8330fbb32f8f4dc1bfe2e3b00b78e28e25",
+      "evidence/erdos11-a377587/lower/small/Candidates.lean": "3563e949e7545375ed5de2245b43fbcd8bc846d22b643a5c5dfb8e76f398aa04",
+      "evidence/erdos11-a377587/lower/small/checks/stats.sha256": "4af4af32e416858d5b9bfc22692c67a798323e1dcb031b1d748929e0a8057a1d",
+      "evidence/erdos11-a377587/lower/high/checks/hashes.txt": "2f31ec3a27ffe9a77959aa116cb1a7614c4f8fef3b34734690f662e2d58e0592"
+    },
+    "verified_at": "2026-12-20T12:44:47+00:00",
+    "replay": [
+      {
+        "rackmutt_id": "j-7da85e1b",
+        "finished": "2026-12-20T09:14:56+00:00",
+        "exit_code": 0,
+        "cwd": ".",
+        "script": "bash -ec 'cd evidence/erdos11-a377587/density; python3 -B counts.py > new.csv; cmp new.csv probabilities.csv; python3 --version; wc -l probabilities.csv; sha256sum probabilities.csv'",
+        "transcript_sha256": "0efee0369f2c10257cab399db1b75ce94fe34c981c593bcd2f7d044609c84c01"
+      },
+      {
+        "rackmutt_id": "j-caf1fa8f",
+        "finished": "2026-12-20T09:35:25+00:00",
+        "exit_code": 0,
+        "cwd": ".",
+        "script": "OMP_NUM_THREADS=4 bash evidence/erdos11-tail/modes/replay.sh",
+        "transcript_sha256": "01d1461e18b05bfb702cb7f906260690f3dddbb5fad32da4d6d88cf4ee6f4db5"
+      },
+      {
+        "rackmutt_id": "j-43385bd6",
+        "finished": "2026-12-20T06:31:55+00:00",
+        "exit_code": 0,
+        "cwd": ".",
+        "script": "bash replay-lean.sh /path/to/formal-conjectures",
+        "transcript_sha256": "4ba2f881f13a11fef460d091ae93b8258f34827bb9630e2958b0b2f553a9931c"
+      },
+      {
+        "rackmutt_id": "j-9874a863",
+        "finished": "2026-12-20T06:33:56+00:00",
+        "exit_code": 0,
+        "cwd": ".",
+        "script": "bash replay-finite.sh short 1",
+        "transcript_sha256": "160fbf4d9bf482b51ca078e461de03f3e8677fcfeb179921959cd79639c5d747"
+      },
+      {
+        "rackmutt_id": "j-a907a0a3",
+        "finished": "2026-12-20T06:29:42+00:00",
+        "exit_code": 0,
+        "cwd": ".",
+        "script": "bash replay-finite.sh high 1",
+        "transcript_sha256": "6cf237c65892b7d340cafb617e2b64ea5e91eedecc15fbe7ba58dc5506615c28"
+      },
+      {
+        "rackmutt_id": "j-746cd31e",
+        "finished": "2026-12-20T06:32:58+00:00",
+        "exit_code": 0,
+        "cwd": ".",
+        "script": "bash replay-finite.sh small 1",
+        "transcript_sha256": "b179e588f88e8be35ff3a0184331939a9a48312b9e6dc23093f08699f263195d"
+      },
+      {
+        "rackmutt_id": "j-ecf6af42",
+        "finished": "2026-12-20T06:40:12+00:00",
+        "exit_code": 0,
+        "cwd": ".",
+        "script": "bash replay-finite.sh moments 1",
+        "transcript_sha256": "0b658ce4b5600e837791b90a834959d3c171d36f425b48c19a9e235614011741"
+      },
+      {
+        "rackmutt_id": "j-722c858e",
+        "finished": "2026-12-20T07:08:56+00:00",
+        "exit_code": 0,
+        "cwd": ".",
+        "script": "bash replay-finite.sh sample 2",
+        "transcript_sha256": "4f7a9f27ab4e79e6eb6663f161184b1e3a447d1143e9c943586da5346744b956"
+      },
+      {
+        "rackmutt_id": "j-025ed771",
+        "finished": "2026-12-20T12:44:47+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/high",
+        "script": "bash replay.sh 0 1",
+        "transcript_sha256": "d40deda54a4582be8426ac52abbcc43955f4caac791eb0bf330805f1c071d38b"
+      },
+      {
+        "rackmutt_id": "j-e1c8fe1a",
+        "finished": "2026-12-20T10:18:00+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/high",
+        "script": "bash replay.sh 1 1",
+        "transcript_sha256": "20e99478ed4803d79aa10886076a44b9f1dcc8251307d77bf959561a27ae0933"
+      },
+      {
+        "rackmutt_id": "j-9956d9bd",
+        "finished": "2026-12-20T10:33:41+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/high",
+        "script": "bash replay.sh 2 1",
+        "transcript_sha256": "712cbbb2c833ba509444225b5ebf9998088d488727e18f2c3961ef410c37fa07"
+      },
+      {
+        "rackmutt_id": "j-ceb27f15",
+        "finished": "2026-12-20T10:31:55+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/high",
+        "script": "bash replay.sh 3 1",
+        "transcript_sha256": "1cd449b478017bbfdacdd9350e6a1a9cd8bf7fcf633b3ba00a3ddf9a6a3c4b2e"
+      },
+      {
+        "rackmutt_id": "j-bd9d0978",
+        "finished": "2026-12-20T10:10:08+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/small",
+        "script": "bash replay.sh A 1 0 16",
+        "transcript_sha256": "673f063e58ba22857bba7d4461a1ecf468225a9ec5f6db87f3a308e5264ebbdb"
+      },
+      {
+        "rackmutt_id": "j-b7b6afec",
+        "finished": "2026-12-20T10:00:09+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/small",
+        "script": "bash replay.sh A 1 16 32",
+        "transcript_sha256": "dddc6b7f20f735ecf5e2473f29a3e3bf4f4db12cdfcad7612930c8dbac0bbb5c"
+      },
+      {
+        "rackmutt_id": "j-5408b50a",
+        "finished": "2026-12-20T10:00:37+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/small",
+        "script": "bash replay.sh A 1 32 48",
+        "transcript_sha256": "6a252de1820152160a3b17df1fa1099d651f69ddbc1a18dc969dd8d9406e3bbe"
+      },
+      {
+        "rackmutt_id": "j-f0013b32",
+        "finished": "2026-12-20T10:07:17+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/small",
+        "script": "bash replay.sh A 1 48 64",
+        "transcript_sha256": "1fe59e8658d7d632773e3dd8fffde1b8dc778f4d13865c4753dcfba5bcfc2747"
+      },
+      {
+        "rackmutt_id": "j-41c76a7a",
+        "finished": "2026-12-20T09:11:52+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/small",
+        "script": "bash replay.sh D 3 0 16",
+        "transcript_sha256": "5c17b3a950196ef8fa773c5efb5a657ccd62a0627cbd199ef16621fac7c048ce"
+      },
+      {
+        "rackmutt_id": "j-21f217cf",
+        "finished": "2026-12-20T09:14:34+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/small",
+        "script": "bash replay.sh B 2 0 16",
+        "transcript_sha256": "34cc01a1922e4eb09bd903b6c557e7e2719083605e5a6f261dd98365d7409d8a"
+      },
+      {
+        "rackmutt_id": "j-1cad4b64",
+        "finished": "2026-12-20T06:51:11+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/small",
+        "script": "bash replay.sh C4 1 0 8",
+        "transcript_sha256": "e0b92ed727c25a725ed0ae79f875997de2845d7cdda7888458e5a7e312763941"
+      },
+      {
+        "rackmutt_id": "j-769f5fd0",
+        "finished": "2026-12-20T10:04:35+00:00",
+        "exit_code": 0,
+        "cwd": "evidence/erdos11-a377587/lower/small",
+        "script": "bash replay.sh C5 1 0 16",
+        "transcript_sha256": "2dc9f06053c61e447e02078d5ae31103e6e4d9c85c77cb35925c1a0febd24fe0"
+      }
+    ],
+    "scope": "The replay checked 17 Lean declarations, reconstructed the tables, 19 peak bounds and certificates, reproduced the 120 progression shards and four uncompressed event tables, and reran the audits and samples. The 54-page PDF rebuilt byte for byte."
+  },
+  "license": "Apache-2.0",
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Waiting for a squarefree remainder in Erdős problem 11",
+    "year": 2026,
+    "doi": "10.5281/zenodo.25440462",
+    "concept_doi": "10.5281/zenodo.25440461",
+    "url": "https://zenodo.org/records/25440462",
+    "version": "1.0.0"
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/erdos11-waiting",
+  "publication": {
+    "state": "published",
+    "archive_publication_date": "2026-12-20",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25440462",
+    "concept_doi": "10.5281/zenodo.25440461",
+    "zenodo_record": "https://zenodo.org/records/25440462",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": true,
+    "public_downloads_verified_at": "2026-12-20T12:52:05+00:00",
+    "checksum_source": "SHA-256 and byte comparison of both public downloads against the sealed local files",
+    "existing_deposits_checked": 213,
+    "prior_versions": []
+  },
+  "artifacts": [
+    {
+      "bytes": 62435494,
+      "filename": "squarefree-waits-v1.0.0.zip",
+      "md5": "fe3b29c66572b78a20633dab6c82ab0f",
+      "public_url": "https://zenodo.org/api/records/25440462/files/squarefree-waits-v1.0.0.zip/content",
+      "sha256": "33b179a0983ece36f000cbaa61857e2fefb94a93e951370e05658a2e02e0753d"
+    },
+    {
+      "bytes": 631731,
+      "filename": "squarefree-waits.pdf",
+      "md5": "6745a7933c7ed4feec788fd60f2585f3",
+      "public_url": "https://zenodo.org/api/records/25440462/files/squarefree-waits.pdf/content",
+      "sha256": "41876845c0579894e5c5b1491d5d82f8e2d0a0bc026c424c285ed4aa0d09982f"
+    }
+  ],
+  "indexed_on": "2026-12-20",
+  "history": [
+    {
+      "date": "2026-12-20",
+      "event": "First individual upper bounds in Lean at 02:24 UTC.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/commit/5ac5eff73c6d59e91dc2400284785a0e4286ec2b"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "The 110 density enclosures appeared at 04:17 UTC.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/commit/c1156bd37db9018118a23c274be45631fda13fe6"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Complete 64-bit exclusion and attainment at 06:22 UTC.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/commit/5c926a52a679397f1c9e1cbdeeb637e8263fc546"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Smooth density argument at 06:38 UTC.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/commit/895a813afd1f0daee0bb91a7d06d6a04d690c80a"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Local probabilities, the explicit peak certificate and sharp rates with both denominators.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/tree/884d9c575973dfe2abef4e316960761d3b47ae07/evidence/erdos11-tail"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Preprint source pinned for the release.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/commit/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Published on Zenodo after replay. Both public downloads matched the sealed files.",
+      "url": "https://zenodo.org/records/25440462"
+    }
+  ]
+}

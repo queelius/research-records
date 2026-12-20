@@ -46,6 +46,11 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
+- [Waiting for a squarefree remainder in Erdős problem 11](records/erdos11-waiting/README.md)
+  proves that 16 is the largest first successful exponent below 2⁶⁴ and
+  bounds the density of long waits.
+  [Zenodo, version 1.0.0](https://doi.org/10.5281/zenodo.25440462).
+
 - [Long runs of nonsquarefree remainders](records/erdos11-shifts128/README.md)
   give upper bounds for A377587 through 26. Lean also certifies a prime
   congruent to 7 modulo 36 whose first success is at exponent 24.

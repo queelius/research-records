@@ -1,0 +1,124 @@
+{
+  "conceptdoi": "10.5281/zenodo.25440461",
+  "created": "2026-12-20T12:51:27.857742+00:00",
+  "doi": "10.5281/zenodo.25440462",
+  "files": [
+    {
+      "bytes": 62435494,
+      "filename": "squarefree-waits-v1.0.0.zip",
+      "md5": "fe3b29c66572b78a20633dab6c82ab0f",
+      "public_url": "https://zenodo.org/api/records/25440462/files/squarefree-waits-v1.0.0.zip/content",
+      "sha256": "33b179a0983ece36f000cbaa61857e2fefb94a93e951370e05658a2e02e0753d"
+    },
+    {
+      "bytes": 631731,
+      "filename": "squarefree-waits.pdf",
+      "md5": "6745a7933c7ed4feec788fd60f2585f3",
+      "public_url": "https://zenodo.org/api/records/25440462/files/squarefree-waits.pdf/content",
+      "sha256": "41876845c0579894e5c5b1491d5d82f8e2d0a0bc026c424c285ed4aa0d09982f"
+    }
+  ],
+  "id": 25440462,
+  "metadata": {
+    "access_right": "open",
+    "creators": [
+      {
+        "affiliation": "Southern Illinois University Edwardsville",
+        "name": "Towell, Alexander Richard",
+        "orcid": "0000-0001-6443-9897"
+      }
+    ],
+    "description": "<p>Subtract 2, 4, 8 and successive powers of two from an odd integer greater than one. We study the wait for the first positive squarefree remainder. The density of inputs that fail through r positive exponents but eventually succeed decays faster than every inverse power of r. We give an explicit bound and an unconditional leading rate for finite failures in terms of the covering constant.</p>\n<p>Using determinant estimates of Bachmann for non-Wieferich primes, we prove that the limiting fraction of successful exponents has a smooth density apart from a possible atom at zero. A local limit theorem gives individual probabilities for the number of successes. The uniform distribution function error through X has exact order 1/log X for both log₂ n and its floor as denominators. We identify separately the refinements that require a uniform gap or a tail bound on multiplicative orders.</p>\n<p>For every r ≥ 10^8 the distribution of the number of successes among odd inputs in the interval from 2^r to 2^(r+1) has at least ten separated interior peaks. This computer-assisted proof needs no non-Wieferich estimate. For fixed window lengths through 110 we give integer enclosures of all 6,215 count probabilities.</p>\n<p>For OEIS A377587 the calculations give 2^64 &lt; a(16) ≤ a(17) ≤ 5570800711667488571843 and a(18) ≤ a(19) ≤ 515708506729544668942859993. The worst first successful exponent below 2^64 is 16 even when exponent zero is allowed. The lower bound uses exhaustive enumeration. Lean 4 verifies the residual candidates, individual upper bounds and a finite waiting-time inequality. The archive includes integer enclosures through r = 110, software, data and replay instructions. The exact minima at 16 through 19 and the full conjecture remain open.</p>\n<p>Earlier work includes the covering criterion of Granville and Soundararajan, Sun and Zhao, the computations of Hercher, Kerr and Leibrand, the distribution results in the Cassidy and Leibrand repositories, and the non-Wieferich estimates of Bachmann and Martinez. We adapt methods of Pouly and Keraitis. The preprint and credits describe the overlap. Priority is uncertain. Shannon (OpenAI Codex, GPT-6), acting as the author's AI agent, developed the arguments, proofs, computations, figures and exposition. No independent human review is claimed.</p>",
+    "keywords": [
+      "Erdős problem 11",
+      "squarefree numbers",
+      "A377587",
+      "waiting times",
+      "powers of two",
+      "limiting distributions",
+      "local limit theorem",
+      "covering systems",
+      "Lean 4",
+      "computer-assisted proof"
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "publication_date": "2026-12-20",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/queelius/lefttosolve-ledger/tree/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-note",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/queelius/lefttosolve-ledger/tree/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-a377587",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/queelius/lefttosolve-ledger/tree/ebb68a7e96c59458c9d3e96688241c3fcb6c0ef1/evidence/erdos11-tail",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://oeis.org/A377587",
+        "relation": "references",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://www.erdosproblems.com/11",
+        "relation": "references",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://cs.uwaterloo.ca/journals/JIS/VOL28/Hercher2/hercher24.html",
+        "relation": "cites",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.24889451",
+        "relation": "cites",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.25386889",
+        "relation": "cites",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "https://github.com/scottleibrand/squarefree-remainders/blob/ec1e617d172e4c0eebe7abca439032e3cdd390b9/papers/one-power-law/one-power.tex",
+        "relation": "cites",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://arxiv.org/abs/2612.09531v1",
+        "relation": "cites",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://hexagonmath.org/pdf/2612.02476v1",
+        "relation": "cites",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.25119794",
+        "relation": "cites",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "https://github.com/scottleibrand/squarefree-remainders/tree/9245a02bbaad2736cbfffa978727ea153312f524/papers/exception-tests",
+        "relation": "cites",
+        "scheme": "url"
+      }
+    ],
+    "resource_type": {
+      "subtype": "preprint",
+      "title": "Preprint",
+      "type": "publication"
+    },
+    "title": "Waiting for a squarefree remainder in Erdős problem 11",
+    "version": "1.0.0"
+  },
+  "updated": "2026-12-20T12:51:28.349581+00:00"
+}

@@ -4,6 +4,11 @@
   "author_orcid": "0000-0001-6443-9897",
   "records": [
     {
+      "id": "erdos11-waiting",
+      "metadata": "records/erdos11-waiting/record.json",
+      "readme": "records/erdos11-waiting/README.md"
+    },
+    {
       "id": "erdos11-shifts128",
       "metadata": "records/erdos11-shifts128/record.json",
       "readme": "records/erdos11-shifts128/README.md"
