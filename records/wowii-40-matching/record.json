@@ -19,21 +19,23 @@
   },
   "ai_assistance": "Shannon (OpenAI Codex, GPT-6) developed the reduction, Lean code, finite search and documentation for Alexander Richard Towell using the credited earlier formalizations.",
   "predecessor_credit": [
+    "YhuiYin, Left to Solve notes 1013478, 1014033 and 1015335. Note 1014033 of 2 December 2026 gives an earlier full-problem reduction from the directed bound by a different construction.",
     "@babababalllla, Left to Solve PR #182903, for the directed reduction of the bipartite case, König’s theorem and supporting Lean lemmas.",
     "@cj-55m, Left to Solve PR #16673, building on R1, for the change of universe, independent-set and ceiling arguments.",
     "Chris Ozols reported finite verification of the original conjecture through order 11. The present calculation tests a stronger matching bound over a smaller range."
   ],
   "sources": {
     "project": "https://github.com/queelius/lefttosolve-ledger",
-    "ledger_commit": "dec068bd197fa3aad9252a424924e19b205c519d",
-    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/dec068bd197fa3aad9252a424924e19b205c519d/evidence/wowii-40-matching/README.md",
-    "proof": "https://github.com/queelius/lefttosolve-ledger/blob/dec068bd197fa3aad9252a424924e19b205c519d/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
+    "ledger_commit": "7abb48298a9bfbf35bd3f589487bfbaf73252598",
+    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/README.md",
+    "proof": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
     "problem": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=23",
     "pinned_statement": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/WrittenOnTheWallII/GraphConjecture40.lean#L44",
     "bipartite_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/182903",
     "previous_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/16673",
     "prior_finite_check": "https://doi.org/10.5281/zenodo.21778700",
-    "matching_framework": "https://doi.org/10.1016/j.disc.2004.08.027"
+    "matching_framework": "https://doi.org/10.1016/j.disc.2004.08.027",
+    "prior_desk_notes": "https://lefttosolve.com/api/desk/board?problem=WrittenOnTheWallII.GraphConjecture40.conjecture40&since=0"
   },
   "verification": {
     "verified_at": "2026-12-20T00:10:20Z",
@@ -51,30 +53,30 @@
     ],
     "proof_sha256": "fa0b42a2f8826ea8db11940644c1a25ad5a59faf23acfe5a01b4a7ba57dcec02",
     "independent_calculation": "A direct permutation and subset algorithm reproduced all aggregate counts at orders 2 through 5.",
-    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/dec068bd197fa3aad9252a424924e19b205c519d/evidence/wowii-40-matching/README.md",
+    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/README.md",
     "files": [
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/dec068bd197fa3aad9252a424924e19b205c519d/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
         "sha256": "fa0b42a2f8826ea8db11940644c1a25ad5a59faf23acfe5a01b4a7ba57dcec02",
         "bytes": 121822
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/dec068bd197fa3aad9252a424924e19b205c519d/evidence/wowii-40-matching/README.md",
-        "sha256": "c0d1fd51c2b63ed8f9521fce8d79682ba68d7d4fc9ba6800c750bd67027d5b33",
-        "bytes": 7302
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/README.md",
+        "sha256": "45f81019facbf7a00959a959e37d10edd13b1bf5508c6aa92f08e0819d8b9de7",
+        "bytes": 7964
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/dec068bd197fa3aad9252a424924e19b205c519d/evidence/wowii-40-matching/finite.csv",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/finite.csv",
         "sha256": "66414b4b3b96932df502ce313cce0a0d05009562bbc7e6e115a23b22047440aa",
         "bytes": 225
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/dec068bd197fa3aad9252a424924e19b205c519d/evidence/wowii-40-matching/finite.cpp",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/finite.cpp",
         "sha256": "008195024ac05df4f092950171ac5586283cacb8cbce7fcc1c9eceec323ae907",
         "bytes": 5076
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/dec068bd197fa3aad9252a424924e19b205c519d/evidence/wowii-40-matching/small.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/small.py",
         "sha256": "9be1ed1c813714cb86865871c55d764cf6644fc8682ce46278c9810f78e200c9",
         "bytes": 2668
       }
@@ -95,7 +97,7 @@
   },
   "publication": {
     "state": "public_source",
-    "url": "https://github.com/queelius/lefttosolve-ledger/blob/dec068bd197fa3aad9252a424924e19b205c519d/evidence/wowii-40-matching/README.md"
+    "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/README.md"
   },
   "license": "Apache-2.0",
   "scientific_status": {
@@ -116,6 +118,11 @@
       "at": "2026-12-20T00:15:04Z",
       "event": "Archived the checked file and independent finite evidence in the project ledger.",
       "url": "https://github.com/queelius/lefttosolve-ledger/blob/dec068bd197fa3aad9252a424924e19b205c519d/evidence/wowii-40-matching/README.md"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Added earlier work by YhuiYin found in the full desk history. The checked Lean file and finite results are unchanged.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/README.md"
     }
   ]
 }
