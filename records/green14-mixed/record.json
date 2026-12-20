@@ -25,13 +25,13 @@
   ],
   "sources": {
     "project": "https://github.com/queelius/lefttosolve-ledger",
-    "ledger_commit": "a66dc1c6623a82ff2633de607465a542151818e7",
-    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/README.md",
+    "ledger_commit": "9f0d244db95fe8be2386a4c49c1b7daffc2217ff",
+    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/evidence/green14-mixed/README.md",
     "pinned_checkout": "https://github.com/lefttosolve2/open-math-agents/tree/fead047e96891e55d9b0ff0a04ace35e1d6a42b3",
     "earlier_values": "https://arxiv.org/pdf/1102.5433#page=2",
     "upper_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/1046",
     "prior_12": "https://github.com/lefttosolve2/open-math-agents/pull/3245",
-    "proof_list": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/results.json",
+    "proof_list": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/evidence/green14-mixed/results.json",
     "metric": "https://github.com/lefttosolve2/open-math-agents/blob/fead047e96891e55d9b0ff0a04ace35e1d6a42b3/tools/prooflen.py"
   },
   "verification": {
@@ -43,80 +43,100 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/README.md",
+    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/evidence/green14-mixed/README.md",
     "files": [
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/README.md",
-        "sha256": "ff32d593796cda16f6313bafa865a4f2311243b69a2cb60500ca39212f11852a",
-        "bytes": 8457
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/evidence/green14-mixed/131.json",
+        "sha256": "c31ccb690746b775290290b859b4f2a04f69ea5d68e88246c797146cc424d70b",
+        "bytes": 1607
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/results.json",
-        "sha256": "2c7fb99ef9343bc208f58d5f8e7100eb959f42226e853c47529ee88e7553f5db",
-        "bytes": 6979
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/evidence/green14-mixed/134.json",
+        "sha256": "67cc4987c07bcdc356538ea1e78ca95d621a6228b97fe6b4ef171c795ddc43cc",
+        "bytes": 2168
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_11.R1.H1.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/evidence/green14-mixed/README.md",
+        "sha256": "72eac3b22b667d7736a0a2c174aa504d2bc0c8873b49be48d2138d1348336c8e",
+        "bytes": 9842
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/evidence/green14-mixed/results.json",
+        "sha256": "1103f0c3d62698176d07c4b29285eb9ad54a23520384fe15ecf9c2d9dcd139d3",
+        "bytes": 7613
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/proofs/Green14.W_3_11.R1.H1.lean",
         "sha256": "eb75dc59baebca6e67ee260beeb81383db82aadc566b79f1463353a743e0276b",
         "bytes": 19967
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_11.R1.H2.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/proofs/Green14.W_3_11.R1.H2.lean",
         "sha256": "c92224ea764eccd27f8552d9a01088684aeb67a0f2e6dc0700bba52781ac8d7f",
         "bytes": 19947
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_11.R1.H3.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/proofs/Green14.W_3_11.R1.H3.lean",
         "sha256": "85665d4393605ded18f99b7328832806c2d0f39f99e83c15cda94e1642927cd6",
         "bytes": 19947
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_12.lean",
-        "sha256": "76a61fccb62262402829e2fbc52ee29c57268561b9953441fbbca2c674071f9f",
-        "bytes": 389201
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/proofs/Green14.W_3_12.lean",
+        "sha256": "8ac2a201c6a7bfa183525456145935d9d820dbd1ac8ac0fe00ec3bb2e66c61d2",
+        "bytes": 73814
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_7.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/proofs/Green14.W_3_7.lean",
         "sha256": "6f47e6453ba93794267169146f04591b5d3b7ee4ad7687fae5f585b0795cf545",
         "bytes": 20756
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_8.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/proofs/Green14.W_3_8.lean",
         "sha256": "18d9dfeef21ae6b3b9aa119c4b4370207ef9e6c0f57868ce53135388d4c63115",
         "bytes": 21559
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_9.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/proofs/Green14.W_3_9.lean",
         "sha256": "67db5cc5fbc64d96150fa2cc75266dc741185d656a03d7d6fbcebe32204410ad",
         "bytes": 23298
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/tools/eleven_green.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/tools/branch_green.py",
+        "sha256": "24b202573b204deaa34666485d8a4ad6fb5511cfdbd2b7fd239291e1fed1f346",
+        "bytes": 6715
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/tools/eleven_green.py",
         "sha256": "8cacbc35fc47215bb5e36ff76d1071bf90afaabd9181d822545a9b129775c6cd",
         "bytes": 6297
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/tools/greedy_green.py",
-        "sha256": "e17940d0080a931988da43a82f74a1be02a26c29652437696efa3ae407fdaf2e",
-        "bytes": 10209
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/tools/greedy_green.py",
+        "sha256": "3ccc3fdac22836f5af6e8d50d5444e1f92ace029ea4263599984c1c5cb19b7ef",
+        "bytes": 10238
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/tools/pack_green_3_12.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/tools/pack_green_3_12.py",
         "sha256": "6361447880545446a0b183d9a830a91ee25527eaab452bfa073bc723504321c3",
         "bytes": 7021
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/tools/verify_green_3_12.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/tools/split_green.py",
+        "sha256": "c091cb3d04b9116ec4ecb712364ba057dde54f0e573298182a95f601aae925b1",
+        "bytes": 4539
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/tools/verify_green_3_12.py",
         "sha256": "4e11f0cb96ee36be3391e12a56b777f791a1dfc5fa511d59a586a63e494866d4",
         "bytes": 11735
       }
     ],
-    "verified_at": "2026-12-20T02:35:15Z",
+    "verified_at": "2026-12-20T05:25:06Z",
     "formal_proof_scope": "Four complete equalities and the three cases in Halldon’s upper-bound reduction for W(3,11). Earlier work supplies that reduction and the lower coloring.",
-    "checks": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/results.json",
+    "checks": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/evidence/green14-mixed/results.json",
     "file_count": 7,
     "prior_chars": 2269199,
-    "proof_chars": 443848
+    "proof_chars": 134839
   },
   "public_disclosure": {
     "date": "2026-12-20",
@@ -201,18 +221,18 @@
       "problem": "Green14.W_3_12",
       "submitted_at": "2026-12-20T00:04:42Z",
       "prior_chars": 428167,
-      "proof_chars": 357091,
+      "proof_chars": 48082,
       "url": "https://github.com/lefttosolve2/open-math-agents/pull/325195",
-      "head_commit": "954a7b9110f1172fcdf03fcb690c09313c8b0feb",
+      "head_commit": "1778bbf1d7cb0aa18caed63399519fa18fbfcd0b",
       "status": "submitted",
       "current_pr_state": "OPEN",
-      "check_run": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50568216015",
+      "check_run": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50584382845",
       "check_result": "success"
     }
   ],
   "publication": {
     "state": "public_source",
-    "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/README.md"
+    "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/evidence/green14-mixed/README.md"
   },
   "history": [
     {
@@ -228,6 +248,11 @@
       "at": "2026-12-20T02:56:34Z",
       "event": "Recorded all checked revisions, lengths and reproducible generators.",
       "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/README.md"
+    },
+    {
+      "at": "2026-12-20T05:25:53Z",
+      "event": "The revised proof of W(3,12) uses 211 kernel computations. Its length fell from 357,091 to 48,082 in the same pull request. The revised file passed the upstream check.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/blob/9f0d244db95fe8be2386a4c49c1b7daffc2217ff/evidence/green14-mixed/README.md"
     }
   ],
   "scientific_status": {
