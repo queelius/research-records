@@ -46,6 +46,10 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
+- [Induced trees and pentagon colorings in Conjecture 199](records/wowii-199-pentagons/README.md)
+  proves the pentagon-coloring case and counts maximum induced trees in two families.
+  [Zenodo, version 1.0.0](https://doi.org/10.5281/zenodo.25437805).
+
 - [Lagarias’ criterion in Lean](records/lagarias-criterion/README.md)
   assembles 21 checked inputs into a proof of the known strict equivalence with RH.
 

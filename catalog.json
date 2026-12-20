@@ -4,6 +4,11 @@
   "author_orcid": "0000-0001-6443-9897",
   "records": [
     {
+      "id": "wowii-199-pentagons",
+      "metadata": "records/wowii-199-pentagons/record.json",
+      "readme": "records/wowii-199-pentagons/README.md"
+    },
+    {
       "id": "lagarias-criterion",
       "metadata": "records/lagarias-criterion/record.json",
       "readme": "records/lagarias-criterion/README.md"

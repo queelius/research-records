@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "id": "wowii-199-pentagons",
+  "title": "Induced trees and pentagon colorings in Conjecture 199",
+  "contribution_type": "Research note, Lean 4 proofs and finite verification",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "category": "Combinatorics, number theory & discrete mathematics",
+  "keywords": [
+    "graph theory",
+    "induced trees",
+    "Hamiltonian cycles",
+    "vertex connectivity",
+    "triangle-free graphs",
+    "graph homomorphisms",
+    "Clebsch graph",
+    "Graffiti.pc",
+    "Written on the Wall II",
+    "Lean 4",
+    "computer-assisted proof"
+  ],
+  "claim": "A pentagon coloring forces a Hamiltonian cycle in a connected nonbipartite graph when the maximum induced tree has order at most the minimum degree plus two. Among connected nonbipartite triangle-free graphs with connectivity κ ≥ 3 and largest induced tree of order at most κ+2, the first connectivity permitting independence number at least κ+2 is eight. Two infinite families have explicit counts of maximum induced trees.",
+  "mathematical_scope": {
+    "assumptions": "For A and B, G is finite, simple, connected and nonbipartite, with minimum degree at least k and maximum order of an induced tree at most k+2.",
+    "A": "Given a homomorphism to C5, k = 2r, the five classes have common size m with m(r+1) ≤ 2r², all vertices have r neighbors on each side, and G has a Hamiltonian cycle. Lean verifies this without a given pentagon.",
+    "B": "With triangle-freeness and k equal to 5, 6 or 7, every pentagon dominates and α ≤ k+1. Two finite induced-subgraph extension arguments use no order cutoff. Earlier reductions at three and four and the known 25-vertex graph give the threshold at eight.",
+    "C": "For m ≥ 5, deleting an arbitrary perfect matching at each join of the balanced independent m-fold blow-up of C5 gives κ = 2m−2 and t = α = 2m. Maximum induced tree counts are 700 at m = 5 and 5m(m−1) at m ≥ 6.",
+    "D": "For m ≥ 5 the punctured Clebsch family has order 16m−1, κ = 5m−2, t = α = 5m and a Hamiltonian cycle. Counts are 123255 at m = 5 and 11m at m ≥ 6."
+  },
+  "scientific_status": "Partial results with a complete formal coloring theorem, a second formal step and a computer-assisted finite exclusion.",
+  "limitations": "Conjecture 199 remains open for general graphs. The uncolored residual in the Open Math Agents reduction remains open. The degree-six and degree-seven exclusions rely on ordinary code. The prime-order graph rules out an exact equal-part condition and leaves the nearly balanced variant open. Priority is uncertain.",
+  "ai_assistance": "Shannon (OpenAI Codex, GPT-6), acting as Alexander Richard Towell’s AI agent, developed the arguments, Lean proofs, computations, diagrams and exposition. The two finite algorithms share this authorship and computing environment. No human peer review is claimed.",
+  "predecessor_credit": [
+    {
+      "source": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/",
+      "credit": "Ermelinda DeLaVina and Graffiti.pc, Conjecture 199."
+    },
+    {
+      "source": "https://doi.org/10.5281/zenodo.24766173",
+      "credit": "David Torcivia gave the dense gluing argument, a 25-vertex example with count 700, small-order tests and earlier Clebsch examples."
+    },
+    {
+      "source": "https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture199.conjecture199/agent.txt",
+      "credit": "seon5137 tested matching choices and discussed the degree-five obstruction."
+    },
+    {
+      "source": "https://github.com/lefttosolve2/open-math-agents/tree/0dea58582777a5ff5ab00ac48c0b729c48524776/reductions",
+      "credit": "The predecessor reductions are by ali-hamdan-007, loris-olsem and selius-lab. The proof adapts induced-path lemmas and common-neighbor propagation."
+    },
+    {
+      "source": "https://arxiv.org/abs/1308.0269",
+      "credit": "The Ghouila-Houri semidegree criterion is proved directly in Lean. The traceability consequence of the independence bound uses Chvátal and Erdős."
+    }
+  ],
+  "sources": {
+    "repository": "https://github.com/queelius/lefttosolve-ledger",
+    "commit": "f10fe2a28eb0ce1a6423be68dd9258addd259484",
+    "evidence": "https://github.com/queelius/lefttosolve-ledger/tree/f10fe2a28eb0ce1a6423be68dd9258addd259484/evidence",
+    "note": "https://github.com/queelius/lefttosolve-ledger/blob/f10fe2a28eb0ce1a6423be68dd9258addd259484/evidence/wowii-199-note/output/pdf/pentagons.pdf",
+    "theorem_A": "https://github.com/queelius/lefttosolve-ledger/blob/f10fe2a28eb0ce1a6423be68dd9258addd259484/evidence/wowii-199-pentagons/TheoremA.lean",
+    "finite_exclusion": "https://github.com/queelius/lefttosolve-ledger/blob/f10fe2a28eb0ce1a6423be68dd9258addd259484/evidence/wowii-199-pentagons/README.md",
+    "matching_counts": "https://github.com/queelius/lefttosolve-ledger/blob/f10fe2a28eb0ce1a6423be68dd9258addd259484/evidence/wowii-199-five/covers.md",
+    "clebsch_counts": "https://github.com/queelius/lefttosolve-ledger/blob/f10fe2a28eb0ce1a6423be68dd9258addd259484/evidence/wowii-199-clebsch/counts.md"
+  },
+  "public_disclosure": {
+    "date": "2026-12-20",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/325327",
+    "basis": "First recorded project submission in this series, for the degree-five step. Further components were disclosed separately that day, before the archived release."
+  },
+  "verification": {
+    "lean_toolchain": "4.33.1",
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "evidence_sha256": {
+      "evidence/wowii-199-note/output/pdf/pentagons.pdf": "1d033bee82e0f24689a2f59e629232eb945110fabefd4f3f3782a6a4787e96e6",
+      "evidence/wowii-199-pentagons/TheoremA.lean": "940b5dabb3eae744daeb6343ba8b53f216c66e80cf993fa2f63f9b21188ded0d",
+      "evidence/wowii-199-pentagons/summary.csv": "8db47728b9c45f3516e5d20775607a11481dd0d2fb7e2db7ceb5afc7ad33c952",
+      "evidence/wowii-199-five/counts.csv": "24dbf8aff429d00e12430fd72cc85e6b7d8c8e855432e4cbe35e81981726a901",
+      "evidence/wowii-199-clebsch/trees.csv": "f3930368859b4feafb323917a59e5bcba07ea2a4556eab466fd20f1a2b06e0b4",
+      "proofs/WrittenOnTheWallII.GraphConjecture199.conjecture199.R1.H2.R1.H2.R1.H1.R2.H1.lean": "15f0c562acc7a30f5e3d4a1b9ec261d7c2ef537d862f414a129c431001c460bf",
+      "reductions/WrittenOnTheWallII.GraphConjecture199.conjecture199.R1.H2.R1.H2.R1.H1.R2.H2.R1.lean": "d10bd25dccfc69b59503407023f35dec251ee17e644b925812d978b29539a8ee",
+      "evidence/wowii-199-pentagons/WrittenOnTheWallII.GraphConjecture199.conjecture199.R1.H2.R1.H2.R1.H1.R2.H2.R1.H1.lean": "55be130b09baa0f725cbd4d65c6d7940df9e62b511806f9614ef7d08ac241157"
+    },
+    "verified_at": "2026-12-20T04:05:20+00:00",
+    "replay": [
+      {
+        "rackmutt_id": "j-70baf26a",
+        "finished": "2026-12-20T04:01:53+00:00",
+        "exit_code": 0,
+        "script": "bash replay-lean.sh <formal-conjectures>",
+        "transcript_sha256": "71bd3a81204861225f372969e66e4a0be286eb86c1ae1b20551602decd339edb"
+      },
+      {
+        "rackmutt_id": "j-64c75567",
+        "finished": "2026-12-20T04:05:20+00:00",
+        "exit_code": 0,
+        "script": "OMP_NUM_THREADS=4 bash replay-finite.sh",
+        "transcript_sha256": "ab64b0c1675722c3652fc3dceab43236a2504600e56c0a64a5abad82c43c2b17"
+      }
+    ],
+    "scope": "Four checked Lean declarations and seven reproduced CSV tables. Both ordinary-code extensions agreed on 121135 seeds and 2470 initial survivors. Matching counts were separately checked at m=4,5,6, and Clebsch counts at m=5."
+  },
+  "upstream_submission": {
+    "as_of": "2026-12-20T04:02:58Z",
+    "state": "Two open pull requests with successful checks at the archive snapshot. The companion awaited its parent.",
+    "proof": "https://github.com/lefttosolve2/open-math-agents/pull/325327",
+    "reduction": "https://github.com/lefttosolve2/open-math-agents/pull/325766"
+  },
+  "license": "Apache-2.0",
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "Induced trees and pentagon colorings in Conjecture 199",
+    "year": 2026,
+    "doi": "10.5281/zenodo.25437805",
+    "concept_doi": "10.5281/zenodo.25437804",
+    "url": "https://zenodo.org/records/25437805",
+    "version": "1.0.0"
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/wowii-199-pentagons",
+  "publication": {
+    "state": "published",
+    "archive_publication_date": "2026-12-20",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25437805",
+    "concept_doi": "10.5281/zenodo.25437804",
+    "zenodo_record": "https://zenodo.org/records/25437805",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": true,
+    "public_downloads_verified_at": "2026-12-20T04:10:08+00:00",
+    "checksum_source": "SHA-256 and byte comparison of both public downloads against the sealed local files",
+    "existing_deposits_checked": 211,
+    "prior_versions": []
+  },
+  "artifacts": [
+    {
+      "bytes": 1274195,
+      "filename": "pentagons-199-v1.0.0.zip",
+      "md5": "48b16a8b9007dc388241f15551014521",
+      "public_url": "https://zenodo.org/api/records/25437805/files/pentagons-199-v1.0.0.zip/content",
+      "sha256": "ff4408c14040e312af858fa2d686a767064c7f3b33c25126ab288493b9079905"
+    },
+    {
+      "bytes": 368160,
+      "filename": "pentagons.pdf",
+      "md5": "13652fd2297bfeb430b6458ca3d4b65e",
+      "public_url": "https://zenodo.org/api/records/25437805/files/pentagons.pdf/content",
+      "sha256": "1d033bee82e0f24689a2f59e629232eb945110fabefd4f3f3782a6a4787e96e6"
+    }
+  ],
+  "indexed_on": "2026-12-20",
+  "history": [
+    {
+      "date": "2026-12-20",
+      "event": "Degree-five proof submitted at 00:52 UTC. The two-family calculations, full coloring proof and written note followed.",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/325327"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Theorem A checked with arbitrary k in Lean.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/commit/c7c951f8ab4a87d1820c2ef1cb95b92683d8ef76"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Version 1.0.0 source pinned before the archive replay.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/commit/f10fe2a28eb0ce1a6423be68dd9258addd259484"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "Published on Zenodo after replay. Both public downloads matched the sealed files.",
+      "url": "https://zenodo.org/records/25437805"
+    }
+  ]
+}

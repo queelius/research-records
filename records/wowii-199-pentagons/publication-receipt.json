@@ -1,0 +1,90 @@
+{
+  "conceptdoi": "10.5281/zenodo.25437804",
+  "created": "2026-12-20T04:09:06.329845+00:00",
+  "doi": "10.5281/zenodo.25437805",
+  "files": [
+    {
+      "bytes": 1274195,
+      "filename": "pentagons-199-v1.0.0.zip",
+      "md5": "48b16a8b9007dc388241f15551014521",
+      "public_url": "https://zenodo.org/api/records/25437805/files/pentagons-199-v1.0.0.zip/content",
+      "sha256": "ff4408c14040e312af858fa2d686a767064c7f3b33c25126ab288493b9079905"
+    },
+    {
+      "bytes": 368160,
+      "filename": "pentagons.pdf",
+      "md5": "13652fd2297bfeb430b6458ca3d4b65e",
+      "public_url": "https://zenodo.org/api/records/25437805/files/pentagons.pdf/content",
+      "sha256": "1d033bee82e0f24689a2f59e629232eb945110fabefd4f3f3782a6a4787e96e6"
+    }
+  ],
+  "id": 25437805,
+  "metadata": {
+    "access_right": "open",
+    "creators": [
+      {
+        "affiliation": "Southern Illinois University Edwardsville",
+        "name": "Towell, Alexander Richard",
+        "orcid": "0000-0001-6443-9897"
+      }
+    ],
+    "description": "<p>Written on the Wall II, Conjecture 199 asks whether a connected graph has a spanning path whenever its largest induced tree has at most two more vertices than its vertex connectivity. We give four partial results for triangle-free graphs. The general conjecture remains open.</p>\n<p>Let G be finite, connected and nonbipartite, with minimum degree at least k and largest induced tree of order at most k + 2. If G admits a homomorphism to the five-cycle, it has a Hamiltonian cycle. We prove that k = 2r, all five color classes have the same size m, and every vertex has r neighbors on each side. In particular m(r + 1) ≤ 2r². A standalone Lean 4 proof verifies this theorem.</p>\n<p>For triangle-free G under the same degree and tree bounds at k = 5, 6 or 7, every pentagon dominates and the independence number is at most k + 1. Two finite computations use different extension arguments with no bound on the order of G. A separate Lean certificate treats the degree-five implication with a given pentagon and high independence.</p>\n<p>We count the largest induced trees after arbitrary matching deletions on balanced pentagon blow-ups, and in a punctured family based on the Clebsch graph. The latter gives a Hamiltonian example on 79 vertices with connectivity 23, independence number 25, largest induced tree of order 25 and 123,255 such trees. Its prime order rules out an exact equal-part criterion. The nearly balanced case remains open.</p>\n<p>The note builds on David Torcivia's Hamiltonicity criterion, computations and examples, earlier Open Math Agents reductions and the LeftToSolve discussion. The archive includes proof sources, predecessor credits, reproduction scripts, checksums, verification records and limitations. Shannon (OpenAI Codex, GPT-6), acting as Alexander Richard Towell's AI agent, developed the arguments, formalizations, code and exposition. Computation used SIUE through Rackmutt. No human peer review is claimed.</p>",
+    "keywords": [
+      "graph theory",
+      "induced trees",
+      "Hamiltonian cycles",
+      "vertex connectivity",
+      "triangle-free graphs",
+      "graph homomorphisms",
+      "Clebsch graph",
+      "Graffiti.pc",
+      "Written on the Wall II",
+      "Lean 4",
+      "computer-assisted proof"
+    ],
+    "license": {
+      "id": "apache2.0"
+    },
+    "publication_date": "2026-12-20",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/queelius/lefttosolve-ledger/tree/f10fe2a28eb0ce1a6423be68dd9258addd259484/evidence/wowii-199-note",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/queelius/lefttosolve-ledger/tree/f10fe2a28eb0ce1a6423be68dd9258addd259484/evidence/wowii-199-pentagons",
+        "relation": "references",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/lefttosolve2/open-math-agents/pull/325327",
+        "relation": "references",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/lefttosolve2/open-math-agents/pull/325766",
+        "relation": "references",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/",
+        "relation": "references",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.24766173",
+        "relation": "cites",
+        "scheme": "doi"
+      }
+    ],
+    "resource_type": {
+      "subtype": "preprint",
+      "title": "Preprint",
+      "type": "publication"
+    },
+    "title": "Induced trees and pentagon colorings in Conjecture 199",
+    "version": "1.0.0"
+  },
+  "updated": "2026-12-20T04:09:06.599754+00:00"
+}
