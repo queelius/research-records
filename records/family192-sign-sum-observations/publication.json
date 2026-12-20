@@ -1,0 +1,48 @@
+{
+  "state": "published",
+  "version": "1.0.0",
+  "version_doi": "10.5281/zenodo.25444491",
+  "concept_doi": "10.5281/zenodo.25444490",
+  "url": "https://zenodo.org/records/25444491",
+  "publication_date": "2026-12-20",
+  "zenodo_created_at": "2026-12-20T08:43:53.331676+00:00",
+  "public_metadata_source": "https://zenodo.org/api/records/25444491",
+  "public_downloads_verified": 3,
+  "doi_verification": {
+    "checked_at": "2026-12-20T08:43:59.143853+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25444491",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-20T08:43:54.000Z"
+  },
+  "concept_doi_verification": {
+    "checked_at": "2026-12-20T08:44:00.906513+00:00",
+    "resolver_http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25444491",
+    "datacite_http_status": 200,
+    "registered_at": "2026-12-20T08:43:54.000Z"
+  },
+  "files": [
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 3196,
+      "sha256": "c602ae268e36839357eef5c0e417353f39ecce5e5f71e43f8ad290171eaa0c02",
+      "md5": "2c4a9909412dd2239fa03a2e60d139a1",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 615,
+      "sha256": "51c036359c67b2a19679bbeea9a2d68e6dd347639629828a9f1316cd03be8695",
+      "md5": "b7e51fa02c8a8e962f0bd78dfcdc2c3e",
+      "public_download_verified": true
+    },
+    {
+      "filename": "sign-sum-checks-v1.0.0.zip",
+      "bytes": 193695,
+      "sha256": "19b97694efa85d0f2902630aba98bf5c049e295f8ec057780c11f43869a34cbc",
+      "md5": "2bf2f9f3399e8a23602e08fe8223a09b",
+      "public_download_verified": true
+    }
+  ]
+}

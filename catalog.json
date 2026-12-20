@@ -846,7 +846,12 @@
       "id": "van-der-waerden-17-3",
       "metadata": "records/van-der-waerden-17-3/record.json",
       "readme": "records/van-der-waerden-17-3/README.md"
+    },
+    {
+      "id": "family192-sign-sum-observations",
+      "metadata": "records/family192-sign-sum-observations/record.json",
+      "readme": "records/family192-sign-sum-observations/README.md"
     }
   ],
-  "updated_at": "2026-12-20T08:09:50Z"
+  "updated_at": "2026-12-20T08:45:51Z"
 }

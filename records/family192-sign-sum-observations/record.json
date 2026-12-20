@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "family192-sign-sum-observations",
+  "title": "Checking bounds for low-degree observations of a sum of signs",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "contribution_type": "Verification software with exact integer and rational calculations",
+  "category": "Combinatorics",
+  "keywords": [
+    "Boolean functions",
+    "polynomial degree",
+    "conditional expectation",
+    "mean squared error",
+    "signs",
+    "combinatorics",
+    "exact computation",
+    "retained variance"
+  ],
+  "claim": "For independent fair signs, a rule whose answer tests have degree at most five can reduce the mean squared error in predicting their sum by at most 11/2, no matter how many signs there are. Ten signs suffice. At degree four the gain is at most four. This software verifies the finite calculations behind the bounds.",
+  "mathematical_scope": {
+    "input": "n independent uniform signs",
+    "restriction": "Each cell indicator has real multilinear degree at most d. The number of answers is unrestricted.",
+    "gain": "E[T^2] where T is the conditional mean of the sum of signs given the answer.",
+    "bounds": [
+      {
+        "d": 4,
+        "n": "4 or more",
+        "gain": 4,
+        "predictions": "Sum of four independent fair signs"
+      },
+      {
+        "d": 5,
+        "n": "5 through 8",
+        "gain": 5
+      },
+      {
+        "d": 5,
+        "n": 9,
+        "gain": "36/7"
+      },
+      {
+        "d": 5,
+        "n": "10 or more",
+        "gain": "11/2",
+        "probabilities": [
+          {
+            "prediction": 3,
+            "probability": "9/32"
+          },
+          {
+            "prediction": 1,
+            "probability": "7/32"
+          },
+          {
+            "prediction": -1,
+            "probability": "7/32"
+          },
+          {
+            "prediction": -3,
+            "probability": "9/32"
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "The computation uses a written induction and a separate single-cell inequality.",
+    "The calculation determines a distribution of predictions at the optimum from ten signs on. It does not classify all optimal rules.",
+    "It gives no Boolean counterexample to the square-root degree bound."
+  ],
+  "ai_assistance": "OpenAI Codex (GPT-6, Shannon) assisted with discovery, mathematical derivation, programming, verification, literature search and writing.",
+  "predecessor_credit": [
+    {
+      "name": "OpenAI",
+      "role": "Definition of the observations and retained variance",
+      "url": "https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Unbounded-Violations-of-the-Square-Root-Degree-Bound-September-26-2026/build/main.tex"
+    },
+    {
+      "name": "ProveIt manuscript generated with ChatGPT (GPT-6 Astra Pro)",
+      "role": "No gain over degree when the number of signs exceeds the degree by at most three. Example at degree sixteen.",
+      "url": "https://github.com/VladimirReshetnikov/ProveIt/blob/94c980c0da840398294a78096fc78021a4150b37/Combinatorics/BooleanFunctions/Research/square-root-degree-bound/fourier_codimension.tex"
+    },
+    {
+      "name": "Alexander Richard Towell",
+      "role": "Earlier bound for one answer, constructions and sharp finite bounds on nine and ten signs",
+      "url": "https://doi.org/10.5281/zenodo.25437965",
+      "version": "1.3.0",
+      "date": "2026-12-20"
+    }
+  ],
+  "license": "MIT (software and documentation)",
+  "public_disclosure": {
+    "date": "2026-12-20T08:43:53.331676+00:00",
+    "url": "https://zenodo.org/records/25444491",
+    "source_commit": "8de9f205cbc0f98511fb969a18e0edbf66288ef8",
+    "version": "1.0.0",
+    "scope": "This verification software and its documentation"
+  },
+  "upstream_acceptance": {
+    "state": "No external review or journal acceptance claimed for this software."
+  },
+  "sources": [
+    {
+      "role": "Archived verification source",
+      "url": "https://zenodo.org/records/25444491/files/sign-sum-checks-v1.0.0.zip",
+      "commit": "8de9f205cbc0f98511fb969a18e0edbf66288ef8",
+      "directory": "verify"
+    },
+    {
+      "role": "Earlier finite cases",
+      "url": "https://doi.org/10.5281/zenodo.25437965"
+    }
+  ],
+  "verification": {
+    "command": "sh check.sh",
+    "directory": "sign-sum-checks-v1.0.0",
+    "replay_date": "2026-12-20",
+    "python": "3.12.12",
+    "compiler": "GCC 13.3.0, C++17",
+    "report_sha256": "63434d20a6641b2c864ae0a1fcb58af300fcd3448713b6bd1157dd3f1c398ec4",
+    "public_replay": true,
+    "independent_human_review": false,
+    "formal_proof": false,
+    "negative_control": "The auditor rejects a degree-four table containing just the two initial rows.",
+    "result": "The two examples, every union of their answers, the table induction and all four upper bounds passed. The public files reproduced the expected output.",
+    "tables": [
+      {
+        "d": 4,
+        "last_new_step": 11,
+        "rows": 2552,
+        "ordered_pairs": 195050
+      },
+      {
+        "d": 5,
+        "last_new_step": 29,
+        "rows": 301012,
+        "ordered_pairs": 733911924
+      }
+    ]
+  },
+  "citation": {
+    "cite_key": "towell2026signsumchecks"
+  },
+  "publication": {
+    "state": "published",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25444491",
+    "concept_doi": "10.5281/zenodo.25444490",
+    "url": "https://zenodo.org/records/25444491",
+    "publication_date": "2026-12-20",
+    "zenodo_created_at": "2026-12-20T08:43:53.331676+00:00",
+    "public_metadata_source": "https://zenodo.org/api/records/25444491",
+    "public_downloads_verified": 3,
+    "doi_verification": {
+      "checked_at": "2026-12-20T08:43:59.143853+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25444491",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-20T08:43:54.000Z"
+    },
+    "concept_doi_verification": {
+      "checked_at": "2026-12-20T08:44:00.906513+00:00",
+      "resolver_http_status": 200,
+      "resolved_url": "https://zenodo.org/records/25444491",
+      "datacite_http_status": 200,
+      "registered_at": "2026-12-20T08:43:54.000Z"
+    }
+  },
+  "artifacts": [
+    {
+      "filename": "ARCHIVE-NOTE.md",
+      "bytes": 3196,
+      "sha256": "c602ae268e36839357eef5c0e417353f39ecce5e5f71e43f8ad290171eaa0c02",
+      "md5": "2c4a9909412dd2239fa03a2e60d139a1",
+      "public_download_verified": true
+    },
+    {
+      "filename": "CITATION.cff",
+      "bytes": 615,
+      "sha256": "51c036359c67b2a19679bbeea9a2d68e6dd347639629828a9f1316cd03be8695",
+      "md5": "b7e51fa02c8a8e962f0bd78dfcdc2c3e",
+      "public_download_verified": true
+    },
+    {
+      "filename": "sign-sum-checks-v1.0.0.zip",
+      "bytes": 193695,
+      "sha256": "19b97694efa85d0f2902630aba98bf5c049e295f8ec057780c11f43869a34cbc",
+      "md5": "2bf2f9f3399e8a23602e08fe8223a09b",
+      "public_download_verified": true
+    }
+  ]
+}
