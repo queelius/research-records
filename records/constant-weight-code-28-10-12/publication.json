@@ -1,44 +1,64 @@
 {
-  "record_id": 25106892,
+  "record_id": 25442891,
   "concept_record_id": "25106891",
-  "version_doi": "10.5281/zenodo.25106892",
+  "version_doi": "10.5281/zenodo.25442891",
   "concept_doi": "10.5281/zenodo.25106891",
-  "record_url": "https://zenodo.org/records/25106892",
-  "publication_date": "2026-12-11",
-  "zenodo_created_utc": "2026-12-11T22:05:45.432732+00:00",
-  "title": "A 392-word binary constant-weight code for A(28,10,12)",
-  "version": "1.0.0",
+  "record_url": "https://zenodo.org/records/25442891",
+  "publication_date": "2026-12-20",
+  "zenodo_created_utc": "2026-12-20T08:02:06.468224+00:00",
+  "title": "A 406-word binary constant-weight code for A(28,10,12)",
+  "version": "2.0.0",
   "duplicate_check": {
     "deposit_pages_before_drafts": [
       100,
       100,
       100,
       100,
-      14
+      37
     ],
-    "unique_depositions": 414,
-    "prior_same_series": []
+    "unique_depositions": 437,
+    "prior_same_series": [
+      25106892
+    ],
+    "checked_utc": "2026-12-20T07:30:06+00:00"
   },
   "public_downloads_verified": true,
   "public_archive_replayed": true,
   "artifacts": [
     {
-      "filename": "constant-weight-code-28-10-12-v1.json",
-      "bytes": 6112,
-      "sha256": "58604dbb79566075e5a288fe8ff51a65de4991bcf9f88ecd4408e25e40d92238",
-      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.json"
+      "filename": "constant-weight-code-28-10-12-v2.json",
+      "bytes": 14688,
+      "sha256": "5f785caeb4d6cb0f8bf85e16abdd05a089d237ff7cd4d96c1b03f4bdf75d42cf",
+      "url": "https://zenodo.org/records/25442891/files/constant-weight-code-28-10-12-v2.json"
     },
     {
-      "filename": "constant-weight-code-28-10-12-v1.pdf",
-      "bytes": 99124,
-      "sha256": "b04022fb9524cadc3769dc2a35193052efad01b74ec3ff6d92ec4521e49ccb75",
-      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.pdf"
+      "filename": "constant-weight-code-28-10-12-v2.pdf",
+      "bytes": 141411,
+      "sha256": "6061a695b4e5f7c9a2362dab2cd9db52375ccbad6f63e66ee79aa9925b8db194",
+      "url": "https://zenodo.org/records/25442891/files/constant-weight-code-28-10-12-v2.pdf"
     },
     {
-      "filename": "constant-weight-code-28-10-12-v1.zip",
-      "bytes": 103901,
-      "sha256": "4f43ad8ad1c2fa4519fd81b486d980bf98feb693cd4b3ffcde44d7c9fdb21ba9",
-      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.zip"
+      "filename": "constant-weight-code-28-10-12-v2.zip",
+      "bytes": 156955,
+      "sha256": "0aaa37380f9780e5b0b34c057aa73c1a5ca932b99fdd7b08575d47b2b7fcf2ee",
+      "url": "https://zenodo.org/records/25442891/files/constant-weight-code-28-10-12-v2.zip"
     }
-  ]
+  ],
+  "registry_records": [
+    {
+      "doi": "10.5281/zenodo.25442891",
+      "state": "findable",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25442891",
+      "version": "2.0.0",
+      "title": "A 406-word binary constant-weight code for A(28,10,12)"
+    },
+    {
+      "doi": "10.5281/zenodo.25106891",
+      "state": "findable",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25106891",
+      "version": "2.0.0",
+      "title": "A 406-word binary constant-weight code for A(28,10,12)"
+    }
+  ],
+  "verified_utc": "2026-12-20T08:07:43+00:00"
 }

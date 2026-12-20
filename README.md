@@ -63,13 +63,21 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 - [A matching reduction for Written on the Wall II, Conjecture 40](records/wowii-40-matching/README.md)
   reduces the full conjecture to two open directed graph inequalities. Lean checked the implication.
 
-- [Hales-Jewett colourings](records/hales-jewett-rabung-lower-bounds/README.md)
-  now give HJ(8,3) ≥ 144,074. [Version 2](https://doi.org/10.5281/zenodo.25106890)
-  includes 18 certificates and identifies a stronger prior consequence for (6,4).
+- [Two binary covering tori](records/binary-torus-window-covering-2-7-2/README.md)
+  use 256 cells each to cover all 2 × 7 targets at radius two. The
+  [archive](https://doi.org/10.5281/zenodo.25442887) includes a Lean proof for each array.
 
-- [A 392-word constant-weight code](records/constant-weight-code-28-10-12/README.md)
-  improves the 390-word construction for A(28,10,12). The
-  [archive](https://doi.org/10.5281/zenodo.25106892) reconstructs the code from six orbits.
+- [A 406-word constant-weight code](records/constant-weight-code-28-10-12/README.md)
+  gives A(28,10,12) ≥ 406. [Version 2](https://doi.org/10.5281/zenodo.25442891)
+  reconstructs the code from six orbits and checks all 82,215 pairs.
+
+- [A 17-coloring of 4,277 integers](records/van-der-waerden-17-3/README.md)
+  extends Arihant Lodha’s coloring by six positions. The
+  [archive](https://doi.org/10.5281/zenodo.25442889) verifies W(17,3) ≥ 4,278.
+
+- [Single-prime Hales-Jewett certificates](records/hales-jewett-rabung-lower-bounds/README.md)
+  include HJ(8,3) ≥ 153,734. [Version 3](https://doi.org/10.5281/zenodo.25442892)
+  checks 22 certificates. Stronger unrestricted bounds are known.
 
 - [A 133-bit cyclic covering sequence](records/binary-cyclic-covering-sequence-10-1/README.md)
   covers all ten-bit targets within distance one. The

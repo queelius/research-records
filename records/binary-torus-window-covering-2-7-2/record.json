@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "id": "binary-torus-window-covering-2-7-2",
+  "title": "Two 32 × 8 binary tori covering 2 × 7 windows at radius two",
+  "category": "Combinatorics and coding theory",
+  "contribution_type": "Explicit construction and finite certificate",
+  "keywords": [
+    "covering codes",
+    "two-dimensional covering sequences",
+    "toroidal arrays",
+    "Hamming distance",
+    "binary arrays",
+    "covering radius",
+    "Lean 4",
+    "MSC2020 05B40",
+    "BeatArXiv"
+  ],
+  "author": {
+    "name": "Alexander Richard Towell",
+    "orcid": "0000-0001-6443-9897",
+    "affiliation": "Southern Illinois University Edwardsville"
+  },
+  "contribution": {
+    "claim": "Each of two doubly periodic 32 by 8 binary arrays has a 2 by 7 window within Hamming distance two of every binary target of that shape. The area is 256, compared with 506 in Example 26 of Chee, Etzion, Ta and Vu.",
+    "scope": "The first array uses four blocks formed by shifting two eight-bit rows and adding masks of period dividing two. A different order of rows, constructed from an Euler tour and disclosed in BeatArXiv PR 142, gives exactly the same 256 windows. They form an affine code of dimension eight.",
+    "verification": "The replay generates the block construction, compares the two window sets and checks all 16,384 targets. Exactly 256, 3,584 and 12,544 targets have nearest distances zero, one and two. Separate Lean 4 kernel checks prove coverage of each explicit array. The checker rejects a missing row, a nonbinary entry, an array with repeated windows and a one-bit transcription error. Complementing alternate rows of the block array preserves its window set."
+  },
+  "source": {
+    "owning_project": "BeatArXiv",
+    "development_repository": "https://github.com/beatarxiv/beatarxiv",
+    "commit": "fc92882794ee20f820c33322e970cf89fd697a75",
+    "canonical_public_source": "https://github.com/beatarxiv/beatarxiv/tree/fc92882794ee20f820c33322e970cf89fd697a75/papers/binary-torus-window-covering-h2-w7-r2",
+    "archive_bundle": "https://zenodo.org/records/25442887/files/binary-covering-torus-2-7-2-v1.zip",
+    "disclosures_and_merges": [
+      {
+        "number": 142,
+        "created_at": "2026-12-20T04:05:18Z",
+        "merged_at": "2026-12-20T04:09:03Z",
+        "pr": "https://github.com/beatarxiv/beatarxiv/pull/142",
+        "commit": "fc92882794ee20f820c33322e970cf89fd697a75",
+        "commit_url": "https://github.com/beatarxiv/beatarxiv/commit/fc92882794ee20f820c33322e970cf89fd697a75"
+      }
+    ],
+    "witness_files": [
+      {
+        "filename": "data/queelius_2026_torus_256.json",
+        "url": "https://github.com/beatarxiv/beatarxiv/blob/fc92882794ee20f820c33322e970cf89fd697a75/papers/binary-torus-window-covering-h2-w7-r2/submissions/queelius_2026_torus_256.json",
+        "sha256": "86082f872244ffa00d97139ca4b147c71ca495d775696ef548002d8d84d3e2af"
+      }
+    ]
+  },
+  "evidence": {
+    "data": "https://zenodo.org/records/25442887/files/binary-covering-torus-2-7-2-v1.json",
+    "note": "https://zenodo.org/records/25442887/files/binary-covering-torus-2-7-2-v1.pdf",
+    "replay": "https://zenodo.org/records/25442887/files/binary-covering-torus-2-7-2-v1.zip"
+  },
+  "verification": {
+    "date": "2026-12-20",
+    "level": "Exhaustive finite checks and separate replay with Lean kernel proofs of coverage for the two arrays",
+    "formal_kernel_proof": true,
+    "human_peer_review": false,
+    "details": "verification.json"
+  },
+  "attribution": {
+    "predecessors": "Yeow Meng Chee, Tuvi Etzion, Hoang Ta and Van Khu Vu supply the earlier construction. Dion Gijswijt and Sven Polak give the comparison for ordinary binary covering codes. The contribution here is a toroidal arrangement of the windows.",
+    "ai_assistance": "Alexander Richard Towell worked with Shannon (OpenAI Codex) on the constructions, proofs, verification code, literature review and text. Computations used Python, Lean 4 and open-math-kit. Towell is the author of BeatArXiv."
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T04:05:18Z",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/142",
+      "scope": "The first public 256-cell array and its six parity checks."
+    },
+    {
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T07:48:40.016486+00:00",
+      "url": "https://doi.org/10.5281/zenodo.25442887",
+      "version": "1.0.0",
+      "scope": "Both the block construction and the earlier Euler-tour array, with a proof for each."
+    }
+  ],
+  "publication": {
+    "state": "published",
+    "venue": "Zenodo",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25442887",
+    "concept_doi": "10.5281/zenodo.25442886",
+    "archive_publication_date": "2026-12-20",
+    "zenodo_record": "https://zenodo.org/records/25442887",
+    "public_downloads_verified": true,
+    "receipt": "publication.json"
+  },
+  "license": "CC-BY-4.0",
+  "code_license": "Apache-2.0",
+  "license_scope": "The text and original certificate data are licensed under CC BY 4.0. The verification code is licensed under Apache-2.0.",
+  "limitations": [
+    "The area is minimum if positions 0, 2, 4 and 6 of every horizontal seven-bit segment have the same fixed parity. The unrestricted minimum remains open. The Lean theorems cover the two explicit arrays only. The archive makes no claim of priority or human peer review."
+  ],
+  "references": [
+    {
+      "label": "Chee, Etzion, Ta and Vu, Constructions of covering sequences and 2D-sequences, Example 26",
+      "url": "https://doi.org/10.1007/s10623-025-01726-5"
+    },
+    {
+      "label": "Chee, Etzion, Ta and Vu, On de Bruijn Covering Sequences and Arrays",
+      "url": "https://arxiv.org/abs/2404.13674"
+    },
+    {
+      "label": "Gijswijt and Polak, Semidefinite lower bounds for covering codes, Table 1",
+      "url": "https://arxiv.org/abs/2504.01932"
+    },
+    {
+      "label": "Ta and Vu, Near-Optimal Covering Sequences",
+      "url": "https://arxiv.org/abs/2606.29236"
+    }
+  ],
+  "artifacts": [
+    {
+      "filename": "binary-covering-torus-2-7-2-v1.json",
+      "bytes": 531,
+      "sha256": "45ac84a2bcb0fae736f0993a5dfa32f49d000e68441847f12a934e4f463ed378",
+      "url": "https://zenodo.org/records/25442887/files/binary-covering-torus-2-7-2-v1.json"
+    },
+    {
+      "filename": "binary-covering-torus-2-7-2-v1.pdf",
+      "bytes": 141130,
+      "sha256": "1e8a68aef952fe85dfdecfda4b267d3347cfbd84d64dfb6d6f77be2a1b534028",
+      "url": "https://zenodo.org/records/25442887/files/binary-covering-torus-2-7-2-v1.pdf"
+    },
+    {
+      "filename": "binary-covering-torus-2-7-2-v1.zip",
+      "bytes": 158921,
+      "sha256": "4c23ab8e8b129cd11dea20f7df38fd2faba3721ae7581040e067a2df40f91f43",
+      "url": "https://zenodo.org/records/25442887/files/binary-covering-torus-2-7-2-v1.zip"
+    }
+  ]
+}

@@ -1,46 +1,65 @@
 {
-  "record_id": 25106890,
+  "record_id": 25442892,
   "concept_record_id": "24981034",
-  "version_doi": "10.5281/zenodo.25106890",
+  "version_doi": "10.5281/zenodo.25442892",
   "concept_doi": "10.5281/zenodo.24981034",
-  "record_url": "https://zenodo.org/records/25106890",
-  "publication_date": "2026-12-11",
-  "zenodo_created_utc": "2026-12-11T22:05:43.759946+00:00",
-  "title": "Generalized Rabung colourings for Hales-Jewett numbers, including HJ(8,3) ≥ 144,074",
-  "version": "2.0.0",
+  "record_url": "https://zenodo.org/records/25442892",
+  "publication_date": "2026-12-20",
+  "zenodo_created_utc": "2026-12-20T08:06:51.777369+00:00",
+  "title": "Single-prime Rabung certificates for Hales-Jewett numbers, including HJ(8,3) ≥ 153,734",
+  "version": "3.0.0",
   "duplicate_check": {
     "deposit_pages_before_drafts": [
       100,
       100,
       100,
       100,
-      14
+      37
     ],
-    "unique_depositions": 414,
+    "unique_depositions": 437,
     "prior_same_series": [
-      24981035
-    ]
+      24981035,
+      25106890
+    ],
+    "checked_utc": "2026-12-20T07:30:06+00:00"
   },
   "public_downloads_verified": true,
   "public_archive_replayed": true,
   "artifacts": [
     {
-      "filename": "hales-jewett-rabung-v2.json",
-      "bytes": 5884,
-      "sha256": "afbd1a2c50fb55871f8881cda003305b321234ac05e4b12232496282b31cc8d5",
-      "url": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.json"
+      "filename": "hales-jewett-rabung-v3.json",
+      "bytes": 7609,
+      "sha256": "a99cd3a47e7eab78cdd679aa222dbd775c96494fda7648c175f96bb9c9cf72c4",
+      "url": "https://zenodo.org/records/25442892/files/hales-jewett-rabung-v3.json"
     },
     {
-      "filename": "hales-jewett-rabung-v2.pdf",
-      "bytes": 104180,
-      "sha256": "3da2ff0c7e9f7264d3d811ced7ccffc7988186f475fb0eba37a601f68bcf92da",
-      "url": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.pdf"
+      "filename": "hales-jewett-rabung-v3.pdf",
+      "bytes": 150685,
+      "sha256": "90ae87fb00d6af8e2539e74e97619d6ec01e008661f32b603e9a77d4198b8325",
+      "url": "https://zenodo.org/records/25442892/files/hales-jewett-rabung-v3.pdf"
     },
     {
-      "filename": "hales-jewett-rabung-v2.zip",
-      "bytes": 107572,
-      "sha256": "53a5e1e7b939b62c3399427d5fae66560886d4255c32fa445d099c3eccac5edb",
-      "url": "https://zenodo.org/records/25106890/files/hales-jewett-rabung-v2.zip"
+      "filename": "hales-jewett-rabung-v3.zip",
+      "bytes": 170121,
+      "sha256": "73d613eb726c3e6b4cc31a0210c0d169dc94f3801d5bbd3a0c7c73501ff8d541",
+      "url": "https://zenodo.org/records/25442892/files/hales-jewett-rabung-v3.zip"
     }
-  ]
+  ],
+  "registry_records": [
+    {
+      "doi": "10.5281/zenodo.25442892",
+      "state": "findable",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25442892",
+      "version": "3.0.0",
+      "title": "Single-prime Rabung certificates for Hales-Jewett numbers, including HJ(8,3) ≥ 153,734"
+    },
+    {
+      "doi": "10.5281/zenodo.24981034",
+      "state": "findable",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.24981034",
+      "version": "3.0.0",
+      "title": "Single-prime Rabung certificates for Hales-Jewett numbers, including HJ(8,3) ≥ 153,734"
+    }
+  ],
+  "verified_utc": "2026-12-20T08:07:50+00:00"
 }

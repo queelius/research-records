@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "constant-weight-code-28-10-12",
-  "title": "A 392-word binary constant-weight code for A(28,10,12)",
+  "title": "A 406-word binary constant-weight code for A(28,10,12)",
   "category": "Combinatorics and coding theory",
   "contribution_type": "Explicit construction and finite certificate",
   "keywords": [
@@ -10,11 +10,11 @@
     "binary codes",
     "Hamming distance",
     "prescribed automorphisms",
-    "orbit codes",
+    "permutation groups",
     "A(28,10,12)",
     "lower bounds",
-    "BeatArXiv",
-    "MSC2020 94B25"
+    "MSC2020 94B25",
+    "BeatArXiv"
   ],
   "author": {
     "name": "Alexander Richard Towell",
@@ -22,16 +22,16 @@
     "affiliation": "Southern Illinois University Edwardsville"
   },
   "contribution": {
-    "claim": "A set of 392 distinct binary words of length 28 and weight 12 has minimum Hamming distance 10. This proves A(28,10,12) ≥ 392 and improves the 390-word construction listed in A. E. Brouwer’s table at the time of comparison by two words.",
-    "scope": "A maximum-weight clique search with prescribed automorphisms and short-orbit seeding produced the code. Six representatives and a group of order 84 reconstruct the full code. Two orbits have size 28 and four have size 84.",
-    "verification": "The separate replay checks all 76,636 unordered pairs by intersecting their supports and verifies the full distance distribution. Exactly 13,188 pairs attain distance 10. Four deliberately invalid inputs are rejected."
+    "claim": "An explicit code of 406 binary words of length 28 and weight 12 has minimum Hamming distance 10. It proves A(28,10,12) ≥ 406. The previous version of this dataset gives 392 words.",
+    "scope": "A clique search on compatible orbits selected six representatives for a group of order 84, the transitive action 28T16 in GAP. The orbit sizes are 84, 84, 84, 84, 42 and 28. The archive includes the complete list of words, two coordinate permutations and the six seeds.",
+    "verification": "A stand-alone reconstruction expands the group and compares its orbit union with the supplied code. Direct intersection counts for all 82,215 unordered pairs give maximum intersection seven, attained 13,608 times. Four controls test a wrong length, a repeated word, a wrong weight and two distinct words at distance two."
   },
   "source": {
     "owning_project": "BeatArXiv",
     "development_repository": "https://github.com/beatarxiv/beatarxiv",
-    "commit": "f4528c35a6f610bab9a7540fbcee1e6255e7f8ab",
-    "canonical_public_source": "https://github.com/beatarxiv/beatarxiv/tree/f4528c35a6f610bab9a7540fbcee1e6255e7f8ab/papers/constant-weight-code-n28-d10-w12",
-    "archive_bundle": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.zip",
+    "commit": "0310dc1d45e0303bc39d68bf5e210b61102e1814",
+    "canonical_public_source": "https://github.com/beatarxiv/beatarxiv/tree/0310dc1d45e0303bc39d68bf5e210b61102e1814/papers/constant-weight-code-n28-d10-w12",
+    "archive_bundle": "https://zenodo.org/records/25442891/files/constant-weight-code-28-10-12-v2.zip",
     "disclosures_and_merges": [
       {
         "number": 15,
@@ -40,13 +40,21 @@
         "pr": "https://github.com/beatarxiv/beatarxiv/pull/15",
         "commit": "82134813c0ab380be99d67a33197f61dff3fae7b",
         "commit_url": "https://github.com/beatarxiv/beatarxiv/commit/82134813c0ab380be99d67a33197f61dff3fae7b"
+      },
+      {
+        "number": 145,
+        "created_at": "2026-12-20T04:32:24Z",
+        "merged_at": "2026-12-20T04:36:08Z",
+        "pr": "https://github.com/beatarxiv/beatarxiv/pull/145",
+        "commit": "0310dc1d45e0303bc39d68bf5e210b61102e1814",
+        "commit_url": "https://github.com/beatarxiv/beatarxiv/commit/0310dc1d45e0303bc39d68bf5e210b61102e1814"
       }
     ],
     "witness_files": [
       {
-        "filename": "data/queelius_2026_a28_10_12_392.json",
-        "url": "https://github.com/beatarxiv/beatarxiv/blob/f4528c35a6f610bab9a7540fbcee1e6255e7f8ab/papers/constant-weight-code-n28-d10-w12/submissions/queelius_2026_a28_10_12_392.json",
-        "sha256": "58604dbb79566075e5a288fe8ff51a65de4991bcf9f88ecd4408e25e40d92238"
+        "filename": "data/queelius_2026_a28_10_12_406.json",
+        "url": "https://github.com/beatarxiv/beatarxiv/blob/0310dc1d45e0303bc39d68bf5e210b61102e1814/papers/constant-weight-code-n28-d10-w12/submissions/queelius_2026_a28_10_12_406.json",
+        "sha256": "5f785caeb4d6cb0f8bf85e16abdd05a089d237ff7cd4d96c1b03f4bdf75d42cf"
       }
     ],
     "comparison_sources": [
@@ -68,35 +76,21 @@
     ]
   },
   "evidence": {
-    "note": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.pdf",
-    "data": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.json",
-    "replay": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.zip"
+    "data": "https://zenodo.org/records/25442891/files/constant-weight-code-28-10-12-v2.json",
+    "note": "https://zenodo.org/records/25442891/files/constant-weight-code-28-10-12-v2.pdf",
+    "replay": "https://zenodo.org/records/25442891/files/constant-weight-code-28-10-12-v2.zip"
   },
   "verification": {
-    "date": "2026-12-11",
+    "date": "2026-12-20",
     "level": "Exhaustive finite checks and separate replay",
     "formal_kernel_proof": false,
     "human_peer_review": false,
     "details": "verification.json"
   },
   "attribution": {
-    "predecessors": "A. E. Brouwer maintains the comparison table and hosts the earlier 390-word construction. Christopher Dzoba’s work provides context for the search method.",
-    "ai_assistance": "Google Antigravity substantially assisted the search design and C++ implementation. OpenAI Codex assisted with the prior-art review, separate Python checks, technical note and archive."
+    "predecessors": "A. E. Brouwer’s table credits Jack Yuam for 392. BeatArXiv PR 15 records Towell’s earlier 392-word code. The closed PR 109 by sharpbound reports 400. The method of prescribing automorphisms is established in coding theory. The contribution here is the 406-word construction.",
+    "ai_assistance": "Alexander Richard Towell worked with Shannon (OpenAI Codex) on the C++ search, Python verification, literature review and text. GAP with TransGrp supplied the action. Google Antigravity assisted with the earlier 392-word construction. Towell is the author of BeatArXiv."
   },
-  "references": [
-    {
-      "label": "A. E. Brouwer, Bounds for constant weight codes, table for d = 10",
-      "url": "https://aeb.win.tue.nl/codes/Andw.html"
-    },
-    {
-      "label": "Brouwer table, the 390-word orbit construction for n = 28 and w = 12",
-      "url": "https://aeb.win.tue.nl/codes/cwc/d10/i28.12"
-    },
-    {
-      "label": "Christopher Dzoba, New lower bounds for binary constant-weight codes from prescribed-automorphism search, and two quantum codes meeting their upper bounds",
-      "url": "https://arxiv.org/abs/2610.24025"
-    }
-  ],
   "public_disclosures": [
     {
       "date": "2026-12-10",
@@ -110,43 +104,86 @@
       "version": "1.0.0",
       "url": "https://doi.org/10.5281/zenodo.25106892",
       "scope": "Zenodo archive with data, a technical note and an offline replay. All public files verified."
+    },
+    {
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T04:32:24Z",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/145",
+      "scope": "The 406-word code and its six orbit representatives."
+    },
+    {
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T08:02:06.468224+00:00",
+      "url": "https://doi.org/10.5281/zenodo.25442891",
+      "version": "2.0.0",
+      "scope": "The 406 words, group generators, orbit representatives and replay."
     }
   ],
   "publication": {
     "state": "published",
     "venue": "Zenodo",
-    "version": "1.0.0",
-    "version_doi": "10.5281/zenodo.25106892",
+    "version": "2.0.0",
+    "version_doi": "10.5281/zenodo.25442891",
     "concept_doi": "10.5281/zenodo.25106891",
-    "archive_publication_date": "2026-12-11",
-    "zenodo_record": "https://zenodo.org/records/25106892",
+    "archive_publication_date": "2026-12-20",
+    "zenodo_record": "https://zenodo.org/records/25442891",
     "public_downloads_verified": true,
     "receipt": "publication.json"
   },
   "license": "CC-BY-4.0",
   "code_license": "Apache-2.0",
+  "license_scope": "The text and original certificate data are licensed under CC BY 4.0. The verification code is licensed under Apache-2.0.",
   "limitations": [
-    "The comparison uses the d = 10 table entry checked on 11 December 2026. Christopher Dzoba’s arXiv:2610.24025 supplies methodological context for d = 6. Its reported values do not supply this baseline.",
-    "These are finite computational checks. No claim of optimality, exhaustive literature coverage, global priority, Lean formalization or human peer review is made."
+    "This is a constructive lower bound. Neither optimality nor maximality within the group action is asserted. The literature comparison does not establish priority, and the checks do not constitute peer review."
+  ],
+  "references": [
+    {
+      "label": "Earlier 392-word version of this dataset",
+      "url": "https://doi.org/10.5281/zenodo.25106892"
+    },
+    {
+      "label": "Brouwer, Bounds for constant weight codes, distance 10",
+      "url": "https://aeb.win.tue.nl/codes/Andw.html"
+    },
+    {
+      "label": "Towell, 392-word submission",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/15"
+    },
+    {
+      "label": "sharpbound, closed submission reporting 400 words",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/109"
+    },
+    {
+      "label": "Dzoba, prescribed automorphisms for constant-weight codes at distance six",
+      "url": "https://arxiv.org/abs/2610.24025"
+    },
+    {
+      "label": "GAP TransGrp library",
+      "url": "https://docs.gap-system.org/pkg/transgrp/htm/CHAP001.htm"
+    },
+    {
+      "label": "Brouwer table, the 390-word orbit construction for n = 28 and w = 12",
+      "url": "https://aeb.win.tue.nl/codes/cwc/d10/i28.12"
+    }
   ],
   "artifacts": [
     {
-      "filename": "constant-weight-code-28-10-12-v1.json",
-      "bytes": 6112,
-      "sha256": "58604dbb79566075e5a288fe8ff51a65de4991bcf9f88ecd4408e25e40d92238",
-      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.json"
+      "filename": "constant-weight-code-28-10-12-v2.json",
+      "bytes": 14688,
+      "sha256": "5f785caeb4d6cb0f8bf85e16abdd05a089d237ff7cd4d96c1b03f4bdf75d42cf",
+      "url": "https://zenodo.org/records/25442891/files/constant-weight-code-28-10-12-v2.json"
     },
     {
-      "filename": "constant-weight-code-28-10-12-v1.pdf",
-      "bytes": 99124,
-      "sha256": "b04022fb9524cadc3769dc2a35193052efad01b74ec3ff6d92ec4521e49ccb75",
-      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.pdf"
+      "filename": "constant-weight-code-28-10-12-v2.pdf",
+      "bytes": 141411,
+      "sha256": "6061a695b4e5f7c9a2362dab2cd9db52375ccbad6f63e66ee79aa9925b8db194",
+      "url": "https://zenodo.org/records/25442891/files/constant-weight-code-28-10-12-v2.pdf"
     },
     {
-      "filename": "constant-weight-code-28-10-12-v1.zip",
-      "bytes": 103901,
-      "sha256": "4f43ad8ad1c2fa4519fd81b486d980bf98feb693cd4b3ffcde44d7c9fdb21ba9",
-      "url": "https://zenodo.org/records/25106892/files/constant-weight-code-28-10-12-v1.zip"
+      "filename": "constant-weight-code-28-10-12-v2.zip",
+      "bytes": 156955,
+      "sha256": "0aaa37380f9780e5b0b34c057aa73c1a5ca932b99fdd7b08575d47b2b7fcf2ee",
+      "url": "https://zenodo.org/records/25442891/files/constant-weight-code-28-10-12-v2.zip"
     }
   ]
 }

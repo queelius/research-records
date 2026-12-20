@@ -1,0 +1,62 @@
+{
+  "record_id": 25442889,
+  "concept_record_id": "25442888",
+  "version_doi": "10.5281/zenodo.25442889",
+  "concept_doi": "10.5281/zenodo.25442888",
+  "record_url": "https://zenodo.org/records/25442889",
+  "publication_date": "2026-12-20",
+  "zenodo_created_utc": "2026-12-20T08:03:18.875155+00:00",
+  "title": "A 17-coloring of 4,277 integers with no monochromatic three-term arithmetic progression",
+  "version": "1.0.0",
+  "duplicate_check": {
+    "deposit_pages_before_drafts": [
+      100,
+      100,
+      100,
+      100,
+      37
+    ],
+    "unique_depositions": 437,
+    "prior_same_series": [],
+    "checked_utc": "2026-12-20T07:30:06+00:00"
+  },
+  "public_downloads_verified": true,
+  "public_archive_replayed": true,
+  "artifacts": [
+    {
+      "filename": "van-der-waerden-17-3-v1.json",
+      "bytes": 11520,
+      "sha256": "f38a5b2d59a1d61222b11b5cb17661ab9c92f1edefd9eda53aba336dc8a22a37",
+      "url": "https://zenodo.org/records/25442889/files/van-der-waerden-17-3-v1.json"
+    },
+    {
+      "filename": "van-der-waerden-17-3-v1.pdf",
+      "bytes": 143933,
+      "sha256": "446e9825bc99bd5405bdd61ff281da6e6d23cbaf18233bef767a785b4f5d6e80",
+      "url": "https://zenodo.org/records/25442889/files/van-der-waerden-17-3-v1.pdf"
+    },
+    {
+      "filename": "van-der-waerden-17-3-v1.zip",
+      "bytes": 163848,
+      "sha256": "b124909cf7a5384a59b863e5b320fc6aa648b452b2791d49b7db0191253aefc6",
+      "url": "https://zenodo.org/records/25442889/files/van-der-waerden-17-3-v1.zip"
+    }
+  ],
+  "registry_records": [
+    {
+      "doi": "10.5281/zenodo.25442889",
+      "state": "findable",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25442889",
+      "version": "1.0.0",
+      "title": "A 17-coloring of 4,277 integers with no monochromatic three-term arithmetic progression"
+    },
+    {
+      "doi": "10.5281/zenodo.25442888",
+      "state": "findable",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25442888",
+      "version": "1.0.0",
+      "title": "A 17-coloring of 4,277 integers with no monochromatic three-term arithmetic progression"
+    }
+  ],
+  "verified_utc": "2026-12-20T08:07:46+00:00"
+}

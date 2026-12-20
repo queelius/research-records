@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "id": "van-der-waerden-17-3",
+  "title": "A 17-coloring of 4,277 integers with no monochromatic three-term arithmetic progression",
+  "category": "Combinatorics and coding theory",
+  "contribution_type": "Explicit construction and finite certificate",
+  "keywords": [
+    "van der Waerden numbers",
+    "Ramsey theory",
+    "arithmetic progressions",
+    "interval colorings",
+    "W(17,3)",
+    "SAT",
+    "lower bounds",
+    "MSC2020 05D10",
+    "BeatArXiv"
+  ],
+  "author": {
+    "name": "Alexander Richard Towell",
+    "orcid": "0000-0001-6443-9897",
+    "affiliation": "Southern Illinois University Edwardsville"
+  },
+  "contribution": {
+    "claim": "A coloring of the integers from 1 through 4,277 with 17 colors avoids every monochromatic three-term arithmetic progression with positive step. With the number of colors first, this proves W(17,3) ≥ 4,278.",
+    "scope": "Starting from Arihant Lodha’s coloring of 4,271 positions, a SAT search prepended six positions one at a time. The final suffix differs from the original at 62 positions. The archive gives the starting file, the prefix and substitutions, and the complete resulting coloring.",
+    "verification": "The replay checks the hash of Lodha’s source, reconstructs the final array, verifies both colorings and tests all 4,571,044 progressions of the longer interval using direct indexing and a separate bitset calculation. Four rejection controls test an out-of-range color, a shortened list, a noninteger entry and a monochromatic progression ending at the final position."
+  },
+  "source": {
+    "owning_project": "BeatArXiv",
+    "development_repository": "https://github.com/beatarxiv/beatarxiv",
+    "commit": "d6d68a0a952ecc874499614de403303ea6f1199d",
+    "canonical_public_source": "https://github.com/beatarxiv/beatarxiv/tree/d6d68a0a952ecc874499614de403303ea6f1199d/papers/van-der-waerden-r17-k3",
+    "archive_bundle": "https://zenodo.org/records/25442889/files/van-der-waerden-17-3-v1.zip",
+    "disclosures_and_merges": [
+      {
+        "number": 147,
+        "created_at": "2026-12-20T05:51:12Z",
+        "merged_at": "2026-12-20T05:54:38Z",
+        "pr": "https://github.com/beatarxiv/beatarxiv/pull/147",
+        "commit": "a1b384b25fb41d576b0616d5b70f384400c4ce58",
+        "commit_url": "https://github.com/beatarxiv/beatarxiv/commit/a1b384b25fb41d576b0616d5b70f384400c4ce58"
+      },
+      {
+        "number": 148,
+        "created_at": "2026-12-20T06:05:06Z",
+        "merged_at": "2026-12-20T06:09:19Z",
+        "pr": "https://github.com/beatarxiv/beatarxiv/pull/148",
+        "commit": "d6d68a0a952ecc874499614de403303ea6f1199d",
+        "commit_url": "https://github.com/beatarxiv/beatarxiv/commit/d6d68a0a952ecc874499614de403303ea6f1199d"
+      }
+    ],
+    "witness_files": [
+      {
+        "filename": "data/queelius_2026_w17_3_4277.json",
+        "url": "https://github.com/beatarxiv/beatarxiv/blob/d6d68a0a952ecc874499614de403303ea6f1199d/papers/van-der-waerden-r17-k3/submissions/queelius_2026_w17_3_4277.json",
+        "sha256": "f38a5b2d59a1d61222b11b5cb17661ab9c92f1edefd9eda53aba336dc8a22a37"
+      },
+      {
+        "filename": "data/W_17_3_4271.txt",
+        "url": "https://github.com/arihantlodha-cmd/vdw-3ap-bounds/blob/5a5aeb82e390b95ceb063c7563084c2455c7250b/certificates/W_17_3_4271.txt",
+        "sha256": "e7410ba9b0804a399f97273ac392a2032c3d6412bbd4f75d5a937a36bdf5d15a"
+      },
+      {
+        "filename": "LICENSE-LODHA.txt",
+        "url": "https://github.com/arihantlodha-cmd/vdw-3ap-bounds/blob/5a5aeb82e390b95ceb063c7563084c2455c7250b/LICENSE",
+        "sha256": "2516fcedf513ed899f20513b3fe1aa08952e69abc792017c9652cfc8aeb4bdce"
+      }
+    ],
+    "coloring_license": "MIT"
+  },
+  "evidence": {
+    "data": "https://zenodo.org/records/25442889/files/van-der-waerden-17-3-v1.json",
+    "note": "https://zenodo.org/records/25442889/files/van-der-waerden-17-3-v1.pdf",
+    "replay": "https://zenodo.org/records/25442889/files/van-der-waerden-17-3-v1.zip"
+  },
+  "verification": {
+    "date": "2026-12-20",
+    "level": "Exhaustive finite checks and separate replay",
+    "formal_kernel_proof": false,
+    "human_peer_review": false,
+    "details": "verification.json"
+  },
+  "attribution": {
+    "predecessors": "Arihant Lodha supplied the original 4,271 positions under the MIT license. His length appears in Table 12 of arXiv:2611.41715v2. BeatArXiv PR 147 reports his prior work. The new contribution is the six-position extension in PR 148.",
+    "ai_assistance": "Alexander Richard Towell worked with Shannon (OpenAI Codex) on the extension, verification, literature review and writing. The search used Python, NumPy and MiniSat22 through PySAT. Towell is the author of BeatArXiv."
+  },
+  "public_disclosures": [
+    {
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T05:51:12Z",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/147",
+      "scope": "Report of Arihant Lodha’s earlier coloring of length 4,271, credited to Lodha."
+    },
+    {
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T06:05:06Z",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/148",
+      "scope": "Six-position extension and full 4,277-position coloring."
+    },
+    {
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T08:03:18.875155+00:00",
+      "url": "https://doi.org/10.5281/zenodo.25442889",
+      "version": "1.0.0",
+      "scope": "The starting coloring, six-position extension, license and replay."
+    }
+  ],
+  "publication": {
+    "state": "published",
+    "venue": "Zenodo",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25442889",
+    "concept_doi": "10.5281/zenodo.25442888",
+    "archive_publication_date": "2026-12-20",
+    "zenodo_record": "https://zenodo.org/records/25442889",
+    "public_downloads_verified": true,
+    "receipt": "publication.json"
+  },
+  "license": "CC-BY-4.0",
+  "code_license": "Apache-2.0",
+  "license_scope": "The text and original certificate data are licensed under CC BY 4.0. The verification code is licensed under Apache-2.0. The coloring files retain Arihant Lodha’s MIT license and notice.",
+  "limitations": [
+    "The result is a lower bound with no assertion of optimality or priority. Verification concerns the supplied finite coloring. There has been no human peer review of the archive."
+  ],
+  "references": [
+    {
+      "label": "Arihant Lodha’s source dataset",
+      "url": "https://doi.org/10.5281/zenodo.25031144"
+    },
+    {
+      "label": "Lodha, immutable 4,271-position certificate",
+      "url": "https://github.com/arihantlodha-cmd/vdw-3ap-bounds/blob/5a5aeb82e390b95ceb063c7563084c2455c7250b/certificates/W_17_3_4271.txt"
+    },
+    {
+      "label": "Lodha, MIT license",
+      "url": "https://github.com/arihantlodha-cmd/vdw-3ap-bounds/blob/5a5aeb82e390b95ceb063c7563084c2455c7250b/LICENSE"
+    },
+    {
+      "label": "Bounds for Sidon-Ramsey and van der Waerden numbers, Table 12",
+      "url": "https://arxiv.org/abs/2611.41715v2"
+    },
+    {
+      "label": "Ding, 4,222 positions",
+      "url": "https://doi.org/10.5281/zenodo.25033719"
+    },
+    {
+      "label": "Schubr, 3,919 positions",
+      "url": "https://research.luminaryoddities.org/LO-2026-0432/v/11"
+    }
+  ],
+  "artifacts": [
+    {
+      "filename": "van-der-waerden-17-3-v1.json",
+      "bytes": 11520,
+      "sha256": "f38a5b2d59a1d61222b11b5cb17661ab9c92f1edefd9eda53aba336dc8a22a37",
+      "url": "https://zenodo.org/records/25442889/files/van-der-waerden-17-3-v1.json"
+    },
+    {
+      "filename": "van-der-waerden-17-3-v1.pdf",
+      "bytes": 143933,
+      "sha256": "446e9825bc99bd5405bdd61ff281da6e6d23cbaf18233bef767a785b4f5d6e80",
+      "url": "https://zenodo.org/records/25442889/files/van-der-waerden-17-3-v1.pdf"
+    },
+    {
+      "filename": "van-der-waerden-17-3-v1.zip",
+      "bytes": 163848,
+      "sha256": "b124909cf7a5384a59b863e5b320fc6aa648b452b2791d49b7db0191253aefc6",
+      "url": "https://zenodo.org/records/25442889/files/van-der-waerden-17-3-v1.zip"
+    }
+  ]
+}

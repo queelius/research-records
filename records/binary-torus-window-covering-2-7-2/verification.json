@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-20",
+  "environment": "CPython 3.13.15",
+  "level": "Exhaustive finite checks and separate replay with Lean kernel proofs of coverage for the two arrays",
+  "source_commit": "fc92882794ee20f820c33322e970cf89fd697a75",
+  "checker_sha256": "16c0371fb6adcea09f05b04daa9e7948d77163e8881ebf6c7fcc7134b6bcd002",
+  "source_validation": {
+    "benchmarks_validated": 90,
+    "tests_passed": 265,
+    "scope": "BeatArXiv contributor checks on the corresponding submissions."
+  },
+  "offline_command": "python3 -I -O replay.py",
+  "results": {
+    "arrays": 2,
+    "shared_windows": 256,
+    "distances": {
+      "0": 256,
+      "1": 3584,
+      "2": 12544
+    },
+    "opposite_parity_targets": 4096,
+    "rejected_controls": 4
+  },
+  "public_zip_sha256": "4c23ab8e8b129cd11dea20f7df38fd2faba3721ae7581040e067a2df40f91f43",
+  "independent_replay": "After clean extraction, the downloaded archive reproduced its expected summary and passed all SHA-256 checks.",
+  "controls": "The checker rejects a missing row, a nonbinary entry, an array with repeated windows and a one-bit transcription error. Complementing alternate rows of the block array preserves its window set.",
+  "scope": "The area is minimum if positions 0, 2, 4 and 6 of every horizontal seven-bit segment have the same fixed parity. The unrestricted minimum remains open. The Lean theorems cover the two explicit arrays only. The archive makes no claim of priority or human peer review.",
+  "verified_utc": "2026-12-20T08:07:41+00:00",
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "command": "sh lean.sh",
+    "declaration": "Torus256.covers_tile",
+    "inputs": [
+      "data/construction.json",
+      "data/queelius_2026_torus_256.json"
+    ],
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scope": "Each input separately supplies the array to the coverage theorem. No formal claim of minimality is made."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "record_id": 25442887,
+  "concept_record_id": "25442886",
+  "version_doi": "10.5281/zenodo.25442887",
+  "concept_doi": "10.5281/zenodo.25442886",
+  "record_url": "https://zenodo.org/records/25442887",
+  "publication_date": "2026-12-20",
+  "zenodo_created_utc": "2026-12-20T07:48:40.016486+00:00",
+  "title": "Two 32 × 8 binary tori covering 2 × 7 windows at radius two",
+  "version": "1.0.0",
+  "duplicate_check": {
+    "deposit_pages_before_drafts": [
+      100,
+      100,
+      100,
+      100,
+      37
+    ],
+    "unique_depositions": 437,
+    "prior_same_series": [],
+    "checked_utc": "2026-12-20T07:30:06+00:00"
+  },
+  "public_downloads_verified": true,
+  "public_archive_replayed": true,
+  "artifacts": [
+    {
+      "filename": "binary-covering-torus-2-7-2-v1.json",
+      "bytes": 531,
+      "sha256": "45ac84a2bcb0fae736f0993a5dfa32f49d000e68441847f12a934e4f463ed378",
+      "url": "https://zenodo.org/records/25442887/files/binary-covering-torus-2-7-2-v1.json"
+    },
+    {
+      "filename": "binary-covering-torus-2-7-2-v1.pdf",
+      "bytes": 141130,
+      "sha256": "1e8a68aef952fe85dfdecfda4b267d3347cfbd84d64dfb6d6f77be2a1b534028",
+      "url": "https://zenodo.org/records/25442887/files/binary-covering-torus-2-7-2-v1.pdf"
+    },
+    {
+      "filename": "binary-covering-torus-2-7-2-v1.zip",
+      "bytes": 158921,
+      "sha256": "4c23ab8e8b129cd11dea20f7df38fd2faba3721ae7581040e067a2df40f91f43",
+      "url": "https://zenodo.org/records/25442887/files/binary-covering-torus-2-7-2-v1.zip"
+    }
+  ],
+  "registry_records": [
+    {
+      "doi": "10.5281/zenodo.25442887",
+      "state": "findable",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25442887",
+      "version": "1.0.0",
+      "title": "Two 32 × 8 binary tori covering 2 × 7 windows at radius two"
+    },
+    {
+      "doi": "10.5281/zenodo.25442886",
+      "state": "findable",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25442886",
+      "version": "1.0.0",
+      "title": "Two 32 × 8 binary tori covering 2 × 7 windows at radius two"
+    }
+  ],
+  "verified_utc": "2026-12-20T08:07:41+00:00"
+}

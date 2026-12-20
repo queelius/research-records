@@ -836,7 +836,17 @@
       "id": "mo-199031-trigonometric-multiple-integral-refutation",
       "metadata": "records/mo-199031-trigonometric-multiple-integral-refutation/record.json",
       "readme": "records/mo-199031-trigonometric-multiple-integral-refutation/README.md"
+    },
+    {
+      "id": "binary-torus-window-covering-2-7-2",
+      "metadata": "records/binary-torus-window-covering-2-7-2/record.json",
+      "readme": "records/binary-torus-window-covering-2-7-2/README.md"
+    },
+    {
+      "id": "van-der-waerden-17-3",
+      "metadata": "records/van-der-waerden-17-3/record.json",
+      "readme": "records/van-der-waerden-17-3/README.md"
     }
   ],
-  "updated_at": "2026-12-20T06:16:18Z"
+  "updated_at": "2026-12-20T08:09:50Z"
 }

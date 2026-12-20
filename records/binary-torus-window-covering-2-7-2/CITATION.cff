@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: Cite this version for the exact evidence. The concept DOI is 10.5281/zenodo.25442886.
+type: dataset
+title: Two 32 × 8 binary tori covering 2 × 7 windows at radius two
+authors:
+- family-names: Towell
+  given-names: Alexander Richard
+  affiliation: Southern Illinois University Edwardsville
+  orcid: https://orcid.org/0000-0001-6443-9897
+version: 1.0.0
+doi: 10.5281/zenodo.25442887
+date-released: '2026-12-20'
+license:
+- CC-BY-4.0
+- Apache-2.0
+url: https://doi.org/10.5281/zenodo.25442887
+keywords:
+- covering codes
+- two-dimensional covering sequences
+- toroidal arrays
+- Hamming distance
+- binary arrays
+- covering radius
+- Lean 4
+- MSC2020 05B40
+- BeatArXiv
