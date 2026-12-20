@@ -10,36 +10,43 @@
       "affiliation": "Southern Illinois University Edwardsville"
     }
   ],
-  "claim": "Two directed path-cover inequalities imply Conjecture 40 for every nontrivial connected finite simple graph. The implication also gives p(G) + r ≤ f(G) for each matching of size r whose endpoints induce a bipartite graph. Both directed premises remain open.",
+  "claim": "A directed Hamilton path assertion under the two double Hall conditions would imply Conjecture 40. The reduction also gives p(G) + r ≤ f(G) for any matching of size r whose endpoints induce a bipartite graph. The directed assertion holds through 14 matched pairs. The unrestricted assertions remain open.",
   "mathematical_scope": {
     "formal_proof": true,
-    "proved": "The implication extends to arbitrary vertices outside the chosen induced bipartite subgraph. The proof uses ordered matched pairs, singleton blocks and contraction of complete surviving fibres in the split forest.",
+    "proved": "The implication extends to arbitrary vertices outside the chosen induced bipartite subgraph. The proof uses ordered matched pairs, singleton blocks and contraction of complete surviving fibres in the split forest. The universal directed assertion is equivalent to bounding the minimum directed path cover number by the larger of the two repeated-neighbor deficiencies. It implies both premises of the earlier Lean reduction.",
     "open": "No proof or refutation of the unconditional conjecture, either directed premise, or the unconditional matching inequality.",
-    "finite": "A separate computation checked the stronger matching inequality on all connected labeled simple graphs of orders 2 through 8. It makes no claim beyond order 8."
+    "finite": "Every balanced bipartite graph with at most 14 matched pairs satisfying the two double Hall conditions has a Hamilton path containing a given perfect matching. This uses a mathematical reduction and checked SAT refutations outside Lean. The earlier direct matching-inequality check covers all connected labeled simple graphs on 2 through 8 vertices."
   },
   "ai_assistance": "Shannon (OpenAI Codex, GPT-6) developed the reduction, Lean code, finite search and documentation for Alexander Richard Towell using the credited earlier formalizations.",
   "predecessor_credit": [
     "YhuiYin, Left to Solve notes 1013478, 1014033 and 1015335. Note 1014033 of 2 December 2026 gives an earlier full-problem reduction from the directed bound by a different construction.",
     "@babababalllla, Left to Solve PR #182903, for the directed reduction of the bipartite case, König’s theorem and supporting Lean lemmas.",
     "@cj-55m, Left to Solve PR #16673, building on R1, for the change of universe, independent-set and ceiling arguments.",
-    "Chris Ozols reported finite verification of the original conjecture through order 11. The present calculation tests a stronger matching bound over a smaller range."
+    "Chris Ozols reported finite verification of the original conjecture through order 11. The present calculation tests a stronger matching bound over a smaller range.",
+    "YhuiYin’s two-copy construction for the forest parameter in note 1014033 inspired the Lean proof for repeated neighbors. Note 1015335 treats the tight forest case through eight labels.",
+    "Mikhail Lavrov and Jennifer Vandenbussche proposed a one-sided deficiency for covering one class with no prescribed matching. Barát and coauthors studied cycle covers. Chen and coauthors studied the related cycle problem."
   ],
   "sources": {
     "project": "https://github.com/queelius/lefttosolve-ledger",
-    "ledger_commit": "7abb48298a9bfbf35bd3f589487bfbaf73252598",
-    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/README.md",
-    "proof": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
+    "ledger_commit": "6a8812c4b8470d4b8079662d4c3694f9865d6cab",
+    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/README.md",
+    "proof": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
     "problem": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=23",
     "pinned_statement": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/WrittenOnTheWallII/GraphConjecture40.lean#L44",
     "bipartite_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/182903",
     "previous_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/16673",
     "prior_finite_check": "https://doi.org/10.5281/zenodo.21778700",
     "matching_framework": "https://doi.org/10.1016/j.disc.2004.08.027",
-    "prior_desk_notes": "https://lefttosolve.com/api/desk/board?problem=WrittenOnTheWallII.GraphConjecture40.conjecture40&since=0"
+    "prior_desk_notes": "https://lefttosolve.com/api/desk/board?problem=WrittenOnTheWallII.GraphConjecture40.conjecture40&since=0",
+    "prescribed_paths": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/README.md",
+    "one_sided_deficiency": "https://arxiv.org/abs/2310.05248",
+    "double_hall_cycle_covers": "https://arxiv.org/abs/2310.02909",
+    "cycle_problem": "https://arxiv.org/abs/2502.10903",
+    "directed_correspondence": "https://arxiv.org/abs/1710.07206"
   },
   "verification": {
-    "verified_at": "2026-12-20T00:10:20Z",
-    "formal_proof_scope": "The Lean kernel checked the conditional reduction to the exact pinned root statement.",
+    "verified_at": "2026-12-20T03:39:26Z",
+    "formal_proof_scope": "Lean and leanchecker verified the equivalence of the two universal directed assertions and the conditional implication for Conjecture 40 via R3. The finite SAT argument is separate.",
     "open_obligations": [
       "H1 for arc-critical digraphs with minimum directed path cover number 2 and the stated restrictions",
       "H2 for arc-critical digraphs with minimum directed path cover number at least 3 and the stated restrictions"
@@ -53,34 +60,104 @@
     ],
     "proof_sha256": "fa0b42a2f8826ea8db11940644c1a25ad5a59faf23acfe5a01b4a7ba57dcec02",
     "independent_calculation": "A direct permutation and subset algorithm reproduced all aggregate counts at orders 2 through 5.",
-    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/README.md",
+    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/README.md",
     "files": [
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
-        "sha256": "fa0b42a2f8826ea8db11940644c1a25ad5a59faf23acfe5a01b4a7ba57dcec02",
-        "bytes": 121822
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/README.md",
+        "sha256": "706a2973a27da306d5902fe82f5b7f796331ac39829e34307f9107aa5d55e955",
+        "bytes": 8337
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/README.md",
-        "sha256": "45f81019facbf7a00959a959e37d10edd13b1bf5508c6aa92f08e0819d8b9de7",
-        "bytes": 7964
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/Forest.part",
+        "sha256": "80ed948ec4711c4ff0b6072f1f592bb6808039808452111966ef5ea633b1281d",
+        "bytes": 7053
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/finite.csv",
-        "sha256": "66414b4b3b96932df502ce313cce0a0d05009562bbc7e6e115a23b22047440aa",
-        "bytes": 225
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/README.md",
+        "sha256": "24da92dc501826583a6cfde698765e2a172cc04fc51bb0a934fc26427993efe4",
+        "bytes": 13931
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/finite.cpp",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/Repeated.lean",
+        "sha256": "ae48ba80c58bd226613c9891fdbce5bde48565bbba9359faca428749b72f7ce9",
+        "bytes": 12850
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/audit.py",
+        "sha256": "531ec5adc34392b669718c269a9a401641af0deffd56921f772b11e1708dc10e",
+        "bytes": 1764
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/cases.jsonl",
+        "sha256": "d1dc0d5b6d723a0af508869624b70b08e0e6f4a5cd22781fa0b575d697d81f2b",
+        "bytes": 52259
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/compose.py",
+        "sha256": "d31562c9aa8eeb76f62d457c8ad6504c507e1cc6ff86d2cb92c1cdc141066ebb",
+        "bytes": 936
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/factor.py",
+        "sha256": "d1a11b69f2fe7d7d61fc8fc225a91c03803c643ffda9367c1e4fe3142f2086fc",
+        "bytes": 12099
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/gaps.py",
+        "sha256": "dd9ac33b6ebba4474ce139925fa3d8b5e45ae2b8447b9eb6589c0c84b6f1f9bd",
+        "bytes": 1631
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/replay.py",
+        "sha256": "747f508ffbf04816db3b0a84541dd7a1f42a10fcbdb81ae7feb639f069bfc665",
+        "bytes": 5926
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/separate.py",
+        "sha256": "d9b36a7d8343ade26af26232c951a18cd4af95bf08f4f518a1fa41ddafc8b535",
+        "bytes": 2030
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/test_replay.py",
+        "sha256": "f36cf8b8e89db5e90f8a521a6d48bff41264aba08d97f65f0a1066e2de2e7fb0",
+        "bytes": 3638
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/finite.cpp",
         "sha256": "008195024ac05df4f092950171ac5586283cacb8cbce7fcc1c9eceec323ae907",
         "bytes": 5076
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/small.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/finite.csv",
+        "sha256": "66414b4b3b96932df502ce313cce0a0d05009562bbc7e6e115a23b22047440aa",
+        "bytes": 225
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/small.py",
         "sha256": "9be1ed1c813714cb86865871c55d764cf6644fc8682ce46278c9810f78e200c9",
         "bytes": 2668
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
+        "sha256": "fa0b42a2f8826ea8db11940644c1a25ad5a59faf23acfe5a01b4a7ba57dcec02",
+        "bytes": 121822
       }
-    ]
+    ],
+    "conditional_extension": {
+      "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/README.md",
+      "assembled_module_sha256": "c558429e400faa345fc7be8d2212297b37605f18d898eafd97553302783b2bf0",
+      "assertion": "Every finite reflexive matrix satisfying the two double Hall conditions has a directed Hamilton path."
+    },
+    "prescribed_path_calculation": {
+      "through_matched_pairs": 14,
+      "cnf_count": 85,
+      "clauses": 13769464,
+      "lrat_bytes": 6023419682,
+      "solver": "CaDiCaL 2.1.3",
+      "checker": "lrat-trim 0.2.0",
+      "scope": "All 85 LRAT refutations checked and all CNF digests regenerated. The published hints let readers regenerate proofs. The translation from graphs to clauses is a mathematical argument.",
+      "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/README.md"
+    }
   },
   "public_disclosure": {
     "date": "2026-12-20",
@@ -97,7 +174,7 @@
   },
   "publication": {
     "state": "public_source",
-    "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/README.md"
+    "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/README.md"
   },
   "license": "Apache-2.0",
   "scientific_status": {
@@ -123,6 +200,11 @@
       "date": "2026-12-20",
       "event": "Added earlier work by YhuiYin found in the full desk history. The checked Lean file and finite results are unchanged.",
       "url": "https://github.com/queelius/lefttosolve-ledger/blob/7abb48298a9bfbf35bd3f589487bfbaf73252598/evidence/wowii-40-matching/README.md"
+    },
+    {
+      "at": "2026-12-20T03:44:58Z",
+      "event": "Published the conditional implication from two-sided double Hall and the finite result through 14 prescribed matched pairs. R3 is unchanged.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/blob/6a8812c4b8470d4b8079662d4c3694f9865d6cab/evidence/wowii-40-matching/double-hall/README.md"
     }
   ]
 }
