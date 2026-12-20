@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "id": "erdos11-shifts128",
+  "title": "A 127-bit integer with first squarefree remainder at exponent 26",
+  "contribution_type": "A finite number-theory certificate, Lean proof and search data",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claim": "N = 118243799041057426178634083173305874841 is odd and squarefree. Every N − 2^k with 0 ≤ k ≤ 25 is positive and nonsquarefree. N − 2^26 is positive and squarefree. Thus a(25) ≤ N in OEIS A377587.",
+  "mathematical_scope": {
+    "formal_proof": true,
+    "proved": "A 25-shift run below 2^128, the exact first successful exponent with or without zero, and upper bounds through entry 25. Shorter examples for entries 21 and 23 were checked separately by integer arithmetic.",
+    "limitation": "Minimality and the best run length under the cap remain unknown. The witness has a squarefree representation. Erdős problem 11 remains open."
+  },
+  "ai_assistance": "Alexander Richard Towell directed the research. Shannon (OpenAI Codex, GPT-6) designed and ran the search, developed the Lean certificates and benchmark verifier, and prepared the text.",
+  "predecessor_credit": [
+    "Christian Hercher for the computation through entry 12, James Campbell Ross Stuart Kerr for entry 13 and Scott Leibrand for entries 14 and 15.",
+    "The earlier LeftToSolve ledger search through 19 for the split permutation method and the Lean divisor-list and Lucas certificate lemmas."
+  ],
+  "sources": {
+    "project": "https://github.com/queelius/lefttosolve-ledger",
+    "ledger_commit": "df9264afc4306007c26f4b0034b4d57ef632d070",
+    "proof": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/Shifts25.lean",
+    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/README.md",
+    "certificate": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/w25.json",
+    "oeis": "https://oeis.org/A377587",
+    "hercher": "https://cs.uwaterloo.ca/journals/JIS/VOL28/Hercher2/hercher24.pdf#page=11",
+    "kerr": "https://doi.org/10.5281/zenodo.24889451",
+    "leibrand": "https://github.com/scottleibrand/squarefree-remainders/blob/9629b183d9ed6bfed518a393be9aa648d78b496a/results.csv",
+    "earlier_search": "https://github.com/queelius/lefttosolve-ledger/blob/b39d7508801de8b15997f8918ecaa03ea83f48ba/evidence/erdos11-a377587/README.md",
+    "benchmark": "https://github.com/beatarxiv/beatarxiv/tree/ca963bd83a18d94a751391e2cce8f0a2c1508bd4/papers/squarefree-shifts-bits128"
+  },
+  "verification": {
+    "files": [
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/README.md",
+        "sha256": "0bfa70e1b5a0cf7d8d59876c8e8b3c4918611eb58b9080e2a9a26c583361a303",
+        "bytes": 7139
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/Shifts25.lean",
+        "sha256": "7c11eb41c9c8cb7342c68c170af805f301110f731d4f6641c70a9e1f1590545d",
+        "bytes": 15167
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/audit.py",
+        "sha256": "ff4c96fec2e693209c1b8b7b3823a73f32fe71b6b518b8a459f025d55215f969",
+        "bytes": 1381
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/check.py",
+        "sha256": "1bfc9269a5462baaae58d8c562f894b1b339558bdbb40de9aeb237a27a5dab45",
+        "bytes": 2605
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/checks/Shifts25.jsonl",
+        "sha256": "feb8a558d05aebd149ed5e5bf65409864cdee43122fd1bb97791ff683bd50e20",
+        "bytes": 1344
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/checks/replay.txt",
+        "sha256": "254360e33b4cfb00184496e3460271194fe85dec38eb935f1940eba1ed9a523e",
+        "bytes": 1005
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/checks/reproduced.jsonl",
+        "sha256": "4ddd0f37a9b629f21e7cf0a676edfbbfff483ea171160f711a5e1b149bd05c8c",
+        "bytes": 367
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/decode.py",
+        "sha256": "1e4b83383167ce8d0a8812a0dc7da0ab44cda3f13d9fbee74a2a70d56d4024dc",
+        "bytes": 1673
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/permute.cpp",
+        "sha256": "6a3a08dbbb7e678ffcffa3a6fdaed9ac4541ffa7d8d90da8934a914a52453f1d",
+        "bytes": 6104
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/plan.py",
+        "sha256": "929bc55a31cd3da9fe7b0c7a33d4168f59334834a497a321b3319879128edec4",
+        "bytes": 4107
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/replay.sh",
+        "sha256": "eb373e5e80c1306533e97535f153fab659f6f64408e70367f5fb211aed1ef65f",
+        "bytes": 834
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/run1/r21.jsonl",
+        "sha256": "d9cfaeabe1ebca1ecc2f648623d1432e06ffb9e59891f9e75afee1e96b63bd23",
+        "bytes": 10360
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/run1/r23.jsonl",
+        "sha256": "04d88457283c568038b7f478dcdfe1866f91b1aed7c1f7bc746088b83968337d",
+        "bytes": 1418
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/run1/r25.jsonl",
+        "sha256": "31a56cde787611cb8827d10ffad082a3131d63ffa72f6bd7ffa5b0f228c039a1",
+        "bytes": 11876
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/targets.py",
+        "sha256": "e99ce9685090bd74d34f81898666a2cce3a868927297aa85956f1b9d6a0932b7",
+        "bytes": 1281
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/w25.json",
+        "sha256": "c0015714acb9278c3f9becdf57871ff9a26fda6f499653b4d7c39ccba8e0fc7e",
+        "bytes": 210
+      }
+    ],
+    "proof_sha256": "7c11eb41c9c8cb7342c68c170af805f301110f731d4f6641c70a9e1f1590545d",
+    "verified_at": "2026-12-20T04:29:32Z",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/README.md",
+    "formal_proof_scope": "Lean checked five axiom reports and leanchecker replayed the module. The proof checks the divisibility list and distinct prime factorizations independently of the search.",
+    "independent_calculation": "All 132 search records recomputed by exact arithmetic. The two cases at prime-set rank 10 matched byte for byte.",
+    "replay": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/checks/replay.txt"
+  },
+  "public_disclosure": {
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T04:26:25Z",
+    "url": "https://github.com/beatarxiv/beatarxiv/pull/144",
+    "scope": "Public benchmark pull request with the witness and verifier. The separate Lean proof and search followed in the ledger."
+  },
+  "upstream_submission": {
+    "url": "https://github.com/beatarxiv/beatarxiv/pull/144",
+    "status": "submitted",
+    "current_pr_state": "OPEN",
+    "head_commit": "ca963bd83a18d94a751391e2cce8f0a2c1508bd4",
+    "check_run": "https://github.com/beatarxiv/beatarxiv/actions/runs/50580754946",
+    "check_result": "success",
+    "scope": "OneBetter benchmark proposal for 25 positive shifts."
+  },
+  "publication": {
+    "state": "public_source",
+    "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/README.md"
+  },
+  "license": "Apache-2.0",
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": true
+  },
+  "history": [
+    {
+      "at": "2026-12-20T04:25:34Z",
+      "event": "Lean and leanchecker verified the exact first successful exponent."
+    },
+    {
+      "at": "2026-12-20T04:26:25Z",
+      "event": "Proposed the 128-bit benchmark and disclosed the 25-shift witness.",
+      "url": "https://github.com/beatarxiv/beatarxiv/pull/144"
+    },
+    {
+      "at": "2026-12-20T04:29:32Z",
+      "event": "Reproduced the successful pair of trial rows and repeated the Lean proof."
+    },
+    {
+      "at": "2026-12-20T04:30:30Z",
+      "event": "Published the Lean certificate, trial rows and search code.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/blob/df9264afc4306007c26f4b0034b4d57ef632d070/evidence/erdos11-shifts128/README.md"
+    }
+  ]
+}

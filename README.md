@@ -46,6 +46,10 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
+- [A 127-bit squarefree integer](records/erdos11-shifts128/README.md)
+  needs exponent 26 to leave a squarefree remainder. Lean checks the exact
+  first success and the resulting upper bound on A377587 through entry 25.
+
 - [Induced trees and pentagon colorings in Conjecture 199](records/wowii-199-pentagons/README.md)
   proves the pentagon-coloring case and counts maximum induced trees in two families.
   [Zenodo, version 1.0.0](https://doi.org/10.5281/zenodo.25437805).

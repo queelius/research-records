@@ -4,6 +4,11 @@
   "author_orcid": "0000-0001-6443-9897",
   "records": [
     {
+      "id": "erdos11-shifts128",
+      "metadata": "records/erdos11-shifts128/record.json",
+      "readme": "records/erdos11-shifts128/README.md"
+    },
+    {
       "id": "wowii-199-pentagons",
       "metadata": "records/wowii-199-pentagons/record.json",
       "readme": "records/wowii-199-pentagons/README.md"
@@ -833,5 +838,5 @@
       "readme": "records/mo-199031-trigonometric-multiple-integral-refutation/README.md"
     }
   ],
-  "updated_at": "2026-12-20T03:45:52+00:00"
+  "updated_at": "2026-12-20T04:33:19Z"
 }
