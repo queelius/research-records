@@ -1,36 +1,50 @@
 {
   "record_key": "pequalnp-contributions",
-  "version": "6.0.0",
-  "record_id": 25211537,
-  "version_doi": "10.5281/zenodo.25211537",
+  "version": "7.0.0",
+  "record_id": 25437921,
+  "version_doi": "10.5281/zenodo.25437921",
   "concept_doi": "10.5281/zenodo.24694734",
   "concept_recid": "24694734",
-  "url": "https://zenodo.org/records/25211537",
-  "publication_date": "2026-12-14",
-  "published_at": "2026-12-14T20:46:00.798435+00:00",
-  "verified_at": "2026-12-14T20:46:06.114713+00:00",
+  "url": "https://zenodo.org/records/25437921",
+  "publication_date": "2026-12-20",
+  "published_at": "2026-12-20T04:02:40.857370+00:00",
+  "verified_at": "2026-12-20T04:02:49.237488+00:00",
   "accepted_title": "pequalnp.com contributions by Alexander Richard Towell: Lean 4 proofs, certificate generators, and independent verification archive",
-  "accepted_description": "<p>Version 6.0.0 of Alexander Richard Towell&#x27;s (queelius) pequalnp.com and OpenGoat pnp contributions archive under existing concept DOI 10.5281/zenodo.24694734 (superseding v5.0.0, doi:10.5281/zenodo.24894742). Preserves all 127 v1-v5 Lean 4.36.0 proofs and 12 open-source certificate generators intact, and adds 22 new OpenGoat pnp v2 Lean 4.36.0 proofs (plus 1 archived draft and campaign log) pinned at queelius/pequalnp-ledger commit 8ccf3d5ab49753277aa4623026487b2009351697, for 149 Lean 4.36.0 kernel-verified proofs total (zero sorry, zero native_decide, standard axioms [propext, Classical.choice, Quot.sound]).</p><p>Strict status separation for newly added OpenGoat pnp v2 campaign (2026-12-14, Waves 1-4): (1) 16 judge-accepted settled tasks (15 proved, 1 refuted a75148f5cb29; 1,018p including 5 settled L3 proofs totaling 600p: 08e071ffe25d 150p matchgate tensor contraction, ea024cf55706 126p primitive gcd/Rat partial rank-1 rescaling, 131dc51889e4 108p AGL(2,5) pairwise 6-arc interference, 63a5e4e62d3c 108p nilpotent geometric-series inversion, and b2b3db3d31e9 108p functional-graph cycle-minimum bijection); (2) 3 submitted and queued proofs passing local og check (3c04195837cc L2 72p, fd238e393913 30p, 071becbdbb25 32p); and (3) 3 locally verified proofs rejected by the hub kernel due to large decide +kernel DFS calls (edebc3cb74c8, 2f12053c1d3c, 3b40d8a811de; zero trust penalty). Carried-forward v1-v5 counts at open-goat/pequalnp-proofs commit fe06c84df7 remain 49 upstream-accepted, 5 submitted open PRs, 28 earmarked, and 45 independently verified.</p><p>Scope, credit, and AI disclosure: formal proofs of individual sub-lemmas, counterexamples, and finite bounds within the pequalnp.com / OpenGoat pnp program; no claim toward resolving P vs NP. Directed and authorized by Alexander Richard Towell (ORCID 0000-0001-6443-9897, Southern Illinois University Edwardsville, lex@metafunctor.com) with substantial AI assistance from Claude Opus 5.5 (v1.0.0 and v6.0.0) and Gemini 4 Neon via Antigravity (v2.0.0-v6.0.0). No independent human peer review is claimed.</p>",
+  "accepted_description": "<p>Version 7.0.0 of Alexander Richard Towell&#x27;s (queelius) pequalnp.com and OpenGoat pnp contributions archive under existing concept DOI 10.5281/zenodo.24694734 (superseding v6.0.0, doi:10.5281/zenodo.25211537). Preserves all 127 v1-v5 Lean 4.36.0 proofs and 12 open-source certificate generators byte-for-byte, updates all 22 Waves 1-4 OpenGoat pnp v2 verdicts, and adds 27 newly verified Wave 5 OpenGoat pnp v2 Lean 4.36.0 proofs (25/27 pure Lean 4 core with zero Mathlib imports, 27/27 zero decide +kernel), for 176 Lean 4.36.0 locally kernel-verified proofs total (zero sorry, zero native_decide, standard axioms [propext, Classical.choice, Quot.sound]). Unsubmitted drafts are excluded; og_v2/ matches og status --handins 1:1.</p><p>Strict OpenGoat pnp v2 status separation at 2026-12-20T03:59:26.798799+00:00 (49 submitted tasks, Waves 1-5): (1) 21 hub-settled tasks (20 proved, 1 refuted, including Wave 5 settled proofs, newly settled Wave 4 3c04195837cc, and 5 settled L3 proofs from Waves 1-3); (2) 24 hub-verified tasks with points pending while hub publication catches up (including Multiplicative PC Dual-Lifting Meta-Theorem 0d69cf438275, all-even m=2a&gt;=6 universal zero-prime-exclusion PC bound 02aef9c52a2a via closed-form syzygy dual phiClosed, unrestricted-modulus (30k)-COL NS 6102d95bc6ca, Z/2^a Z Hensel PC vs Q(C_5)-NS separation cb032f427c56, all-modulus 3-not-dividing-M Grotzsch(11) PC_5 ccadbe146b29, Stiebitz generalized Mycielskian SA-4 barrier b4e456733c5d, and sparse Z-Farkas SA-5 impossibility certificates for McGee, Theta(4,4,4), and girth-8 G_20); (3) 1 submitted queued task(s) passing local og check (ce43f28472f5); and (4) 3 Dec 14 Wave 1 local-pass proofs rejected by the hub kernel (edebc3cb74c8, 2f12053c1d3c, 3b40d8a811de; zero trust penalty; excluded from hub-accepted totals). Carried-forward v1-v5 counts at open-goat/pequalnp-proofs commit fe06c84df7 remain 49 upstream-accepted, 5 submitted open PRs, 28 earmarked, and 45 independently verified.</p><p>Novelty, credit, and AI disclosure: All theorem statements originate from pequalnp.com / OpenGoat pnp; no claim toward resolving P vs NP is made. NOVELTY_AUDIT.md cites closest prior work (Bayer, De Loera et al., Lauria-Nordstrom, Mastrolilli, Grigoriev, Stiebitz, Ciardo-Zivny, Valiant) and strictly separates OpenGoat problem statements from our zero-Mathlib Lean 4 formalizations and explicit dual/Farkas certificates. Directed and authorized by Alexander Richard Towell (ORCID 0000-0001-6443-9897, Southern Illinois University Edwardsville, lex@metafunctor.com) with substantial AI assistance from Claude Opus 5.5 (v1.0.0 and v6.0.0) and Gemini 4 Neon via Antigravity (v2.0.0-v7.0.0). No independent human peer review is claimed.</p>",
   "files": [
     {
       "filename": "CITATION.cff",
       "bytes": 726,
-      "sha256": "431eff80e5e0422b80c1bfbdbb7d994d27c4427315ab99aa5a0a4f99f2082574",
-      "download_url": "https://zenodo.org/api/records/25211537/files/CITATION.cff/content",
+      "sha256": "342ca8940c5656776330ca75275322bc4daaa67e4f4d9334b2f0aed100f45932",
+      "download_url": "https://zenodo.org/api/records/25437921/files/CITATION.cff/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 5461,
-      "sha256": "12ddb71f0fca79ec7b9b3e69b42118150574f7241bc2f2013995430a3da9a1c3",
-      "download_url": "https://zenodo.org/api/records/25211537/files/README.md/content",
+      "bytes": 8730,
+      "sha256": "74c53ce15a7809514ddc66c86d501c4c95594a8be684fede7489d29a6e1c05b7",
+      "download_url": "https://zenodo.org/api/records/25437921/files/README.md/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
-      "filename": "pequalnp-contributions-v6.0.0.zip",
-      "bytes": 2872271,
-      "sha256": "743371dcdcc620a0767d40cebbb333fd1c8fa96ddb8283668cd43d92c9d6c2b7",
-      "download_url": "https://zenodo.org/api/records/25211537/files/pequalnp-contributions-v6.0.0.zip/content",
+      "filename": "NOVELTY_AUDIT.md",
+      "bytes": 18708,
+      "sha256": "ed073c990aadcc9f9842cc42f412d160edd7a5ff0695b992c5557cfc05138fc8",
+      "download_url": "https://zenodo.org/api/records/25437921/files/NOVELTY_AUDIT.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "MANIFEST.json",
+      "bytes": 66565,
+      "sha256": "5c795fbb2854d7885121bf1b3cfca19d1d3743ace82b8012a69b1fce9fc71248",
+      "download_url": "https://zenodo.org/api/records/25437921/files/MANIFEST.json/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "pequalnp-contributions-v7.0.0.zip",
+      "bytes": 3726854,
+      "sha256": "ab8c6a132718aca50d1ae79db01a5a96cdab33f29907e6b1eea21f5ac8ffae9f",
+      "download_url": "https://zenodo.org/api/records/25437921/files/pequalnp-contributions-v7.0.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     }
   ]

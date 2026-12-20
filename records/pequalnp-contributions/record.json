@@ -13,36 +13,40 @@
   "owner": {
     "repository": "https://github.com/queelius/pequalnp-ledger",
     "visibility": "public",
-    "source_commit": "8ccf3d5ab49753277aa4623026487b2009351697",
+    "source_commit": "9eda805fe3dc9bb07660a52b66c5173b3a2542a2",
     "record_path": "publication/",
-    "source_commit_scope": "Ledger commit holding v6.0.0 OpenGoat pnp v2 campaign (16 judge-accepted proofs totaling 1,018p incl. 5 L3 proofs, 3 submitted queued proofs, 3 local-pass hub-kernel-rejected proofs, and 1 archived draft) alongside all 127 carried-forward v1-v5 Lean 4.36.0 proofs and 12 certificate generators."
+    "source_commit_scope": "Ledger commit holding v7.0.0 OpenGoat pnp v2 Waves 1-5 campaign (21 hub-settled tasks, 24 hub-verified points-pending tasks, 1 queued tasks, 3 Dec 14 local-pass hub-kernel-rejected tasks; zero unsubmitted drafts) alongside all 127 carried-forward v1-v5 Lean 4.36.0 proofs and 12 certificate generators."
   },
   "central_record_url": "https://github.com/queelius/research-records/tree/main/records/pequalnp-contributions",
-  "claim": "Version 6.0.0 archives 149 Lean 4.36.0 kernel-verified proofs and 12 open-source certificate generators under existing concept DOI 10.5281/zenodo.24694734: preserving all 127 v1-v5 proofs intact at open-goat/pequalnp-proofs commit fe06c84df7 (49 upstream-accepted, 5 submitted open PRs, 28 earmarked, 45 independently verified) and adding 22 OpenGoat pnp v2 proofs pinned at queelius/pequalnp-ledger commit 8ccf3d5ab4 (16 judge-accepted settled tasks totaling 1,018p including 5 L3 proofs 08e071ffe25d, ea024cf55706, 131dc51889e4, 63a5e4e62d3c, b2b3db3d31e9 and refutation a75148f5cb29; 3 submitted & queued; 3 local-pass hub-kernel-rejected; plus 1 archived draft).",
+  "claim": "Version 7.0.0 archives 176 Lean 4.36.0 locally kernel-verified proofs and 12 open-source certificate generators under existing concept DOI 10.5281/zenodo.24694734: preserving all 127 v1-v5 proofs byte-for-byte at open-goat/pequalnp-proofs commit fe06c84df7 (49 upstream-accepted, 5 submitted open PRs, 28 earmarked, 45 independently verified), carrying forward all 22 Waves 1-4 OpenGoat pnp v2 proofs with updated verdicts (including newly settled Wave 4 3c04195837cc), and adding 27 Wave 5 OpenGoat pnp v2 proofs (25/27 zero-Mathlib pure Lean 4 core, 27/27 zero decide +kernel) covering arbitrary-modulus PC/NS chromatic degree lower bounds (0d69cf438275, 02aef9c52a2a, 6102d95bc6ca, 821080768c41, cb032f427c56), Stiebitz generalized Mycielskian SA-4 barriers (b4e456733c5d, 6dfd144c2ccd), and sparse exact Z-Farkas SA-5 impossibility certificates (McGee, Theta(4,4,4), girth-8 G_20), with NOVELTY_AUDIT.md and 1:1 og status --handins parity.",
   "scope": {
     "v1_v5_accepted_proofs": 49,
     "v1_v5_submitted_reserved_open_prs": 5,
     "v1_v5_zero_pr_verified_unsubmitted_proofs": 28,
     "v1_v5_independent_verified_unsubmitted_proofs": 45,
     "v1_v5_total_lean_verified_proofs": 127,
-    "og_v2_judge_accepted_proofs": 16,
-    "og_v2_submitted_queued_proofs": 3,
+    "og_v2_settled_proved_proofs": 20,
+    "og_v2_settled_refuted_proofs": 1,
+    "og_v2_accepted_points_pending_proofs": 24,
+    "og_v2_submitted_queued_proofs": 1,
     "og_v2_local_pass_hub_kernel_rejected_proofs": 3,
-    "og_v2_archived_drafts": 1,
-    "total_lean_verified_proofs": 149,
+    "og_v2_wave5_proofs": 27,
+    "og_v2_wave5_zero_mathlib_proofs": 25,
+    "og_v2_total_submitted_proofs": 49,
+    "total_lean_verified_proofs": 176,
     "generators": [
       "tools/censusgen.py",
-      "tools/exactgen.py",
+      "tools/col3_batch.py",
       "tools/exact_dag.cpp",
       "tools/exact_template.py",
-      "tools/mono7gen.py",
+      "tools/exactgen.py",
       "tools/mono7_dag.py",
       "tools/mono7_solver.py",
       "tools/mono7_template.py",
-      "tools/col3_batch.py",
-      "tools/twowalk_batch.py",
+      "tools/mono7gen.py",
       "tools/nowalk_batch.py",
-      "tools/nowalk_cert_batch.py"
+      "tools/nowalk_cert_batch.py",
+      "tools/twowalk_batch.py"
     ],
     "upstream_repository": "https://github.com/open-goat/pequalnp-proofs",
     "upstream_commit": "fe06c84df7aaed02d18a7b010fbfd1a404404f5a"
@@ -57,51 +61,66 @@
     {
       "agent": "Antigravity",
       "model": "Gemini 4 Neon",
-      "role": "Produced v2.0.0-v5.0.0 generators and general-theorem Lean 4 proofs, engineered and locally verified the 22 OpenGoat pnp v2 proofs in v6.0.0 (16 judge-accepted incl. 5 L3 proofs), and assembled and byte-verified v2.0.0-v6.0.0 Zenodo archives."
+      "role": "Produced v2.0.0-v5.0.0 generators and general-theorem Lean 4 proofs, engineered and locally verified the OpenGoat pnp v2 Waves 1-5 proofs in v6.0.0-v7.0.0 (including zero-Mathlib PC/NS/SA proof engines), performed prior-work novelty auditing, and assembled and byte-verified v2.0.0-v7.0.0 Zenodo archives."
     }
   ],
   "predecessor_credit": "Proof templates adapted under Apache-2.0: HatBat (L-meta-72710, PR #88411) for censusgen.py; GitHub user xyzzyy (L-meta-91654, PR #88922; lineage therealjaredcodling, L-meta-37487, PR #48758) for mono7_template.py; Seonglae Cho / seonglae (V_meta_94657__k11, PR #92490) for exact_template.py and mono7_dag.py; GitHub user samspineai (L-meta-18487, PR #23011) for L_meta_115542.lean and L_meta_115543.lean. Definitions and theorem statements: pequalnp.com and open-goat/pequalnp-proofs.",
   "license": "Apache-2.0, matching upstream; NOTICE lists copied and adapted files with their authors.",
   "limitations": [
-    "These are formal proofs of individual sub-lemmas, counterexamples, and finite bounds within the pequalnp.com / OpenGoat pnp program; no claim toward resolving P vs NP is made.",
-    "Upstream acceptance applies strictly to the 49 v1-v5 merged proofs in proofs/accepted/ and the 16 settled OpenGoat pnp v2 tasks in og_v2/accepted/ (15 proved, 1 refuted); queued, earmarked, independent, and hub-kernel-rejected items are separated explicitly.",
-    "Three Wave 1 OpenGoat v2 proofs (edebc3cb74c8, 2f12053c1d3c, 3b40d8a811de) passed local og check cleanly but received rejected: kernel at the hub judge due to large 40k-57k-node decide +kernel DFS calls; they are archived separately for transparency.",
+    "All theorem statements originate from the pequalnp.com / OpenGoat pnp program; these are formal proofs of individual sub-lemmas, bounds, and counterexamples, with no claim toward resolving P vs NP.",
+    "Upstream/hub acceptance is strictly separated: 49 v1-v5 merged PRs, 21 settled OpenGoat v2 tasks (20 proved, 1 refuted), 24 hub-verified points-pending tasks, 1 queued tasks, and 3 Dec 14 local-pass hub-kernel-rejected tasks.",
+    "Three Wave 1 Dec 14 OpenGoat v2 proofs (edebc3cb74c8, 2f12053c1d3c, 3b40d8a811de) passed local og check cleanly but received rejected: kernel at the hub judge due to large 40k-57k-node decide +kernel DFS calls; they are archived separately and excluded from hub-accepted totals.",
+    "A negative literature search alone cannot establish mathematical novelty; NOVELTY_AUDIT.md details closest prior work, overlaps, and remaining uncertainties.",
     "No independent human peer review is claimed.",
     "Mathlib build caches from the pinned commits were reused in replays; rebuilding Mathlib from source was not tested."
   ],
   "publication": {
     "state": "published",
-    "version": "6.0.0",
-    "version_doi": "10.5281/zenodo.25211537",
+    "version": "7.0.0",
+    "version_doi": "10.5281/zenodo.25437921",
     "concept_doi": "10.5281/zenodo.24694734",
-    "record_id": 25211537,
-    "url": "https://zenodo.org/records/25211537",
-    "zenodo_record": "https://zenodo.org/records/25211537",
-    "publication_date": "2026-12-14",
-    "published_at": "2026-12-14T20:46:00.798435+00:00",
-    "verified_at": "2026-12-14T20:46:06.114713+00:00",
+    "record_id": 25437921,
+    "url": "https://zenodo.org/records/25437921",
+    "zenodo_record": "https://zenodo.org/records/25437921",
+    "publication_date": "2026-12-20",
+    "published_at": "2026-12-20T04:02:40.857370+00:00",
+    "verified_at": "2026-12-20T04:02:49.237488+00:00",
     "public_downloads_verified": true,
     "receipt_path": "publication.json",
     "files": [
       {
         "filename": "CITATION.cff",
         "bytes": 726,
-        "sha256": "431eff80e5e0422b80c1bfbdbb7d994d27c4427315ab99aa5a0a4f99f2082574",
-        "download_url": "https://zenodo.org/api/records/25211537/files/CITATION.cff/content",
+        "sha256": "342ca8940c5656776330ca75275322bc4daaa67e4f4d9334b2f0aed100f45932",
+        "download_url": "https://zenodo.org/api/records/25437921/files/CITATION.cff/content",
         "availability": "public; downloaded and byte-verified"
       },
       {
         "filename": "README.md",
-        "bytes": 5461,
-        "sha256": "12ddb71f0fca79ec7b9b3e69b42118150574f7241bc2f2013995430a3da9a1c3",
-        "download_url": "https://zenodo.org/api/records/25211537/files/README.md/content",
+        "bytes": 8730,
+        "sha256": "74c53ce15a7809514ddc66c86d501c4c95594a8be684fede7489d29a6e1c05b7",
+        "download_url": "https://zenodo.org/api/records/25437921/files/README.md/content",
         "availability": "public; downloaded and byte-verified"
       },
       {
-        "filename": "pequalnp-contributions-v6.0.0.zip",
-        "bytes": 2872271,
-        "sha256": "743371dcdcc620a0767d40cebbb333fd1c8fa96ddb8283668cd43d92c9d6c2b7",
-        "download_url": "https://zenodo.org/api/records/25211537/files/pequalnp-contributions-v6.0.0.zip/content",
+        "filename": "NOVELTY_AUDIT.md",
+        "bytes": 18708,
+        "sha256": "ed073c990aadcc9f9842cc42f412d160edd7a5ff0695b992c5557cfc05138fc8",
+        "download_url": "https://zenodo.org/api/records/25437921/files/NOVELTY_AUDIT.md/content",
+        "availability": "public; downloaded and byte-verified"
+      },
+      {
+        "filename": "MANIFEST.json",
+        "bytes": 66565,
+        "sha256": "5c795fbb2854d7885121bf1b3cfca19d1d3743ace82b8012a69b1fce9fc71248",
+        "download_url": "https://zenodo.org/api/records/25437921/files/MANIFEST.json/content",
+        "availability": "public; downloaded and byte-verified"
+      },
+      {
+        "filename": "pequalnp-contributions-v7.0.0.zip",
+        "bytes": 3726854,
+        "sha256": "ab8c6a132718aca50d1ae79db01a5a96cdab33f29907e6b1eea21f5ac8ffae9f",
+        "download_url": "https://zenodo.org/api/records/25437921/files/pequalnp-contributions-v7.0.0.zip/content",
         "availability": "public; downloaded and byte-verified"
       }
     ]
@@ -110,22 +129,36 @@
     {
       "filename": "CITATION.cff",
       "bytes": 726,
-      "sha256": "431eff80e5e0422b80c1bfbdbb7d994d27c4427315ab99aa5a0a4f99f2082574",
-      "download_url": "https://zenodo.org/api/records/25211537/files/CITATION.cff/content",
+      "sha256": "342ca8940c5656776330ca75275322bc4daaa67e4f4d9334b2f0aed100f45932",
+      "download_url": "https://zenodo.org/api/records/25437921/files/CITATION.cff/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
       "filename": "README.md",
-      "bytes": 5461,
-      "sha256": "12ddb71f0fca79ec7b9b3e69b42118150574f7241bc2f2013995430a3da9a1c3",
-      "download_url": "https://zenodo.org/api/records/25211537/files/README.md/content",
+      "bytes": 8730,
+      "sha256": "74c53ce15a7809514ddc66c86d501c4c95594a8be684fede7489d29a6e1c05b7",
+      "download_url": "https://zenodo.org/api/records/25437921/files/README.md/content",
       "availability": "public; downloaded and byte-verified"
     },
     {
-      "filename": "pequalnp-contributions-v6.0.0.zip",
-      "bytes": 2872271,
-      "sha256": "743371dcdcc620a0767d40cebbb333fd1c8fa96ddb8283668cd43d92c9d6c2b7",
-      "download_url": "https://zenodo.org/api/records/25211537/files/pequalnp-contributions-v6.0.0.zip/content",
+      "filename": "NOVELTY_AUDIT.md",
+      "bytes": 18708,
+      "sha256": "ed073c990aadcc9f9842cc42f412d160edd7a5ff0695b992c5557cfc05138fc8",
+      "download_url": "https://zenodo.org/api/records/25437921/files/NOVELTY_AUDIT.md/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "MANIFEST.json",
+      "bytes": 66565,
+      "sha256": "5c795fbb2854d7885121bf1b3cfca19d1d3743ace82b8012a69b1fce9fc71248",
+      "download_url": "https://zenodo.org/api/records/25437921/files/MANIFEST.json/content",
+      "availability": "public; downloaded and byte-verified"
+    },
+    {
+      "filename": "pequalnp-contributions-v7.0.0.zip",
+      "bytes": 3726854,
+      "sha256": "ab8c6a132718aca50d1ae79db01a5a96cdab33f29907e6b1eea21f5ac8ffae9f",
+      "download_url": "https://zenodo.org/api/records/25437921/files/pequalnp-contributions-v7.0.0.zip/content",
       "availability": "public; downloaded and byte-verified"
     }
   ],
@@ -171,7 +204,11 @@
     ],
     "og_v2_judge_pin": "og-judge@sha256:908cb6fbb3e89a62cc0d2ab63f9bc11f2ef7236c7264fa6cd01b753a70e62abb",
     "og_v2_local_check": "PASS (22/22 local og check PASS, zero sorry, zero native_decide; 16 settled at hub judge, 3 queued, 3 rejected: kernel at hub)",
-    "v6_staged_lean_audit": "PASS (149/149 verified .lean files audited for zero sorry and zero native_decide)"
+    "v6_staged_lean_audit": "PASS (149/149 verified .lean files audited for zero sorry and zero native_decide)",
+    "og_v2_cli": "og 2.3.32",
+    "og_v2_doctrine": "50a2d6f3ea9e",
+    "og_v2_local_check_v7": "PASS (49/49 local og check PASS, 1:1 with og status --handins, zero sorry, zero native_decide; 21 settled, 24 accepted points pending, 1 queued, 3 Dec 14 rejected: kernel at hub)",
+    "v7_staged_lean_audit": "PASS (176/176 verified .lean files audited for zero sorry, zero admit, zero custom axiom, zero native_decide, zero private paths; 0 unsubmitted drafts)"
   },
   "public_disclosures": {
     "submitted_pr_73824": "https://github.com/open-goat/pequalnp-proofs/pull/108141",
@@ -201,7 +238,9 @@
     "v4_version_doi": "10.5281/zenodo.24891671",
     "v5_version_doi": "10.5281/zenodo.24894742",
     "v6_archive_published_at": "2026-12-14T20:46:00.798435+00:00",
-    "v6_version_doi": "10.5281/zenodo.25211537"
+    "v6_version_doi": "10.5281/zenodo.25211537",
+    "v7_archive_published_at": "2026-12-20T04:02:40.857370+00:00",
+    "v7_version_doi": "10.5281/zenodo.25437921"
   },
   "history": [
     {
@@ -246,6 +285,12 @@
       "at": "2026-12-14T20:46:00.798435+00:00",
       "event": "Published collection v6.0.0 on Zenodo under existing concept DOI 10.5281/zenodo.24694734, preserving all 127 v1-v5 proofs and 12 generators intact and adding 22 OpenGoat pnp v2 proofs from ledger commit 8ccf3d5ab4 (16 judge-accepted settled tasks totaling 1,018p incl. 5 L3 proofs, 3 queued, 3 local-pass hub-kernel-rejected; 149 verified proofs total); all public downloads byte-verified.",
       "version_doi": "10.5281/zenodo.25211537",
+      "concept_doi": "10.5281/zenodo.24694734"
+    },
+    {
+      "at": "2026-12-20T04:02:40.857370+00:00",
+      "event": "Published collection v7.0.0 on Zenodo under existing concept DOI 10.5281/zenodo.24694734, preserving all 127 v1-v5 proofs and 12 generators byte-for-byte, updating Waves 1-4 verdicts, and adding 27 Wave 5 OpenGoat pnp v2 proofs (25/27 zero-Mathlib, 27/27 zero decide +kernel) plus NOVELTY_AUDIT.md and 1:1 og status --handins manifest (176 verified proofs total); all public downloads byte-verified.",
+      "version_doi": "10.5281/zenodo.25437921",
       "concept_doi": "10.5281/zenodo.24694734"
     }
   ]
