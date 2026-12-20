@@ -47,7 +47,7 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 ## Records
 
 - [Long runs of nonsquarefree remainders](records/erdos11-shifts128/README.md)
-  give a smaller upper bound for A377587 at 25. Lean also certifies a prime
+  give upper bounds for A377587 through 26. Lean also certifies a prime
   congruent to 7 modulo 36 whose first success is at exponent 24.
 
 - [Induced trees and pentagon colorings in Conjecture 199](records/wowii-199-pentagons/README.md)

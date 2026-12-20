@@ -29,9 +29,9 @@
   ],
   "sources": {
     "project": "https://github.com/queelius/lefttosolve-ledger",
-    "ledger_commit": "e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7",
-    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/README.md",
-    "proof": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
+    "ledger_commit": "286c0531f0360c6e1c88391727563a22555bab17",
+    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/README.md",
+    "proof": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
     "problem": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=23",
     "pinned_statement": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/WrittenOnTheWallII/GraphConjecture40.lean#L44",
     "bipartite_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/182903",
@@ -39,17 +39,22 @@
     "prior_finite_check": "https://doi.org/10.5281/zenodo.21778700",
     "matching_framework": "https://doi.org/10.1016/j.disc.2004.08.027",
     "prior_desk_notes": "https://lefttosolve.com/api/desk/board?problem=WrittenOnTheWallII.GraphConjecture40.conjecture40&since=0",
-    "prescribed_paths": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/README.md",
+    "prescribed_paths": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/README.md",
     "one_sided_deficiency": "https://arxiv.org/abs/2310.05248",
     "double_hall_cycle_covers": "https://arxiv.org/abs/2310.02909",
     "cycle_problem": "https://arxiv.org/abs/2502.10903",
     "directed_correspondence": "https://arxiv.org/abs/1710.07206",
-    "quadrangular_implication": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/QUADRANGULAR.md",
-    "gutin_rafiey_severini_yeo": "https://arxiv.org/abs/math/0409228"
+    "quadrangular_implication": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/QUADRANGULAR.md",
+    "gutin_rafiey_severini_yeo": "https://arxiv.org/abs/math/0409228",
+    "star": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/THREE-CYCLES.md",
+    "star_proof": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/ThreeCycles.lean",
+    "dual": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/TWO-CHECKERS.md",
+    "checker_run": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/dual.jsonl",
+    "isabelle_checker": "https://github.com/lammich/lrat_isa/tree/99b832b501f473f7890f20b99755b5ace86eae48"
   },
   "verification": {
-    "verified_at": "2026-12-20T03:39:26Z",
-    "formal_proof_scope": "Lean and leanchecker verified the equivalence of the two universal directed assertions and the conditional implication for Conjecture 40 via R3. The finite SAT argument is separate.",
+    "verified_at": "2026-12-20T05:39:44Z",
+    "formal_proof_scope": "Lean and leanchecker verified the equivalence of the two universal directed assertions and the conditional implication for Conjecture 40 via R3. The finite SAT argument is separate. A separate Lean proof restricts the form of any cover by three cycles in a counterexample to the two-sided directed assertion.",
     "open_obligations": [
       "H1 for arc-critical digraphs with minimum directed path cover number 2 and the stated restrictions",
       "H2 for arc-critical digraphs with minimum directed path cover number at least 3 and the stated restrictions"
@@ -63,106 +68,146 @@
     ],
     "proof_sha256": "fa0b42a2f8826ea8db11940644c1a25ad5a59faf23acfe5a01b4a7ba57dcec02",
     "independent_calculation": "A direct permutation and subset algorithm reproduced all aggregate counts at orders 2 through 5.",
-    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/README.md",
+    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/README.md",
     "files": [
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/README.md",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/README.md",
         "sha256": "706a2973a27da306d5902fe82f5b7f796331ac39829e34307f9107aa5d55e955",
         "bytes": 8337
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/Consequence.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/Consequence.lean",
         "sha256": "c97509af6c289b4044df767ab1da62eece367f4c53ce2a0c6220277fb9492171",
         "bytes": 877
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/Forest.part",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/Forest.part",
         "sha256": "80ed948ec4711c4ff0b6072f1f592bb6808039808452111966ef5ea633b1281d",
         "bytes": 7053
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/QUADRANGULAR.md",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/QUADRANGULAR.md",
         "sha256": "8a148823f3462abc9151d2c394751564e5bdcdf4e04bf40d6e34d3f0c1abc12a",
         "bytes": 5704
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/Quadrangular.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/Quadrangular.lean",
         "sha256": "c4480dc0c92ebfd51af363467095adc69d3f995fd8d01cfa56460bd5c93c69bb",
         "bytes": 7579
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/README.md",
-        "sha256": "36f875a3859427f80ca879882d557fc7b26b1d60b06737844b3ed7faee3555f7",
-        "bytes": 14169
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/README.md",
+        "sha256": "6c347cf601af0b8974c5ad7783b6308b768495a060416b00750f6b7efc4a7188",
+        "bytes": 14664
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/Repeated.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/Repeated.lean",
         "sha256": "ae48ba80c58bd226613c9891fdbce5bde48565bbba9359faca428749b72f7ce9",
         "bytes": 12850
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/audit.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/THREE-CYCLES.md",
+        "sha256": "ea3a5710653180c5638dbbcc4b2885abf6ce5dd365a0e2af73c483a7b81a5b81",
+        "bytes": 4278
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/TWO-CHECKERS.md",
+        "sha256": "81f43555a4d0d597d50d0195d8ce2bd696ea1685c143971e935cce63f31a2c77",
+        "bytes": 3587
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/ThreeCycles.lean",
+        "sha256": "3f611adba36f89212107c6da5a21a1e45eba84a480cba1fc2c5f73b3c109be68",
+        "bytes": 10793
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/audit.py",
         "sha256": "531ec5adc34392b669718c269a9a401641af0deffd56921f772b11e1708dc10e",
         "bytes": 1764
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/cases.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/cases.jsonl",
         "sha256": "d1dc0d5b6d723a0af508869624b70b08e0e6f4a5cd22781fa0b575d697d81f2b",
         "bytes": 52259
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/compose.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/compose.py",
         "sha256": "d31562c9aa8eeb76f62d457c8ad6504c507e1cc6ff86d2cb92c1cdc141066ebb",
         "bytes": 936
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/factor.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/dual.jsonl",
+        "sha256": "50b5e549fefefb9c9265ed2d89ce08347345115dff7bb8db1682a44aff2b0e52",
+        "bytes": 26318
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/dual.py",
+        "sha256": "5b77c1c7a8a6f2740dd0aa2c951a3ce90904e9a07fe344d46c7de91509b5cd0d",
+        "bytes": 4462
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/factor.py",
         "sha256": "d1a11b69f2fe7d7d61fc8fc225a91c03803c643ffda9367c1e4fe3142f2086fc",
         "bytes": 12099
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/gaps.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/gaps.py",
         "sha256": "dd9ac33b6ebba4474ce139925fa3d8b5e45ae2b8447b9eb6589c0c84b6f1f9bd",
         "bytes": 1631
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/replay.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/replay.py",
         "sha256": "747f508ffbf04816db3b0a84541dd7a1f42a10fcbdb81ae7feb639f069bfc665",
         "bytes": 5926
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/separate.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/separate.py",
         "sha256": "d9b36a7d8343ade26af26232c951a18cd4af95bf08f4f518a1fa41ddafc8b535",
         "bytes": 2030
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/test_replay.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/test_replay.py",
         "sha256": "f36cf8b8e89db5e90f8a521a6d48bff41264aba08d97f65f0a1066e2de2e7fb0",
         "bytes": 3638
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/finite.cpp",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/verifier/build.sh",
+        "sha256": "397743d4aeea3048cad490442c872d96def90e5744e9efcfff4549eeea368871",
+        "bytes": 353
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/verifier/driver.c",
+        "sha256": "b1fb791937887baa6dab9cfdb3be107a6bc58b952eefba70e7f95e06baa8d86e",
+        "bytes": 1188
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/verifier/sources.sha256",
+        "sha256": "7d8a6c53c1323f1abe0147e5aed25187eecc458ef224aaf1e65ec4ae1b7706ab",
+        "bytes": 365
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/finite.cpp",
         "sha256": "008195024ac05df4f092950171ac5586283cacb8cbce7fcc1c9eceec323ae907",
         "bytes": 5076
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/finite.csv",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/finite.csv",
         "sha256": "66414b4b3b96932df502ce313cce0a0d05009562bbc7e6e115a23b22047440aa",
         "bytes": 225
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/small.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/small.py",
         "sha256": "9be1ed1c813714cb86865871c55d764cf6644fc8682ce46278c9810f78e200c9",
         "bytes": 2668
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/reductions/WrittenOnTheWallII.GraphConjecture40.conjecture40.R3.lean",
         "sha256": "fa0b42a2f8826ea8db11940644c1a25ad5a59faf23acfe5a01b4a7ba57dcec02",
         "bytes": 121822
       }
     ],
     "conditional_extension": {
-      "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/README.md",
+      "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/README.md",
       "assembled_module_sha256": "c558429e400faa345fc7be8d2212297b37605f18d898eafd97553302783b2bf0",
       "assertion": "Every finite reflexive matrix satisfying the two double Hall conditions has a directed Hamilton path."
     },
@@ -174,13 +219,23 @@
       "solver": "CaDiCaL 2.1.3",
       "checker": "lrat-trim 0.2.0",
       "scope": "All 85 LRAT refutations checked and all CNF digests regenerated. The published hints let readers regenerate proofs. The translation from graphs to clauses is a mathematical argument.",
-      "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/README.md"
+      "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/README.md",
+      "second_checker": "Peter Lammich’s Isabelle/LLVM lrat_isa, revision 99b832b501f473f7890f20b99755b5ace86eae48",
+      "dual_replay": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/TWO-CHECKERS.md",
+      "same_proof_hashes": 85,
+      "trace": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/dual.jsonl"
     },
     "quadrangular_implication": {
-      "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/QUADRANGULAR.md",
+      "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/QUADRANGULAR.md",
       "verified_at": "2026-12-20T04:25:29Z",
       "input_conjecture": "https://arxiv.org/abs/math/0409228",
       "status": "Both the path and cycle implications for the original Formal Conjectures statement passed Lean 4.33.1 and leanchecker. The conjectures are hypotheses."
+    },
+    "three_cycles": {
+      "proof": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/ThreeCycles.lean",
+      "sha256": "3f611adba36f89212107c6da5a21a1e45eba84a480cba1fc2c5f73b3c109be68",
+      "verified_at": "2026-12-20T05:39:44Z",
+      "scope": "All cross-cycle arcs touch one cycle, which has at least four distinct gaps."
     }
   },
   "public_disclosure": {
@@ -198,7 +253,7 @@
   },
   "publication": {
     "state": "public_source",
-    "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/README.md"
+    "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/README.md"
   },
   "license": "Apache-2.0",
   "scientific_status": {
@@ -234,6 +289,11 @@
       "at": "2026-12-20T04:31:59Z",
       "event": "Published the two-layer construction and the formal implications from paths and cycles. R3 remains unchanged.",
       "url": "https://github.com/queelius/lefttosolve-ledger/blob/e477e8d00ecb3940270c7b1a00d92ac7c9c72ff7/evidence/wowii-40-matching/double-hall/QUADRANGULAR.md"
+    },
+    {
+      "at": "2026-12-20T05:44:56Z",
+      "event": "Added the three-cycle obstruction and replayed every graph refutation with two checkers.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/blob/286c0531f0360c6e1c88391727563a22555bab17/evidence/wowii-40-matching/double-hall/THREE-CYCLES.md"
     }
   ]
 }
