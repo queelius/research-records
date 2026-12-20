@@ -46,9 +46,9 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
-- [A 127-bit squarefree integer](records/erdos11-shifts128/README.md)
-  needs exponent 26 to leave a squarefree remainder. Lean checks the exact
-  first success and the resulting upper bound on A377587 through entry 25.
+- [Long runs of nonsquarefree remainders](records/erdos11-shifts128/README.md)
+  give a smaller upper bound for A377587 at 25. Lean also certifies a prime
+  congruent to 7 modulo 36 whose first success is at exponent 24.
 
 - [Induced trees and pentagon colorings in Conjecture 199](records/wowii-199-pentagons/README.md)
   proves the pentagon-coloring case and counts maximum induced trees in two families.
