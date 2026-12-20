@@ -4,6 +4,16 @@
   "author_orcid": "0000-0001-6443-9897",
   "records": [
     {
+      "id": "lagarias-criterion",
+      "metadata": "records/lagarias-criterion/record.json",
+      "readme": "records/lagarias-criterion/README.md"
+    },
+    {
+      "id": "green14-mixed",
+      "metadata": "records/green14-mixed/record.json",
+      "readme": "records/green14-mixed/README.md"
+    },
+    {
       "id": "wowii-40-matching",
       "metadata": "records/wowii-40-matching/record.json",
       "readme": "records/wowii-40-matching/README.md"
@@ -818,5 +828,5 @@
       "readme": "records/mo-199031-trigonometric-multiple-integral-refutation/README.md"
     }
   ],
-  "updated_at": "2026-12-19T22:18:00+00:00"
+  "updated_at": "2026-12-20T03:02:47+00:00"
 }

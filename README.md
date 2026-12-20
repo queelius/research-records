@@ -46,6 +46,12 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
+- [Lagarias’ criterion in Lean](records/lagarias-criterion/README.md)
+  assembles 21 checked inputs into a proof of the known strict equivalence with RH.
+
+- [Shorter Lean proofs for five mixed van der Waerden numbers](records/green14-mixed/README.md)
+  use seven smaller computations to verify known values and upper-bound cases.
+
 - [A matching reduction for Written on the Wall II, Conjecture 40](records/wowii-40-matching/README.md)
   reduces the full conjecture to two open directed graph inequalities. Lean checked the implication.
 

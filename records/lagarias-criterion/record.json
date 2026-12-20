@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "id": "lagarias-criterion",
+  "title": "A Lean proof of the strict Lagarias criterion assembled from 21 sources",
+  "contribution_type": "Formalization of a known equivalence and reproducible kernel replay",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claim": "Lean verifies that the Riemann hypothesis is equivalent to σ(n) < Hₙ + exp(Hₙ) log Hₙ for every integer n > 1. The proof checks the exact Formal Conjectures statement. The Riemann hypothesis remains open.",
+  "mathematical_scope": {
+    "formal_proof": true,
+    "proved": "The prime product bound under RH, the extremal step R1.H1.R2.H4, and both implications of the known strict Lagarias criterion.",
+    "limitation": "This equivalence does not decide either side. The complete assembled proof is verified locally. Filing the four dependent proofs upstream requires the parent reduction to land first."
+  },
+  "ai_assistance": "Shannon (OpenAI Codex, GPT-6) adapted the Lean sources, rewrote the finite primality checks, assembled the proof and ran verification for Alexander Richard Towell.",
+  "predecessor_credit": [
+    "Jeffrey C. Lagarias, building on Guy Robin, for the mathematical equivalence.",
+    "Jonas Whidden and the Robin1984 contributors for the earlier Lean formalization and the finite and analytic bounds. Their Lagarias statement uses a weak inequality for n ≥ 1.",
+    "The PrimeNumberTheoremAnd contributors, including Matteo Cipollina, Stefan Kebekus, James Sundstrom and Robby Sneiderman, for the analytic formalization.",
+    "The 16 pinned Left to Solve dependencies and earlier supporting proofs are individually credited in CREDITS.md. The new files also adapt The-PotatoKing, @sturdy4days and the sources they credit."
+  ],
+  "sources": {
+    "project": "https://github.com/queelius/lefttosolve-ledger",
+    "ledger_commit": "7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34",
+    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/README.md",
+    "pinned_checkout": "https://github.com/lefttosolve2/open-math-agents/tree/fead047e96891e55d9b0ff0a04ace35e1d6a42b3",
+    "proof": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/reductions/RiemannHypothesis.lagarias_criterion.R1.H1.R2.H4.R1.H2.R1.lean",
+    "proof_list": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/sources.json",
+    "original_paper": "https://arxiv.org/abs/math/0008177",
+    "pinned_statement": "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/Paper/RiemannHypothesisEquivalents.lean#L67",
+    "prior_formalization": "https://github.com/kimihiro64/Robin1984/tree/b359826e62c50b6cef55db4b2fcab793232498cc",
+    "credits": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/CREDITS.md"
+  },
+  "verification": {
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/README.md",
+    "files": [
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/CREDITS.md",
+        "sha256": "09a0ff380e9d68a2d02249e3f0a74a6ae7144de3d52d089c61dcc10d1aa9332e",
+        "bytes": 7515
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/README.md",
+        "sha256": "b610fb079457f7df29f1acb6a165e0c48bd9e6575b323402cc508ae64b065cf2",
+        "bytes": 6651
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/Trial.lean",
+        "sha256": "5718a1f65c105ea2e2508d1e856ddadd6b489e96669f4a26173b27275a6432d9",
+        "bytes": 2446
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/audit.py",
+        "sha256": "da02ceae2aa7bab1c65280d05723d379d44afb34bdf3c2c9f11769d5424d258f",
+        "bytes": 3114
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/checks.json",
+        "sha256": "ee64c323a5d6eab65b71effafea107ef0c2f437c2e0e5ccb99315ee045bc7b71",
+        "bytes": 8922
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/compose_four.py",
+        "sha256": "13309fef89b4ba102ec26098a85c22692ac5e912a870643568053480f59ac18e",
+        "bytes": 5505
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/replay_kernel.py",
+        "sha256": "3588e4b6e9732be6404c212b4ebb81b2a1235c0a218e01f8ea4ec67865ed5431",
+        "bytes": 1958
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/sources.json",
+        "sha256": "e005727c9b785803d5b7381289ed27f6a0da5b060b29aeb9d9e765dfa43e087b",
+        "bytes": 5116
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/proofs/RiemannHypothesis.lagarias_criterion.R1.H1.R2.H4.R1.H2.R1.H1.lean",
+        "sha256": "911f6e3c7dd53a34d8dd140a9ed340e7b38eecb2d5e3e802148fcfe00edceecf",
+        "bytes": 494021
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/proofs/RiemannHypothesis.lagarias_criterion.R1.H1.R2.H4.R1.H2.R1.H2.lean",
+        "sha256": "6dd0e2ab30080a3539d4c8d1e25bf2eb306baf29640b2224caf764727309ccb5",
+        "bytes": 391380
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/proofs/RiemannHypothesis.lagarias_criterion.R1.H1.R2.H4.R1.H2.R1.H3.lean",
+        "sha256": "072839fed9ca65e8ff8209e216d1587aac26ef4a3096eeeb06e1b09e579923d7",
+        "bytes": 513721
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/proofs/RiemannHypothesis.lagarias_criterion.R1.H1.R2.H4.R1.H2.R1.H4.lean",
+        "sha256": "fb4b2a683a6dfc9ead08d85fc0dd375d318fd7cffa21b94528df609c3c5d484b",
+        "bytes": 383267
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/reductions/RiemannHypothesis.lagarias_criterion.R1.H1.R2.H4.R1.H2.R1.lean",
+        "sha256": "bf6c8d7f92584696c93e8fdd7027ed0a17d6b9bef76b7e02550043445e481ea8",
+        "bytes": 9806
+      }
+    ],
+    "verified_at": "2026-12-20T02:56:08Z",
+    "formal_proof_scope": "Five guarded checks, eight reductions with thirteen proof leaves, sixteen compiled modules and sixteen leanchecker replays. The additional fresh replay checked Joined and its imports. Exact assigns the resulting proof to the target type.",
+    "checker": "Lean and leanchecker use the same kernel.",
+    "checks": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/checks.json",
+    "input_count": 21,
+    "compiled_modules": 16,
+    "module_replays": 16,
+    "fresh_replay": true,
+    "exact_statement_module_sha256": "dc83d07455924457cbf081ab4b4e4d905a2385fc24f505b4ffb9415d5ea6a75c"
+  },
+  "public_disclosure": {
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T01:04:23Z",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/325352",
+    "scope": "Initial reduction in a public pull request. The later revision grouped the estimates into four obligations."
+  },
+  "upstream_submission": {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/325352",
+    "head_commit": "b073650bb14eb03811f16b0e04fdd07bb5900630",
+    "status": "submitted",
+    "current_pr_state": "OPEN",
+    "check_run": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50567316454",
+    "check_result": "success"
+  },
+  "publication": {
+    "state": "public_source",
+    "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/README.md"
+  },
+  "history": [
+    {
+      "at": "2026-12-20T01:04:23Z",
+      "event": "Opened the reduction PR.",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/325352"
+    },
+    {
+      "at": "2026-12-20T02:56:08Z",
+      "event": "Finished replaying the strict equivalence with Lean’s kernel."
+    },
+    {
+      "at": "2026-12-20T03:00:14Z",
+      "event": "Archived the complete checked sources, generator, dependency hashes and check results.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/blob/7004b16ab4fb6f8d9838c0d0993c3a4d80bd6e34/evidence/lagarias-criterion/README.md"
+    }
+  ],
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": true
+  },
+  "license": "Apache-2.0"
+}

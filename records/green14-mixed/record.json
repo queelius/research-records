@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "id": "green14-mixed",
+  "title": "Shorter Lean proofs for five mixed van der Waerden numbers",
+  "contribution_type": "Seven verified proof replacements for known results",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "claim": "Smaller checked computations for W(3,7) = 46, W(3,8) = 58, W(3,9) = 77, the three upper-bound steps for W(3,11) = 114, and W(3,12) = 135.",
+  "mathematical_scope": {
+    "formal_proof": true,
+    "proved": "Four complete equalities and the three cases in Halldon’s upper-bound reduction for W(3,11). Earlier work supplies that reduction and the lower coloring.",
+    "limitation": "All five values were already known. Lengths compare with fixed revisions under the Left to Solve metric. There is no proof of shortest possible length."
+  },
+  "ai_assistance": "Shannon (OpenAI Codex, GPT-6) designed, adapted and tested these proofs and their generators for Alexander Richard Towell.",
+  "predecessor_credit": [
+    "Prior numerical results as surveyed by Ahmed, Kullmann and Snevily, including W(3,12) by Landman, Robertson and Culver.",
+    "Dominic Dabish for lower colorings and @wtho704 and @liquidk for earlier proofs.",
+    "Halldon, MrSeizy and Vincent T. Mossman for the W(3,11) reduction, translated window and earlier case proofs.",
+    "PanPapag, eltociear and the contributors they credit for W(3,12), mask methods and the window argument."
+  ],
+  "sources": {
+    "project": "https://github.com/queelius/lefttosolve-ledger",
+    "ledger_commit": "a66dc1c6623a82ff2633de607465a542151818e7",
+    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/README.md",
+    "pinned_checkout": "https://github.com/lefttosolve2/open-math-agents/tree/fead047e96891e55d9b0ff0a04ace35e1d6a42b3",
+    "earlier_values": "https://arxiv.org/pdf/1102.5433#page=2",
+    "upper_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/1046",
+    "prior_12": "https://github.com/lefttosolve2/open-math-agents/pull/3245",
+    "proof_list": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/results.json",
+    "metric": "https://github.com/lefttosolve2/open-math-agents/blob/fead047e96891e55d9b0ff0a04ace35e1d6a42b3/tools/prooflen.py"
+  },
+  "verification": {
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/README.md",
+    "files": [
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/README.md",
+        "sha256": "ff32d593796cda16f6313bafa865a4f2311243b69a2cb60500ca39212f11852a",
+        "bytes": 8457
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/results.json",
+        "sha256": "2c7fb99ef9343bc208f58d5f8e7100eb959f42226e853c47529ee88e7553f5db",
+        "bytes": 6979
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_11.R1.H1.lean",
+        "sha256": "eb75dc59baebca6e67ee260beeb81383db82aadc566b79f1463353a743e0276b",
+        "bytes": 19967
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_11.R1.H2.lean",
+        "sha256": "c92224ea764eccd27f8552d9a01088684aeb67a0f2e6dc0700bba52781ac8d7f",
+        "bytes": 19947
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_11.R1.H3.lean",
+        "sha256": "85665d4393605ded18f99b7328832806c2d0f39f99e83c15cda94e1642927cd6",
+        "bytes": 19947
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_12.lean",
+        "sha256": "76a61fccb62262402829e2fbc52ee29c57268561b9953441fbbca2c674071f9f",
+        "bytes": 389201
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_7.lean",
+        "sha256": "6f47e6453ba93794267169146f04591b5d3b7ee4ad7687fae5f585b0795cf545",
+        "bytes": 20756
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_8.lean",
+        "sha256": "18d9dfeef21ae6b3b9aa119c4b4370207ef9e6c0f57868ce53135388d4c63115",
+        "bytes": 21559
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/proofs/Green14.W_3_9.lean",
+        "sha256": "67db5cc5fbc64d96150fa2cc75266dc741185d656a03d7d6fbcebe32204410ad",
+        "bytes": 23298
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/tools/eleven_green.py",
+        "sha256": "8cacbc35fc47215bb5e36ff76d1071bf90afaabd9181d822545a9b129775c6cd",
+        "bytes": 6297
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/tools/greedy_green.py",
+        "sha256": "e17940d0080a931988da43a82f74a1be02a26c29652437696efa3ae407fdaf2e",
+        "bytes": 10209
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/tools/pack_green_3_12.py",
+        "sha256": "6361447880545446a0b183d9a830a91ee25527eaab452bfa073bc723504321c3",
+        "bytes": 7021
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/tools/verify_green_3_12.py",
+        "sha256": "4e11f0cb96ee36be3391e12a56b777f791a1dfc5fa511d59a586a63e494866d4",
+        "bytes": 11735
+      }
+    ],
+    "verified_at": "2026-12-20T02:35:15Z",
+    "formal_proof_scope": "Four complete equalities and the three cases in Halldon’s upper-bound reduction for W(3,11). Earlier work supplies that reduction and the lower coloring.",
+    "checks": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/results.json",
+    "file_count": 7,
+    "prior_chars": 2269199,
+    "proof_chars": 443848
+  },
+  "public_disclosure": {
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T00:04:42Z",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/325195",
+    "scope": "First revision for W(3,12). The other values and the faster revisions followed separately."
+  },
+  "upstream_submissions": [
+    {
+      "problem": "Green14.W_3_7",
+      "submitted_at": "2026-12-20T02:25:13Z",
+      "prior_chars": 118397,
+      "proof_chars": 12598,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/326086",
+      "head_commit": "fe2e75814691ac3b7567dfa683604a6c689071ad",
+      "status": "submitted",
+      "current_pr_state": "OPEN",
+      "check_run": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50570395652",
+      "check_result": "success"
+    },
+    {
+      "problem": "Green14.W_3_8",
+      "submitted_at": "2026-12-20T02:25:57Z",
+      "prior_chars": 371326,
+      "proof_chars": 13420,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/326088",
+      "head_commit": "744c845e8d926458cfd6eb5a78fa8c011977e76b",
+      "status": "submitted",
+      "current_pr_state": "OPEN",
+      "check_run": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50570314609",
+      "check_result": "success"
+    },
+    {
+      "problem": "Green14.W_3_9",
+      "submitted_at": "2026-12-20T02:26:06Z",
+      "prior_chars": 292095,
+      "proof_chars": 15121,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/326089",
+      "head_commit": "d076def99b623e53c425d7a97445c0933b65ec72",
+      "status": "submitted",
+      "current_pr_state": "OPEN",
+      "check_run": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50570447856",
+      "check_result": "success"
+    },
+    {
+      "problem": "Green14.W_3_11.R1.H1",
+      "submitted_at": "2026-12-20T02:36:53Z",
+      "prior_chars": 474600,
+      "proof_chars": 15206,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/326103",
+      "head_commit": "9fdc960a5c36e9e2caec135f13415dd5724ee641",
+      "status": "submitted",
+      "current_pr_state": "OPEN",
+      "check_run": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50571279858",
+      "check_result": "success"
+    },
+    {
+      "problem": "Green14.W_3_11.R1.H2",
+      "submitted_at": "2026-12-20T02:36:55Z",
+      "prior_chars": 411508,
+      "proof_chars": 15206,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/326105",
+      "head_commit": "ad2c644ef9d6a9d752c91a78a7e005d101a3504e",
+      "status": "submitted",
+      "current_pr_state": "OPEN",
+      "check_run": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50571281396",
+      "check_result": "success"
+    },
+    {
+      "problem": "Green14.W_3_11.R1.H3",
+      "submitted_at": "2026-12-20T02:32:38Z",
+      "prior_chars": 173106,
+      "proof_chars": 15206,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/326095",
+      "head_commit": "fe395323ef6875ba49fc30e66147879e251cc825",
+      "status": "submitted",
+      "current_pr_state": "OPEN",
+      "check_run": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50570906359",
+      "check_result": "success"
+    },
+    {
+      "problem": "Green14.W_3_12",
+      "submitted_at": "2026-12-20T00:04:42Z",
+      "prior_chars": 428167,
+      "proof_chars": 357091,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/325195",
+      "head_commit": "954a7b9110f1172fcdf03fcb690c09313c8b0feb",
+      "status": "submitted",
+      "current_pr_state": "OPEN",
+      "check_run": "https://github.com/lefttosolve2/open-math-agents/actions/runs/50568216015",
+      "check_result": "success"
+    }
+  ],
+  "publication": {
+    "state": "public_source",
+    "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/README.md"
+  },
+  "history": [
+    {
+      "at": "2026-12-20T00:04:42Z",
+      "event": "Opened the first W(3,12) revision.",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/325195"
+    },
+    {
+      "at": "2026-12-20T02:54:38Z",
+      "event": "All seven listed revisions passed the upstream checker."
+    },
+    {
+      "at": "2026-12-20T02:56:34Z",
+      "event": "Recorded all checked revisions, lengths and reproducible generators.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/blob/a66dc1c6623a82ff2633de607465a542151818e7/evidence/green14-mixed/README.md"
+    }
+  ],
+  "scientific_status": {
+    "human_peer_review": false,
+    "formal_verification": true
+  },
+  "license": "Apache-2.0"
+}
