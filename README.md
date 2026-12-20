@@ -46,6 +46,9 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
+- [A matching reduction for Written on the Wall II, Conjecture 40](records/wowii-40-matching/README.md)
+  reduces the full conjecture to two open directed graph inequalities. Lean checked the implication.
+
 - [Hales-Jewett colourings](records/hales-jewett-rabung-lower-bounds/README.md)
   now give HJ(8,3) ≥ 144,074. [Version 2](https://doi.org/10.5281/zenodo.25106890)
   includes 18 certificates and identifies a stronger prior consequence for (6,4).
