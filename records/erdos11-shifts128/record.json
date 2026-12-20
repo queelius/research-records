@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "erdos11-shifts128",
   "title": "Long runs of nonsquarefree remainders below 2¹²⁸",
-  "contribution_type": "Seven finite number-theory certificates, Lean proofs, search data and two benchmark proposals",
+  "contribution_type": "Eight finite number-theory certificates, Lean proofs, search data and two benchmark proposals",
   "authors": [
     {
       "name": "Alexander Richard Towell",
@@ -10,13 +10,13 @@
       "affiliation": "Southern Illinois University Edwardsville"
     }
   ],
-  "claim": "For OEIS A377587, a(26) ≤ 197993299529896845748505386045789761427. For this 128-bit odd integer, the first positive exponent leaving a squarefree difference is 27. Its difference at zero is squarefree. Two other inputs first succeed at 27 even with zero allowed.",
+  "claim": "For OEIS A377587, a(26) ≤ 97525007016164598008703626625932955841. This 127-bit odd input first gives a squarefree difference at exponent 27, whether the allowed exponents start at 0 or 1.",
   "mathematical_scope": {
     "formal_proof": true,
-    "proved": "Seven examples with verified first successes. Three give 26 positive failures. Of these, two fail at zero as well. Two 127-bit inputs first succeed at 26. Two primes in the class 7 modulo 36 first succeed at 21 and 24. Bounds on entries 21 and 23 were checked separately with exact integer arithmetic.",
-    "limitation": "No minimum or optimum is claimed. All seven examples have squarefree representations. The special primes exceed the range in Harman and Paquin’s Theorem 7. Erdős problem 11 remains open."
+    "proved": "Four inputs give 26 positive failures, including a 127-bit witness less than half the previous bound in this record. Three also fail at zero. Two other 127-bit inputs first succeed at 26. Two primes congruent to 7 modulo 36 first succeed at 21 and 24. The bounds for entries 21 and 23 were checked separately by exact division.",
+    "limitation": "No minimum or optimum is claimed. All eight examples have squarefree representations. The special primes exceed the range in Harman and Paquin’s Theorem 7. Erdős problem 11 remains open."
   },
-  "ai_assistance": "Alexander Richard Towell directed the research. Shannon (OpenAI Codex, GPT-6) designed and ran the searches, generated Lean proofs, developed the two benchmark verifiers and prepared the text.",
+  "ai_assistance": "Alexander Richard Towell requested this investigation and supplied computing resources. Shannon (OpenAI Codex, GPT-6) designed and ran the searches, generated Lean proofs, developed the two benchmark verifiers and prepared the text.",
   "predecessor_credit": [
     "Christian Hercher for the computation through entry 12, James Campbell Ross Stuart Kerr for entry 13 and Scott Leibrand for entries 14 and 15.",
     "The earlier LeftToSolve ledger search through 19 for the split permutation method and the Lean divisor-list and Lucas certificate lemmas.",
@@ -24,289 +24,318 @@
   ],
   "sources": {
     "project": "https://github.com/queelius/lefttosolve-ledger",
-    "ledger_commit": "0543eea2ae66e8f4456c1674280389ee98b9a6f4",
-    "proof": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Positive26.lean",
-    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/README.md",
-    "certificate": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/w26-4853.json",
+    "ledger_commit": "bb4c9cf859338927ad16e377aa93ce9945c0e214",
+    "proof": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Shorter26.lean",
+    "exposition": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/README.md",
+    "certificate": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/w26-7798.json",
     "oeis": "https://oeis.org/A377587",
     "hercher": "https://cs.uwaterloo.ca/journals/JIS/VOL28/Hercher2/hercher24.pdf#page=11",
     "kerr": "https://doi.org/10.5281/zenodo.24889451",
     "leibrand": "https://github.com/scottleibrand/squarefree-remainders/blob/9629b183d9ed6bfed518a393be9aa648d78b496a/results.csv",
     "earlier_search": "https://github.com/queelius/lefttosolve-ledger/blob/b39d7508801de8b15997f8918ecaa03ea83f48ba/evidence/erdos11-a377587/README.md",
     "benchmark": "https://github.com/beatarxiv/beatarxiv/tree/ca963bd83a18d94a751391e2cce8f0a2c1508bd4/papers/squarefree-shifts-bits128",
-    "first_proof": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Shifts25.lean",
-    "class_proof": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Mod7Prime23.lean",
-    "earlier_class_proof": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Mod7Prime20.lean",
-    "prime_example": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/mod7_23.json",
+    "first_proof": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Shifts25.lean",
+    "class_proof": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Mod7Prime23.lean",
+    "earlier_class_proof": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Mod7Prime20.lean",
+    "prime_example": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/mod7_23.json",
     "harman_paquin": "https://arxiv.org/pdf/2610.07214#page=14",
     "leibrand_prime": "https://doi.org/10.5281/zenodo.25367277",
     "prime_benchmark": "https://github.com/beatarxiv/beatarxiv/tree/100f6bdb38a485deb1450d70a7b67e60d13ba044/papers/prime-shifts-7mod36-bits128",
-    "earlier_prime_proof": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Prime25.lean",
-    "earlier_prime_certificate": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/p25.json",
-    "both": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Both26.lean",
-    "third": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Third26.lean",
-    "replayed_trial": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/trial-4853.jsonl"
+    "earlier_prime_proof": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Prime25.lean",
+    "earlier_prime_certificate": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/p25.json",
+    "both": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Both26.lean",
+    "third": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Third26.lean",
+    "replayed_trial": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/trial-7798.jsonl",
+    "earlier_positive_proof": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Positive26.lean",
+    "earlier_positive_certificate": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/w26-4853.json",
+    "earlier_positive_replay": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/trial-4853.jsonl",
+    "lucas_certificate": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/boundary-7798.json"
   },
   "verification": {
     "files": [
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Both26.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Both26.lean",
         "sha256": "c19c48f29f307b25d614e6e04f97f56f08252c27143eddd4337539c2542c1153",
         "bytes": 15063
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Mod7Prime20.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Mod7Prime20.lean",
         "sha256": "32c22b376671f664c0ea1d414eca843585e14532c0e5950310f530ac7c6e767e",
         "bytes": 14128
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Mod7Prime23.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Mod7Prime23.lean",
         "sha256": "e48096173b0007303b9021433ddeb097eb8ec6d8bbbeb2dae0700da9c41e1566",
         "bytes": 14582
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Positive26.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Positive26.lean",
         "sha256": "3a6410a1533f65d8e4b8d3a95d4540a7fa68aca3cbfa82c576a9cfd9c1e32a6d",
         "bytes": 20417
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Prime25.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Prime25.lean",
         "sha256": "718f497e60dbe943b192ddcc803b163f533266c53188b05e0e4446bb104eefd4",
         "bytes": 15773
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/README.md",
-        "sha256": "55555baa983232851235f1255b8515a6bbed9bd85a949fb2e0886755ca4fe7c0",
-        "bytes": 12431
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/README.md",
+        "sha256": "cb35964a1f3b68093e5705497506f9be9be5540dabde9179a4b527b8852ff3cf",
+        "bytes": 14525
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Shifts25.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Shifts25.lean",
         "sha256": "7c11eb41c9c8cb7342c68c170af805f301110f731d4f6641c70a9e1f1590545d",
         "bytes": 15167
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/Third26.lean",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Shorter26.lean",
+        "sha256": "1b4d7754b5537ec8d9dc5853b0931b737e9166383bd243247f8c5810e4fa2b5c",
+        "bytes": 973
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/Third26.lean",
         "sha256": "72e2035945c33d4b291c259780c6d51d8a9fc31c53915bfbb77ea36f9cda3e76",
         "bytes": 15421
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/audit.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/audit.py",
         "sha256": "25ea49753fa840da20c1c2800cd7f50eafec4c2670f8965ec5d48eaad79ce86f",
         "bytes": 1530
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/check.py",
-        "sha256": "5c88af5a705724b5ebe70a37457ace627db46dccaf23ac1770c777bac60837ac",
-        "bytes": 4054
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/boundary-7798.json",
+        "sha256": "dcd72658bf0436899078be0a2d25ec44f85806739e603c368e70d80bebd2efa1",
+        "bytes": 2426
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/Both26.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/check.py",
+        "sha256": "bfa11231b12c063c37fcc735427b7c0104d5375f20c50dcbe49d978f4d8844fa",
+        "bytes": 5617
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/Both26.jsonl",
         "sha256": "abb9af42f898670eab5f7f0d95fcaad4a1d407e0ca53aa2fd2483529af3c5458",
         "bytes": 1324
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/Mod7Prime20.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/Mod7Prime20.jsonl",
         "sha256": "fd69a7ea243f9112e533c8bd3f5a29b4bc8c79d57245ec8cf8892d3e866e90e4",
         "bytes": 1369
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/Mod7Prime23.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/Mod7Prime23.jsonl",
         "sha256": "8fe3b2499967c45550eefb2ee8d14fb629983db6affc91f8378889358423bf70",
         "bytes": 1369
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/Positive26.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/Positive26.jsonl",
         "sha256": "c004108a58a0b43bbecb71147177d06079a65f5c4e90de119593a2f8f26bf151",
         "bytes": 1645
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/Prime25.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/Prime25.jsonl",
         "sha256": "b6191c5095c229ea725143e5b15b28680654f415be8c5e479f2c701d490482f3",
         "bytes": 1329
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/Shifts25.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/Shifts25.jsonl",
         "sha256": "feb8a558d05aebd149ed5e5bf65409864cdee43122fd1bb97791ff683bd50e20",
         "bytes": 1344
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/Third26.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/Third26.jsonl",
         "sha256": "a130aea9615cde6463abeb28791fb5935eb0dbbbded8566a6cce602421406a62",
         "bytes": 1334
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/lean26.txt",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/lean26.txt",
         "sha256": "6e090ee9f9ace8a3b1497780675992b4160a2ef2b116c040deb4c1d244df2f81",
         "bytes": 1523
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/prime20.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/prime20.jsonl",
         "sha256": "e24e665ce8376cfa84753a86002e46b0aea99b01ab90e512402bad9cf4d32cd4",
         "bytes": 913
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/prime23.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/prime23.jsonl",
         "sha256": "9199bdc15a0d27523fc44a8f8e6c981ec276a060fd5750f40329945f9d542d73",
         "bytes": 1706
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/replay.txt",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/replay.txt",
         "sha256": "dbb78fd61596532c4b105b2138bfa2ebfd7ac425a35c4024125498d30b7f1ffd",
         "bytes": 4485
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/reproduced.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/reproduced.jsonl",
         "sha256": "4ddd0f37a9b629f21e7cf0a676edfbbfff483ea171160f711a5e1b149bd05c8c",
         "bytes": 367
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/reproduced80.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/reproduced80.jsonl",
         "sha256": "e3c3b31316d8363dbccd197cd1ac13a8a7b61798fb4f40ab309c54ab6e8f1dbd",
         "bytes": 370
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/trial-4853.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/shorter26.txt",
+        "sha256": "ac1807f931a9bf8a7f82f49cc3afee3323cc0442f7d761dfab32d0f3c96f570c",
+        "bytes": 306
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/trial-4853.jsonl",
         "sha256": "7338522c9f3c4b223831d1dd4e7d8b7ae85b4936b8f8a917f2967c3d82397e24",
         "bytes": 215
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/trial-5014.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/trial-5014.jsonl",
         "sha256": "8e3652c68b174f7ae6e8aff2ce90489c6a57dcd75a634a128bc836d46ae6b9ca",
         "bytes": 213
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/trial-5464.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/trial-5464.jsonl",
         "sha256": "a9739ad9965a4707b8ae2757e15ae0503988441d32d5ae81c59f24ae74474e45",
         "bytes": 214
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/confirm.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/trial-7798.jsonl",
+        "sha256": "565431b041a351f0affecf6ef7207127029abbc9b25a88dcd7e34752281b0674",
+        "bytes": 213
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/confirm.py",
         "sha256": "676cfc2fd9d4a3ac9a3b06f3a32b5a99f59d615cb14ed905fe340a0366ffc418",
         "bytes": 1232
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/decode.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/decode.py",
         "sha256": "1e4b83383167ce8d0a8812a0dc7da0ab44cda3f13d9fbee74a2a70d56d4024dc",
         "bytes": 1673
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/extend.cpp",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/extend.cpp",
         "sha256": "4f5758f71c545d8dcc89110719c74835574a716d13d14dd1d91aeb435cf1dbac",
         "bytes": 7564
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/extend.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/extend.py",
         "sha256": "f57763dde0bdd8a832bcfb8072ebbced200d09ea008daa9fbef4fca7fe5ef1c9",
         "bytes": 6404
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/holes.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/holes.py",
         "sha256": "a55efd482dfe9510148d3377c5db459a2a2f6410c7d3307caf24695c01e21b13",
         "bytes": 6255
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/mod7_20.json",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/mod7_20.json",
         "sha256": "f4dde308689df73e898386f57c7e820d4c7808cdd3f7f49b5eef006f57ae6292",
         "bytes": 206
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/mod7_23.json",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/mod7_23.json",
         "sha256": "ac9d063c08467e1f11b4481a7d19ee237b84b100c15ae34d333c12468931bc7f",
         "bytes": 224
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/p25.json",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/p25.json",
         "sha256": "d9d5a44fff10eccf96e436628e37e01ca52e6af57c61a012c8993ecc28f6d733",
         "bytes": 210
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/permute.cpp",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/permute.cpp",
         "sha256": "6a3a08dbbb7e678ffcffa3a6fdaed9ac4541ffa7d8d90da8934a914a52453f1d",
         "bytes": 6104
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/plan.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/plan.py",
         "sha256": "929bc55a31cd3da9fe7b0c7a33d4168f59334834a497a321b3319879128edec4",
         "bytes": 4107
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/replay.sh",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/replay.sh",
         "sha256": "975f6af8af3d80adbc91e4166a4afb3dffd7892b01c7bc3443c884d38211cfc9",
         "bytes": 1793
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/residue.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/residue.py",
         "sha256": "3c05ca1bf29b862c3cc181cfd2052a44ff4f6c4bb2c2523803f11522629f5b70",
         "bytes": 4359
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/run1/r21.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/run1/r21.jsonl",
         "sha256": "d9cfaeabe1ebca1ecc2f648623d1432e06ffb9e59891f9e75afee1e96b63bd23",
         "bytes": 10360
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/run1/r23.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/run1/r23.jsonl",
         "sha256": "04d88457283c568038b7f478dcdfe1866f91b1aed7c1f7bc746088b83968337d",
         "bytes": 1418
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/run1/r25.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/run1/r25.jsonl",
         "sha256": "31a56cde787611cb8827d10ffad082a3131d63ffa72f6bd7ffa5b0f228c039a1",
         "bytes": 11876
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/run2/r21.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/run2/r21.jsonl",
         "sha256": "817857c9327687d6c20bba8d24f7caede95848fc93cba1262d473fdc5a61c38d",
         "bytes": 73353
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/run2/r23.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/run2/r23.jsonl",
         "sha256": "88d927dd9801f6c7a35b235a4b3f89b48878096675732a979aa4aea52f4a1a5e",
         "bytes": 68185
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/run2/r25.jsonl",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/run2/r25.jsonl",
         "sha256": "1e53854e407c80aa3e576c5be9a94c53a49bbe0ce3757082118d366420a651a3",
         "bytes": 29977
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/targets.py",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/targets.py",
         "sha256": "e99ce9685090bd74d34f81898666a2cce3a868927297aa85956f1b9d6a0932b7",
         "bytes": 1281
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/three.cpp",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/three.cpp",
         "sha256": "40fbbfb5f94d403daf65fe2c9d04925f3e1a012becfa9a24680ce0287e7f9b4c",
         "bytes": 7520
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/w25.json",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/w25.json",
         "sha256": "c0015714acb9278c3f9becdf57871ff9a26fda6f499653b4d7c39ccba8e0fc7e",
         "bytes": 210
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/w26-4853.json",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/w26-4853.json",
         "sha256": "0fc3b89220cb8d81ce83df0b5a6145b8c0637977640b5b8e3291928e152fca88",
         "bytes": 219
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/w26-5014.json",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/w26-5014.json",
         "sha256": "cf8c8fe820d4cede119c3dd447734b424d3d20c6577356eb73c0d1b24fb70384",
         "bytes": 217
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/w26-5464.json",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/w26-5464.json",
         "sha256": "075f7cd3d88b697777491c252a30f7b44f6eb6a82ccfbc0837f2fb62fa905ece",
         "bytes": 219
       },
       {
-        "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/zero.cpp",
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/w26-7798.json",
+        "sha256": "9981fa2006098bb97a826b528564272a9a3e7cf37a109cd4986af33f77ec9e7d",
+        "bytes": 349
+      },
+      {
+        "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/zero.cpp",
         "sha256": "faf14a2aeb5eb5b450d063bd5cb6df223276331b11866c964334b8fd7529a73b",
         "bytes": 6195
       }
     ],
-    "proof_sha256": "3a6410a1533f65d8e4b8d3a95d4540a7fa68aca3cbfa82c576a9cfd9c1e32a6d",
-    "verified_at": "2026-12-20T05:43:03Z",
+    "proof_sha256": "1b4d7754b5537ec8d9dc5853b0931b737e9166383bd243247f8c5810e4fa2b5c",
+    "verified_at": "2026-12-20T06:16:18Z",
     "lean_toolchain": "leanprover/lean4:v4.33.1",
     "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
     "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
@@ -315,11 +344,12 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/README.md",
-    "formal_proof_scope": "The kernel checked exact first successes for seven inputs. All 36 axiom reports passed, and leanchecker replayed the seven modules in two runs. The initial run required separate retrieval of the original diagnostics due to an output wildcard.",
-    "independent_calculation": "All 1,088 trial rows checked with exact arithmetic. Four rank-10 and rank-80 rows reproduced byte for byte. The second search reproduced both primes congruent to 7 modulo 36. Each selected length-26 trial reproduced the certified n and divisors in a separate local replay.",
-    "replay": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/replay.txt",
-    "positive_replay": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/checks/lean26.txt"
+    "reproduction": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/README.md",
+    "formal_proof_scope": "For trial 7798 Lean checked parity, size, positivity and all 27 square divisors. The kernel checker replayed the proof. The successful exponent for this input was checked separately by exact Lucas certificates. For the earlier seven inputs the kernel checked exact first successes, all 36 axiom reports passed and leanchecker replayed the seven modules in two runs. The initial run required separate retrieval of the original diagnostics due to an output wildcard.",
+    "independent_calculation": "All 1,088 original trial rows checked with exact arithmetic. Four rank-10 and rank-80 rows reproduced byte for byte. The second search reproduced both primes congruent to 7 modulo 36. Each selected length-26 trial reproduced the certified n and divisors in a separate local replay. For the later 127-bit witness, Python verified the squarefree input and the first successful difference at 27 using complete Lucas certificates. A separate run of trial 7798 produced the identical row.",
+    "replay": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/replay.txt",
+    "positive_replay": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/lean26.txt",
+    "supplement_replay": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/checks/shorter26.txt"
   },
   "public_disclosure": {
     "date": "2026-12-20",
@@ -338,7 +368,7 @@
   },
   "publication": {
     "state": "public_source",
-    "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/README.md"
+    "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/README.md"
   },
   "license": "Apache-2.0",
   "scientific_status": {
@@ -395,6 +425,11 @@
       "at": "2026-12-20T05:48:27Z",
       "event": "Added three witnesses with 26 positive failures. Lean verified the change in answer when zero is allowed. Updated OneBetter PR 144 in place.",
       "url": "https://github.com/queelius/lefttosolve-ledger/blob/0543eea2ae66e8f4456c1674280389ee98b9a6f4/evidence/erdos11-shifts128/README.md"
+    },
+    {
+      "at": "2026-12-20T06:16:07Z",
+      "event": "Added a smaller 127-bit witness through 26 with a separate core Lean check and two certified squarefree products. The OneBetter score stays at 26.",
+      "url": "https://github.com/queelius/lefttosolve-ledger/blob/bb4c9cf859338927ad16e377aa93ce9945c0e214/evidence/erdos11-shifts128/README.md"
     }
   ],
   "prime_submission": {
