@@ -14,6 +14,8 @@ Let Z = √5·|mean| / √(sum of the squared observations). Cut S/6 by the foll
 
 The rule has smaller risk than S/6 at every mean and variance. The saving above 4.169% is at √5·|μ|/σ = 10. A second rule saves 4.516% at √5·|μ|/σ = 8.
 
+A [follow-up paper](../variance-five-observations/README.md) finds the largest saving for five observations, 4.925734…%.
+
 ## Where the earlier argument stops
 
 Rukhin finds the rule with the smallest risk at one chosen mean, with no condition at the others. Such rules are never worse than S/(n+1) only when the chosen mean is close to zero, and he takes the last of them as the best possible. A rule that is never worse need not have the smallest risk at any single mean, so better ones were missed.
