@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "id": "variance-four-percent",
+  "title": "A normal variance estimate that beats a published 4% limit",
+  "contribution_type": "Preprint with exact rational checks",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "category": "Statistics & decision theory",
+  "keywords": [
+    "normal variance",
+    "Stein estimation",
+    "minimax estimation",
+    "scale equivariant estimation",
+    "decision theory",
+    "squared error loss",
+    "relative risk improvement",
+    "counterexample",
+    "exact rational arithmetic",
+    "AI-assisted research"
+  ],
+  "claim": "For five independent normal observations, an explicit four-step scale equivariant rule has smaller risk than S/6 at every mean and variance and saves more than 4.169% of the risk when √5|μ|/σ = 10. This contradicts the 4% limit that Rukhin (1987) reports for minimax rules of this kind.",
+  "mathematical_scope": {
+    "problem": "Estimate σ² from independent N(μ, σ²) observations under the loss (δ/σ² − 1)², with both parameters unknown and S the sum of squares about the sample mean.",
+    "class": "Rules {1 − h(Z)}S/(n+1) with h ≥ 0 measurable and Z = √n|Ȳ|/√(S + nȲ²). The theorem has n = 5.",
+    "rule": "h = .13 on [0, .30), .05 on [.30, .88), .02 on [.88, .93), .08 on [.93, .96) and 0 on [.96, 1].",
+    "second_rule": "A piecewise linear h, also checked in exact fractions, saves 4.516% at √5|μ|/σ = 8."
+  },
+  "scientific_status": "Written proof with finite arithmetic in exact fractions. Not peer reviewed.",
+  "limitations": "The saving is small and exceeds 4% only when the mean is about 4.0 to 4.6 standard deviations from a reference point chosen in advance. Rules that are not scale equivariant were already known to save more. The proposed maximum of 4.9257% for five observations is stated without proof. No earlier correction of the limit was found, but some related papers were not available. Priority is uncertain.",
+  "ai_assistance": "Alexander Richard Towell directed the work. Shannon, his AI agent (OpenAI Codex and Anthropic Claude), found the rules and wrote the proof, programs and text. Separate Claude agents rederived the proof and checked the citations. No independent human review is claimed.",
+  "predecessor_credit": [
+    {
+      "source": "https://doi.org/10.1080/01621459.1987.10478518",
+      "credit": "Rukhin introduced the question and the class, derived the risk formula and the locally optimal rules, and reported the 4% limit."
+    },
+    {
+      "source": "https://doi.org/10.1007/BF02868569",
+      "credit": "Stein proved that S/(n+1) can be improved using the sample mean."
+    },
+    {
+      "source": "https://doi.org/10.1214/aos/1176342610",
+      "credit": "Brewster and Zidek gave a smooth improvement and a sufficient condition for minimaxity."
+    },
+    {
+      "source": "https://www.ism.ac.jp/editsec/aism/pdf/047_2_0273.pdf",
+      "credit": "Shinozaki gave minimax rules outside the scale equivariant class with larger savings."
+    },
+    {
+      "source": "https://doi.org/10.1524/strm.1996.14.1.23",
+      "credit": "Csörgő and Faraway corrected two misprints in Rukhin (1987) and studied preliminary test rules with larger local savings."
+    }
+  ],
+  "sources": {
+    "preprint": "https://zenodo.org/records/25600812/files/variance-four-percent.pdf",
+    "archive": "https://zenodo.org/records/25600812/files/variance-four-percent-v1.0.0.zip",
+    "note": "The development repository is not public. The archive is self-contained."
+  },
+  "public_disclosure": {
+    "date": "2026-12-24",
+    "url": "https://zenodo.org/records/25600812",
+    "basis": "First public release, created on Zenodo at 2026-12-24T13:45:10.108868+00:00."
+  },
+  "verification": {
+    "proof": "steps.py evaluates the 37 finite cases and the bound at √5|μ|/σ = 10 in exact fractions. The other cases follow from a sign argument in the note.",
+    "second_rule": "linear.py checks the piecewise linear rule in exact fractions.",
+    "supporting": "curves.py reproduces the savings from Rukhin's own formulas in floating point. simulate.py draws six million samples of size five at each of six means.",
+    "scope": "The release was built twice with identical bytes. The programs were run from the release packet. AI agents reviewed the final text, proof and citations. This is not human peer review.",
+    "verified_at": "2026-12-24T13:45:46+00:00"
+  },
+  "license": "CC-BY-4.0 for the note, figure and data. MIT for the programs.",
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "A normal variance estimate that beats a published 4% limit",
+    "year": 2026,
+    "doi": "10.5281/zenodo.25600812",
+    "concept_doi": "10.5281/zenodo.25600811",
+    "url": "https://zenodo.org/records/25600812",
+    "version": "1.0.0"
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/variance-four-percent",
+  "publication": {
+    "state": "published",
+    "archive_publication_date": "2026-12-24",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25600812",
+    "concept_doi": "10.5281/zenodo.25600811",
+    "zenodo_record": "https://zenodo.org/records/25600812",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": true,
+    "public_downloads_verified_at": "2026-12-24T13:45:46+00:00",
+    "checksum_source": "SHA-256 and byte comparison of both public downloads against the sealed local files",
+    "existing_deposits_checked": 217,
+    "prior_versions": []
+  },
+  "artifacts": [
+    {
+      "filename": "variance-four-percent-v1.0.0.zip",
+      "bytes": 571600,
+      "md5": "15718ac0db6f879a3c1ad53f78bb8912",
+      "sha256": "8ce174596e441e9564d6d866ad1a23e3dfcb8511477afc74610e0e667357c940",
+      "public_url": "https://zenodo.org/api/records/25600812/files/variance-four-percent-v1.0.0.zip/content"
+    },
+    {
+      "filename": "variance-four-percent.pdf",
+      "bytes": 555400,
+      "md5": "41ed29b9611272dd16b37578ca6a774f",
+      "sha256": "72a28aba91f81fe46c9d448d0b0e6599ce137d3c82888fa5ab08deb9e75d2739",
+      "public_url": "https://zenodo.org/api/records/25600812/files/variance-four-percent.pdf/content"
+    }
+  ],
+  "indexed_on": "2026-12-24",
+  "history": [
+    {
+      "date": "2026-12-24",
+      "event": "Published on Zenodo. Both public downloads matched the sealed files.",
+      "url": "https://zenodo.org/records/25600812"
+    }
+  ]
+}

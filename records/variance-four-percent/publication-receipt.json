@@ -1,0 +1,118 @@
+{
+  "id": 25600812,
+  "doi": "10.5281/zenodo.25600812",
+  "conceptdoi": "10.5281/zenodo.25600811",
+  "created": "2026-12-24T13:45:10.108868+00:00",
+  "updated": "2026-12-24T13:45:10.325869+00:00",
+  "files": [
+    {
+      "filename": "variance-four-percent-v1.0.0.zip",
+      "bytes": 571600,
+      "md5": "15718ac0db6f879a3c1ad53f78bb8912",
+      "sha256": "8ce174596e441e9564d6d866ad1a23e3dfcb8511477afc74610e0e667357c940",
+      "public_url": "https://zenodo.org/api/records/25600812/files/variance-four-percent-v1.0.0.zip/content"
+    },
+    {
+      "filename": "variance-four-percent.pdf",
+      "bytes": 555400,
+      "md5": "41ed29b9611272dd16b37578ca6a774f",
+      "sha256": "72a28aba91f81fe46c9d448d0b0e6599ce137d3c82888fa5ab08deb9e75d2739",
+      "public_url": "https://zenodo.org/api/records/25600812/files/variance-four-percent.pdf/content"
+    }
+  ],
+  "metadata": {
+    "title": "A normal variance estimate that beats a published 4% limit",
+    "doi": "10.5281/zenodo.25600812",
+    "publication_date": "2026-12-24",
+    "description": "<p>The usual estimate of a normal variance under squared error is S/(n+1), where S is the sum of squares about the sample mean. It can be improved by shrinking it by an amount that depends on |Ȳ|/√S. Rukhin (1987, JASA 82, 925–928) reports that a rule of this kind cannot save more than 4% of the risk at any mean if it is never worse than S/(n+1). This note gives a counterexample with five observations.</p>\n<p>Let Z = √5|Ȳ|/√(S + 5Ȳ²). The rule cuts S/6 by 13% when Z &lt; .30, by 5% when .30 ≤ Z &lt; .88, by 2% when .88 ≤ Z &lt; .93, by 8% when .93 ≤ Z &lt; .96, and by nothing when Z ≥ .96. It has strictly smaller risk than S/6 at every mean and variance, so it is minimax. It saves more than 4.169% of the risk when √5|μ|/σ = 10. The proof is written out in the note. A program of about 25 lines carries out its arithmetic in exact fractions.</p>\n<p>The note also explains where the 1987 argument stops. It compares only rules that minimize the risk at a single mean, and a minimax rule need not have that form. A second explicit rule, also checked in exact fractions, saves 4.516% at √5|μ|/σ = 8. The note states, without proof, a proposed maximum of 4.9257% for five observations.</p>\n<p>Limits. The claim concerns scale equivariant rules that only shrink S/(n+1). Shinozaki (1995) already gave minimax rules outside that class with larger savings. The saving here is small, and the rule is not recommended for routine use. We found no earlier correction of the 4% limit, but some related papers were not available to us, and a search cannot establish priority.</p>\n<p>The archive contains the LaTeX source, the exact checks, a program that computes the figure from Rukhin's own formulas, a simulation from raw normal samples, and their expected output.</p>\n<p>Alexander Richard Towell directed this work. Shannon, his AI agent (OpenAI Codex and Anthropic Claude), found the rules and wrote the proof, the programs and the text. A separate Claude agent rederived the proof from the note alone. No independent human review is claimed. The note, figure and data are under CC BY 4.0, and the programs are under the MIT licence.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Towell, Alexander Richard",
+        "affiliation": "Southern Illinois University Edwardsville",
+        "orcid": "0000-0001-6443-9897"
+      }
+    ],
+    "keywords": [
+      "normal variance",
+      "Stein estimation",
+      "minimax estimation",
+      "scale equivariant estimation",
+      "decision theory",
+      "squared error loss",
+      "relative risk improvement",
+      "counterexample",
+      "exact rational arithmetic",
+      "AI-assisted research"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.1080/01621459.1987.10478518",
+        "relation": "cites",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1007/BF02868569",
+        "relation": "cites",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1214/aos/1176342610",
+        "relation": "cites",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1214/ss/1177012263",
+        "relation": "cites",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1016/0167-7152(92)90091-I",
+        "relation": "cites",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.1524/strm.1996.14.1.23",
+        "relation": "cites",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "https://www.ism.ac.jp/editsec/aism/pdf/044_2_0299.pdf",
+        "relation": "cites",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://www.ism.ac.jp/editsec/aism/pdf/047_2_0273.pdf",
+        "relation": "cites",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/queelius/research-records/tree/main/records/variance-four-percent",
+        "relation": "isDocumentedBy",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0.0",
+    "language": "eng",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "25600811"
+          }
+        }
+      ]
+    }
+  }
+}

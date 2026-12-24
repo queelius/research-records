@@ -46,6 +46,11 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
+- [A normal variance estimate that beats a published 4% limit](records/variance-four-percent/README.md)
+  gives a minimax rule for five observations that saves more than 4.169% of the risk
+  at one mean, against the limit reported by Rukhin (1987).
+  [Zenodo, version 1.0.0](https://doi.org/10.5281/zenodo.25600812).
+
 - [Waiting for a squarefree remainder in Erdős problem 11](records/erdos11-waiting/README.md)
   proves that 16 is the largest first successful exponent below 2⁶⁴ and
   bounds the density of long waits.
