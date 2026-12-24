@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "id": "variance-five-observations",
+  "title": "How much can a better estimate of a normal variance save with five observations?",
+  "contribution_type": "Preprint with a computer-assisted proof",
+  "authors": [
+    {
+      "name": "Alexander Richard Towell",
+      "orcid": "0000-0001-6443-9897",
+      "affiliation": "Southern Illinois University Edwardsville"
+    }
+  ],
+  "category": "Statistics & decision theory",
+  "keywords": [
+    "normal variance",
+    "Stein estimation",
+    "minimax estimation",
+    "scale equivariant estimation",
+    "decision theory",
+    "squared error loss",
+    "restricted risk",
+    "least favorable measure",
+    "computer-assisted proof",
+    "ball arithmetic",
+    "AI-assisted research"
+  ],
+  "claim": "For five independent normal observations, among rules that multiply S/6 by a factor of at most 1 depending only on |Ȳ|/√S and never have larger risk than S/6, the largest relative risk saving at any parameter value is 4.925734…%. It occurs only at |μ|/σ = 5.4827896…, and one rule attains it.",
+  "mathematical_scope": {
+    "problem": "Estimate σ² from independent N(μ, σ²) observations under the loss (δ/σ² − 1)², with both parameters unknown and S the sum of squares about the sample mean.",
+    "class": "Rules {1 − h(Z)}S/6 with h ≥ 0 measurable and Z = √5|Ȳ|/√(S + 5Ȳ²), for n = 5.",
+    "value": ".04925734087256474575 < maximum < .04925734087256474576, at t = 5μ²/(2σ²) = 75.1524554958156652…"
+  },
+  "scientific_status": "Written proof that relies on ball arithmetic computations. Not peer reviewed.",
+  "limitations": "The result covers five observations, squared error and rules that use the mean only through its absolute value. A numerical search suggests about 6.1% when the sign may be used. Rules that are not scale equivariant were already known to save more. Values for other sample sizes are numerical estimates. No earlier value was found, but some related papers were not available. Priority is uncertain.",
+  "ai_assistance": "Alexander Richard Towell directed the work. Shannon, his AI agent (OpenAI Codex and Anthropic Claude), found the rule and wrote the proof, programs and text. Separate Claude agents rederived the proof of a draft and recomputed its numbers with their own programs. No independent human review is claimed.",
+  "predecessor_credit": [
+    {
+      "source": "https://doi.org/10.1080/01621459.1987.10478518",
+      "credit": "Rukhin introduced the question and the class and reported the 4% limit."
+    },
+    {
+      "source": "https://doi.org/10.1007/BF00058642",
+      "credit": "Rukhin raised the question of the smallest risk at a point among minimax estimators of a positive normal mean and connected it with variance estimation."
+    },
+    {
+      "source": "https://doi.org/10.1214/aoms/1177729384",
+      "credit": "Hodges and Lehmann minimized average risk subject to a bound on the largest risk."
+    },
+    {
+      "source": "https://doi.org/10.1016/B978-0-12-589320-6.50027-7",
+      "credit": "Bickel treated the case of one point for a normal mean."
+    },
+    {
+      "source": "https://doi.org/10.1080/03610928608829240",
+      "credit": "Kempthorne studied minimax rules with the smallest Bayes risk for several normal means."
+    },
+    {
+      "source": "https://doi.org/10.1017/S0266466614000693",
+      "credit": "Hansen found the lowest risk at each parameter value within a class of minimax shrinkage rules."
+    },
+    {
+      "source": "https://www.ism.ac.jp/editsec/aism/pdf/047_2_0273.pdf",
+      "credit": "Shinozaki gave minimax rules outside the scale equivariant class with larger savings."
+    }
+  ],
+  "sources": {
+    "preprint": "https://zenodo.org/records/25609444/files/variance-five-observations.pdf",
+    "archive": "https://zenodo.org/records/25609444/files/variance-five-observations-v1.0.0.zip",
+    "note": "The development repository is not public. The archive is self-contained."
+  },
+  "public_disclosure": {
+    "date": "2026-12-24",
+    "url": "https://zenodo.org/records/25609444",
+    "basis": "First public proof, created on Zenodo at 2026-12-24T18:05:42.313657+00:00. The value 4.9257% was stated without proof in 10.5281/zenodo.25600812 earlier the same day."
+  },
+  "verification": {
+    "proof": "stationary.py encloses the best rule and its saving. local.py covers the means next to it. cover.py covers every other mean.",
+    "supporting": "simulate.py draws six million samples of size five at each of 12 means. figures.py recomputes the savings from Rukhin's formula in floating point.",
+    "scope": "All programs were run from the release packet. AI agents reviewed the proof, numbers, citations and text before the final wording changes. This is not human peer review.",
+    "verified_at": "2026-12-24T18:05:52+00:00"
+  },
+  "license": "CC-BY-4.0 for the paper, figures and data. MIT for the programs.",
+  "citation": {
+    "authors": [
+      "Alexander Richard Towell"
+    ],
+    "title": "How much can a better estimate of a normal variance save with five observations?",
+    "year": 2026,
+    "doi": "10.5281/zenodo.25609444",
+    "concept_doi": "10.5281/zenodo.25609443",
+    "url": "https://zenodo.org/records/25609444",
+    "version": "1.0.0"
+  },
+  "central_record_url": "https://github.com/queelius/research-records/tree/main/records/variance-five-observations",
+  "publication": {
+    "state": "published",
+    "archive_publication_date": "2026-12-24",
+    "version": "1.0.0",
+    "version_doi": "10.5281/zenodo.25609444",
+    "concept_doi": "10.5281/zenodo.25609443",
+    "zenodo_record": "https://zenodo.org/records/25609444",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "public_downloads_verified": true,
+    "public_downloads_verified_at": "2026-12-24T18:05:52+00:00",
+    "checksum_source": "SHA-256 and byte comparison of both public downloads against the sealed local files",
+    "existing_deposits_checked": 218,
+    "prior_versions": []
+  },
+  "artifacts": [
+    {
+      "filename": "variance-five-observations.pdf",
+      "bytes": 716681,
+      "md5": "855108cf6ccc82df6acc8ef78ae7c8c7",
+      "sha256": "79f59af65be87bb7216c9cf0abd4c33943477a3f0f42d77904226b73d501409c",
+      "public_url": "https://zenodo.org/api/records/25609444/files/variance-five-observations.pdf/content"
+    },
+    {
+      "filename": "variance-five-observations-v1.0.0.zip",
+      "bytes": 932520,
+      "md5": "bdf5718ab5d5d148ea5fce82b17e5576",
+      "sha256": "bdab535987251fdce19119c702e59504a7c6522859232ea69d2835bc8fd780d4",
+      "public_url": "https://zenodo.org/api/records/25609444/files/variance-five-observations-v1.0.0.zip/content"
+    }
+  ],
+  "indexed_on": "2026-12-24",
+  "history": [
+    {
+      "date": "2026-12-24",
+      "event": "Published on Zenodo. Both public downloads matched the sealed files.",
+      "url": "https://zenodo.org/records/25609444"
+    }
+  ]
+}

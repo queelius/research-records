@@ -4,6 +4,11 @@
   "author_orcid": "0000-0001-6443-9897",
   "records": [
     {
+      "id": "variance-five-observations",
+      "metadata": "records/variance-five-observations/record.json",
+      "readme": "records/variance-five-observations/README.md"
+    },
+    {
       "id": "variance-four-percent",
       "metadata": "records/variance-four-percent/record.json",
       "readme": "records/variance-four-percent/README.md"
@@ -863,5 +868,5 @@
       "readme": "records/family192-sign-sum-observations/README.md"
     }
   ],
-  "updated_at": "2026-12-24T13:45:46Z"
+  "updated_at": "2026-12-24T18:05:52Z"
 }

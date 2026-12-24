@@ -46,6 +46,10 @@ does not by itself establish a public technical disclosure, DOI or peer review.
 
 ## Records
 
+- [How much can a better estimate of a normal variance save with five observations?](records/variance-five-observations/README.md)
+  proves that the largest saving is 4.925734…% of the risk within the class studied by
+  Rukhin (1987). [Zenodo, version 1.0.0](https://doi.org/10.5281/zenodo.25609444).
+
 - [A normal variance estimate that beats a published 4% limit](records/variance-four-percent/README.md)
   gives a minimax rule for five observations that saves more than 4.169% of the risk
   at one mean, against the limit reported by Rukhin (1987).
